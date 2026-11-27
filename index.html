@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>AWL 570 单词表</title>
+  <title>AWL 570 刷词</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -31,9 +31,9 @@
       --accent: #3b82f6;
       --accent-bg: rgba(59, 130, 246, 0.18);
       --green: #22c55e;
-      --green-bg: rgba(34, 197, 94, 0.16);
+      --green-bg: rgba(34, 197, 94, 0.18);
       --red: #ef4444;
-      --red-bg: rgba(239, 68, 68, 0.16);
+      --red-bg: rgba(239, 68, 68, 0.18);
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
@@ -43,24 +43,24 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 680px; margin: 0 auto; padding: 14px 14px 40px; }
+    .wrap { max-width: 660px; margin: 0 auto; padding: 14px 14px 40px; }
 
-    /* Top Header */
+    /* Header */
     .head {
       display: flex; align-items: center; justify-content: space-between;
       margin-bottom: 12px;
     }
     .title { font-size: 17px; font-weight: 800; }
-    .title span { font-size: 12px; font-weight: 500; color: var(--text3); margin-left: 6px; }
     .tools { display: flex; gap: 6px; }
     .tbtn {
       border: 1px solid var(--border); background: var(--card); color: var(--text2);
-      border-radius: 8px; padding: 5px 9px; font-size: 12px; font-weight: 600; cursor: pointer;
+      border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
     }
+    .tbtn.on { border-color: var(--accent); color: var(--accent); background: var(--accent-bg); }
 
-    /* Sublist 1-10 Selector */
+    /* Groups 1-10 */
     .groups {
-      display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px;
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
       margin-bottom: 12px;
     }
     .gbtn {
@@ -68,11 +68,7 @@
       border-radius: 10px; padding: 8px 4px; font-size: 13px; font-weight: 700;
       cursor: pointer; text-align: center;
     }
-    .gbtn small { display: block; font-size: 10px; font-weight: 500; color: var(--text3); margin-top: 1px; }
     .gbtn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .gbtn.active small { color: rgba(255,255,255,0.85); }
-    .gbtn.hard-btn { color: var(--red); }
-    .gbtn.hard-btn.active { background: var(--red); border-color: var(--red); color: #fff; }
 
     /* Mode Bar */
     .bar {
@@ -87,19 +83,17 @@
       padding: 6px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer;
     }
     .seg button.active { background: var(--card); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
-    .bar-right { display: flex; gap: 6px; align-items: center; }
+    .bar-right { display: flex; gap: 6px; }
 
-    /* Card Mode */
+    /* Quiz (Baicizhan style) */
     .card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 18px; padding: 28px 20px; min-height: 290px;
-      display: flex; flex-direction: column; justify-content: space-between;
-      cursor: pointer;
+      border-radius: 18px; padding: 24px 18px;
     }
-    .card-meta {
+    .meta {
       display: flex; justify-content: space-between; font-size: 12px; color: var(--text3);
     }
-    .word-box { text-align: center; margin: 20px 0 12px; }
+    .word-area { text-align: center; margin: 18px 0 22px; }
     .word { font-size: 38px; font-weight: 800; letter-spacing: -0.5px; word-break: break-word; }
     .phon {
       margin-top: 8px; display: inline-flex; align-items: center; gap: 8px;
@@ -109,44 +103,54 @@
       border: none; background: var(--accent-bg); color: var(--accent);
       border-radius: 99px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
     }
-    .hint { text-align: center; color: var(--text3); font-size: 13px; padding: 20px 0 6px; }
-    .ans { border-top: 1px dashed var(--border); padding-top: 16px; margin-top: 8px; }
-    .zh { font-size: 22px; font-weight: 700; text-align: center; margin-bottom: 14px; }
-    .fam { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+    .opts { display: grid; gap: 10px; }
+    .opt {
+      width: 100%; text-align: left;
+      border: 1.5px solid var(--border); background: var(--sub); color: var(--text);
+      border-radius: 14px; padding: 15px 16px; font-size: 16px; font-weight: 600;
+      cursor: pointer; transition: all 0.12s;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .opt:hover:not(:disabled) { border-color: var(--accent); }
+    .opt.ok { border-color: var(--green); background: var(--green-bg); color: var(--green); }
+    .opt.bad { border-color: var(--red); background: var(--red-bg); color: var(--red); }
+    .opt-k {
+      width: 24px; height: 24px; border-radius: 7px; background: var(--card);
+      border: 1px solid var(--border); font-size: 12px; font-weight: 700; color: var(--text2);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .detail {
+      margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border);
+    }
+    .fam { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .fam span {
       background: var(--sub); color: var(--text2); font-size: 12px;
       padding: 4px 9px; border-radius: 7px; cursor: pointer;
     }
-    .fam span:hover { color: var(--accent); }
-
-    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
-    .abtn {
-      border: none; border-radius: 14px; padding: 15px; font-size: 15px; font-weight: 700; cursor: pointer;
+    .next-btn {
+      width: 100%; margin-top: 14px; border: none; border-radius: 12px;
+      padding: 13px; background: var(--accent); color: #fff;
+      font-size: 15px; font-weight: 700; cursor: pointer;
     }
-    .abtn:active { transform: scale(0.98); }
-    .abtn-no { background: var(--red-bg); color: var(--red); }
-    .abtn-ok { background: var(--green-bg); color: var(--green); }
-    .sub-actions {
-      display: flex; justify-content: space-between; align-items: center;
-      margin-top: 10px; font-size: 12px; color: var(--text3);
+    .nav-row {
+      display: flex; justify-content: space-between; margin-top: 10px;
+      font-size: 12px; color: var(--text3);
     }
     .link-btn {
       border: none; background: none; color: var(--text2); font-size: 12px;
       cursor: pointer; padding: 4px 6px;
     }
 
-    /* List Mode */
+    /* List */
     .search {
       width: 100%; border: 1px solid var(--border); background: var(--card); color: var(--text);
       border-radius: 10px; padding: 9px 12px; font-size: 14px; outline: none; margin-bottom: 10px;
     }
-    .search:focus { border-color: var(--accent); }
     .list { display: grid; gap: 7px; }
     .row {
       background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 11px 13px; display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 11px 14px;
     }
-    .row-main { flex: 1; min-width: 0; }
     .row-w { font-size: 16px; font-weight: 700; cursor: pointer; }
     .row-p { font-size: 12px; color: var(--text3); margin-left: 6px; font-weight: 400; }
     .row-zh { font-size: 14px; color: var(--text2); margin-top: 3px; }
@@ -156,16 +160,9 @@
     }
     .row-zh.mask::after { content: "点击看中文"; color: var(--text3); font-size: 12px; }
     .row-fam { font-size: 11px; color: var(--text3); margin-top: 3px; }
-    .tag-btn {
-      border: none; border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 700;
-      cursor: pointer; flex-shrink: 0;
-    }
-    .tag-none { background: var(--sub); color: var(--text3); }
-    .tag-ok { background: var(--green-bg); color: var(--green); }
-    .tag-no { background: var(--red-bg); color: var(--red); }
 
     .empty {
-      text-align: center; padding: 48px 16px; background: var(--card);
+      text-align: center; padding: 46px 16px; background: var(--card);
       border: 1px solid var(--border); border-radius: 18px;
     }
     .hidden { display: none !important; }
@@ -174,7 +171,7 @@
 <body>
   <div class="wrap">
     <div class="head">
-      <div class="title">AWL 570 <span id="totalStat">已记住 0/570</span></div>
+      <div class="title">AWL 570</div>
       <div class="tools">
         <button class="tbtn" id="btnAccent">英音</button>
         <button class="tbtn" id="btnTheme">🌙</button>
@@ -185,17 +182,16 @@
 
     <div class="bar">
       <div class="seg">
-        <button class="active" id="modeCard">卡片背词</button>
-        <button id="modeList">词表列表</button>
+        <button class="active" id="modeQuiz">斩词模式</button>
+        <button id="modeList">词表</button>
       </div>
       <div class="bar-right">
-        <button class="tbtn" id="btnHideMastered">只看未记住</button>
+        <button class="tbtn on" id="btnOrder">🔀 随机</button>
         <button class="tbtn hidden" id="btnMask">隐藏中文</button>
-        <button class="tbtn" id="btnShuffle">乱序</button>
       </div>
     </div>
 
-    <div id="viewCard"></div>
+    <div id="viewQuiz"></div>
 
     <div id="viewList" class="hidden">
       <input class="search" id="searchInput" type="text" placeholder="搜索英文、衍生词或中文..." />
@@ -206,167 +202,191 @@
   <script src="./data.js"></script>
   <script>
     const WORDS = window.AWL_WORDS || [];
-    const KEY = "awl_simple_v1";
-    let store = load();
-    let curGroup = 1; // 1..10 or 'hard'
-    let mode = "card"; // 'card' | 'list'
-    let onlyUnmastered = false;
+    let prefs = loadPrefs();
+    let curGroup = 1; // 1..10
+    let mode = "quiz"; // 'quiz' | 'list'
+    let isRandom = true;
     let maskZh = false;
     let queue = [];
     let idx = 0;
-    let flipped = false;
+    let currentOpts = [];
+    let answered = false;
+    let autoTimer = null;
 
-    function load() {
+    function loadPrefs() {
       try {
-        const s = JSON.parse(localStorage.getItem(KEY) || "null");
-        if (s && s.map) return s;
-      } catch (e) {}
-      // Migrate from previous version if exists
-      const map = {};
-      try {
-        const old = JSON.parse(localStorage.getItem("awl_vocab_progress_v1") || "null");
-        if (old && old.records) {
-          for (const [id, r] of Object.entries(old.records)) {
-            map[id] = r.status === "mastered" ? "ok" : "no";
-          }
-        }
-      } catch (e) {}
-      return { map, accent: "en-GB", theme: "light" };
+        return JSON.parse(localStorage.getItem("awl_prefs_v2") || "null") || { accent: "en-GB", theme: "light" };
+      } catch (e) {
+        return { accent: "en-GB", theme: "light" };
+      }
     }
-    function save() {
-      localStorage.setItem(KEY, JSON.stringify(store));
-      renderGroups();
+    function savePrefs() {
+      localStorage.setItem("awl_prefs_v2", JSON.stringify(prefs));
     }
 
-    function speak(t) {
+    function speak(text) {
       if (!window.speechSynthesis) return;
       try {
         window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(t);
-        u.lang = store.accent || "en-GB";
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = prefs.accent || "en-GB";
         u.rate = 0.92;
         window.speechSynthesis.speak(u);
       } catch (e) {}
     }
 
-    function getGroupWords(g) {
-      if (g === "hard") return WORDS.filter(w => store.map[w.id] === "no");
-      return WORDS.filter(w => w.sublist === g);
+    function shuffleArr(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
     }
 
     function renderGroups() {
-      const okTotal = WORDS.filter(w => store.map[w.id] === "ok").length;
-      document.getElementById("totalStat").textContent = `已记住 ${okTotal}/${WORDS.length}`;
-      const grid = document.getElementById("groupGrid");
       let html = "";
       for (let i = 1; i <= 10; i++) {
-        const arr = WORDS.filter(w => w.sublist === i);
-        const ok = arr.filter(w => store.map[w.id] === "ok").length;
-        html += `<button class="gbtn ${curGroup === i ? "active" : ""}" onclick="selectGroup(${i})">第${i}组<small>${ok}/${arr.length}</small></button>`;
+        html += `<button class="gbtn ${curGroup === i ? "active" : ""}" onclick="selectGroup(${i})">第 ${i} 组</button>`;
       }
-      const hardCnt = WORDS.filter(w => store.map[w.id] === "no").length;
-      html += `<button class="gbtn hard-btn ${curGroup === "hard" ? "active" : ""}" style="grid-column:span 2;" onclick="selectGroup('hard')">生词本<small>${hardCnt} 词</small></button>`;
-      grid.innerHTML = html;
+      document.getElementById("groupGrid").innerHTML = html;
     }
 
     function selectGroup(g) {
       curGroup = g;
       renderGroups();
-      buildQueue(false);
+      buildQueue();
       if (mode === "list") renderList();
     }
 
-    function buildQueue(shuffle) {
-      let arr = getGroupWords(curGroup);
-      if (onlyUnmastered && curGroup !== "hard") {
-        arr = arr.filter(w => store.map[w.id] !== "ok");
-      }
-      if (shuffle) arr = [...arr].sort(() => Math.random() - 0.5);
-      queue = arr;
+    function buildQueue() {
+      clearTimeout(autoTimer);
+      const base = WORDS.filter(w => w.sublist === curGroup);
+      queue = isRandom ? shuffleArr(base) : [...base];
       idx = 0;
-      flipped = false;
-      renderCard();
+      prepareQuestion();
     }
 
-    function renderCard() {
-      const box = document.getElementById("viewCard");
+    function prepareQuestion() {
+      clearTimeout(autoTimer);
+      answered = false;
       if (!queue.length || idx >= queue.length) {
-        const msg = curGroup === "hard" ? "生词本已经清空了" : "这一组已经全部背完";
-        box.innerHTML = `
-          <div class="empty">
-            <div style="font-size:28px;margin-bottom:6px;">✅</div>
-            <div style="font-size:16px;font-weight:700;margin-bottom:12px;">${msg}</div>
-            <button class="abtn abtn-ok" style="padding:10px 24px;" onclick="onlyUnmastered=false;updateTopBtns();buildQueue(false)">重新背一遍</button>
-          </div>`;
+        renderDone();
         return;
       }
-      const w = queue[idx];
-      const st = store.map[w.id];
-      const stTxt = st === "ok" ? "已记住" : st === "no" ? "生词本" : "未学";
-      const famHtml = (w.family && w.family.length)
-        ? `<div class="fam">${w.family.map(f => `<span onclick="event.stopPropagation();speak('${f.replace(/'/g,"\\'")}')">${f}</span>`).join("")}</div>`
-        : "";
+      const target = queue[idx];
+      const used = new Set([target.id]);
+      const distractors = [];
+      while (distractors.length < 3) {
+        const c = WORDS[Math.floor(Math.random() * WORDS.length)];
+        if (!used.has(c.id) && c.zh !== target.zh) {
+          used.add(c.id);
+          distractors.push(c);
+        }
+      }
+      currentOpts = shuffleArr([target, ...distractors]);
+      renderQuiz();
+      speak(target.word);
+    }
 
-      box.innerHTML = `
-        <div class="card" id="cardEl">
-          <div class="card-meta">
-            <span>第 ${w.sublist} 组 · ${stTxt}</span>
+    function renderDone() {
+      document.getElementById("viewQuiz").innerHTML = `
+        <div class="empty">
+          <div style="font-size:32px;margin-bottom:8px;">🎉</div>
+          <div style="font-size:17px;font-weight:700;margin-bottom:14px;">第 ${curGroup} 组全部刷完啦</div>
+          <button class="next-btn" style="max-width:220px;" onclick="buildQueue()">再来一遍</button>
+        </div>`;
+    }
+
+    function renderQuiz() {
+      const target = queue[idx];
+      const keys = ["A", "B", "C", "D"];
+      document.getElementById("viewQuiz").innerHTML = `
+        <div class="card">
+          <div class="meta">
+            <span>第 ${curGroup} 组 · ${isRandom ? "随机" : "顺序"}</span>
             <span>${idx + 1} / ${queue.length}</span>
           </div>
-          <div class="word-box">
-            <div class="word">${w.word}</div>
+          <div class="word-area">
+            <div class="word">${target.word}</div>
             <div class="phon">
-              <span>${w.phonetic || ""}</span>
-              <button class="spk" onclick="event.stopPropagation();speak('${w.word.replace(/'/g,"\\'")}')">🔊 发音</button>
+              <span>${target.phonetic || ""}</span>
+              <button class="spk" onclick="speak('${target.word.replace(/'/g,"\\'")}')">🔊 发音</button>
             </div>
           </div>
-          ${flipped ? `<div class="ans"><div class="zh">${w.zh}</div>${famHtml}</div>`
-                    : `<div class="hint">点击卡片（或按空格）查看中文和词族</div>`}
+          <div class="opts">
+            ${currentOpts.map((o, i) => `
+              <button class="opt" id="opt-${i}" onclick="pick(${i})">
+                <span class="opt-k">${keys[i]}</span>
+                <span>${o.zh}</span>
+              </button>
+            `).join("")}
+          </div>
+          <div id="detailBox"></div>
         </div>
-        <div class="actions">
-          <button class="abtn abtn-no" onclick="mark('no')">没记住</button>
-          <button class="abtn abtn-ok" onclick="mark('ok')">记住了</button>
-        </div>
-        <div class="sub-actions">
-          <button class="link-btn" onclick="prevCard()">← 上一个</button>
-          <span>空格看释义 · 1没记住 · 2记住了</span>
-          <button class="link-btn" onclick="nextCard()">跳过 →</button>
+        <div class="nav-row">
+          <button class="link-btn" onclick="prevWord()">← 上一个</button>
+          <span>快捷键 1-4 选答案 · R 重读</span>
+          <button class="link-btn" onclick="nextWord()">跳过 →</button>
         </div>
       `;
-      document.getElementById("cardEl").addEventListener("click", () => {
-        flipped = !flipped;
-        renderCard();
-      });
-      if (!flipped) speak(w.word);
     }
 
-    function mark(val) {
-      const w = queue[idx];
-      if (!w) return;
-      store.map[w.id] = val;
-      if (val === "no") {
-        // Repeat 3 cards later so user actually remembers it
-        const pos = Math.min(idx + 4, queue.length);
-        queue.splice(pos, 0, w);
+    function pick(i) {
+      if (answered) return;
+      answered = true;
+      const target = queue[idx];
+      const isRight = currentOpts[i].id === target.id;
+
+      currentOpts.forEach((o, k) => {
+        const el = document.getElementById(`opt-${k}`);
+        el.disabled = true;
+        if (o.id === target.id) el.classList.add("ok");
+        else if (k === i) el.classList.add("bad");
+      });
+
+      const famHtml = (target.family && target.family.length)
+        ? `<div style="font-size:12px;color:var(--text3);">同源词（点可发音）：</div>
+           <div class="fam">${target.family.map(f => `<span onclick="speak('${f.replace(/'/g,"\\'")}')">${f}</span>`).join("")}</div>`
+        : "";
+
+      if (isRight) {
+        document.getElementById("detailBox").innerHTML = `
+          <div class="detail">
+            ${famHtml}
+            <button class="next-btn" onclick="nextWord()">下一个 →</button>
+          </div>`;
+        // Auto advance smoothly after a short beat
+        autoTimer = setTimeout(nextWord, 750);
+      } else {
+        // Put wrong word back 3 slots later to reinforce memory
+        const insertAt = Math.min(idx + 4, queue.length);
+        queue.splice(insertAt, 0, target);
+        document.getElementById("detailBox").innerHTML = `
+          <div class="detail">
+            <div style="font-size:13px;color:var(--red);font-weight:700;margin-bottom:6px;">
+              选错了，稍后会再出现一次 · 正确释义：${target.zh}
+            </div>
+            ${famHtml}
+            <button class="next-btn" onclick="nextWord()">知道了，下一个 →</button>
+          </div>`;
       }
-      save();
+    }
+
+    function nextWord() {
+      clearTimeout(autoTimer);
       idx++;
-      flipped = false;
-      renderCard();
+      prepareQuestion();
     }
-    function prevCard() {
-      if (idx > 0) { idx--; flipped = false; renderCard(); }
-    }
-    function nextCard() {
-      if (idx < queue.length - 1) { idx++; flipped = false; renderCard(); }
+    function prevWord() {
+      clearTimeout(autoTimer);
+      if (idx > 0) { idx--; prepareQuestion(); }
     }
 
     function renderList() {
       const kw = document.getElementById("searchInput").value.trim().toLowerCase();
-      let arr = kw ? WORDS : getGroupWords(curGroup);
-      if (!kw && onlyUnmastered && curGroup !== "hard") {
-        arr = arr.filter(w => store.map[w.id] !== "ok");
-      }
+      let arr = kw ? WORDS : WORDS.filter(w => w.sublist === curGroup);
+      if (!kw && isRandom) arr = queue;
       if (kw) {
         arr = arr.filter(w =>
           w.word.toLowerCase().includes(kw) ||
@@ -379,98 +399,71 @@
         box.innerHTML = `<div class="empty">没有找到匹配的单词</div>`;
         return;
       }
-      box.innerHTML = arr.map(w => {
-        const st = store.map[w.id];
-        const cls = st === "ok" ? "tag-ok" : st === "no" ? "tag-no" : "tag-none";
-        const txt = st === "ok" ? "已记住" : st === "no" ? "生词" : "未学";
-        return `
-          <div class="row">
-            <div class="row-main">
-              <div class="row-w" onclick="speak('${w.word.replace(/'/g,"\\'")}')">
-                🔊 ${w.word}<span class="row-p">${w.phonetic || ""}</span>
-              </div>
-              <div class="row-zh ${maskZh ? "mask" : ""}" onclick="this.classList.remove('mask');speak('${w.word.replace(/'/g,"\\'")}')">${w.zh}</div>
-              ${w.family && w.family.length ? `<div class="row-fam">${w.family.slice(0, 7).join(" · ")}</div>` : ""}
-            </div>
-            <button class="tag-btn ${cls}" onclick="toggleRow(${w.id})">${txt}</button>
+      box.innerHTML = arr.map(w => `
+        <div class="row">
+          <div class="row-w" onclick="speak('${w.word.replace(/'/g,"\\'")}')">
+            🔊 ${w.word}<span class="row-p">${w.phonetic || ""}</span>
           </div>
-        `;
-      }).join("");
-    }
-
-    function toggleRow(id) {
-      const st = store.map[id];
-      store.map[id] = st === "ok" ? "no" : "ok";
-      save();
-      renderList();
-    }
-
-    function updateTopBtns() {
-      const b1 = document.getElementById("btnHideMastered");
-      b1.style.borderColor = onlyUnmastered ? "var(--accent)" : "";
-      b1.style.color = onlyUnmastered ? "var(--accent)" : "";
-      const b2 = document.getElementById("btnMask");
-      b2.classList.toggle("hidden", mode !== "list");
-      b2.textContent = maskZh ? "显示中文" : "隐藏中文";
-      document.getElementById("btnShuffle").classList.toggle("hidden", mode !== "card");
+          <div class="row-zh ${maskZh ? "mask" : ""}" onclick="this.classList.remove('mask');speak('${w.word.replace(/'/g,"\\'")}')">${w.zh}</div>
+          ${w.family && w.family.length ? `<div class="row-fam">${w.family.slice(0, 8).join(" · ")}</div>` : ""}
+        </div>
+      `).join("");
     }
 
     function setMode(m) {
       mode = m;
-      document.getElementById("modeCard").classList.toggle("active", m === "card");
+      document.getElementById("modeQuiz").classList.toggle("active", m === "quiz");
       document.getElementById("modeList").classList.toggle("active", m === "list");
-      document.getElementById("viewCard").classList.toggle("hidden", m !== "card");
+      document.getElementById("viewQuiz").classList.toggle("hidden", m !== "quiz");
       document.getElementById("viewList").classList.toggle("hidden", m !== "list");
-      updateTopBtns();
+      document.getElementById("btnMask").classList.toggle("hidden", m !== "list");
       if (m === "list") renderList();
-      else buildQueue(false);
+      else prepareQuestion();
     }
 
-    document.getElementById("modeCard").onclick = () => setMode("card");
+    document.getElementById("modeQuiz").onclick = () => setMode("quiz");
     document.getElementById("modeList").onclick = () => setMode("list");
-    document.getElementById("btnHideMastered").onclick = () => {
-      onlyUnmastered = !onlyUnmastered;
-      updateTopBtns();
-      if (mode === "card") buildQueue(false);
-      else renderList();
+    document.getElementById("btnOrder").onclick = (e) => {
+      isRandom = !isRandom;
+      e.target.classList.toggle("on", isRandom);
+      e.target.textContent = isRandom ? "🔀 随机" : "📋 顺序";
+      buildQueue();
+      if (mode === "list") renderList();
     };
-    document.getElementById("btnMask").onclick = () => {
+    document.getElementById("btnMask").onclick = (e) => {
       maskZh = !maskZh;
-      updateTopBtns();
+      e.target.classList.toggle("on", maskZh);
+      e.target.textContent = maskZh ? "显示中文" : "隐藏中文";
       renderList();
     };
-    document.getElementById("btnShuffle").onclick = () => buildQueue(true);
     document.getElementById("searchInput").oninput = renderList;
     document.getElementById("btnAccent").onclick = () => {
-      store.accent = store.accent === "en-GB" ? "en-US" : "en-GB";
-      applyPrefs();
-      save();
+      prefs.accent = prefs.accent === "en-GB" ? "en-US" : "en-GB";
+      applyPrefs(); savePrefs();
     };
     document.getElementById("btnTheme").onclick = () => {
-      store.theme = store.theme === "dark" ? "light" : "dark";
-      applyPrefs();
-      save();
+      prefs.theme = prefs.theme === "dark" ? "light" : "dark";
+      applyPrefs(); savePrefs();
     };
 
     document.addEventListener("keydown", (e) => {
-      if (document.activeElement.tagName === "INPUT" || mode !== "card") return;
-      if (e.code === "Space") { e.preventDefault(); flipped = !flipped; renderCard(); }
-      else if (e.key === "1") mark("no");
-      else if (e.key === "2") mark("ok");
-      else if (e.key === "ArrowLeft") prevCard();
-      else if (e.key === "ArrowRight") nextCard();
+      if (document.activeElement.tagName === "INPUT" || mode !== "quiz") return;
+      if (["1","2","3","4"].includes(e.key)) pick(parseInt(e.key, 10) - 1);
+      else if (e.code === "Space" || e.key === "Enter") { if (answered) { e.preventDefault(); nextWord(); } }
+      else if (e.key.toLowerCase() === "r" && queue[idx]) speak(queue[idx].word);
+      else if (e.key === "ArrowRight") nextWord();
+      else if (e.key === "ArrowLeft") prevWord();
     });
 
     function applyPrefs() {
-      document.documentElement.setAttribute("data-theme", store.theme || "light");
-      document.getElementById("btnTheme").textContent = store.theme === "dark" ? "☀️" : "🌙";
-      document.getElementById("btnAccent").textContent = store.accent === "en-GB" ? "英音" : "美音";
+      document.documentElement.setAttribute("data-theme", prefs.theme || "light");
+      document.getElementById("btnTheme").textContent = prefs.theme === "dark" ? "☀️" : "🌙";
+      document.getElementById("btnAccent").textContent = prefs.accent === "en-GB" ? "英音" : "美音";
     }
 
     applyPrefs();
     renderGroups();
-    updateTopBtns();
-    buildQueue(false);
+    buildQueue();
   </script>
 </body>
 </html>
