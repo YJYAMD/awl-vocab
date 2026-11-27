@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>AWL 570 刷词</title>
+  <title>AWL 570</title>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -43,32 +43,59 @@
       color: var(--text);
       line-height: 1.5;
     }
-    .wrap { max-width: 660px; margin: 0 auto; padding: 14px 14px 40px; }
+    .wrap { max-width: 620px; margin: 0 auto; padding: 14px 14px 40px; }
 
-    /* Header */
+    /* Single Clean Top Bar */
     .head {
       display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 12px;
+      gap: 8px; margin-bottom: 14px;
     }
-    .title { font-size: 17px; font-weight: 800; }
-    .tools { display: flex; gap: 6px; }
+    .menu-btn {
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      border-radius: 10px; padding: 7px 12px; font-size: 14px; font-weight: 700;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+    }
+    .menu-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .tools { display: flex; gap: 6px; align-items: center; }
     .tbtn {
       border: 1px solid var(--border); background: var(--card); color: var(--text2);
-      border-radius: 8px; padding: 5px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+      border-radius: 9px; padding: 6px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
     }
     .tbtn.on { border-color: var(--accent); color: var(--accent); background: var(--accent-bg); }
 
-    /* Groups 1-10 */
-    .groups {
-      display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
-      margin-bottom: 12px;
+    /* Drawer Menu */
+    .backdrop {
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.4);
+      z-index: 90; opacity: 0; pointer-events: none; transition: opacity 0.2s;
     }
-    .gbtn {
-      border: 1px solid var(--border); background: var(--card); color: var(--text);
-      border-radius: 10px; padding: 8px 4px; font-size: 13px; font-weight: 700;
-      cursor: pointer; text-align: center;
+    .backdrop.open { opacity: 1; pointer-events: auto; }
+    .drawer {
+      position: fixed; top: 0; left: 0; bottom: 0; width: 260px; max-width: 80vw;
+      background: var(--card); border-right: 1px solid var(--border);
+      z-index: 100; transform: translateX(-100%); transition: transform 0.22s ease;
+      display: flex; flex-direction: column; padding: 18px 14px;
     }
-    .gbtn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .drawer-title { font-size: 16px; font-weight: 800; }
+    .drawer-close {
+      border: none; background: var(--sub); color: var(--text2);
+      width: 28px; height: 28px; border-radius: 8px; font-size: 15px; cursor: pointer;
+    }
+    .drawer-list { overflow-y: auto; display: grid; gap: 6px; }
+    .ditem {
+      border: 1px solid transparent; background: transparent; color: var(--text);
+      border-radius: 10px; padding: 10px 12px; font-size: 14px; font-weight: 600;
+      cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+      text-align: left;
+    }
+    .ditem:hover { background: var(--sub); }
+    .ditem.active { background: var(--accent-bg); color: var(--accent); border-color: var(--accent); }
+    .ditem small { font-size: 12px; color: var(--text3); font-weight: 500; }
+    .ditem.active small { color: var(--accent); }
 
     /* Mode Bar */
     .bar {
@@ -85,7 +112,7 @@
     .seg button.active { background: var(--card); color: var(--text); box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
     .bar-right { display: flex; gap: 6px; }
 
-    /* Quiz (Baicizhan style) */
+    /* Quiz Card */
     .card {
       background: var(--card); border: 1px solid var(--border);
       border-radius: 18px; padding: 24px 18px;
@@ -101,8 +128,9 @@
     }
     .spk {
       border: none; background: var(--accent-bg); color: var(--accent);
-      border-radius: 99px; padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
+      border-radius: 99px; padding: 6px 13px; font-size: 13px; font-weight: 600; cursor: pointer;
     }
+    .spk:active { transform: scale(0.96); }
     .opts { display: grid; gap: 10px; }
     .opt {
       width: 100%; text-align: left;
@@ -127,6 +155,7 @@
       background: var(--sub); color: var(--text2); font-size: 12px;
       padding: 4px 9px; border-radius: 7px; cursor: pointer;
     }
+    .fam span:hover { color: var(--accent); }
     .next-btn {
       width: 100%; margin-top: 14px; border: none; border-radius: 12px;
       padding: 13px; background: var(--accent); color: #fff;
@@ -169,16 +198,23 @@
   </style>
 </head>
 <body>
+  <div class="backdrop" id="backdrop" onclick="closeDrawer()"></div>
+  <aside class="drawer" id="drawer">
+    <div class="drawer-head">
+      <div class="drawer-title">AWL 570 目录</div>
+      <button class="drawer-close" onclick="closeDrawer()">✕</button>
+    </div>
+    <div class="drawer-list" id="drawerList"></div>
+  </aside>
+
   <div class="wrap">
     <div class="head">
-      <div class="title">AWL 570</div>
+      <button class="menu-btn" id="btnMenu" onclick="openDrawer()">☰ <span id="curGroupLabel">第 1 组</span> ▾</button>
       <div class="tools">
-        <button class="tbtn" id="btnAccent">英音</button>
+        <button class="tbtn" id="btnAccent">真人英音</button>
         <button class="tbtn" id="btnTheme">🌙</button>
       </div>
     </div>
-
-    <div class="groups" id="groupGrid"></div>
 
     <div class="bar">
       <div class="seg">
@@ -203,7 +239,7 @@
   <script>
     const WORDS = window.AWL_WORDS || [];
     let prefs = loadPrefs();
-    let curGroup = 1; // 1..10
+    let curGroup = 1; // 1..10 or 'all'
     let mode = "quiz"; // 'quiz' | 'list'
     let isRandom = true;
     let maskZh = false;
@@ -212,25 +248,43 @@
     let currentOpts = [];
     let answered = false;
     let autoTimer = null;
+    let activeAudio = null;
 
     function loadPrefs() {
       try {
-        return JSON.parse(localStorage.getItem("awl_prefs_v2") || "null") || { accent: "en-GB", theme: "light" };
+        return JSON.parse(localStorage.getItem("awl_prefs_v3") || "null") || { accent: "uk", theme: "light" };
       } catch (e) {
-        return { accent: "en-GB", theme: "light" };
+        return { accent: "uk", theme: "light" };
       }
     }
     function savePrefs() {
-      localStorage.setItem("awl_prefs_v2", JSON.stringify(prefs));
+      localStorage.setItem("awl_prefs_v3", JSON.stringify(prefs));
     }
 
-    function speak(text) {
+    // Real human voice via Youdao Dictionary MP3 (type=1 UK, type=2 US), fallback to browser TTS
+    function speak(word) {
+      if (!word) return;
+      if (activeAudio) {
+        try { activeAudio.pause(); activeAudio.currentTime = 0; } catch (e) {}
+      }
+      const type = prefs.accent === "us" ? 2 : 1;
+      const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word)}&type=${type}`;
+      const audio = new Audio(url);
+      activeAudio = audio;
+      audio.onerror = () => fallbackTTS(word);
+      const p = audio.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => fallbackTTS(word));
+      }
+    }
+
+    function fallbackTTS(text) {
       if (!window.speechSynthesis) return;
       try {
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = prefs.accent || "en-GB";
-        u.rate = 0.92;
+        u.lang = prefs.accent === "us" ? "en-US" : "en-GB";
+        u.rate = 0.9;
         window.speechSynthesis.speak(u);
       } catch (e) {}
     }
@@ -244,24 +298,38 @@
       return a;
     }
 
-    function renderGroups() {
-      let html = "";
+    function openDrawer() {
+      document.getElementById("drawer").classList.add("open");
+      document.getElementById("backdrop").classList.add("open");
+    }
+    function closeDrawer() {
+      document.getElementById("drawer").classList.remove("open");
+      document.getElementById("backdrop").classList.remove("open");
+    }
+
+    function renderDrawer() {
+      const label = curGroup === "all" ? "全部 570 词" : `第 ${curGroup} 组`;
+      document.getElementById("curGroupLabel").textContent = label;
+      let html = `<button class="ditem ${curGroup === "all" ? "active" : ""}" onclick="selectGroup('all')"><span>全部词库</span><small>570 词</small></button>`;
       for (let i = 1; i <= 10; i++) {
-        html += `<button class="gbtn ${curGroup === i ? "active" : ""}" onclick="selectGroup(${i})">第 ${i} 组</button>`;
+        const cnt = WORDS.filter(w => w.sublist === i).length;
+        const tag = i <= 3 ? "核心" : i <= 6 ? "进阶" : "拔高";
+        html += `<button class="ditem ${curGroup === i ? "active" : ""}" onclick="selectGroup(${i})"><span>第 ${i} 组 · ${tag}</span><small>${cnt} 词</small></button>`;
       }
-      document.getElementById("groupGrid").innerHTML = html;
+      document.getElementById("drawerList").innerHTML = html;
     }
 
     function selectGroup(g) {
       curGroup = g;
-      renderGroups();
+      closeDrawer();
+      renderDrawer();
       buildQueue();
       if (mode === "list") renderList();
     }
 
     function buildQueue() {
       clearTimeout(autoTimer);
-      const base = WORDS.filter(w => w.sublist === curGroup);
+      const base = curGroup === "all" ? WORDS : WORDS.filter(w => w.sublist === curGroup);
       queue = isRandom ? shuffleArr(base) : [...base];
       idx = 0;
       prepareQuestion();
@@ -290,10 +358,11 @@
     }
 
     function renderDone() {
+      const name = curGroup === "all" ? "全部 570 词" : `第 ${curGroup} 组`;
       document.getElementById("viewQuiz").innerHTML = `
         <div class="empty">
           <div style="font-size:32px;margin-bottom:8px;">🎉</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:14px;">第 ${curGroup} 组全部刷完啦</div>
+          <div style="font-size:17px;font-weight:700;margin-bottom:14px;">${name}全部刷完啦</div>
           <button class="next-btn" style="max-width:220px;" onclick="buildQueue()">再来一遍</button>
         </div>`;
     }
@@ -304,7 +373,7 @@
       document.getElementById("viewQuiz").innerHTML = `
         <div class="card">
           <div class="meta">
-            <span>第 ${curGroup} 组 · ${isRandom ? "随机" : "顺序"}</span>
+            <span>Sublist ${target.sublist} · ${isRandom ? "随机" : "顺序"}</span>
             <span>${idx + 1} / ${queue.length}</span>
           </div>
           <div class="word-area">
@@ -326,7 +395,7 @@
         </div>
         <div class="nav-row">
           <button class="link-btn" onclick="prevWord()">← 上一个</button>
-          <span>快捷键 1-4 选答案 · R 重读</span>
+          <span>1-4 选答案 · R 重读</span>
           <button class="link-btn" onclick="nextWord()">跳过 →</button>
         </div>
       `;
@@ -346,7 +415,7 @@
       });
 
       const famHtml = (target.family && target.family.length)
-        ? `<div style="font-size:12px;color:var(--text3);">同源词（点可发音）：</div>
+        ? `<div style="font-size:12px;color:var(--text3);">同源词（点击发音）：</div>
            <div class="fam">${target.family.map(f => `<span onclick="speak('${f.replace(/'/g,"\\'")}')">${f}</span>`).join("")}</div>`
         : "";
 
@@ -356,16 +425,14 @@
             ${famHtml}
             <button class="next-btn" onclick="nextWord()">下一个 →</button>
           </div>`;
-        // Auto advance smoothly after a short beat
         autoTimer = setTimeout(nextWord, 750);
       } else {
-        // Put wrong word back 3 slots later to reinforce memory
         const insertAt = Math.min(idx + 4, queue.length);
         queue.splice(insertAt, 0, target);
         document.getElementById("detailBox").innerHTML = `
           <div class="detail">
             <div style="font-size:13px;color:var(--red);font-weight:700;margin-bottom:6px;">
-              选错了，稍后会再出现一次 · 正确释义：${target.zh}
+              选错了，稍后会再考一次 · 正确：${target.zh}
             </div>
             ${famHtml}
             <button class="next-btn" onclick="nextWord()">知道了，下一个 →</button>
@@ -385,7 +452,7 @@
 
     function renderList() {
       const kw = document.getElementById("searchInput").value.trim().toLowerCase();
-      let arr = kw ? WORDS : WORDS.filter(w => w.sublist === curGroup);
+      let arr = kw ? WORDS : (curGroup === "all" ? WORDS : WORDS.filter(w => w.sublist === curGroup));
       if (!kw && isRandom) arr = queue;
       if (kw) {
         arr = arr.filter(w =>
@@ -438,8 +505,9 @@
     };
     document.getElementById("searchInput").oninput = renderList;
     document.getElementById("btnAccent").onclick = () => {
-      prefs.accent = prefs.accent === "en-GB" ? "en-US" : "en-GB";
+      prefs.accent = prefs.accent === "uk" ? "us" : "uk";
       applyPrefs(); savePrefs();
+      if (mode === "quiz" && queue[idx]) speak(queue[idx].word);
     };
     document.getElementById("btnTheme").onclick = () => {
       prefs.theme = prefs.theme === "dark" ? "light" : "dark";
@@ -458,11 +526,11 @@
     function applyPrefs() {
       document.documentElement.setAttribute("data-theme", prefs.theme || "light");
       document.getElementById("btnTheme").textContent = prefs.theme === "dark" ? "☀️" : "🌙";
-      document.getElementById("btnAccent").textContent = prefs.accent === "en-GB" ? "英音" : "美音";
+      document.getElementById("btnAccent").textContent = prefs.accent === "uk" ? "真人英音" : "真人美音";
     }
 
     applyPrefs();
-    renderGroups();
+    renderDrawer();
     buildQueue();
   </script>
 </body>
