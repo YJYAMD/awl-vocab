@@ -2639,7 +2639,7 @@
           title = `${b.name} · 随机抽查`;
           badge = `第 ${curBookSets().round.num} 轮`;
         } else if (s === "review") {
-          title = reviewScope === "round" ? "完整一轮抽查" : reviewScope === "hard" ? "只抽记不住" : "只抽学过待测";
+          title = reviewScope === "round" ? "完整一轮" : reviewScope === "hard" ? "记不住专练" : "待测专练";
           badge = b.key === "zk" ? "中考" : "AWL";
         } else if (s === "folders") {
           title = `${b.name} · 分类词本`;
