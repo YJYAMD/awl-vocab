@@ -1486,16 +1486,41 @@
         }
       }
 
-      // Build ZK groups (50 words per group; custom reshuffle order or pre-shuffled zk-data.js)
-      let zkOrdered = ZK_RAW;
-      if (Array.isArray(prefs.zkShuffleOrder) && prefs.zkShuffleOrder.length === ZK_RAW.length) {
+      // Build ZK groups (group cleanly by pre-partitioned group id, or custom reshuffle split)
+      let zkGroups = [];
+      let zkOrdered = [];
+      const hasCustomOrder = Array.isArray(prefs.zkShuffleOrder) && prefs.zkShuffleOrder.length === ZK_RAW.length;
+      if (hasCustomOrder) {
         const mapped = prefs.zkShuffleOrder.map(k => zkByKey.get(k)).filter(Boolean);
-        if (mapped.length === ZK_RAW.length) zkOrdered = mapped;
+        if (mapped.length === ZK_RAW.length) {
+          zkOrdered = mapped;
+          const splitAt = (Number.isInteger(prefs.zkSplitAt) && prefs.zkSplitAt > 0 && prefs.zkSplitAt < zkOrdered.length)
+            ? prefs.zkSplitAt
+            : 0;
+          if (splitAt > 0) {
+            for (let i = 0; i < splitAt; i += 50) {
+              zkGroups.push({ id: zkGroups.length + 1, tag: "已学分组", words: zkOrdered.slice(i, Math.min(splitAt, i + 50)) });
+            }
+            for (let i = splitAt; i < zkOrdered.length; i += 50) {
+              zkGroups.push({ id: zkGroups.length + 1, tag: "随机新词", words: zkOrdered.slice(i, i + 50) });
+            }
+          } else {
+            for (let i = 0; i < zkOrdered.length; i += 50) {
+              zkGroups.push({ id: zkGroups.length + 1, tag: "随机 50 词", words: zkOrdered.slice(i, i + 50) });
+            }
+          }
+        }
       }
-      const zkGroups = [];
-      for (let i = 0; i < zkOrdered.length; i += 50) {
-        const gId = Math.floor(i / 50) + 1;
-        zkGroups.push({ id: gId, tag: "随机 50 词", words: zkOrdered.slice(i, i + 50) });
+      if (!zkOrdered.length) {
+        const gMap = new Map();
+        for (const w of ZK_RAW) {
+          const gId = Number(w.group) || 1;
+          if (!gMap.has(gId)) gMap.set(gId, []);
+          gMap.get(gId).push(w);
+        }
+        const sortedIds = [...gMap.keys()].sort((a, b) => a - b);
+        zkGroups = sortedIds.map(id => ({ id, tag: "随机 50 词", words: gMap.get(id) }));
+        zkOrdered = zkGroups.flatMap(g => g.words);
       }
 
       // Build AWL groups (10 sublists)
@@ -1633,6 +1658,7 @@
         reviewScope: "round",
         expandAllVariants: false,
         zkShuffleOrder: null,
+        zkSplitAt: 0,
         books: {
           zk: { view: 1, filter: "all", inGroupShuffle: false },
           awl: { view: 1, filter: "all", inGroupShuffle: false }
@@ -2508,6 +2534,10 @@
           stu ? `测${stu}` : "",
           hard ? `难${hard}` : ""
         ].filter(Boolean);
+        const isFull = total === g.words.length && g.words.length > 0;
+        const subHtml = parts.length
+          ? `<span class="${hard > 0 ? "gcard-hard" : "gcard-stat"} num">${isFull ? `已学完 · ${parts.join(" · ")}` : parts.join(" · ")}</span>`
+          : `<span class="gcard-stat">${b.key === "awl" ? g.tag : `${g.words.length} 词未学`}</span>`;
         return `
           <button type="button" class="gcard ${isActive ? "active" : ""}" data-gview="${g.id}">
             <div class="gcard-top">
@@ -2519,9 +2549,7 @@
               <div class="gcard-seg-stu" style="width:${stuPct}%"></div>
               <div class="gcard-seg-hard" style="width:${hardPct}%"></div>
             </div>
-            ${parts.length
-              ? `<span class="${hard > 0 ? "gcard-hard" : "gcard-stat"} num">${parts.join(" · ")}</span>`
-              : `<span class="gcard-stat">${b.key === "awl" ? g.tag : `${g.words.length} 词随机`}</span>`}
+            ${subHtml}
           </button>`;
       }).join("");
 
@@ -3456,8 +3484,17 @@
         renderMenuSheet();
       } else if (act === "do-reshuffle") {
         menuConfirmMode = null;
-        prefs.zkShuffleOrder = shuffleArr(ZK_RAW.map(wKeyOf));
-        prefs.books.zk.view = 1;
+        const learnedKeys = [];
+        const unlearnedKeys = [];
+        for (const w of ZK_RAW) {
+          const k = wKeyOf(w);
+          if (getWordStatus("zk", k)) learnedKeys.push(k);
+          else unlearnedKeys.push(k);
+        }
+        prefs.zkShuffleOrder = [...learnedKeys, ...shuffleArr(unlearnedKeys)];
+        prefs.zkSplitAt = learnedKeys.length;
+        const firstUnlearnedGroup = unlearnedKeys.length ? (Math.ceil(learnedKeys.length / 50) + 1) : 1;
+        prefs.books.zk.view = firstUnlearnedGroup;
         prefs.books.zk.inGroupShuffle = false;
         inGroupShuffled = [];
         inGroupSig = "";
