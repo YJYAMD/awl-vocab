@@ -1279,17 +1279,18 @@
     .review-phon-row { margin-top: 10px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; color: var(--text-2); font-family: var(--font-ipa); font-size: 14.5px; }
     .review-spk { border: 1px solid var(--accent-border); background: var(--accent-soft); color: var(--accent-text); border-radius: 999px; padding: 5px 13px; font-family: var(--font-sans); font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
 
-    .peek-wrap { text-align: center; margin-bottom: 18px; }
-    .peek-toggle { border: 1px dashed var(--border-strong); background: var(--surface-2); color: var(--text-2); border-radius: 9px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
-    .peek-meaning { margin: 10px auto 0; max-width: 520px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; padding: 10px 14px; display: flex; justify-content: center; }
-
     .recall-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .recall-btn { border-radius: 13px; padding: 14px; cursor: pointer; display: grid; gap: 2px; text-align: center; transition: all 140ms ease; }
+    .recall-actions.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .recall-btn { border-radius: 13px; padding: 14px 10px; cursor: pointer; display: grid; gap: 3px; text-align: center; transition: all 140ms ease; }
     .recall-btn:active { transform: scale(0.98); }
     .recall-btn.no { border: 1.5px solid var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
+    .recall-btn.unsure { border: 1.5px solid var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
     .recall-btn.yes { border: 1.5px solid var(--green-border); background: var(--green-soft); color: var(--green-text); }
-    .recall-main { font-size: 17px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
-    .recall-sub { font-size: 12px; font-weight: 600; opacity: 0.9; }
+    .recall-main { font-size: 16.5px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; }
+    .recall-sub { font-size: 12px; font-weight: 600; opacity: 0.9; white-space: nowrap; }
+
+    .unsure-panel { margin-top: 6px; padding-top: 14px; border-top: 1px dashed var(--border); display: grid; gap: 12px; }
+    .unsure-hint { font-size: 12.5px; font-weight: 600; color: var(--accent-text); text-align: center; }
 
     .review-result { margin-top: 8px; padding-top: 16px; border-top: 1px dashed var(--border); display: grid; gap: 12px; }
     .review-meaning-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; }
@@ -1309,6 +1310,9 @@
       .review-bar { flex-direction: column; align-items: stretch; }
       .filter-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; width: 100%; }
       .filter-seg button { text-align: center; padding: 4px 4px; font-size: 11.5px; }
+      .recall-actions.cols-3 .recall-btn { padding: 12px 6px; }
+      .recall-actions.cols-3 .recall-main { font-size: 15px; gap: 4px; }
+      .recall-actions.cols-3 .recall-sub { font-size: 11px; }
     }
   </style>
 </head>
@@ -1466,7 +1470,8 @@
       award: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>',
       undo: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>',
       book: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
-      upload: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>'
+      upload: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>',
+      helpCircle: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>'
     };
 
     const PREFS_KEY = "awl_app_prefs_v6";
@@ -1606,7 +1611,7 @@
     let reviewActiveKey = null;
     let reviewActivePrevStatus = "";
     let reviewLastChoice = null;
-    let reviewPeek = false;
+    let reviewUncertain = false;
     let reviewShowVariants = false;
     let reviewHistory = [];
     let reviewNextTimer = null;
@@ -2906,7 +2911,7 @@
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
       reviewLastChoice = null;
-      reviewPeek = false;
+      reviewUncertain = false;
       reviewShowVariants = false;
       reviewHistory = [];
       saveBookState();
@@ -2921,7 +2926,7 @@
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
       reviewLastChoice = null;
-      reviewPeek = false;
+      reviewUncertain = false;
       reviewShowVariants = false;
       reviewHistory = [];
 
@@ -2969,6 +2974,32 @@
       const asBtn = document.getElementById("btnRevAutoSpeak");
       asBtn.classList.toggle("on", prefs.reviewAutoSpeak);
       asBtn.innerHTML = `${SVG.speakerSm}<span>${prefs.reviewAutoSpeak ? "自动读音" : "静音出题"}</span>`;
+    }
+
+    function renderReviewVarBlock(target) {
+      const hasVars = Boolean(target.variants && target.variants.length);
+      if (hasVars) {
+        return `<div style="margin-top:4px;">
+          <button type="button" class="var-toggle ${reviewShowVariants ? "open" : ""}" id="btnRevToggleVars">+${target.variants.length} 变体</button>
+          ${reviewShowVariants ? `
+            <div class="var-panel" style="margin-left:0;margin-top:8px;">
+              ${target.variants.map(v => `
+                <div class="var-row">
+                  <button type="button" class="var-spk" data-rvar="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
+                  <span class="var-word" data-rvar="${esc(v.word)}">${esc(v.word)}</span>
+                  <span class="var-phon">${esc(v.phonetic || "")}</span>
+                  <span class="var-zh">${formatZhHtml(v.zh)}</span>
+                </div>`).join("")}
+            </div>` : ""}
+        </div>`;
+      }
+      if (target.family && target.family.length) {
+        return `<div class="fam-panel" style="margin-left:0;">
+          <span class="fam-label">同源词</span>
+          ${target.family.slice(0, 8).map(f => `<button type="button" class="fam-chip" data-rvar="${esc(f)}">${esc(f)}</button>`).join("")}
+        </div>`;
+      }
+      return "";
     }
 
     function renderReviewCard() {
@@ -3046,47 +3077,43 @@
         : `${reviewScope === "hard" ? "只抽记不住" : "只抽待测"} · 已抽 ${obj.done} / ${obj.total}`;
 
       let actionArea = "";
-      if (!reviewAnswered) {
+      if (!reviewAnswered && !reviewUncertain) {
         actionArea = `
-          <div class="peek-wrap">
-            <button type="button" class="peek-toggle" id="btnRevPeek">
-              ${reviewPeek ? SVG.eyeOff : SVG.eye}<span>${reviewPeek ? "收起翻译" : "偷看翻译"}</span>
-            </button>
-            ${reviewPeek ? `<div class="peek-meaning"><div class="zh-box">${formatZhHtml(target.zh)}</div></div>` : ""}
-          </div>
-          <div class="recall-actions">
+          <div class="recall-actions cols-3">
             <button type="button" class="recall-btn no" id="btnRevNo">
               <span class="recall-main">${SVG.bookmark}<span>不会</span></span>
-              <span class="recall-sub">放入「记不住」文件夹</span>
+              <span class="recall-sub">进记不住</span>
+            </button>
+            <button type="button" class="recall-btn unsure" id="btnRevUnsure">
+              <span class="recall-main">${SVG.helpCircle}<span>不确定</span></span>
+              <span class="recall-sub">先看意思</span>
             </button>
             <button type="button" class="recall-btn yes" id="btnRevYes">
               <span class="recall-main">${SVG.check}<span>会</span></span>
-              <span class="recall-sub">标为「已记住」</span>
+              <span class="recall-sub">标已记住</span>
             </button>
+          </div>`;
+      } else if (!reviewAnswered && reviewUncertain) {
+        actionArea = `
+          <div class="unsure-panel">
+            <div class="review-meaning-card">
+              <div class="zh-box">${formatZhHtml(target.zh)}</div>
+              ${renderReviewVarBlock(target)}
+            </div>
+            <div class="unsure-hint">对照中文意思，选一下会还是不会</div>
+            <div class="recall-actions">
+              <button type="button" class="recall-btn no" id="btnRevNo">
+                <span class="recall-main">${SVG.bookmark}<span>不会</span></span>
+                <span class="recall-sub">放入「记不住」文件夹</span>
+              </button>
+              <button type="button" class="recall-btn yes" id="btnRevYes">
+                <span class="recall-main">${SVG.check}<span>会</span></span>
+                <span class="recall-sub">标为「已记住」</span>
+              </button>
+            </div>
           </div>`;
       } else {
         const isYes = reviewLastChoice === "yes";
-        const varBlock = hasVars
-          ? `<div style="margin-top:4px;">
-               <button type="button" class="var-toggle ${reviewShowVariants ? "open" : ""}" id="btnRevToggleVars">+${target.variants.length} 变体</button>
-               ${reviewShowVariants ? `
-                 <div class="var-panel" style="margin-left:0;margin-top:8px;">
-                   ${target.variants.map(v => `
-                     <div class="var-row">
-                       <button type="button" class="var-spk" data-rvar="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
-                       <span class="var-word" data-rvar="${esc(v.word)}">${esc(v.word)}</span>
-                       <span class="var-phon">${esc(v.phonetic || "")}</span>
-                       <span class="var-zh">${formatZhHtml(v.zh)}</span>
-                     </div>`).join("")}
-                 </div>` : ""}
-             </div>`
-          : (target.family && target.family.length
-              ? `<div class="fam-panel" style="margin-left:0;">
-                   <span class="fam-label">同源词</span>
-                   ${target.family.slice(0, 8).map(f => `<button type="button" class="fam-chip" data-rvar="${esc(f)}">${esc(f)}</button>`).join("")}
-                 </div>`
-              : "");
-
         actionArea = `
           <div class="review-result">
             <div class="outcome-pill ${isYes ? "yes" : "no"}">
@@ -3095,7 +3122,7 @@
             </div>
             <div class="review-meaning-card">
               <div class="zh-box">${formatZhHtml(target.zh)}</div>
-              ${varBlock}
+              ${renderReviewVarBlock(target)}
             </div>
             <div class="review-after-btns">
               <button type="button" class="review-fix-btn" id="btnRevFlip">
@@ -3131,7 +3158,7 @@
             <div class="review-phon-row">
               <span>${esc(target.phonetic || "")}</span>
               ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
-              ${hasVars && !reviewAnswered ? `<span class="note-pill">含 ${target.variants.length} 变体</span>` : ""}
+              ${hasVars && !reviewAnswered && !reviewUncertain ? `<span class="note-pill">含 ${target.variants.length} 变体</span>` : ""}
               <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
             </div>
           </div>
@@ -3139,7 +3166,7 @@
         </div>
         <div class="review-foot-nav">
           <button type="button" class="link-btn" id="btnRevSkip">跳过此词 →</button>
-          <span class="kbd-inline">1 / ← 不会 · 2 / → 会 · R 读音 · Z 撤销</span>
+          <span class="kbd-inline">1 不会 · 2 不确定 · 3 会 · R 读音 · Z 撤销</span>
         </div>`;
     }
 
@@ -3147,6 +3174,9 @@
       const obj = getActiveReviewObj();
       if (reviewAnswered || !obj.queue.length) return;
       clearTimeout(reviewNextTimer);
+      const wasUncertain = reviewUncertain;
+      reviewUncertain = false;
+
       const b = curBook();
       const key = obj.queue.shift();
       const prevStatus = getWordStatus(b.key, key);
@@ -3159,6 +3189,22 @@
 
       reviewHistory.push({ scope: reviewScope, key, prevStatus, choice });
       saveBookState();
+
+      if (wasUncertain) {
+        reviewAnswered = false;
+        reviewActiveKey = null;
+        reviewActivePrevStatus = "";
+        reviewLastChoice = null;
+        reviewShowVariants = false;
+        renderTopBar();
+        renderTabBar();
+        renderReviewBar();
+        renderReviewCard();
+        const nextKey = getActiveReviewKey();
+        const w = nextKey ? curBook().byKey.get(nextKey) : null;
+        if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
+        return;
+      }
 
       reviewAnswered = true;
       reviewActiveKey = key;
@@ -3202,7 +3248,7 @@
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
       reviewLastChoice = null;
-      reviewPeek = false;
+      reviewUncertain = false;
       reviewShowVariants = false;
       renderReviewCard();
       const nextKey = getActiveReviewKey();
@@ -3221,7 +3267,7 @@
         obj.queue.push(obj.queue.shift());
         if (reviewScope === "round") saveBookState();
       }
-      reviewPeek = false;
+      reviewUncertain = false;
       reviewShowVariants = false;
       renderReviewCard();
       const nextKey = getActiveReviewKey();
@@ -3249,7 +3295,7 @@
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
       reviewLastChoice = null;
-      reviewPeek = false;
+      reviewUncertain = false;
       reviewShowVariants = false;
       renderTopBar();
       renderTabBar();
@@ -3750,8 +3796,9 @@
         const revKey = getActiveReviewKey();
         const w = revKey ? curBook().byKey.get(revKey) : null;
         if (w) speakSingle(w.word);
-      } else if (e.target.closest("#btnRevPeek")) {
-        reviewPeek = !reviewPeek;
+      } else if (e.target.closest("#btnRevUnsure")) {
+        reviewUncertain = true;
+        reviewShowVariants = false;
         renderReviewCard();
       } else if (e.target.closest("#btnRevNo")) {
         answerReview("no");
@@ -3807,14 +3854,24 @@
       if (tag === "INPUT" || tag === "TEXTAREA") return;
 
       if (prefs.tab === "review") {
-        if (e.key === "1" || e.key === "ArrowLeft") {
-          if (!reviewAnswered) { e.preventDefault(); answerReview("no"); }
-        } else if (e.key === "2" || e.key === "ArrowRight") {
-          if (!reviewAnswered) { e.preventDefault(); answerReview("yes"); }
-          else { e.preventDefault(); advanceReview(); }
-        } else if (e.code === "Space" || e.key === "Enter") {
-          if (reviewAnswered) { e.preventDefault(); advanceReview(); }
-        } else if (e.key.toLowerCase() === "r") {
+        if (!reviewAnswered && !reviewUncertain) {
+          if (e.key === "1" || e.key === "ArrowLeft") {
+            e.preventDefault(); answerReview("no");
+          } else if (e.key === "2" || e.code === "Space" || e.key === "ArrowDown") {
+            e.preventDefault(); reviewUncertain = true; reviewShowVariants = false; renderReviewCard();
+          } else if (e.key === "3" || e.key === "ArrowRight") {
+            e.preventDefault(); answerReview("yes");
+          }
+        } else if (!reviewAnswered && reviewUncertain) {
+          if (e.key === "1" || e.key === "ArrowLeft") {
+            e.preventDefault(); answerReview("no");
+          } else if (e.key === "2" || e.key === "3" || e.key === "ArrowRight") {
+            e.preventDefault(); answerReview("yes");
+          }
+        } else if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
+          e.preventDefault(); advanceReview();
+        }
+        if (e.key.toLowerCase() === "r") {
           const revKey = getActiveReviewKey();
           const w = revKey ? curBook().byKey.get(revKey) : null;
           if (w) speakSingle(w.word);
