@@ -354,18 +354,23 @@
 
     .prog-track {
       flex: 1;
-      height: 4px;
+      height: 5px;
       border-radius: 999px;
       background: var(--surface-2);
       overflow: hidden;
+      display: flex;
     }
 
-    .prog-fill {
+    .prog-seg-rem,
+    .prog-seg-stu,
+    .prog-seg-hard {
       height: 100%;
-      border-radius: 999px;
-      background: var(--green);
       transition: width 220ms ease;
     }
+
+    .prog-seg-rem { background: var(--green); }
+    .prog-seg-stu { background: var(--accent); }
+    .prog-seg-hard { background: var(--amber); }
 
     .prog-text {
       font-size: 12px;
@@ -393,10 +398,10 @@
     .wrow.is-focused { background: var(--surface-hover); box-shadow: inset 0 0 0 1.5px var(--accent-border); }
     .wrow.is-playing { background: var(--accent-soft); }
     .wrow.is-playing + .wrow { border-top-color: var(--accent-border); }
-    .wrow.is-learned .word-text,
-    .wrow.is-learned .zh-box { opacity: 0.58; }
-    .wrow.is-learned.is-playing .word-text,
-    .wrow.is-learned.is-playing .zh-box { opacity: 0.94; }
+    .wrow.is-remembered .word-text,
+    .wrow.is-remembered .zh-box { opacity: 0.60; }
+    .wrow.is-remembered.is-playing .word-text,
+    .wrow.is-remembered.is-playing .zh-box { opacity: 0.94; }
 
     .wrow-grid {
       display: grid;
@@ -455,15 +460,31 @@
 
     .wrow.is-playing .word-text { color: var(--accent-text); }
 
-    .word-hard-tag {
+    .word-status-tag {
       font-size: 11px;
       font-weight: 700;
-      color: var(--amber-text);
-      background: var(--amber-soft);
-      border: 1px solid var(--amber-border);
       padding: 0 6px;
       border-radius: 5px;
       line-height: 1.5;
+      border: 1px solid transparent;
+    }
+
+    .word-status-tag.studied {
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .word-status-tag.remembered {
+      color: var(--green-text);
+      background: var(--green-soft);
+      border-color: var(--green-border);
+    }
+
+    .word-status-tag.hard {
+      color: var(--amber-text);
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
     }
 
     .phon-line {
@@ -603,7 +624,8 @@
 
     .act-btn:active { transform: scale(0.94); }
     .act-btn.hard:hover, .act-btn.hard.on { border-color: var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
-    .act-btn.learned:hover, .act-btn.learned.on { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
+    .act-btn.check:hover, .act-btn.check.is-studied { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
+    .act-btn.check.is-remembered { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
 
     /* Expanded Variant Sub-List (中考词汇) */
     .var-panel {
@@ -1055,6 +1077,9 @@
 
     .seg-bar.cols-2 { grid-template-columns: 1fr 1fr; }
     .seg-bar.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .seg-bar.cols-4 { grid-template-columns: repeat(4, 1fr); }
+    .seg-bar.cols-5 { grid-template-columns: repeat(5, 1fr); }
+    .seg-bar.cols-5 button { padding: 7px 2px; font-size: 12px; }
 
     .seg-bar button {
       border: none;
@@ -1158,8 +1183,10 @@
     .gcard-name { font-size: 13.5px; font-weight: 700; }
     .gcard.active .gcard-name { color: var(--accent-text); }
     .gcard-stat { font-size: 11.5px; font-weight: 600; color: var(--muted); }
-    .gcard-bar { height: 3px; border-radius: 999px; background: var(--surface); overflow: hidden; }
-    .gcard-fill { height: 100%; background: var(--green); border-radius: 999px; }
+    .gcard-bar { height: 4px; border-radius: 999px; background: var(--surface); overflow: hidden; display: flex; }
+    .gcard-seg-rem { height: 100%; background: var(--green); }
+    .gcard-seg-stu { height: 100%; background: var(--accent); }
+    .gcard-seg-hard { height: 100%; background: var(--amber); }
     .gcard-hard { font-size: 11px; font-weight: 600; color: var(--amber-text); }
 
     /* 抽查模式 (Recall Prompt: 会 / 不会) */
@@ -1198,6 +1225,21 @@
 
     .filter-seg button.active { background: var(--surface); color: var(--text); font-weight: 700; box-shadow: var(--shadow-sm); }
 
+    .review-prog-track {
+      height: 4px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .review-prog-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent);
+      transition: width 220ms ease;
+    }
+
     .review-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1207,9 +1249,12 @@
     }
 
     .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .review-meta-left { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .review-meta-right { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    .round-pill { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); }
     .source-badge { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); }
-    .source-badge.learned { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
+    .source-badge.studied { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
+    .source-badge.remembered { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
     .source-badge.hard { border-color: var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
 
     .undo-btn {
@@ -1260,8 +1305,8 @@
       .review-after-btns { flex-direction: column; align-items: stretch; }
       .review-foot-nav .kbd-inline { display: none; }
       .review-bar { flex-direction: column; align-items: stretch; }
-      .filter-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 100%; }
-      .filter-seg button { text-align: center; }
+      .filter-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; width: 100%; }
+      .filter-seg button { text-align: center; padding: 4px 4px; font-size: 11.5px; }
     }
   </style>
 </head>
@@ -1304,26 +1349,28 @@
       </div>
 
       <div class="prog-row">
-        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+        <div class="prog-track">
+          <div class="prog-seg-rem" id="progSegRem"></div>
+          <div class="prog-seg-stu" id="progSegStu"></div>
+          <div class="prog-seg-hard" id="progSegHard"></div>
+        </div>
         <span class="prog-text num" id="progText"></span>
       </div>
 
       <div id="listContainer"></div>
-      <div class="kbd-hint">快捷键：↑ ↓ 切词读音 · R 重听 · T 显/隐中文 · M 标已学过 · F 放记不住 · H 全局遮中文 · 空格 连播</div>
+      <div class="kbd-hint">快捷键：↑ ↓ 切词读音 · R 重听 · T 显/隐中文 · M 标学过待测 · F 放记不住 · H 全局遮中文 · 空格 连播</div>
     </section>
 
     <!-- 抽查模式（跳词问会/不会） -->
     <section id="viewReview" class="hidden">
       <div class="review-bar">
         <div class="filter-seg" id="reviewScopeSeg" role="group" aria-label="抽查范围">
-          <button data-scope="learned" class="num"></button>
+          <button data-scope="round" class="num"></button>
           <button data-scope="hard" class="num"></button>
-          <button data-scope="todo" class="num"></button>
-          <button data-scope="group" class="num"></button>
+          <button data-scope="studied" class="num"></button>
         </div>
         <div class="ctrl-group">
           <button type="button" class="cbtn compact" id="btnRevAutoSpeak"></button>
-          <button type="button" class="cbtn compact" id="btnRevOrder"></button>
         </div>
       </div>
       <div id="reviewBody"></div>
@@ -1421,7 +1468,7 @@
     };
 
     const PREFS_KEY = "awl_app_prefs_v6";
-    const STATE_KEY = "awl_vocab_state_v2";
+    const STATE_KEY = "awl_vocab_state_v3";
     const LIST_CHUNK = 120;
 
     let prefs = loadPrefs();
@@ -1508,6 +1555,7 @@
     let activeSheet = null; // "menu" | "group" | null
     let menuConfirmMode = null; // "reset" | "reshuffle" | null
     let menuImportOpen = false;
+    let menuImportTarget = "studied"; // "studied" | "remembered"
     let menuImportText = "";
     let menuImportMsg = "";
 
@@ -1526,16 +1574,21 @@
     let autoStepTimer = null;
 
     // Recall Review (抽查：会/不会) State
-    let reviewScope = "auto";
-    let reviewQueue = [];
-    let reviewIdx = 0;
+    let reviewScope = "round"; // "round" | "hard" | "studied"
     let reviewAnswered = false;
+    let reviewActiveKey = null;
+    let reviewActivePrevStatus = "";
     let reviewLastChoice = null;
     let reviewPeek = false;
     let reviewShowVariants = false;
     let reviewHistory = [];
-    let reviewSessionStats = { yes: 0, no: 0 };
     let reviewNextTimer = null;
+
+    // Ephemeral quick-drill session state (used for hard/studied drills; never overwrites main round)
+    let drillQueue = [];
+    let drillTotal = 0;
+    let drillDone = 0;
+    let drillStats = { yes: 0, no: 0 };
 
     // Cloud Sync State
     let cloudEnabled = false;
@@ -1545,6 +1598,25 @@
     let cloudSyncTimer = null;
     let applyingCloud = false;
     let lastPullAt = 0;
+
+    function normalizePrefs(base) {
+      const validScopes = new Set(["round", "hard", "studied"]);
+      const validFilters = new Set(["all", "todo", "studied", "remembered", "hard"]);
+      const p = { ...base };
+      if (!validScopes.has(p.reviewScope)) p.reviewScope = "round";
+      delete p.reviewOrder;
+      p.books = {
+        zk: { view: 1, filter: "all", inGroupShuffle: false, ...(p.books && p.books.zk ? p.books.zk : {}) },
+        awl: { view: 1, filter: "all", inGroupShuffle: false, ...(p.books && p.books.awl ? p.books.awl : {}) }
+      };
+      for (const k of ["zk", "awl"]) {
+        const bp = p.books[k];
+        if (bp.view === "learned") bp.view = "studied";
+        if (bp.filter === "learned") bp.filter = "studied";
+        if (!validFilters.has(bp.filter)) bp.filter = "all";
+      }
+      return p;
+    }
 
     function loadPrefs() {
       const defaults = {
@@ -1556,8 +1628,7 @@
         slow: false,
         repeat: 2,
         reviewAutoSpeak: false,
-        reviewScope: "auto",
-        reviewOrder: "seq",
+        reviewScope: "round",
         expandAllVariants: false,
         zkShuffleOrder: null,
         books: {
@@ -1568,27 +1639,27 @@
       try {
         const v6 = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
         if (v6 && typeof v6 === "object") {
-          return {
+          return normalizePrefs({
             ...defaults,
             ...v6,
             books: {
               zk: { ...defaults.books.zk, ...(v6.books && v6.books.zk ? v6.books.zk : {}) },
               awl: { ...defaults.books.awl, ...(v6.books && v6.books.awl ? v6.books.awl : {}) }
             }
-          };
+          });
         }
         const v5 = JSON.parse(localStorage.getItem("awl_app_prefs_v5") || "null");
         if (v5 && typeof v5 === "object") {
-          return {
+          return normalizePrefs({
             ...defaults,
             accent: v5.accent === "us" ? "us" : "uk",
             theme: v5.theme === "dark" ? "dark" : "light",
             slow: Boolean(v5.slow),
             repeat: v5.repeat === 1 ? 1 : 2
-          };
+          });
         }
       } catch (e) {}
-      return defaults;
+      return normalizePrefs(defaults);
     }
 
     function savePrefs() {
@@ -1596,47 +1667,119 @@
       if (!applyingCloud) scheduleCloudSync();
     }
 
-    function loadBookState() {
-      const mkEmpty = () => ({ zk: { learned: new Set(), hard: new Set() }, awl: { learned: new Set(), hard: new Set() } });
-      try {
-        const raw = JSON.parse(localStorage.getItem(STATE_KEY) || "null");
-        if (raw && typeof raw === "object") {
-          const st = mkEmpty();
-          for (const k of ["zk", "awl"]) {
-            const lookup = BOOKS[k].lookup;
-            for (const wKey of (Array.isArray(raw[k]?.learned) ? raw[k].learned : [])) {
-              const mapped = lookup.get(String(wKey).toLowerCase());
-              if (mapped) st[k].learned.add(mapped);
-            }
-            for (const wKey of (Array.isArray(raw[k]?.hard) ? raw[k].hard : [])) {
-              const mapped = lookup.get(String(wKey).toLowerCase());
-              if (mapped && !st[k].learned.has(mapped)) st[k].hard.add(mapped);
+    function mkEmptyRound() {
+      return { num: 1, queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 } };
+    }
+
+    function mkEmptyBookState() {
+      return {
+        zk: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound() },
+        awl: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound() }
+      };
+    }
+
+    function hydrateBookState(raw) {
+      const st = mkEmptyBookState();
+      if (!raw || typeof raw !== "object") return st;
+      for (const k of ["zk", "awl"]) {
+        const src = raw[k];
+        if (!src || typeof src !== "object") continue;
+        const lookup = BOOKS[k].lookup;
+        const isV3 = Array.isArray(src.studied) || Array.isArray(src.remembered);
+        if (isV3) {
+          for (const wKey of (Array.isArray(src.remembered) ? src.remembered : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m) st[k].remembered.add(m);
+          }
+          for (const wKey of (Array.isArray(src.hard) ? src.hard : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m && !st[k].remembered.has(m)) st[k].hard.add(m);
+          }
+          for (const wKey of (Array.isArray(src.studied) ? src.studied : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m && !st[k].remembered.has(m) && !st[k].hard.has(m)) st[k].studied.add(m);
+          }
+        } else {
+          // Migrate v2 { learned, hard } -> v3 { studied, hard }
+          for (const wKey of (Array.isArray(src.learned) ? src.learned : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m) st[k].studied.add(m);
+          }
+          for (const wKey of (Array.isArray(src.hard) ? src.hard : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m && !st[k].studied.has(m)) st[k].hard.add(m);
+          }
+        }
+        if (src.round && typeof src.round === "object") {
+          const r = st[k].round;
+          r.num = Math.max(1, Number(src.round.num) || 1);
+          const seen = new Set();
+          const q = [];
+          for (const wKey of (Array.isArray(src.round.queue) ? src.round.queue : [])) {
+            const m = lookup.get(String(wKey).toLowerCase());
+            if (m && !seen.has(m) && (st[k].studied.has(m) || st[k].remembered.has(m) || st[k].hard.has(m))) {
+              seen.add(m);
+              q.push(m);
             }
           }
-          return st;
+          r.queue = q;
+          r.done = Math.max(0, Number(src.round.done) || 0);
+          if (r.queue.length === 0 && r.done === 0) {
+            r.total = 0;
+            r.stats = { yes: 0, no: 0 };
+          } else {
+            r.total = r.done + r.queue.length;
+            r.stats = {
+              yes: Math.max(0, Number(src.round.stats && src.round.stats.yes) || 0),
+              no: Math.max(0, Number(src.round.stats && src.round.stats.no) || 0)
+            };
+          }
         }
-        // Migrate AWL progress from v1 or mastered_v1
-        const st = mkEmpty();
+      }
+      return st;
+    }
+
+    function loadBookState() {
+      try {
+        const rawV3 = JSON.parse(localStorage.getItem(STATE_KEY) || "null");
+        if (rawV3 && typeof rawV3 === "object") return hydrateBookState(rawV3);
+
+        const rawV2 = JSON.parse(localStorage.getItem("awl_vocab_state_v2") || "null");
+        if (rawV2 && typeof rawV2 === "object") return hydrateBookState(rawV2);
+
+        // Migrate legacy AWL v1 progress into State 2 (studied)
+        const st = mkEmptyBookState();
         const awlById = new Map(AWL_RAW.map(w => [w.id, w.word.toLowerCase()]));
         const v1 = JSON.parse(localStorage.getItem("awl_book_state_v1") || "null");
         if (v1 && v1.awl) {
-          for (const id of (v1.awl.learned || [])) if (awlById.has(id)) st.awl.learned.add(awlById.get(id));
-          for (const id of (v1.awl.hard || [])) if (awlById.has(id) && !st.awl.learned.has(awlById.get(id))) st.awl.hard.add(awlById.get(id));
+          for (const id of (v1.awl.learned || [])) if (awlById.has(id)) st.awl.studied.add(awlById.get(id));
+          for (const id of (v1.awl.hard || [])) if (awlById.has(id) && !st.awl.studied.has(awlById.get(id))) st.awl.hard.add(awlById.get(id));
           return st;
         }
         const oldAwl = JSON.parse(localStorage.getItem("awl_mastered_v1") || "[]");
         if (Array.isArray(oldAwl)) {
-          for (const id of oldAwl) if (awlById.has(id)) st.awl.learned.add(awlById.get(id));
+          for (const id of oldAwl) if (awlById.has(id)) st.awl.studied.add(awlById.get(id));
         }
         return st;
       } catch (e) {}
-      return mkEmpty();
+      return mkEmptyBookState();
     }
 
     function serializeStateObj() {
       return {
-        zk: { learned: [...bookState.zk.learned], hard: [...bookState.zk.hard] },
-        awl: { learned: [...bookState.awl.learned], hard: [...bookState.awl.hard] }
+        version: 3,
+        zk: {
+          studied: [...bookState.zk.studied],
+          remembered: [...bookState.zk.remembered],
+          hard: [...bookState.zk.hard],
+          round: bookState.zk.round
+        },
+        awl: {
+          studied: [...bookState.awl.studied],
+          remembered: [...bookState.awl.remembered],
+          hard: [...bookState.awl.hard],
+          round: bookState.awl.round
+        }
       };
     }
 
@@ -1669,30 +1812,18 @@
       applyingCloud = true;
       try {
         if (data.prefs && typeof data.prefs === "object") {
-          prefs = {
+          prefs = normalizePrefs({
             ...prefs,
             ...data.prefs,
             books: {
               zk: { ...prefs.books.zk, ...(data.prefs.books && data.prefs.books.zk ? data.prefs.books.zk : {}) },
-              awl: { ...prefs.books.awl, ...(data.prefs.books && data.prefs.books.awl ? data.prefs.books.awl : {}) }
+              awl: { ...prefs.books.awl, ...(data.prefs.books && data.prefs.awl ? data.prefs.awl : {}) }
             }
-          };
+          });
           BOOKS = buildBookCatalog();
         }
         if (data.state && typeof data.state === "object") {
-          const next = { zk: { learned: new Set(), hard: new Set() }, awl: { learned: new Set(), hard: new Set() } };
-          for (const k of ["zk", "awl"]) {
-            const lookup = BOOKS[k].lookup;
-            for (const wKey of (Array.isArray(data.state[k]?.learned) ? data.state[k].learned : [])) {
-              const mapped = lookup.get(String(wKey).toLowerCase());
-              if (mapped) next[k].learned.add(mapped);
-            }
-            for (const wKey of (Array.isArray(data.state[k]?.hard) ? data.state[k].hard : [])) {
-              const mapped = lookup.get(String(wKey).toLowerCase());
-              if (mapped && !next[k].learned.has(mapped)) next[k].hard.add(mapped);
-            }
-          }
-          bookState = next;
+          bookState = hydrateBookState(data.state);
         }
         savePrefs();
         saveBookState();
@@ -1763,7 +1894,7 @@
           cloudLastSyncAt = data.updatedAt || Date.now();
           refreshCloudStatusEl();
         } else if (isInitial) {
-          const hasLocal = bookState.zk.learned.size + bookState.zk.hard.size + bookState.awl.learned.size + bookState.awl.hard.size > 0;
+          const hasLocal = getStudiedTotal("zk") + getStudiedTotal("awl") > 0;
           if (hasLocal) await pushCloudSync(false);
           else {
             cloudSyncState = "synced";
@@ -1782,18 +1913,53 @@
 
     function getWordStatus(bookKey, key) {
       const sets = bookState[bookKey];
-      if (sets.learned.has(key)) return "learned";
+      if (sets.remembered.has(key)) return "remembered";
+      if (sets.studied.has(key)) return "studied";
       if (sets.hard.has(key)) return "hard";
       return "";
     }
 
-    function setWordStatus(bookKey, key, nextStatus) {
+    function getStudiedTotal(bookKey) {
       const sets = bookState[bookKey];
-      sets.learned.delete(key);
+      return sets.studied.size + sets.remembered.size + sets.hard.size;
+    }
+
+    function getEligibleRoundKeys(bookKey) {
+      return BOOKS[bookKey].words.map(wKeyOf).filter(k => getWordStatus(bookKey, k) !== "");
+    }
+
+    function syncWordToRound(bookKey, key, prevStatus, nextStatus) {
+      const r = bookState[bookKey].round;
+      if (prevStatus === "" && nextStatus !== "") {
+        // Splice newly learned word randomly into an active unfinished round
+        if (r.queue.length > 0 && !r.queue.includes(key)) {
+          const idx = Math.floor(Math.random() * (r.queue.length + 1));
+          r.queue.splice(idx, 0, key);
+          r.total = r.done + r.queue.length;
+        }
+      } else if (prevStatus !== "" && nextStatus === "") {
+        const idx = r.queue.indexOf(key);
+        if (idx !== -1) r.queue.splice(idx, 1);
+        if (r.queue.length === 0 && r.done === 0) {
+          r.total = 0;
+          r.stats = { yes: 0, no: 0 };
+        } else {
+          r.total = r.done + r.queue.length;
+        }
+      }
+    }
+
+    function setWordStatus(bookKey, key, nextStatus, opts = {}) {
+      const sets = bookState[bookKey];
+      const prevStatus = getWordStatus(bookKey, key);
+      sets.studied.delete(key);
+      sets.remembered.delete(key);
       sets.hard.delete(key);
-      if (nextStatus === "learned") sets.learned.add(key);
+      if (nextStatus === "studied") sets.studied.add(key);
+      else if (nextStatus === "remembered") sets.remembered.add(key);
       else if (nextStatus === "hard") sets.hard.add(key);
-      saveBookState();
+      if (opts.syncRound !== false) syncWordToRound(bookKey, key, prevStatus, nextStatus);
+      if (opts.save !== false) saveBookState();
     }
 
     function esc(str) {
@@ -1829,7 +1995,8 @@
       if (prefs.tab === "hard") return b.words.filter(w => sets.hard.has(wKeyOf(w)));
       if (view === "all") return b.words;
       if (view === "variants") return b.withVariants;
-      if (view === "learned") return b.words.filter(w => sets.learned.has(wKeyOf(w)));
+      if (view === "studied") return b.words.filter(w => sets.studied.has(wKeyOf(w)));
+      if (view === "remembered") return b.words.filter(w => sets.remembered.has(wKeyOf(w)));
       const gObj = b.groups.find(g => g.id === Number(view)) || b.groups[0];
       return gObj ? gObj.words : b.words;
     }
@@ -1864,10 +2031,11 @@
         base = inGroupShuffled.map(k => b.byKey.get(k)).filter(Boolean);
       }
 
-      if (prefs.tab !== "hard" && bp.view !== "learned") {
-        if (bp.filter === "todo") return base.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
+      if (prefs.tab !== "hard" && bp.view !== "studied" && bp.view !== "remembered") {
+        if (bp.filter === "todo") return base.filter(w => !getWordStatus(b.key, wKeyOf(w)));
+        if (bp.filter === "studied") return base.filter(w => sets.studied.has(wKeyOf(w)));
+        if (bp.filter === "remembered") return base.filter(w => sets.remembered.has(wKeyOf(w)));
         if (bp.filter === "hard") return base.filter(w => sets.hard.has(wKeyOf(w)));
-        if (bp.filter === "learned") return base.filter(w => sets.learned.has(wKeyOf(w)));
       }
       return base;
     }
@@ -2084,6 +2252,7 @@
       const sets = curBookSets();
       const btn = document.getElementById("btnTopGroup");
       const bookShort = b.key === "zk" ? "中考" : "AWL";
+      const totalStudied = getStudiedTotal(b.key);
       let label = "", badge = "";
 
       if (prefs.tab === "hard") {
@@ -2091,20 +2260,23 @@
         badge = `${sets.hard.size}`;
       } else if (prefs.tab === "review") {
         label = `${bookShort} · 抽查`;
-        badge = `已学 ${sets.learned.size}`;
+        badge = totalStudied > 0 ? `第 ${sets.round.num} 轮` : "0 词";
       } else if (bp.view === "variants") {
-        const done = b.withVariants.filter(w => sets.learned.has(wKeyOf(w))).length;
+        const done = b.withVariants.filter(w => Boolean(getWordStatus(b.key, wKeyOf(w)))).length;
         label = `${bookShort} · 有变体的词`;
         badge = `${done}/${b.withVariants.length}`;
-      } else if (bp.view === "learned") {
-        label = `${bookShort} · 已学过的词`;
-        badge = `${sets.learned.size}`;
+      } else if (bp.view === "studied") {
+        label = `${bookShort} · 学过待测`;
+        badge = `${sets.studied.size}`;
+      } else if (bp.view === "remembered") {
+        label = `${bookShort} · 已记住`;
+        badge = `${sets.remembered.size}`;
       } else if (bp.view === "all") {
         label = `${bookShort} · 全部词汇`;
-        badge = `${sets.learned.size}/${b.words.length}`;
+        badge = `${totalStudied}/${b.words.length}`;
       } else {
         const gw = getViewWords();
-        const done = gw.filter(w => sets.learned.has(wKeyOf(w))).length;
+        const done = gw.filter(w => Boolean(getWordStatus(b.key, wKeyOf(w)))).length;
         label = `${bookShort} · 第 ${bp.view} 组`;
         badge = `${done}/${gw.length}`;
       }
@@ -2156,13 +2328,14 @@
       const b = curBook();
       const bp = curBookPrefs();
       const sets = curBookSets();
-      const zkDone = bookState.zk.learned.size;
-      const awlDone = bookState.awl.learned.size;
+      const zkDone = getStudiedTotal("zk");
+      const awlDone = getStudiedTotal("awl");
 
-      const filterLabels = { all: "全部", todo: "未学", hard: "记不住", learned: "已学过" };
+      const filterLabels = { all: "全部", todo: "未学", studied: "待测", remembered: "已记", hard: "记不住" };
       const viewResetLabel = prefs.tab === "hard" ? "记不住文件夹"
         : bp.view === "variants" ? "有变体的词"
-        : bp.view === "learned" ? "已学过列表"
+        : bp.view === "studied" ? "学过待测列表"
+        : bp.view === "remembered" ? "已记住列表"
         : bp.view === "all" ? "全部词汇"
         : `第 ${bp.view} 组`;
 
@@ -2171,13 +2344,17 @@
         importHtml = `
           <div class="import-box">
             <div style="font-size:12.5px;color:var(--text-2);">
-              把你在百词斩或表格里已学过的单词粘贴在下面（支持空格、逗号或换行），系统会自动匹配主词并标为「已学过」。
+              把你已经学过的单词粘贴在下面（支持空格、逗号或换行），系统会自动匹配主词并记录进度。
+            </div>
+            <div class="seg-bar cols-2">
+              <button type="button" class="${menuImportTarget === "studied" ? "active" : ""}" data-mimport-target="studied">导入为「学过待测」(推荐)</button>
+              <button type="button" class="${menuImportTarget === "remembered" ? "active" : ""}" data-mimport-target="remembered">直接标为「已记住」</button>
             </div>
             <textarea class="import-ta" id="importTextarea" placeholder="例如：ability, careful, better, hello ...">${esc(menuImportText)}</textarea>
             ${menuImportMsg ? `<div class="import-msg">${esc(menuImportMsg)}</div>` : ""}
             <div class="mact-row">
               <button type="button" class="mact-btn" data-mact="import-cancel">收起</button>
-              <button type="button" class="primary-btn" data-mact="import-apply">一键标为已学过</button>
+              <button type="button" class="primary-btn" data-mact="import-apply">一键导入标记</button>
             </div>
           </div>`;
       }
@@ -2204,11 +2381,11 @@
           <div class="menu-books">
             <button type="button" class="mbook-card ${b.key === "zk" ? "active" : ""}" data-mbook="zk">
               <span class="mbook-name">中考词汇</span>
-              <span class="mbook-sub num">已学 ${zkDone} / ${BOOKS.zk.words.length} 词</span>
+              <span class="mbook-sub num">已学 ${zkDone} / ${BOOKS.zk.words.length}（记住 ${bookState.zk.remembered.size}）</span>
             </button>
             <button type="button" class="mbook-card ${b.key === "awl" ? "active" : ""}" data-mbook="awl">
               <span class="mbook-name">AWL 570</span>
-              <span class="mbook-sub num">已学 ${awlDone} / ${BOOKS.awl.words.length} 词</span>
+              <span class="mbook-sub num">已学 ${awlDone} / ${BOOKS.awl.words.length}（记住 ${bookState.awl.remembered.size}）</span>
             </button>
           </div>
         </div>
@@ -2224,21 +2401,21 @@
               <span class="mtile-title">有变体的词</span>
               <span class="mtile-sub num">共 ${b.withVariants.length} 个带变体主词</span>
             </button>
-            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "learned" ? "active" : ""}" data-mview="learned">
-              <span class="mtile-title">已学过的词</span>
-              <span class="mtile-sub num">已学 ${sets.learned.size} 词</span>
+            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "studied" ? "active" : ""}" data-mview="studied">
+              <span class="mtile-title">学过待测</span>
+              <span class="mtile-sub num">待抽查 ${sets.studied.size} 词</span>
             </button>
-            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "all" ? "active" : ""}" data-mview="all">
-              <span class="mtile-title">全部词汇</span>
-              <span class="mtile-sub num">共 ${b.words.length} 词</span>
+            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "remembered" ? "active" : ""}" data-mview="remembered">
+              <span class="mtile-title">已记住</span>
+              <span class="mtile-sub num">已记住 ${sets.remembered.size} 词</span>
             </button>
           </div>
         </div>
 
         <div>
           <div class="sheet-sec-label">词表状态筛选</div>
-          <div class="seg-bar">
-            ${["all", "todo", "hard", "learned"].map(f => `
+          <div class="seg-bar cols-5">
+            ${["all", "todo", "studied", "remembered", "hard"].map(f => `
               <button type="button" class="${bp.filter === f ? "active" : ""}" data-mfilter="${f}">${filterLabels[f]}</button>
             `).join("")}
           </div>
@@ -2303,30 +2480,45 @@
         b.key === "zk" ? `选择分组 · 中考词汇（50 词/组）` : `选择分组 · AWL 570`;
 
       const shortcutsHtml = `
-        <div class="seg-bar cols-3">
+        <div class="seg-bar cols-4">
           <button type="button" class="${prefs.tab === "list" && bp.view === "all" ? "active" : ""}" data-gview="all">全部 (${b.words.length})</button>
-          <button type="button" class="${prefs.tab === "list" && bp.view === "variants" ? "active" : ""}" data-gview="variants">有变体 (${b.withVariants.length})</button>
-          <button type="button" class="${prefs.tab === "list" && bp.view === "learned" ? "active" : ""}" data-gview="learned">已学 (${sets.learned.size})</button>
+          <button type="button" class="${prefs.tab === "list" && bp.view === "variants" ? "active" : ""}" data-gview="variants">变体 (${b.withVariants.length})</button>
+          <button type="button" class="${prefs.tab === "list" && bp.view === "studied" ? "active" : ""}" data-gview="studied">待测 (${sets.studied.size})</button>
+          <button type="button" class="${prefs.tab === "list" && bp.view === "remembered" ? "active" : ""}" data-gview="remembered">已记 (${sets.remembered.size})</button>
         </div>`;
 
       const cardsHtml = b.groups.map(g => {
-        let done = 0, hard = 0;
+        let rem = 0, stu = 0, hard = 0;
         for (const w of g.words) {
-          const k = wKeyOf(w);
-          if (sets.learned.has(k)) done++;
-          else if (sets.hard.has(k)) hard++;
+          const st = getWordStatus(b.key, wKeyOf(w));
+          if (st === "remembered") rem++;
+          else if (st === "studied") stu++;
+          else if (st === "hard") hard++;
         }
-        const pct = g.words.length ? Math.round((done / g.words.length) * 100) : 0;
+        const total = rem + stu + hard;
+        const len = g.words.length || 1;
+        const remPct = ((rem / len) * 100).toFixed(2);
+        const stuPct = ((stu / len) * 100).toFixed(2);
+        const hardPct = ((hard / len) * 100).toFixed(2);
         const isActive = prefs.tab === "list" && bp.view === g.id;
+        const parts = [
+          rem ? `记${rem}` : "",
+          stu ? `测${stu}` : "",
+          hard ? `难${hard}` : ""
+        ].filter(Boolean);
         return `
           <button type="button" class="gcard ${isActive ? "active" : ""}" data-gview="${g.id}">
             <div class="gcard-top">
               <span class="gcard-name">第 ${g.id} 组</span>
-              <span class="gcard-stat num">${done}/${g.words.length}</span>
+              <span class="gcard-stat num">${total}/${g.words.length}</span>
             </div>
-            <div class="gcard-bar"><div class="gcard-fill" style="width:${pct}%"></div></div>
-            ${hard > 0
-              ? `<span class="gcard-hard num">记不住 ${hard}</span>`
+            <div class="gcard-bar">
+              <div class="gcard-seg-rem" style="width:${remPct}%"></div>
+              <div class="gcard-seg-stu" style="width:${stuPct}%"></div>
+              <div class="gcard-seg-hard" style="width:${hardPct}%"></div>
+            </div>
+            ${parts.length
+              ? `<span class="${hard > 0 ? "gcard-hard" : "gcard-stat"} num">${parts.join(" · ")}</span>`
               : `<span class="gcard-stat">${b.key === "awl" ? g.tag : `${g.words.length} 词随机`}</span>`}
           </button>`;
       }).join("");
@@ -2356,9 +2548,9 @@
       btnRevHard.classList.toggle("hidden", !(prefs.tab === "hard" && curBookSets().hard.size > 0));
 
       const kw = searchOpen ? document.getElementById("searchInput").value.trim() : "";
-      const filterNames = { todo: "未学", hard: "记不住", learned: "已学过" };
+      const filterNames = { todo: "未学", studied: "学过待测", remembered: "已记住", hard: "记不住" };
       const fChip = document.getElementById("btnActiveFilter");
-      const showFilterChip = !kw && prefs.tab === "list" && bp.view !== "learned" && bp.filter !== "all";
+      const showFilterChip = !kw && prefs.tab === "list" && bp.view !== "studied" && bp.view !== "remembered" && bp.filter !== "all";
       fChip.classList.toggle("hidden", !showFilterChip);
       if (showFilterChip) fChip.textContent = `筛选：${filterNames[bp.filter] || ""} ×`;
 
@@ -2382,26 +2574,32 @@
     function renderProgressBar() {
       const b = curBook();
       const bp = curBookPrefs();
-      const sets = curBookSets();
       const scope = getViewWords();
-      let learned = 0, hard = 0;
+      let rem = 0, stu = 0, hard = 0;
       for (const w of scope) {
-        const k = wKeyOf(w);
-        if (sets.learned.has(k)) learned++;
-        else if (sets.hard.has(k)) hard++;
+        const st = getWordStatus(b.key, wKeyOf(w));
+        if (st === "remembered") rem++;
+        else if (st === "studied") stu++;
+        else if (st === "hard") hard++;
       }
-      const pct = scope.length ? Math.round((learned / scope.length) * 100) : 0;
-      document.getElementById("progFill").style.width = `${pct}%`;
+      const total = rem + stu + hard;
+      const len = scope.length || 1;
+      document.getElementById("progSegRem").style.width = `${scope.length ? ((rem / len) * 100).toFixed(2) : 0}%`;
+      document.getElementById("progSegStu").style.width = `${scope.length ? ((stu / len) * 100).toFixed(2) : 0}%`;
+      document.getElementById("progSegHard").style.width = `${scope.length ? ((hard / len) * 100).toFixed(2) : 0}%`;
 
       if (prefs.tab === "hard") {
-        document.getElementById("progText").textContent = `${b.name} · 记不住文件夹共 ${scope.length} 词`;
+        document.getElementById("progText").textContent = `${b.name} · 记不住共 ${scope.length} 词`;
       } else {
         const name = bp.view === "variants" ? "有变体的词"
-          : bp.view === "learned" ? "已学过的词"
+          : bp.view === "studied" ? "学过待测"
+          : bp.view === "remembered" ? "已记住"
           : bp.view === "all" ? "全部词汇"
           : `第 ${bp.view} 组`;
-        document.getElementById("progText").textContent =
-          `${name} 已学 ${learned} / ${scope.length}${hard > 0 ? ` · 记不住 ${hard}` : ""}`;
+        const parts = [rem ? `记${rem}` : "", stu ? `测${stu}` : "", hard ? `难${hard}` : ""].filter(Boolean);
+        document.getElementById("progText").textContent = parts.length
+          ? `${name} · 已学 ${total}/${scope.length}（${parts.join(" · ")}）`
+          : `${name} · 已学 0 / ${scope.length}`;
       }
       renderTopBar();
       renderTabBar();
@@ -2465,14 +2663,25 @@
                 <button type="button" class="cbtn" data-action="go-tab-list">回到词表</button>
               </div>
             </div>`;
-        } else if (!kw && bp.view === "learned") {
+        } else if (!kw && bp.view === "studied") {
           container.innerHTML = `
             <div class="empty-card">
               <div class="empty-icon neutral">${SVG.check}</div>
-              <div class="empty-title">还没有标为「已学过」的单词</div>
-              <div class="empty-desc">你可以在词表点右侧对勾，在「抽查」点「会」，或在「菜单」里批量导入已学过的单词。</div>
+              <div class="empty-title">还没有「学过待测」的单词</div>
+              <div class="empty-desc">在词表点右侧对勾，或在「菜单」里批量导入已学词，就能进入下一轮随机抽查。</div>
               <div class="empty-actions">
                 <button type="button" class="primary-btn" data-action="open-import">批量导入已学词</button>
+                <button type="button" class="cbtn" data-action="back-to-group">回到分组词表</button>
+              </div>
+            </div>`;
+        } else if (!kw && bp.view === "remembered") {
+          container.innerHTML = `
+            <div class="empty-card">
+              <div class="empty-icon neutral">${SVG.award}</div>
+              <div class="empty-title">还没有「已记住」的单词</div>
+              <div class="empty-desc">去「抽查」里答出「会」，单词就会进入已记住列表；下一轮完整抽查也会再巩固一次。</div>
+              <div class="empty-actions">
+                <button type="button" class="primary-btn" data-action="go-tab-review">去抽查单词</button>
                 <button type="button" class="cbtn" data-action="back-to-group">回到分组词表</button>
               </div>
             </div>`;
@@ -2482,7 +2691,7 @@
             <div class="empty-card">
               <div class="empty-icon">${SVG.award}</div>
               <div class="empty-title">这一组没有未学单词了</div>
-              <div class="empty-desc">已经全部归入「已学过」或「记不住」文件夹。</div>
+              <div class="empty-desc">已经全部标为「学过待测」「已记住」或放入「记不住」文件夹。</div>
               <div class="empty-actions">
                 ${hasNext ? `<button type="button" class="primary-btn" data-action="next-group">进入第 ${bp.view + 1} 组</button>` : ""}
                 <button type="button" class="cbtn" data-action="clear-filter">查看全部</button>
@@ -2507,7 +2716,8 @@
       const rowsHtml = slice.map(w => {
         const key = wKeyOf(w);
         const status = getWordStatus(b.key, key);
-        const isLearned = status === "learned";
+        const isStudied = status === "studied";
+        const isRemembered = status === "remembered";
         const isHard = status === "hard";
         const isPlaying = activeWordKey === key;
         const isFocused = focusedWordKey === key;
@@ -2518,10 +2728,24 @@
         const isFamExpanded = hasFam && expandedKeys.has(key);
 
         const cls = ["wrow"];
-        if (isLearned) cls.push("is-learned");
+        if (isStudied) cls.push("is-studied");
+        if (isRemembered) cls.push("is-remembered");
         if (isHard) cls.push("is-hard");
         if (isPlaying) cls.push("is-playing");
         if (isFocused) cls.push("is-focused");
+
+        const statusTag = isStudied && bp.view !== "studied"
+          ? `<span class="word-status-tag studied">待测</span>`
+          : isRemembered && bp.view !== "remembered"
+            ? `<span class="word-status-tag remembered">已记</span>`
+            : isHard && prefs.tab !== "hard"
+              ? `<span class="word-status-tag hard">记不住</span>`
+              : "";
+
+        const checkCls = isRemembered ? "is-remembered" : isStudied ? "is-studied" : "";
+        const checkLabel = isRemembered ? "已记住，点击重置为未学"
+          : isStudied ? "学过待测，点击重置为未学"
+          : "标为学过待测";
 
         return `
           <div class="${cls.join(" ")}" data-key="${esc(key)}">
@@ -2532,7 +2756,7 @@
               <div class="word-cell" data-action="speak" data-key="${esc(key)}">
                 <div class="word-line">
                   <span class="word-text">${esc(w.word)}</span>
-                  ${isHard && prefs.tab !== "hard" ? `<span class="word-hard-tag">记不住</span>` : ""}
+                  ${statusTag}
                 </div>
                 <div class="phon-line">
                   <span class="phon-text">${esc(w.phonetic || "")}</span>
@@ -2546,7 +2770,7 @@
                 <button type="button" class="act-btn hard ${isHard ? "on" : ""}" data-action="toggle-hard" data-key="${esc(key)}" aria-label="${isHard ? "移出记不住" : "放进记不住"}" title="${isHard ? "移出记不住" : "放进记不住"}">
                   ${SVG.bookmark}
                 </button>
-                <button type="button" class="act-btn learned ${isLearned ? "on" : ""}" data-action="toggle-learned" data-key="${esc(key)}" aria-label="${isLearned ? "取消已学过" : "标为已学过"}" title="${isLearned ? "取消已学过" : "标为已学过"}">
+                <button type="button" class="act-btn check ${checkCls}" data-action="toggle-check" data-key="${esc(key)}" aria-label="${checkLabel}" title="${checkLabel}">
                   ${SVG.check}
                 </button>
               </div>
@@ -2608,49 +2832,91 @@
       spdBtn.classList.toggle("on", prefs.slow);
     }
 
-    // Recall Review Mode (抽查：跳词问会/不会)
-    function pickDefaultReviewScope() {
-      const sets = curBookSets();
-      if (prefs.reviewScope && prefs.reviewScope !== "auto") return prefs.reviewScope;
-      if (sets.learned.size > 0) return "learned";
-      if (sets.hard.size > 0) return "hard";
-      return "todo";
+    // Recall Review Mode (抽查：2+3+4 全覆盖不重复一轮制 + 专项快练)
+    let drillSession = { queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 } };
+
+    function getActiveReviewObj() {
+      return reviewScope === "round" ? curBookSets().round : drillSession;
     }
 
-    function getGroupWordsForReview() {
-      const b = curBook();
-      const bp = curBookPrefs();
-      if (typeof bp.view === "number") return getViewWords(b.key, bp.view);
-      if (bp.view === "variants") return b.withVariants;
-      return b.words;
+    function getActiveReviewKey() {
+      if (reviewAnswered && reviewActiveKey) return reviewActiveKey;
+      const obj = getActiveReviewObj();
+      return obj.queue.length ? obj.queue[0] : null;
     }
 
-    function getReviewPool(scope) {
-      const b = curBook();
-      const sets = curBookSets();
-      if (scope === "learned") return b.words.filter(w => sets.learned.has(wKeyOf(w)));
-      if (scope === "hard") return b.words.filter(w => sets.hard.has(wKeyOf(w)));
-      if (scope === "todo") {
-        const gw = getGroupWordsForReview();
-        const todoInGroup = gw.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
-        if (todoInGroup.length) return todoInGroup;
-        return b.words.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
+    function sanitizeMainRound(bookKey) {
+      const r = bookState[bookKey].round;
+      const b = BOOKS[bookKey];
+      const seen = new Set();
+      r.queue = (Array.isArray(r.queue) ? r.queue : []).filter(k => {
+        if (seen.has(k) || !b.byKey.has(k) || !getWordStatus(bookKey, k)) return false;
+        seen.add(k);
+        return true;
+      });
+      r.num = Math.max(1, Number(r.num) || 1);
+      r.done = Math.max(0, Number(r.done) || 0);
+      if (r.queue.length === 0 && r.done === 0) {
+        r.total = 0;
+        r.stats = { yes: 0, no: 0 };
+      } else {
+        r.total = r.done + r.queue.length;
       }
-      return getGroupWordsForReview();
     }
 
-    function initReviewSession(forcedScope = null) {
-      clearTimeout(reviewNextTimer);
-      reviewScope = forcedScope || pickDefaultReviewScope();
-      const pool = getReviewPool(reviewScope);
-      reviewQueue = prefs.reviewOrder === "rand" ? shuffleArr(pool) : [...pool];
-      reviewIdx = 0;
+    function startNewMainRound(bookKey, roundNum = 1) {
+      const eligible = getEligibleRoundKeys(bookKey);
+      const r = bookState[bookKey].round;
+      r.num = Math.max(1, roundNum);
+      r.queue = shuffleArr(eligible);
+      r.total = r.queue.length;
+      r.done = 0;
+      r.stats = { yes: 0, no: 0 };
       reviewAnswered = false;
+      reviewActiveKey = null;
+      reviewActivePrevStatus = "";
       reviewLastChoice = null;
       reviewPeek = false;
       reviewShowVariants = false;
       reviewHistory = [];
-      reviewSessionStats = { yes: 0, no: 0 };
+      saveBookState();
+    }
+
+    function initReviewSession(forcedScope = null) {
+      clearTimeout(reviewNextTimer);
+      const b = curBook();
+      const s = forcedScope || prefs.reviewScope || "round";
+      reviewScope = ["round", "hard", "studied"].includes(s) ? s : "round";
+      reviewAnswered = false;
+      reviewActiveKey = null;
+      reviewActivePrevStatus = "";
+      reviewLastChoice = null;
+      reviewPeek = false;
+      reviewShowVariants = false;
+      reviewHistory = [];
+
+      if (reviewScope === "round") {
+        sanitizeMainRound(b.key);
+        const eligible = getEligibleRoundKeys(b.key);
+        const r = bookState[b.key].round;
+        if (!eligible.length) {
+          r.queue = [];
+          r.total = 0;
+          r.done = 0;
+          r.stats = { yes: 0, no: 0 };
+        } else if (r.queue.length === 0 && r.done === 0) {
+          startNewMainRound(b.key, r.num);
+        }
+      } else {
+        const pool = b.words.map(wKeyOf).filter(k => getWordStatus(b.key, k) === reviewScope);
+        drillSession = {
+          queue: shuffleArr(pool),
+          total: pool.length,
+          done: 0,
+          stats: { yes: 0, no: 0 }
+        };
+      }
+
       renderTopBar();
       renderTabBar();
       renderReviewBar();
@@ -2660,46 +2926,69 @@
     function renderReviewBar() {
       const b = curBook();
       const sets = curBookSets();
-      const gw = getGroupWordsForReview();
-      const todoInGroup = gw.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w))).length;
-      const todoAll = b.words.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w))).length;
-      const todoCount = todoInGroup || todoAll;
+      const eligibleCount = getEligibleRoundKeys(b.key).length;
 
       document.querySelectorAll("#reviewScopeSeg button").forEach(btn => {
         const s = btn.dataset.scope;
         btn.classList.toggle("active", reviewScope === s);
-        if (s === "learned") btn.textContent = `抽查已学过 ${sets.learned.size}`;
-        else if (s === "hard") btn.textContent = `专攻记不住 ${sets.hard.size}`;
-        else if (s === "todo") btn.textContent = `快筛未学词 ${todoCount}`;
-        else btn.textContent = `本组 ${gw.length}`;
+        if (s === "round") btn.textContent = `完整一轮 ${eligibleCount}`;
+        else if (s === "hard") btn.textContent = `只抽记不住 ${sets.hard.size}`;
+        else btn.textContent = `只抽待测 ${sets.studied.size}`;
       });
 
       const asBtn = document.getElementById("btnRevAutoSpeak");
       asBtn.classList.toggle("on", prefs.reviewAutoSpeak);
       asBtn.innerHTML = `${SVG.speakerSm}<span>${prefs.reviewAutoSpeak ? "自动读音" : "静音出题"}</span>`;
-
-      const ordBtn = document.getElementById("btnRevOrder");
-      const isRand = prefs.reviewOrder === "rand";
-      ordBtn.classList.toggle("on", isRand);
-      ordBtn.innerHTML = `${isRand ? SVG.shuffle : SVG.listOrder}<span>${isRand ? "随机" : "顺序"}</span>`;
     }
 
     function renderReviewCard() {
       const body = document.getElementById("reviewBody");
       const b = curBook();
       const sets = curBookSets();
+      const obj = getActiveReviewObj();
+      const isMain = reviewScope === "round";
+      const currentKey = reviewAnswered ? reviewActiveKey : (obj.queue[0] || null);
+      const target = currentKey ? b.byKey.get(currentKey) : null;
 
-      if (!reviewQueue.length) {
-        let title = "当前范围还没有单词";
-        let desc = "可以先在「快筛未学词」或「词表」标几个词，再回来抽查。";
-        let actions = `<button type="button" class="primary-btn" data-rev-act="switch-todo">快筛未学词</button><button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>`;
+      if (!target) {
+        if (obj.done > 0) {
+          const hardTotal = sets.hard.size;
+          const roundNum = bookState[b.key].round.num;
+          const title = isMain ? `第 ${roundNum} 轮全部抽完！` : "本轮专项练习完成";
+          const desc = isMain
+            ? `本轮共抽查 <strong class="num">${obj.done}</strong> 词：已记住 <strong class="num">${obj.stats.yes}</strong> · 记不住 <strong class="num">${obj.stats.no}</strong>`
+            : `本次共练习 <strong class="num">${obj.done}</strong> 词：会 <strong class="num">${obj.stats.yes}</strong> · 不会 <strong class="num">${obj.stats.no}</strong>`;
+          body.innerHTML = `
+            <div class="review-prog-track"><div class="review-prog-fill" style="width:100%"></div></div>
+            <div class="empty-card">
+              <div class="empty-icon">${SVG.award}</div>
+              <div class="empty-title">${title}</div>
+              <div class="empty-desc">${desc}</div>
+              <div class="empty-actions">
+                ${isMain
+                  ? `<button type="button" class="primary-btn" data-rev-act="next-round">开启第 ${roundNum + 1} 轮（重新随机洗牌）</button>`
+                  : `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button>`}
+                ${hardTotal > 0 ? `<button type="button" class="cbtn" data-rev-act="open-hard-tab">去背记不住的词 (${hardTotal})</button>` : ""}
+                ${!isMain ? `<button type="button" class="cbtn" data-rev-act="restart-drill">再抽一次</button>` : ""}
+                <button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>
+              </div>
+            </div>`;
+          return;
+        }
+
+        let title = "还没有已学过的单词可抽查";
+        let desc = "先在「词表」把学过或认识的词点一下对勾（标为待测），或直接批量导入已学单词。未学过的词不会进入抽查。";
+        let actions = `
+          <button type="button" class="primary-btn" data-rev-act="to-list">回到词表标记</button>
+          <button type="button" class="cbtn" data-rev-act="open-import">批量导入已学词</button>`;
         if (reviewScope === "hard") {
           title = "「记不住的词」文件夹暂时是空的";
-          desc = "抽查时点「不会」的单词会自动收进这里，随时都可以点进来专攻。";
-          actions = `<button type="button" class="primary-btn" data-rev-act="switch-learned">抽查已学过 (${sets.learned.size})</button><button type="button" class="cbtn" data-rev-act="switch-todo">快筛未学词</button>`;
-        } else if (reviewScope === "learned") {
-          title = "还没有「已学过」的单词";
-          desc = "先用「快筛未学词」把原本认识的词点成「会」，之后就能在这里定期抽查。";
+          desc = "在完整抽查或词表里标为「不会 / 记不住」的词会收进这里。";
+          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>`;
+        } else if (reviewScope === "studied") {
+          title = "暂时没有「学过待测」的单词";
+          desc = "在词表新标对勾或批量导入后，会进入「学过待测」。";
+          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>`;
         }
         body.innerHTML = `
           <div class="empty-card">
@@ -2711,33 +3000,20 @@
         return;
       }
 
-      if (reviewIdx >= reviewQueue.length) {
-        const hardTotal = sets.hard.size;
-        body.innerHTML = `
-          <div class="empty-card">
-            <div class="empty-icon">${SVG.award}</div>
-            <div class="empty-title">本轮抽查完成</div>
-            <div class="empty-desc">
-              选择「会」<strong class="num">${reviewSessionStats.yes}</strong> 词（已放回已学过） ·
-              选择「不会」<strong class="num">${reviewSessionStats.no}</strong> 词（已收入记不住文件夹）
-            </div>
-            <div class="empty-actions">
-              ${hardTotal > 0 ? `<button type="button" class="primary-btn" data-rev-act="open-hard-tab">去背记不住的词 (${hardTotal})</button>` : ""}
-              <button type="button" class="cbtn" data-rev-act="restart">再来一轮</button>
-              <button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>
-            </div>
-          </div>`;
-        return;
-      }
-
-      const target = reviewQueue[reviewIdx];
-      const tKey = wKeyOf(target);
-      const status = getWordStatus(b.key, tKey);
-      const sourceText = status === "learned" ? "来自：已学过"
-        : status === "hard" ? "来自：记不住的词"
+      const displayStatus = reviewAnswered ? reviewActivePrevStatus : getWordStatus(b.key, currentKey);
+      const sourceText = displayStatus === "remembered" ? "来自：已记住"
+        : displayStatus === "hard" ? "来自：记不住"
+        : displayStatus === "studied" ? "来自：学过待测"
         : "来自：未学";
-      const sourceCls = status === "learned" ? "learned" : status === "hard" ? "hard" : "";
+      const sourceCls = displayStatus === "remembered" ? "remembered"
+        : displayStatus === "hard" ? "hard"
+        : displayStatus === "studied" ? "studied"
+        : "";
       const hasVars = Boolean(target.variants && target.variants.length);
+      const pct = obj.total > 0 ? Math.round((obj.done / obj.total) * 100) : 0;
+      const roundBadgeText = isMain
+        ? `第 ${obj.num} 轮 · 已抽 ${obj.done} / ${obj.total}`
+        : `${reviewScope === "hard" ? "只抽记不住" : "只抽待测"} · 已抽 ${obj.done} / ${obj.total}`;
 
       let actionArea = "";
       if (!reviewAnswered) {
@@ -2755,7 +3031,7 @@
             </button>
             <button type="button" class="recall-btn yes" id="btnRevYes">
               <span class="recall-main">${SVG.check}<span>会</span></span>
-              <span class="recall-sub">放回「已学过」</span>
+              <span class="recall-sub">标为「已记住」</span>
             </button>
           </div>`;
       } else {
@@ -2785,7 +3061,7 @@
           <div class="review-result">
             <div class="outcome-pill ${isYes ? "yes" : "no"}">
               ${isYes ? SVG.check : SVG.bookmark}
-              <span>${isYes ? "已放回「已学过」" : "已放入「记不住的词」文件夹"}</span>
+              <span>${isYes ? "已放入「已记住」" : "已放入「记不住」文件夹"}</span>
             </div>
             <div class="review-meaning-card">
               <div class="zh-box">${formatZhHtml(target.zh)}</div>
@@ -2800,13 +3076,22 @@
           </div>`;
       }
 
+      const undoDisabled = !(reviewHistory.length && reviewHistory[reviewHistory.length - 1].scope === reviewScope);
+      const countText = reviewAnswered
+        ? `${obj.done} / ${obj.total}`
+        : `剩余 ${obj.queue.length}`;
+
       body.innerHTML = `
+        <div class="review-prog-track"><div class="review-prog-fill" style="width:${pct}%"></div></div>
         <div class="review-card">
           <div class="review-meta">
-            <span class="source-badge ${sourceCls}">${sourceText}</span>
+            <div class="review-meta-left">
+              <span class="round-pill num">${roundBadgeText}</span>
+              <span class="source-badge ${sourceCls}">${sourceText}</span>
+            </div>
             <span class="review-meta-right">
-              <span class="num">${reviewIdx + 1} / ${reviewQueue.length}</span>
-              <button type="button" class="undo-btn" id="btnRevUndo" ${reviewHistory.length === 0 ? "disabled" : ""}>
+              <span class="num">${countText}</span>
+              <button type="button" class="undo-btn" id="btnRevUndo" ${undoDisabled ? "disabled" : ""}>
                 ${SVG.undo}<span>撤销</span>
               </button>
             </span>
@@ -2829,19 +3114,25 @@
     }
 
     function answerReview(choice) {
-      if (reviewAnswered || reviewIdx >= reviewQueue.length) return;
+      const obj = getActiveReviewObj();
+      if (reviewAnswered || !obj.queue.length) return;
       clearTimeout(reviewNextTimer);
       const b = curBook();
-      const target = reviewQueue[reviewIdx];
-      const key = wKeyOf(target);
+      const key = obj.queue.shift();
       const prevStatus = getWordStatus(b.key, key);
 
-      setWordStatus(b.key, key, choice === "yes" ? "learned" : "hard");
-      reviewHistory.push({ idx: reviewIdx, key, prevStatus, choice });
-      if (choice === "yes") reviewSessionStats.yes++;
-      else reviewSessionStats.no++;
+      setWordStatus(b.key, key, choice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
+      obj.done++;
+      if (choice === "yes") obj.stats.yes++;
+      else obj.stats.no++;
+      if (reviewScope === "round") obj.total = obj.done + obj.queue.length;
+
+      reviewHistory.push({ scope: reviewScope, key, prevStatus, choice });
+      saveBookState();
 
       reviewAnswered = true;
+      reviewActiveKey = key;
+      reviewActivePrevStatus = prevStatus;
       reviewLastChoice = choice;
       reviewShowVariants = false;
       renderTopBar();
@@ -2854,19 +3145,20 @@
 
     function flipLastReviewChoice() {
       clearTimeout(reviewNextTimer);
-      if (!reviewAnswered || reviewIdx >= reviewQueue.length) return;
+      if (!reviewAnswered || !reviewActiveKey) return;
       const b = curBook();
-      const key = wKeyOf(reviewQueue[reviewIdx]);
+      const obj = getActiveReviewObj();
       const nextChoice = reviewLastChoice === "yes" ? "no" : "yes";
       if (reviewLastChoice === "yes") {
-        reviewSessionStats.yes = Math.max(0, reviewSessionStats.yes - 1);
-        reviewSessionStats.no++;
+        obj.stats.yes = Math.max(0, obj.stats.yes - 1);
+        obj.stats.no++;
       } else {
-        reviewSessionStats.no = Math.max(0, reviewSessionStats.no - 1);
-        reviewSessionStats.yes++;
+        obj.stats.no = Math.max(0, obj.stats.no - 1);
+        obj.stats.yes++;
       }
-      setWordStatus(b.key, key, nextChoice === "yes" ? "learned" : "hard");
+      setWordStatus(b.key, reviewActiveKey, nextChoice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
       if (reviewHistory.length) reviewHistory[reviewHistory.length - 1].choice = nextChoice;
+      saveBookState();
       reviewLastChoice = nextChoice;
       renderTopBar();
       renderTabBar();
@@ -2876,26 +3168,56 @@
 
     function advanceReview() {
       clearTimeout(reviewNextTimer);
-      reviewIdx++;
       reviewAnswered = false;
+      reviewActiveKey = null;
+      reviewActivePrevStatus = "";
       reviewLastChoice = null;
       reviewPeek = false;
       reviewShowVariants = false;
       renderReviewCard();
-      if (prefs.reviewAutoSpeak && reviewIdx < reviewQueue.length) {
-        speakSingle(reviewQueue[reviewIdx].word);
+      const nextKey = getActiveReviewKey();
+      const w = nextKey ? curBook().byKey.get(nextKey) : null;
+      if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
+    }
+
+    function skipReviewWord() {
+      if (reviewAnswered) {
+        advanceReview();
+        return;
       }
+      clearTimeout(reviewNextTimer);
+      const obj = getActiveReviewObj();
+      if (obj.queue.length > 1) {
+        obj.queue.push(obj.queue.shift());
+        if (reviewScope === "round") saveBookState();
+      }
+      reviewPeek = false;
+      reviewShowVariants = false;
+      renderReviewCard();
+      const nextKey = getActiveReviewKey();
+      const w = nextKey ? curBook().byKey.get(nextKey) : null;
+      if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
     }
 
     function undoReview() {
       clearTimeout(reviewNextTimer);
       if (!reviewHistory.length) return;
-      const last = reviewHistory.pop();
-      setWordStatus(curBook().key, last.key, last.prevStatus);
-      if (last.choice === "yes") reviewSessionStats.yes = Math.max(0, reviewSessionStats.yes - 1);
-      else reviewSessionStats.no = Math.max(0, reviewSessionStats.no - 1);
-      reviewIdx = last.idx;
+      const last = reviewHistory[reviewHistory.length - 1];
+      if (last.scope !== reviewScope) return;
+      reviewHistory.pop();
+
+      const obj = getActiveReviewObj();
+      setWordStatus(curBook().key, last.key, last.prevStatus, { syncRound: false, save: false });
+      if (!obj.queue.includes(last.key)) obj.queue.unshift(last.key);
+      obj.done = Math.max(0, obj.done - 1);
+      if (last.choice === "yes") obj.stats.yes = Math.max(0, obj.stats.yes - 1);
+      else obj.stats.no = Math.max(0, obj.stats.no - 1);
+      if (reviewScope === "round") obj.total = obj.done + obj.queue.length;
+      saveBookState();
+
       reviewAnswered = false;
+      reviewActiveKey = null;
+      reviewActivePrevStatus = "";
       reviewLastChoice = null;
       reviewPeek = false;
       reviewShowVariants = false;
@@ -2937,7 +3259,7 @@
 
     function selectView(viewVal) {
       const bp = curBookPrefs();
-      bp.view = (viewVal === "all" || viewVal === "variants" || viewVal === "learned") ? viewVal : Number(viewVal);
+      bp.view = (viewVal === "all" || viewVal === "variants" || viewVal === "studied" || viewVal === "remembered") ? viewVal : Number(viewVal);
       if (prefs.tab !== "list") prefs.tab = "list";
       savePrefs();
       revealedIds.clear();
@@ -2963,10 +3285,18 @@
       renderTabBar();
     }
 
-    function toggleListStatus(key, targetStatus) {
+    function toggleListCheck(key) {
       const bKey = curBook().key;
       const cur = getWordStatus(bKey, key);
-      setWordStatus(bKey, key, cur === targetStatus ? "" : targetStatus);
+      const next = (cur === "studied" || cur === "remembered") ? "" : "studied";
+      setWordStatus(bKey, key, next);
+      renderListView();
+    }
+
+    function toggleListHard(key) {
+      const bKey = curBook().key;
+      const cur = getWordStatus(bKey, key);
+      setWordStatus(bKey, key, cur === "hard" ? "" : "hard");
       renderListView();
     }
 
@@ -3023,7 +3353,8 @@
       savePrefs();
       renderTopBar();
       if (activeSheet === "menu") renderMenuSheet();
-      if (prefs.tab === "review" && reviewQueue[reviewIdx]) speakSingle(reviewQueue[reviewIdx].word);
+      const revKey = prefs.tab === "review" ? getActiveReviewKey() : null;
+      if (revKey && curBook().byKey.has(revKey)) speakSingle(curBook().byKey.get(revKey).word);
       else if (focusedWordKey && curBook().byKey.has(focusedWordKey)) speakSingle(curBook().byKey.get(focusedWordKey).word, focusedWordKey);
     };
 
@@ -3057,12 +3388,19 @@
       if (filterBtn) {
         curBookPrefs().filter = filterBtn.dataset.mfilter;
         prefs.tab = "list";
-        if (curBookPrefs().view === "learned") curBookPrefs().view = 1;
+        if (curBookPrefs().view === "studied" || curBookPrefs().view === "remembered") curBookPrefs().view = 1;
         listLimit = LIST_CHUNK;
         savePrefs();
         renderMenuSheet();
         applyThemeAndShell();
         renderListView();
+        return;
+      }
+
+      const importTargetBtn = e.target.closest("[data-mimport-target]");
+      if (importTargetBtn) {
+        menuImportTarget = importTargetBtn.dataset.mimportTarget === "remembered" ? "remembered" : "studied";
+        renderMenuSheet();
         return;
       }
 
@@ -3134,12 +3472,19 @@
       } else if (act === "do-reset") {
         menuConfirmMode = null;
         const b = curBook();
-        const sets = curBookSets();
+        const curView = curBookPrefs().view;
         for (const w of getViewWords()) {
           const k = wKeyOf(w);
-          if (prefs.tab === "hard") sets.hard.delete(k);
-          else if (curBookPrefs().view === "learned") sets.learned.delete(k);
-          else { sets.learned.delete(k); sets.hard.delete(k); }
+          const curSt = getWordStatus(b.key, k);
+          if (prefs.tab === "hard") {
+            if (curSt === "hard") setWordStatus(b.key, k, "", { syncRound: true, save: false });
+          } else if (curView === "studied") {
+            if (curSt === "studied") setWordStatus(b.key, k, "", { syncRound: true, save: false });
+          } else if (curView === "remembered") {
+            if (curSt === "remembered") setWordStatus(b.key, k, "", { syncRound: true, save: false });
+          } else {
+            if (curSt !== "") setWordStatus(b.key, k, "", { syncRound: true, save: false });
+          }
         }
         saveBookState();
         renderMenuSheet();
@@ -3166,7 +3511,6 @@
           .map(s => s.replace(/^[^a-z]+|[^a-z.']+$/g, ""))
           .filter(Boolean);
         const b = curBook();
-        const sets = curBookSets();
         let added = 0, already = 0, unknown = 0;
         const seenHeads = new Set();
         for (const tok of tokens) {
@@ -3174,13 +3518,19 @@
           if (!hk) { unknown++; continue; }
           if (seenHeads.has(hk)) continue;
           seenHeads.add(hk);
-          if (sets.learned.has(hk)) { already++; continue; }
-          sets.hard.delete(hk);
-          sets.learned.add(hk);
+          const curSt = getWordStatus(b.key, hk);
+          if (menuImportTarget === "studied") {
+            if (curSt !== "") { already++; continue; }
+            setWordStatus(b.key, hk, "studied", { syncRound: true, save: false });
+          } else {
+            if (curSt === "remembered") { already++; continue; }
+            setWordStatus(b.key, hk, "remembered", { syncRound: true, save: false });
+          }
           added++;
         }
         saveBookState();
-        menuImportMsg = `本次新标 ${added} 个主词为已学过${already ? `（另有 ${already} 个原本已学` : ""}${unknown ? `${already ? "，" : "（"}未匹配 ${unknown} 个` : ""}${(already || unknown) ? "）" : ""}`;
+        const targetText = menuImportTarget === "studied" ? "学过待测" : "已记住";
+        menuImportMsg = `本次新标 ${added} 个主词为「${targetText}」${already ? `（另有 ${already} 个已有进度` : ""}${unknown ? `${already ? "，" : "（"}未匹配 ${unknown} 个` : ""}${(already || unknown) ? "）" : ""}`;
         renderMenuSheet();
         if (prefs.tab === "review") initReviewSession();
         else renderListView();
@@ -3279,10 +3629,10 @@
         else revealedIds.add(vk);
         renderControlBar();
         renderListRows();
-      } else if (action === "toggle-learned") {
-        toggleListStatus(key, "learned");
+      } else if (action === "toggle-check") {
+        toggleListCheck(key);
       } else if (action === "toggle-hard") {
-        toggleListStatus(key, "hard");
+        toggleListHard(key);
       } else if (action === "toggle-expand") {
         e.stopPropagation();
         if (expandedKeys.has(key)) expandedKeys.delete(key);
@@ -3351,18 +3701,16 @@
       prefs.reviewAutoSpeak = !prefs.reviewAutoSpeak;
       savePrefs();
       renderReviewBar();
-      if (prefs.reviewAutoSpeak && reviewQueue[reviewIdx]) speakSingle(reviewQueue[reviewIdx].word);
-    };
-
-    document.getElementById("btnRevOrder").onclick = () => {
-      prefs.reviewOrder = prefs.reviewOrder === "rand" ? "seq" : "rand";
-      savePrefs();
-      initReviewSession(reviewScope);
+      const revKey = getActiveReviewKey();
+      const w = revKey ? curBook().byKey.get(revKey) : null;
+      if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
     };
 
     document.getElementById("reviewBody").addEventListener("click", (e) => {
-      if (e.target.closest("#btnRevSpeak") && reviewQueue[reviewIdx]) {
-        speakSingle(reviewQueue[reviewIdx].word);
+      if (e.target.closest("#btnRevSpeak")) {
+        const revKey = getActiveReviewKey();
+        const w = revKey ? curBook().byKey.get(revKey) : null;
+        if (w) speakSingle(w.word);
       } else if (e.target.closest("#btnRevPeek")) {
         reviewPeek = !reviewPeek;
         renderReviewCard();
@@ -3372,8 +3720,10 @@
         answerReview("yes");
       } else if (e.target.closest("#btnRevFlip")) {
         flipLastReviewChoice();
-      } else if (e.target.closest("#btnRevNext") || e.target.closest("#btnRevSkip")) {
+      } else if (e.target.closest("#btnRevNext")) {
         advanceReview();
+      } else if (e.target.closest("#btnRevSkip")) {
+        skipReviewWord();
       } else if (e.target.closest("#btnRevUndo")) {
         undoReview();
       } else if (e.target.closest("#btnRevToggleVars")) {
@@ -3383,18 +3733,27 @@
         speakSingle(e.target.closest("[data-rvar]").dataset.rvar);
       } else if (e.target.closest("[data-rev-act='open-hard-tab']")) {
         setTab("hard");
-      } else if (e.target.closest("[data-rev-act='restart']")) {
+      } else if (e.target.closest("[data-rev-act='next-round']")) {
+        startNewMainRound(curBook().key, curBookSets().round.num + 1);
+        renderTopBar();
+        renderTabBar();
+        renderReviewBar();
+        renderReviewCard();
+      } else if (e.target.closest("[data-rev-act='restart-drill']")) {
         initReviewSession(reviewScope);
       } else if (e.target.closest("[data-rev-act='to-list']")) {
         setTab("list");
-      } else if (e.target.closest("[data-rev-act='switch-todo']")) {
-        prefs.reviewScope = "todo";
+      } else if (e.target.closest("[data-rev-act='open-import']")) {
+        menuImportOpen = true;
+        openSheet("menu");
+      } else if (e.target.closest("[data-rev-act='switch-round']")) {
+        prefs.reviewScope = "round";
         savePrefs();
-        initReviewSession("todo");
-      } else if (e.target.closest("[data-rev-act='switch-learned']")) {
-        prefs.reviewScope = "learned";
+        initReviewSession("round");
+      } else if (e.target.closest("[data-rev-act='switch-hard']")) {
+        prefs.reviewScope = "hard";
         savePrefs();
-        initReviewSession("learned");
+        initReviewSession("hard");
       }
     });
 
@@ -3416,8 +3775,10 @@
           else { e.preventDefault(); advanceReview(); }
         } else if (e.code === "Space" || e.key === "Enter") {
           if (reviewAnswered) { e.preventDefault(); advanceReview(); }
-        } else if (e.key.toLowerCase() === "r" && reviewQueue[reviewIdx]) {
-          speakSingle(reviewQueue[reviewIdx].word);
+        } else if (e.key.toLowerCase() === "r") {
+          const revKey = getActiveReviewKey();
+          const w = revKey ? curBook().byKey.get(revKey) : null;
+          if (w) speakSingle(w.word);
         } else if (e.key.toLowerCase() === "z") {
           undoReview();
         }
@@ -3452,10 +3813,10 @@
         if (w) { if (e.key === "Enter") e.preventDefault(); toggleReveal(wKeyOf(w)); }
       } else if (e.key.toLowerCase() === "m") {
         const w = curBook().byKey.get(focusedWordKey) || visible[0];
-        if (w) toggleListStatus(wKeyOf(w), "learned");
+        if (w) toggleListCheck(wKeyOf(w));
       } else if (e.key.toLowerCase() === "f") {
         const w = curBook().byKey.get(focusedWordKey) || visible[0];
-        if (w) toggleListStatus(wKeyOf(w), "hard");
+        if (w) toggleListHard(wKeyOf(w));
       } else if (e.key.toLowerCase() === "h") {
         document.getElementById("btnMask").click();
       } else if (e.code === "Space") {
