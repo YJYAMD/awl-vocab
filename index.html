@@ -1537,6 +1537,15 @@
     let reviewSessionStats = { yes: 0, no: 0 };
     let reviewNextTimer = null;
 
+    // Cloud Sync State
+    let cloudEnabled = false;
+    let cloudSyncState = "idle";
+    let cloudLastSyncAt = 0;
+    let cloudDirty = false;
+    let cloudSyncTimer = null;
+    let applyingCloud = false;
+    let lastPullAt = 0;
+
     function loadPrefs() {
       const defaults = {
         book: "zk",
@@ -1584,6 +1593,7 @@
 
     function savePrefs() {
       try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch (e) {}
+      if (!applyingCloud) scheduleCloudSync();
     }
 
     function loadBookState() {
@@ -1623,13 +1633,146 @@
       return mkEmpty();
     }
 
+    function serializeStateObj() {
+      return {
+        zk: { learned: [...bookState.zk.learned], hard: [...bookState.zk.hard] },
+        awl: { learned: [...bookState.awl.learned], hard: [...bookState.awl.hard] }
+      };
+    }
+
     function saveBookState() {
+      try { localStorage.setItem(STATE_KEY, JSON.stringify(serializeStateObj())); } catch (e) {}
+      if (!applyingCloud) scheduleCloudSync();
+    }
+
+    function formatSyncClock(ts) {
+      if (!ts) return "";
+      const d = new Date(ts);
+      const hh = String(d.getHours()).padStart(2, "0");
+      const mm = String(d.getMinutes()).padStart(2, "0");
+      return `${hh}:${mm}`;
+    }
+
+    function getCloudStatusLabel() {
+      if (cloudSyncState === "syncing") return "正在同步到云端...";
+      if (cloudSyncState === "error") return "同步暂时失败（本地已保存，点右侧可重试）";
+      if (cloudLastSyncAt) return `多设备云同步 · 已同步 ${formatSyncClock(cloudLastSyncAt)}（本设备 7 天免密）`;
+      return "多设备云同步已开启（本设备 7 天免密）";
+    }
+
+    function refreshCloudStatusEl() {
+      const el = document.getElementById("cloudStatusText");
+      if (el) el.textContent = getCloudStatusLabel();
+    }
+
+    function applyCloudPayload(data) {
+      applyingCloud = true;
       try {
-        localStorage.setItem(STATE_KEY, JSON.stringify({
-          zk: { learned: [...bookState.zk.learned], hard: [...bookState.zk.hard] },
-          awl: { learned: [...bookState.awl.learned], hard: [...bookState.awl.hard] }
-        }));
-      } catch (e) {}
+        if (data.prefs && typeof data.prefs === "object") {
+          prefs = {
+            ...prefs,
+            ...data.prefs,
+            books: {
+              zk: { ...prefs.books.zk, ...(data.prefs.books && data.prefs.books.zk ? data.prefs.books.zk : {}) },
+              awl: { ...prefs.books.awl, ...(data.prefs.books && data.prefs.books.awl ? data.prefs.books.awl : {}) }
+            }
+          };
+          BOOKS = buildBookCatalog();
+        }
+        if (data.state && typeof data.state === "object") {
+          const next = { zk: { learned: new Set(), hard: new Set() }, awl: { learned: new Set(), hard: new Set() } };
+          for (const k of ["zk", "awl"]) {
+            const lookup = BOOKS[k].lookup;
+            for (const wKey of (Array.isArray(data.state[k]?.learned) ? data.state[k].learned : [])) {
+              const mapped = lookup.get(String(wKey).toLowerCase());
+              if (mapped) next[k].learned.add(mapped);
+            }
+            for (const wKey of (Array.isArray(data.state[k]?.hard) ? data.state[k].hard : [])) {
+              const mapped = lookup.get(String(wKey).toLowerCase());
+              if (mapped && !next[k].learned.has(mapped)) next[k].hard.add(mapped);
+            }
+          }
+          bookState = next;
+        }
+        savePrefs();
+        saveBookState();
+        applyThemeAndShell();
+        if (prefs.tab === "review") initReviewSession();
+        else renderListView();
+        if (activeSheet === "menu") renderMenuSheet();
+        else if (activeSheet === "group") renderGroupSheet();
+      } finally {
+        applyingCloud = false;
+      }
+    }
+
+    function scheduleCloudSync() {
+      if (!cloudEnabled) return;
+      cloudDirty = true;
+      clearTimeout(cloudSyncTimer);
+      cloudSyncTimer = setTimeout(() => { pushCloudSync(false); }, 700);
+    }
+
+    async function pushCloudSync(useKeepalive = false) {
+      if (!cloudEnabled) return false;
+      clearTimeout(cloudSyncTimer);
+      cloudSyncState = "syncing";
+      refreshCloudStatusEl();
+      try {
+        const res = await fetch("/api/sync", {
+          method: "PUT",
+          credentials: "same-origin",
+          keepalive: useKeepalive,
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ state: serializeStateObj(), prefs })
+        });
+        if (res.status === 401) {
+          window.location.reload();
+          return false;
+        }
+        if (!res.ok) throw new Error("sync put failed");
+        const d = await res.json();
+        cloudDirty = false;
+        cloudSyncState = "synced";
+        cloudLastSyncAt = d.updatedAt || Date.now();
+        refreshCloudStatusEl();
+        return true;
+      } catch (e) {
+        cloudSyncState = "error";
+        refreshCloudStatusEl();
+        return false;
+      }
+    }
+
+    async function pullCloudSync(isInitial = false) {
+      try {
+        const res = await fetch("/api/sync", { credentials: "same-origin", cache: "no-store" });
+        if (res.status === 401) {
+          window.location.reload();
+          return;
+        }
+        if (!res.ok) return;
+        const ct = res.headers.get("Content-Type") || "";
+        if (!ct.includes("application/json")) return;
+        const data = await res.json();
+        cloudEnabled = true;
+        lastPullAt = Date.now();
+        if (data.exists) {
+          applyCloudPayload(data);
+          cloudSyncState = "synced";
+          cloudLastSyncAt = data.updatedAt || Date.now();
+          refreshCloudStatusEl();
+        } else if (isInitial) {
+          const hasLocal = bookState.zk.learned.size + bookState.zk.hard.size + bookState.awl.learned.size + bookState.awl.hard.size > 0;
+          if (hasLocal) await pushCloudSync(false);
+          else {
+            cloudSyncState = "synced";
+            refreshCloudStatusEl();
+          }
+        }
+      } catch (e) {
+        // Offline or static GitHub Pages fallback
+      }
     }
 
     function curBook() { return BOOKS[prefs.book] || BOOKS.zk; }
@@ -2138,6 +2281,17 @@
             ${resetBtnHtml}
           </div>
         </div>
+        ${cloudEnabled ? `
+        <div>
+          <div class="sheet-sec-label">云端同步与设备登录</div>
+          <div class="menu-actions">
+            <div style="font-size:12.5px;color:var(--text-2);" id="cloudStatusText">${esc(getCloudStatusLabel())}</div>
+            <div class="mact-row">
+              <button type="button" class="mact-btn" data-mact="cloud-sync-now">立即同步</button>
+              <button type="button" class="mact-btn danger" data-mact="cloud-logout">退出登录</button>
+            </div>
+          </div>
+        </div>` : ""}
       `;
     }
 
@@ -2892,7 +3046,7 @@
     document.getElementById("btnCloseGroup").onclick = closeSheets;
 
     // Menu Sheet Events
-    document.getElementById("menuBody").addEventListener("click", (e) => {
+    document.getElementById("menuBody").addEventListener("click", async (e) => {
       const bookBtn = e.target.closest("[data-mbook]");
       if (bookBtn) { selectBook(bookBtn.dataset.mbook); return; }
 
@@ -3030,6 +3184,15 @@
         renderMenuSheet();
         if (prefs.tab === "review") initReviewSession();
         else renderListView();
+      } else if (act === "cloud-sync-now") {
+        if (cloudDirty) await pushCloudSync(false);
+        else await pullCloudSync(false);
+        renderMenuSheet();
+      } else if (act === "cloud-logout") {
+        try {
+          await fetch("/api/logout", { method: "POST", credentials: "same-origin" });
+        } catch (e) {}
+        window.location.reload();
       }
     });
 
@@ -3314,6 +3477,21 @@
     applyThemeAndShell();
     if (prefs.tab === "review") initReviewSession();
     else renderListView();
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") {
+        if (cloudEnabled && cloudDirty) pushCloudSync(true);
+      } else if (cloudEnabled && !cloudDirty && Date.now() - lastPullAt > 3000) {
+        pullCloudSync(false);
+      }
+    });
+    window.addEventListener("pagehide", () => {
+      if (cloudEnabled && cloudDirty) pushCloudSync(true);
+    });
+    window.addEventListener("focus", () => {
+      if (cloudEnabled && !cloudDirty && Date.now() - lastPullAt > 3000) pullCloudSync(false);
+    });
+    pullCloudSync(true);
   </script>
 </body>
 </html>
