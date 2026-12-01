@@ -1333,7 +1333,13 @@
     .review-after-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .review-after-btns .primary-btn { flex: 1; min-height: 44px; font-size: 14.5px; }
     .review-fix-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text-2); border-radius: 11px; padding: 0 14px; min-height: 44px; font-size: 13px; font-weight: 600; cursor: pointer; }
-    .review-foot-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 12px; color: var(--muted); }
+    .lookback-pill { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 8px; border: 1px solid var(--accent-border); background: var(--accent-soft); color: var(--accent-text); white-space: nowrap; }
+    .review-foot-nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+    .foot-nav-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text-2); border-radius: 10px; padding: 7px 12px; min-height: 36px; font-size: 13px; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; transition: transform 110ms ease, border-color 130ms ease, color 130ms ease; }
+    .foot-nav-btn:hover:not(:disabled) { border-color: var(--border-strong); color: var(--text); }
+    .foot-nav-btn:active:not(:disabled) { transform: scale(0.96); }
+    .foot-nav-btn:disabled { opacity: 0.38; cursor: not-allowed; }
+    .foot-nav-btn.accent { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
     .link-btn { border: none; background: transparent; color: var(--text-2); font-size: 12.5px; font-weight: 600; cursor: pointer; padding: 6px 8px; border-radius: 8px; }
     .link-btn:hover { background: var(--surface-2); }
 
@@ -1895,6 +1901,7 @@
     let autoStepTimer = null;
 
     // Recall Review (抽查) State
+    const REVIEW_HISTORY_LIMIT = 50;
     let reviewScope = "round"; // "round" | "hard" | "studied"
     let reviewAnswered = false;
     let reviewActiveKey = null;
@@ -1902,9 +1909,8 @@
     let reviewLastChoice = null;
     let reviewUncertain = false;
     let reviewShowVariants = false;
-    let reviewHistory = [];
-    let reviewNextTimer = null;
-    let drillSession = { queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 } };
+    let reviewLookbackIdx = -1;
+    let drillSession = { queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 }, history: [] };
 
     // Cloud Sync State
     let cloudEnabled = false;
@@ -1977,7 +1983,24 @@
     }
 
     function mkEmptyRound() {
-      return { num: 1, queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 } };
+      return { num: 1, queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 }, history: [] };
+    }
+
+    function normalizeRoundHistory(bookKey, rawHist) {
+      if (!Array.isArray(rawHist)) return [];
+      const lookup = BOOKS[bookKey].lookup;
+      const validPrev = new Set(["", "studied", "remembered", "hard"]);
+      const out = [];
+      for (const item of rawHist) {
+        if (!item || typeof item !== "object") continue;
+        const m = lookup.get(String(item.key || "").toLowerCase());
+        if (!m) continue;
+        const prevStatus = validPrev.has(item.prevStatus) ? item.prevStatus : "";
+        const choice = item.choice === "yes" ? "yes" : item.choice === "no" ? "no" : null;
+        if (!choice) continue;
+        out.push({ key: m, prevStatus, choice });
+      }
+      return out.slice(-REVIEW_HISTORY_LIMIT);
     }
 
     function mkEmptyBookState() {
@@ -2035,12 +2058,14 @@
           if (r.queue.length === 0 && r.done === 0) {
             r.total = 0;
             r.stats = { yes: 0, no: 0 };
+            r.history = [];
           } else {
             r.total = r.done + r.queue.length;
             r.stats = {
               yes: Math.max(0, Number(src.round.stats && src.round.stats.yes) || 0),
               no: Math.max(0, Number(src.round.stats && src.round.stats.no) || 0)
             };
+            r.history = normalizeRoundHistory(k, src.round.history);
           }
         }
       }
@@ -2104,6 +2129,10 @@
         }
         if (data.state && typeof data.state === "object") {
           bookState = hydrateBookState(data.state);
+          if (reviewLookbackIdx >= 0) {
+            const obj = getActiveReviewObj();
+            if (!obj.history || reviewLookbackIdx >= obj.history.length) reviewLookbackIdx = -1;
+          }
         }
         savePrefs();
         saveBookState();
@@ -2219,6 +2248,7 @@
         if (r.queue.length === 0 && r.done === 0) {
           r.total = 0;
           r.stats = { yes: 0, no: 0 };
+          r.history = [];
         } else {
           r.total = r.done + r.queue.length;
         }
@@ -3332,9 +3362,18 @@
     }
 
     function getActiveReviewKey() {
-      if (reviewAnswered && reviewActiveKey) return reviewActiveKey;
       const obj = getActiveReviewObj();
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      if (reviewLookbackIdx >= 0 && reviewLookbackIdx < hist.length) return hist[reviewLookbackIdx].key;
+      if (reviewAnswered && reviewActiveKey) return reviewActiveKey;
       return obj.queue.length ? obj.queue[0] : null;
+    }
+
+    function getReviewSourceInfo(status) {
+      if (status === "remembered") return { text: "来自：已记住", cls: "remembered" };
+      if (status === "hard") return { text: "来自：记不住", cls: "hard" };
+      if (status === "studied") return { text: "来自：学过待测", cls: "studied" };
+      return { text: "来自：未学", cls: "" };
     }
 
     function sanitizeMainRound(bookKey) {
@@ -3348,9 +3387,11 @@
       });
       r.num = Math.max(1, Number(r.num) || 1);
       r.done = Math.max(0, Number(r.done) || 0);
+      r.history = normalizeRoundHistory(bookKey, r.history).filter(h => b.byKey.has(h.key) && getWordStatus(bookKey, h.key) !== "");
       if (r.queue.length === 0 && r.done === 0) {
         r.total = 0;
         r.stats = { yes: 0, no: 0 };
+        r.history = [];
       } else {
         r.total = r.done + r.queue.length;
       }
@@ -3364,18 +3405,18 @@
       r.total = r.queue.length;
       r.done = 0;
       r.stats = { yes: 0, no: 0 };
+      r.history = [];
       reviewAnswered = false;
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
       reviewLastChoice = null;
       reviewUncertain = false;
       reviewShowVariants = false;
-      reviewHistory = [];
+      reviewLookbackIdx = -1;
       saveBookState();
     }
 
     function initReviewSession(forcedScope = null, alreadyNavigated = false) {
-      clearTimeout(reviewNextTimer);
       const b = curBook();
       const s = forcedScope || prefs.reviewScope || "round";
       reviewScope = ["round", "hard", "studied"].includes(s) ? s : "round";
@@ -3385,7 +3426,7 @@
       reviewLastChoice = null;
       reviewUncertain = false;
       reviewShowVariants = false;
-      reviewHistory = [];
+      reviewLookbackIdx = -1;
 
       if (reviewScope === "round") {
         sanitizeMainRound(b.key);
@@ -3396,12 +3437,13 @@
           r.total = 0;
           r.done = 0;
           r.stats = { yes: 0, no: 0 };
+          r.history = [];
         } else if (r.queue.length === 0 && r.done === 0) {
           startNewMainRound(b.key, r.num);
         }
       } else {
         const pool = b.words.map(wKeyOf).filter(k => getWordStatus(b.key, k) === reviewScope);
-        drillSession = { queue: shuffleArr(pool), total: pool.length, done: 0, stats: { yes: 0, no: 0 } };
+        drillSession = { queue: shuffleArr(pool), total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [] };
       }
 
       if (!alreadyNavigated) renderActiveScreen(true);
@@ -3443,6 +3485,76 @@
       const sets = curBookSets();
       const obj = getActiveReviewObj();
       const isMain = reviewScope === "round";
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      if (reviewLookbackIdx >= hist.length) reviewLookbackIdx = -1;
+      const pct = obj.total > 0 ? Math.round((obj.done / obj.total) * 100) : 0;
+
+      // Looking back at previously answered word(s)
+      if (reviewLookbackIdx >= 0) {
+        const entry = hist[reviewLookbackIdx];
+        const target = entry ? b.byKey.get(entry.key) : null;
+        if (!target) {
+          reviewLookbackIdx = -1;
+        } else {
+          const stepsBack = hist.length - reviewLookbackIdx;
+          const lookbackLabel = stepsBack === 1 ? "回看 · 上一词" : `回看 · 前第 ${stepsBack} 词`;
+          const srcInfo = getReviewSourceInfo(entry.prevStatus);
+          const isYes = entry.choice === "yes";
+          const canPrev = reviewLookbackIdx > 0;
+          const isLastHist = reviewLookbackIdx === hist.length - 1;
+          const nextLabel = isLastHist ? (obj.queue.length ? "回到当前词 →" : "回到本轮结果 →") : "下一个 →";
+
+          body.innerHTML = `
+            <div class="review-prog-track"><div class="review-prog-fill" style="width:${pct}%"></div></div>
+            <div class="review-card ${animateCard ? "card-anim" : ""}">
+              <div class="review-meta">
+                <div class="review-meta-left">
+                  <span class="lookback-pill">${lookbackLabel}</span>
+                  <span class="source-badge ${srcInfo.cls}">${srcInfo.text}</span>
+                </div>
+                <span class="review-meta-right">
+                  <span class="num">历史 ${reviewLookbackIdx + 1}/${hist.length}</span>
+                  <button type="button" class="undo-btn" id="btnRevUndo" ${isLastHist ? "" : "disabled"}>
+                    ${SVG.undo}<span>撤销</span>
+                  </button>
+                </span>
+              </div>
+              <div class="review-word-area">
+                <div class="review-word">${esc(target.word)}</div>
+                <div class="review-phon-row">
+                  <span>${esc(target.phonetic || "")}</span>
+                  ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
+                  <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
+                </div>
+              </div>
+              <div class="review-result reveal-anim">
+                <div class="outcome-pill ${isYes ? "yes" : "no"}">
+                  ${isYes ? SVG.check : SVG.bookmark}
+                  <span>${isYes ? "已放入「已记住」" : "已放入「记不住」文件夹"}</span>
+                </div>
+                <div class="review-meaning-card">
+                  <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                  ${renderReviewVarBlock(target)}
+                </div>
+                <div class="review-after-btns">
+                  <button type="button" class="review-fix-btn" id="btnRevFlipLookback">
+                    ${isYes ? "改成「记不住」" : "改成「已记住」"}
+                  </button>
+                  <button type="button" class="primary-btn" id="btnRevLookbackNext">${nextLabel}</button>
+                </div>
+              </div>
+            </div>
+            <div class="review-foot-nav">
+              <button type="button" class="foot-nav-btn" id="btnRevPrev" ${canPrev ? "" : "disabled"}>${SVG.back}<span>更早一个</span></button>
+              <span class="kbd-inline">← 更早 · → 下一个 · R 读音 · Esc 回当前</span>
+              ${!isLastHist
+                ? `<button type="button" class="foot-nav-btn accent" id="btnRevBackLive">${obj.queue.length ? "回到当前词 →" : "回到结果 →"}</button>`
+                : `<span></span>`}
+            </div>`;
+          return;
+        }
+      }
+
       const currentKey = reviewAnswered ? reviewActiveKey : (obj.queue[0] || null);
       const target = currentKey ? b.byKey.get(currentKey) : null;
 
@@ -3464,6 +3576,7 @@
                 ${isMain
                   ? `<button type="button" class="primary-btn" data-rev-act="next-round">开启第 ${roundNum + 1} 轮（重新随机洗牌）</button>`
                   : `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button>`}
+                ${hist.length > 0 ? `<button type="button" class="cbtn" id="btnRevPrev">查看上一词</button>` : ""}
                 ${hardTotal > 0 ? `<button type="button" class="cbtn" data-rev-act="open-hard-folder">去背记不住 (${hardTotal})</button>` : ""}
                 ${!isMain ? `<button type="button" class="cbtn" data-rev-act="restart-drill">再抽一次</button>` : ""}
                 <button type="button" class="cbtn" data-rev-act="back-hub">返回抽查菜单</button>
@@ -3495,16 +3608,8 @@
       }
 
       const displayStatus = reviewAnswered ? reviewActivePrevStatus : getWordStatus(b.key, currentKey);
-      const sourceText = displayStatus === "remembered" ? "来自：已记住"
-        : displayStatus === "hard" ? "来自：记不住"
-        : displayStatus === "studied" ? "来自：学过待测"
-        : "来自：未学";
-      const sourceCls = displayStatus === "remembered" ? "remembered"
-        : displayStatus === "hard" ? "hard"
-        : displayStatus === "studied" ? "studied"
-        : "";
+      const srcInfo = getReviewSourceInfo(displayStatus);
       const hasVars = Boolean(target.variants && target.variants.length);
-      const pct = obj.total > 0 ? Math.round((obj.done / obj.total) * 100) : 0;
       const roundBadgeText = isMain
         ? `第 ${obj.num} 轮 · 已抽 ${obj.done} / ${obj.total}`
         : `${reviewScope === "hard" ? "只抽记不住" : "只抽待测"} · 已抽 ${obj.done} / ${obj.total}`;
@@ -3561,12 +3666,13 @@
               <button type="button" class="review-fix-btn" id="btnRevFlip">
                 ${isYes ? "其实记错了，放入「记不住」" : "点错了，其实我会"}
               </button>
-              <button type="button" class="primary-btn" id="btnRevNext">下一个 →</button>
+              <button type="button" class="primary-btn" id="btnRevNext">${obj.queue.length ? "下一个 →" : "查看本轮结果 →"}</button>
             </div>
           </div>`;
       }
 
-      const undoDisabled = !(reviewHistory.length && reviewHistory[reviewHistory.length - 1].scope === reviewScope);
+      const undoDisabled = !hist.length;
+      const canPrev = reviewAnswered ? hist.length >= 2 : hist.length >= 1;
       const countText = reviewAnswered ? `${obj.done} / ${obj.total}` : `剩余 ${obj.queue.length}`;
 
       body.innerHTML = `
@@ -3575,7 +3681,7 @@
           <div class="review-meta">
             <div class="review-meta-left">
               <span class="round-pill num">${roundBadgeText}</span>
-              <span class="source-badge ${sourceCls}">${sourceText}</span>
+              <span class="source-badge ${srcInfo.cls}">${srcInfo.text}</span>
             </div>
             <span class="review-meta-right">
               <span class="num">${countText}</span>
@@ -3596,15 +3702,15 @@
           ${actionArea}
         </div>
         <div class="review-foot-nav">
-          <button type="button" class="link-btn" id="btnRevSkip">跳过此词 →</button>
-          <span class="kbd-inline">1 不会 · 2 不确定 · 3 会 · R 读音 · Z 撤销</span>
+          <button type="button" class="foot-nav-btn" id="btnRevPrev" ${canPrev ? "" : "disabled"}>${SVG.back}<span>上一个词</span></button>
+          <span class="kbd-inline">1 不会 · 2 不确定 · 3 会 · [ 上一词 · R 读音 · Z 撤销</span>
+          ${!reviewAnswered ? `<button type="button" class="foot-nav-btn" id="btnRevSkip">跳过此词 →</button>` : `<span></span>`}
         </div>`;
     }
 
     function answerReview(choice) {
       const obj = getActiveReviewObj();
-      if (reviewAnswered || !obj.queue.length) return;
-      clearTimeout(reviewNextTimer);
+      if (reviewLookbackIdx >= 0 || reviewAnswered || !obj.queue.length) return;
       const wasUncertain = reviewUncertain;
       reviewUncertain = false;
 
@@ -3621,7 +3727,11 @@
       else obj.stats.no++;
       if (reviewScope === "round") obj.total = obj.done + obj.queue.length;
 
-      reviewHistory.push({ scope: reviewScope, key, prevStatus, choice });
+      if (!Array.isArray(obj.history)) obj.history = [];
+      obj.history.push({ key, prevStatus, choice });
+      if (obj.history.length > REVIEW_HISTORY_LIMIT) {
+        obj.history = obj.history.slice(-REVIEW_HISTORY_LIMIT);
+      }
       saveBookState();
 
       if (wasUncertain) {
@@ -3640,7 +3750,6 @@
         return;
       }
 
-      if (!obj.queue.length && choice === "yes") setTimeout(() => SoundFX.complete(), 220);
       reviewAnswered = true;
       reviewActiveKey = key;
       reviewActivePrevStatus = prevStatus;
@@ -3648,37 +3757,93 @@
       reviewShowVariants = false;
       renderHeader();
       renderReviewCard(false);
-
-      if (choice === "yes") reviewNextTimer = setTimeout(advanceReview, 1100);
     }
 
-    function flipLastReviewChoice() {
-      clearTimeout(reviewNextTimer);
-      if (!reviewAnswered || !reviewActiveKey) return;
-      const b = curBook();
-      const obj = getActiveReviewObj();
-      const nextChoice = reviewLastChoice === "yes" ? "no" : "yes";
+    function applyFlippedHistoryEntry(obj, entry, nextChoice) {
       if (nextChoice === "yes") SoundFX.remember();
       else SoundFX.hard();
-      if (reviewLastChoice === "yes") {
+      if (entry.choice === "yes") {
         obj.stats.yes = Math.max(0, obj.stats.yes - 1);
         obj.stats.no++;
       } else {
         obj.stats.no = Math.max(0, obj.stats.no - 1);
         obj.stats.yes++;
       }
-      setWordStatus(b.key, reviewActiveKey, nextChoice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
-      if (reviewHistory.length) reviewHistory[reviewHistory.length - 1].choice = nextChoice;
+      entry.choice = nextChoice;
+      setWordStatus(curBook().key, entry.key, nextChoice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
       saveBookState();
+    }
+
+    function flipLastReviewChoice() {
+      if (!reviewAnswered || !reviewActiveKey) return;
+      const obj = getActiveReviewObj();
+      const nextChoice = reviewLastChoice === "yes" ? "no" : "yes";
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      const entry = hist.length ? hist[hist.length - 1] : { key: reviewActiveKey, choice: reviewLastChoice };
+      applyFlippedHistoryEntry(obj, entry, nextChoice);
       reviewLastChoice = nextChoice;
       renderHeader();
       renderReviewCard(false);
     }
 
+    function flipLookbackChoice() {
+      const obj = getActiveReviewObj();
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      if (reviewLookbackIdx < 0 || reviewLookbackIdx >= hist.length) return;
+      const entry = hist[reviewLookbackIdx];
+      const nextChoice = entry.choice === "yes" ? "no" : "yes";
+      applyFlippedHistoryEntry(obj, entry, nextChoice);
+      showToast(nextChoice === "yes" ? "已改为「已记住」" : "已改为「记不住」");
+      renderHeader();
+      renderReviewCard(false);
+    }
+
+    function goPrevReviewWord() {
+      const obj = getActiveReviewObj();
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      if (reviewLookbackIdx >= 0) {
+        if (reviewLookbackIdx <= 0) return;
+        reviewLookbackIdx--;
+      } else if (reviewAnswered) {
+        if (hist.length < 2) return;
+        reviewAnswered = false;
+        reviewActiveKey = null;
+        reviewActivePrevStatus = "";
+        reviewLastChoice = null;
+        reviewUncertain = false;
+        reviewLookbackIdx = hist.length - 2;
+      } else {
+        if (!hist.length) return;
+        reviewLookbackIdx = hist.length - 1;
+      }
+      SoundFX.tap();
+      reviewShowVariants = false;
+      renderReviewCard(true);
+    }
+
+    function goNextLookbackWord() {
+      const obj = getActiveReviewObj();
+      const hist = Array.isArray(obj.history) ? obj.history : [];
+      if (reviewLookbackIdx < 0) return;
+      SoundFX.tap();
+      reviewShowVariants = false;
+      if (reviewLookbackIdx < hist.length - 1) reviewLookbackIdx++;
+      else reviewLookbackIdx = -1;
+      renderReviewCard(true);
+    }
+
+    function exitLookback() {
+      if (reviewLookbackIdx < 0) return;
+      SoundFX.tap();
+      reviewLookbackIdx = -1;
+      reviewShowVariants = false;
+      renderReviewCard(true);
+    }
+
     function advanceReview() {
-      clearTimeout(reviewNextTimer);
       const obj = getActiveReviewObj();
       if (!obj.queue.length && obj.done > 0) SoundFX.complete();
+      reviewLookbackIdx = -1;
       reviewAnswered = false;
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
@@ -3692,9 +3857,9 @@
     }
 
     function skipReviewWord() {
+      if (reviewLookbackIdx >= 0) { exitLookback(); return; }
       if (reviewAnswered) { advanceReview(); return; }
       SoundFX.tap();
-      clearTimeout(reviewNextTimer);
       const obj = getActiveReviewObj();
       if (obj.queue.length > 1) {
         obj.queue.push(obj.queue.shift());
@@ -3709,14 +3874,11 @@
     }
 
     function undoReview() {
-      clearTimeout(reviewNextTimer);
-      if (!reviewHistory.length) return;
-      const last = reviewHistory[reviewHistory.length - 1];
-      if (last.scope !== reviewScope) return;
-      reviewHistory.pop();
+      const obj = getActiveReviewObj();
+      if (!Array.isArray(obj.history) || !obj.history.length) return;
+      const last = obj.history.pop();
       SoundFX.undo();
 
-      const obj = getActiveReviewObj();
       setWordStatus(curBook().key, last.key, last.prevStatus, { syncRound: false, save: false });
       if (!obj.queue.includes(last.key)) obj.queue.unshift(last.key);
       obj.done = Math.max(0, obj.done - 1);
@@ -3725,6 +3887,7 @@
       if (reviewScope === "round") obj.total = obj.done + obj.queue.length;
       saveBookState();
 
+      reviewLookbackIdx = -1;
       reviewAnswered = false;
       reviewActiveKey = null;
       reviewActivePrevStatus = "";
@@ -4275,6 +4438,14 @@
         const revKey = getActiveReviewKey();
         const w = revKey ? curBook().byKey.get(revKey) : null;
         if (w) speakSingle(w.word);
+      } else if (e.target.closest("#btnRevPrev")) {
+        goPrevReviewWord();
+      } else if (e.target.closest("#btnRevLookbackNext")) {
+        goNextLookbackWord();
+      } else if (e.target.closest("#btnRevBackLive")) {
+        exitLookback();
+      } else if (e.target.closest("#btnRevFlipLookback")) {
+        flipLookbackChoice();
       } else if (e.target.closest("#btnRevUnsure")) {
         SoundFX.unsure();
         reviewUncertain = true;
@@ -4507,6 +4678,7 @@
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
         if (searchOpen) closeSearch();
+        else if (currentScreen === "review" && reviewLookbackIdx >= 0) exitLookback();
         else if (currentScreen !== "home") navigateBack();
         return;
       }
@@ -4514,22 +4686,36 @@
       if (tag === "INPUT" || tag === "TEXTAREA") return;
 
       if (currentScreen === "review") {
-        if (!reviewAnswered && !reviewUncertain) {
+        if (reviewLookbackIdx >= 0) {
+          if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
+            e.preventDefault(); goPrevReviewWord();
+          } else if (e.key === "ArrowRight" || e.code === "Space" || e.key === "Enter") {
+            e.preventDefault(); goNextLookbackWord();
+          }
+        } else if (!reviewAnswered && !reviewUncertain) {
           if (e.key === "1" || e.key === "ArrowLeft") {
             e.preventDefault(); answerReview("no");
           } else if (e.key === "2" || e.code === "Space" || e.key === "ArrowDown") {
             e.preventDefault(); SoundFX.unsure(); reviewUncertain = true; reviewShowVariants = false; renderReviewCard(false);
           } else if (e.key === "3" || e.key === "ArrowRight") {
             e.preventDefault(); answerReview("yes");
+          } else if (e.key === "Backspace" || e.key === "[") {
+            e.preventDefault(); goPrevReviewWord();
           }
         } else if (!reviewAnswered && reviewUncertain) {
           if (e.key === "1" || e.key === "ArrowLeft") {
             e.preventDefault(); answerReview("no");
           } else if (e.key === "2" || e.key === "3" || e.key === "ArrowRight") {
             e.preventDefault(); answerReview("yes");
+          } else if (e.key === "Backspace" || e.key === "[") {
+            e.preventDefault(); goPrevReviewWord();
           }
-        } else if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
-          e.preventDefault(); advanceReview();
+        } else {
+          if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
+            e.preventDefault(); advanceReview();
+          } else if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
+            e.preventDefault(); goPrevReviewWord();
+          }
         }
         if (e.key.toLowerCase() === "r") {
           const revKey = getActiveReviewKey();
