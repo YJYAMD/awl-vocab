@@ -12,7 +12,8 @@
       --surface: #ffffff;
       --surface-2: #efefea;
       --surface-hover: rgba(24, 24, 27, 0.035);
-      --header-bg: rgba(246, 246, 243, 0.92);
+      --header-bg: rgba(246, 246, 243, 0.94);
+      --tab-bg: rgba(255, 255, 255, 0.96);
       --text: #18181b;
       --text-2: #52525b;
       --muted: #5c5e66;
@@ -34,8 +35,8 @@
       --red-text: #b91c1c;
       --red-soft: rgba(220, 38, 38, 0.10);
       --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.05);
-      --shadow-player: 0 -6px 24px rgba(24, 24, 27, 0.08);
-      --shadow-drawer: 8px 0 32px rgba(24, 24, 27, 0.12);
+      --shadow-sheet: 0 -8px 32px rgba(24, 24, 27, 0.16);
+      --shadow-player: 0 -4px 18px rgba(24, 24, 27, 0.08);
       --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       --font-ipa: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Lucida Sans Unicode", "Segoe UI", "Helvetica Neue", sans-serif;
     }
@@ -46,7 +47,8 @@
       --surface: #15171c;
       --surface-2: #1f222a;
       --surface-hover: rgba(255, 255, 255, 0.045);
-      --header-bg: rgba(12, 13, 16, 0.92);
+      --header-bg: rgba(12, 13, 16, 0.94);
+      --tab-bg: rgba(21, 23, 28, 0.97);
       --text: #f4f4f5;
       --text-2: #b4b7c0;
       --muted: #989ba6;
@@ -68,8 +70,8 @@
       --red-text: #fca5a5;
       --red-soft: rgba(248, 113, 113, 0.15);
       --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
-      --shadow-player: 0 -8px 28px rgba(0, 0, 0, 0.45);
-      --shadow-drawer: 10px 0 36px rgba(0, 0, 0, 0.55);
+      --shadow-sheet: 0 -10px 36px rgba(0, 0, 0, 0.55);
+      --shadow-player: 0 -6px 22px rgba(0, 0, 0, 0.45);
     }
 
     * {
@@ -89,10 +91,7 @@
 
     ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: transparent; }
-    ::-webkit-scrollbar-thumb {
-      background: var(--border-strong);
-      border-radius: 999px;
-    }
+    ::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 999px; }
 
     body {
       margin: 0;
@@ -108,41 +107,25 @@
       transition: background-color 180ms ease, color 180ms ease;
     }
 
-    body.has-player .wrap {
-      padding-bottom: calc(128px + env(safe-area-inset-bottom));
-    }
-
-    button, input {
+    button, input, textarea {
       font: inherit;
       color: inherit;
     }
 
     button:focus-visible,
     input:focus-visible,
-    [tabindex]:focus-visible {
+    textarea:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
     }
 
-    .num {
-      font-variant-numeric: tabular-nums;
-    }
-
-    .icon {
-      width: 16px;
-      height: 16px;
-      flex-shrink: 0;
-      display: block;
-    }
-
-    .icon-sm {
-      width: 14px;
-      height: 14px;
-    }
-
+    .num { font-variant-numeric: tabular-nums; }
+    .icon { width: 16px; height: 16px; flex-shrink: 0; display: block; }
+    .icon-sm { width: 14px; height: 14px; }
+    .icon-lg { width: 20px; height: 20px; }
     .hidden { display: none !important; }
 
-    /* Sticky Top Header */
+    /* Minimal Sticky Top Bar */
     .topbar {
       position: sticky;
       top: 0;
@@ -156,14 +139,14 @@
     .topbar-inner {
       max-width: 820px;
       margin: 0 auto;
-      padding: 10px 14px;
+      padding: 8px 14px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
     }
 
-    .menu-btn {
+    .top-pill {
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
@@ -177,80 +160,45 @@
       align-items: center;
       gap: 6px;
       box-shadow: var(--shadow-sm);
-      transition: border-color 150ms ease, background-color 150ms ease;
-      white-space: nowrap;
       min-width: 0;
+      transition: border-color 140ms ease, background-color 140ms ease;
     }
 
-    .menu-btn:hover {
-      border-color: var(--border-strong);
-      background: var(--surface-2);
-    }
+    .top-pill:hover { border-color: var(--border-strong); background: var(--surface-2); }
+    .top-pill:active { transform: scale(0.98); }
 
-    .menu-btn:active { transform: scale(0.98); }
-
-    .menu-btn.is-hard {
+    .top-pill.is-hard {
       border-color: var(--amber-border);
       background: var(--amber-soft);
       color: var(--amber-text);
     }
 
-    .menu-label {
+    .top-pill-text {
       overflow: hidden;
       text-overflow: ellipsis;
-      max-width: 120px;
+      white-space: nowrap;
     }
 
-    .menu-count {
+    .top-pill-count {
       font-size: 11.5px;
       font-weight: 600;
       color: var(--muted);
       background: var(--surface-2);
       padding: 1px 6px;
       border-radius: 6px;
+      flex-shrink: 0;
     }
 
-    .menu-btn.is-hard .menu-count {
+    .top-pill.is-hard .top-pill-count {
       background: var(--surface);
       color: var(--amber-text);
     }
 
-    .top-right {
+    .top-actions {
       display: flex;
       align-items: center;
       gap: 6px;
       flex-shrink: 0;
-    }
-
-    .seg {
-      display: inline-flex;
-      background: var(--surface-2);
-      padding: 4px;
-      gap: 2px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-    }
-
-    .seg button {
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      padding: 4px 11px;
-      min-height: 28px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
-      white-space: nowrap;
-    }
-
-    .seg button:hover:not(.active) { color: var(--text); }
-
-    .seg button.active {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: var(--shadow-sm);
     }
 
     .tool-btn {
@@ -268,369 +216,78 @@
       justify-content: center;
       gap: 5px;
       box-shadow: var(--shadow-sm);
-      transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
       white-space: nowrap;
+      transition: border-color 140ms ease, background-color 140ms ease, color 140ms ease;
     }
 
-    .tool-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--text);
-    }
-
+    .tool-btn:hover { border-color: var(--border-strong); color: var(--text); }
     .tool-btn:active { transform: scale(0.97); }
     .tool-btn.icon-only { width: 36px; padding: 0; }
+    .tool-btn.on { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
 
     /* Main Container */
     .wrap {
       max-width: 820px;
       margin: 0 auto;
-      padding: 12px 14px calc(44px + env(safe-area-inset-bottom));
+      padding: 12px 14px calc(86px + env(safe-area-inset-bottom));
     }
 
-    /* Book Switcher Strip */
-    .book-strip {
+    body.has-player .wrap {
+      padding-bottom: calc(184px + env(safe-area-inset-bottom));
+    }
+
+    /* Collapsible Search Bar */
+    .search-bar {
+      margin-bottom: 10px;
+    }
+
+    .search-wrap {
+      position: relative;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
     }
 
-    .book-tabs {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: 4px;
-      border-radius: 11px;
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      color: var(--muted);
+      pointer-events: none;
     }
 
-    .book-tab {
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      padding: 5px 11px;
-      min-height: 30px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-      transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
-    }
-
-    .book-tab:hover:not(.active) { color: var(--text); }
-
-    .book-tab.active {
+    .search {
+      width: 100%;
+      border: 1px solid var(--accent-border);
       background: var(--surface);
       color: var(--text);
-      font-weight: 700;
+      border-radius: 11px;
+      padding: 8px 38px 8px 36px;
+      min-height: 40px;
+      font-size: 14px;
+      outline: none;
       box-shadow: var(--shadow-sm);
     }
 
-    .book-tab-cnt {
-      font-size: 11.5px;
-      font-weight: 600;
+    .search::placeholder { color: var(--muted); }
+    .search:focus { border-color: var(--accent); }
+
+    .search-clear {
+      position: absolute;
+      right: 6px;
+      border: none;
+      background: transparent;
       color: var(--muted);
-    }
-
-    .book-tab.active .book-tab-cnt { color: var(--accent-text); }
-
-    .hard-shortcut {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-2);
-      border-radius: 10px;
-      padding: 0 11px;
-      min-height: 36px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      box-shadow: var(--shadow-sm);
-      white-space: nowrap;
-      transition: all 140ms ease;
-    }
-
-    .hard-shortcut:hover {
-      border-color: var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
-    }
-
-    .hard-shortcut.has-items {
-      border-color: var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
-    }
-
-    .hard-shortcut.active {
-      border-color: var(--amber);
-      background: var(--amber);
-      color: #ffffff;
-    }
-
-    [data-theme="dark"] .hard-shortcut.active { color: #18181b; }
-
-    /* Slide-out Drawer */
-    .backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.42);
-      z-index: 90;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 200ms ease;
-    }
-
-    .backdrop.open { opacity: 1; pointer-events: auto; }
-
-    .drawer {
-      position: fixed;
-      top: 0;
-      left: 0;
-      bottom: 0;
-      width: 304px;
-      max-width: 86vw;
-      background: var(--surface);
-      border-right: 1px solid var(--border);
-      box-shadow: var(--shadow-drawer);
-      z-index: 100;
-      transform: translateX(-100%);
-      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
-      display: flex;
-      flex-direction: column;
-      padding: calc(16px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom));
-    }
-
-    .drawer.open { transform: translateX(0); }
-
-    .drawer-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .drawer-title {
-      font-size: 15.5px;
-      font-weight: 800;
-      letter-spacing: -0.01em;
-    }
-
-    .drawer-close {
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text-2);
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
     }
 
-    .drawer-close:hover { color: var(--text); border-color: var(--border-strong); }
+    .search-clear:hover { background: var(--surface-2); color: var(--text); }
 
-    .drawer-books {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: 4px;
-      border-radius: 10px;
-      margin-bottom: 12px;
-    }
-
-    .drawer-books button {
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      padding: 6px 8px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .drawer-books button.active {
-      background: var(--surface);
-      color: var(--text);
-      font-weight: 700;
-      box-shadow: var(--shadow-sm);
-    }
-
-    .drawer-scroll {
-      flex: 1;
-      overflow-y: auto;
-      display: grid;
-      gap: 12px;
-      align-content: start;
-      padding-right: 2px;
-    }
-
-    .drawer-sec-label {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--muted);
-      padding: 0 4px 4px;
-    }
-
-    .drawer-list {
-      display: grid;
-      gap: 5px;
-    }
-
-    .ditem {
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--text);
-      border-radius: 10px;
-      padding: 9px 11px;
-      cursor: pointer;
-      display: grid;
-      gap: 6px;
-      text-align: left;
-      transition: background-color 140ms ease, border-color 140ms ease;
-    }
-
-    .ditem:hover { background: var(--surface-hover); }
-
-    .ditem.active {
-      background: var(--accent-soft);
-      border-color: var(--accent-border);
-    }
-
-    .ditem.is-hard-folder {
-      border-color: var(--amber-border);
-      background: var(--amber-soft);
-    }
-
-    .ditem.is-hard-folder.active {
-      border-color: var(--amber);
-    }
-
-    .ditem-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 13.5px;
-      font-weight: 600;
-    }
-
-    .ditem-name-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-width: 0;
-    }
-
-    .ditem.active .ditem-name { color: var(--accent-text); font-weight: 700; }
-    .ditem.is-hard-folder .ditem-name,
-    .ditem.is-hard-folder .ditem-name-wrap { color: var(--amber-text); font-weight: 700; }
-
-    .ditem-tag {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-left: 5px;
-    }
-
-    .ditem-right {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      flex-shrink: 0;
-    }
-
-    .ditem-hard-dot {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--amber-text);
-      background: var(--amber-soft);
-      padding: 1px 5px;
-      border-radius: 5px;
-    }
-
-    .ditem-stat {
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .ditem.active .ditem-stat { color: var(--accent-text); }
-    .ditem.is-hard-folder .ditem-stat { color: var(--amber-text); }
-
-    .ditem-bar {
-      height: 3px;
-      border-radius: 999px;
-      background: var(--surface-2);
-      overflow: hidden;
-    }
-
-    .ditem-fill {
-      height: 100%;
-      background: var(--green);
-      border-radius: 999px;
-      transition: width 200ms ease;
-    }
-
-    .drawer-foot {
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .reset-btn {
-      width: 100%;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text-2);
-      border-radius: 9px;
-      padding: 8px 10px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: color 150ms ease, border-color 150ms ease, background-color 150ms ease;
-    }
-
-    .reset-btn:hover { color: var(--red-text); border-color: var(--red-soft); background: var(--red-soft); }
-    .reset-btn:disabled { opacity: 0.45; cursor: not-allowed; }
-    .reset-btn.confirming {
-      background: var(--red-soft);
-      color: var(--red-text);
-      border-color: var(--red);
-    }
-
-    .reset-cancel {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-2);
-      border-radius: 9px;
-      padding: 8px 12px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    /* Study Controls Bar */
+    /* Compact Study Action Strip */
     .controls {
       display: flex;
       align-items: center;
@@ -661,113 +318,38 @@
       align-items: center;
       gap: 5px;
       box-shadow: var(--shadow-sm);
-      transition: all 150ms ease;
       white-space: nowrap;
+      transition: all 140ms ease;
     }
 
-    .cbtn:hover {
-      border-color: var(--border-strong);
-      color: var(--text);
-    }
-
+    .cbtn:hover { border-color: var(--border-strong); color: var(--text); }
     .cbtn:active { transform: scale(0.97); }
+    .cbtn.on { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
+    .cbtn.playing { border-color: var(--accent); background: var(--accent); color: #ffffff; }
+    [data-theme="dark"] .cbtn.playing { color: #0b1120; }
+    .cbtn.compact { padding: 0 9px; font-size: 12.5px; }
 
-    .cbtn.on {
-      border-color: var(--accent-border);
+    .filter-chip {
+      border: 1px solid var(--accent-border);
       background: var(--accent-soft);
       color: var(--accent-text);
-    }
-
-    .cbtn.playing {
-      border-color: var(--accent);
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    [data-theme="dark"] .cbtn.playing { color: #0b1120; }
-
-    .cbtn.compact {
+      border-radius: 9px;
       padding: 0 9px;
-      font-size: 12.5px;
-    }
-
-    .filter-seg {
-      display: inline-flex;
-      align-items: center;
-      gap: 2px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: 4px;
-      border-radius: 10px;
-      flex-wrap: wrap;
-    }
-
-    .filter-seg button {
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      padding: 4px 9px;
-      min-height: 28px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: background-color 140ms ease, color 140ms ease;
-    }
-
-    .filter-seg button.active {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .filter-seg button[data-filter="hard"].active {
-      color: var(--amber-text);
-    }
-
-    .folder-banner {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      border: 1px solid var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
-      border-radius: 10px;
-      padding: 6px 11px;
       min-height: 36px;
       font-size: 12.5px;
-      font-weight: 700;
-    }
-
-    .folder-banner.is-learned {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
-    }
-
-    .folder-back {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      border-radius: 7px;
-      padding: 2px 8px;
-      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
     }
 
-    /* Progress & Search Row */
-    .subbar {
-      display: grid;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
+    /* Progress Row */
     .prog-row {
       display: flex;
       align-items: center;
       gap: 10px;
+      margin-bottom: 10px;
     }
 
     .prog-track {
@@ -792,52 +374,6 @@
       white-space: nowrap;
     }
 
-    .search-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .search-icon {
-      position: absolute;
-      left: 12px;
-      color: var(--muted);
-      pointer-events: none;
-    }
-
-    .search {
-      width: 100%;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      border-radius: 10px;
-      padding: 8px 36px 8px 35px;
-      min-height: 38px;
-      font-size: 14px;
-      outline: none;
-      transition: border-color 150ms ease;
-    }
-
-    .search::placeholder { color: var(--muted); }
-    .search:focus { border-color: var(--accent); }
-
-    .search-clear {
-      position: absolute;
-      right: 6px;
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .search-clear:hover { background: var(--surface-2); color: var(--text); }
-
     /* Word List Card */
     .list-card {
       background: var(--surface);
@@ -852,36 +388,15 @@
       transition: background-color 140ms ease;
     }
 
-    .wrow + .wrow {
-      border-top: 1px solid var(--border);
-    }
-
-    .wrow:hover {
-      background: var(--surface-hover);
-    }
-
-    .wrow.is-focused {
-      background: var(--surface-hover);
-      box-shadow: inset 0 0 0 1.5px var(--accent-border);
-    }
-
-    .wrow.is-playing {
-      background: var(--accent-soft);
-    }
-
-    .wrow.is-playing + .wrow {
-      border-top-color: var(--accent-border);
-    }
-
+    .wrow + .wrow { border-top: 1px solid var(--border); }
+    .wrow:hover { background: var(--surface-hover); }
+    .wrow.is-focused { background: var(--surface-hover); box-shadow: inset 0 0 0 1.5px var(--accent-border); }
+    .wrow.is-playing { background: var(--accent-soft); }
+    .wrow.is-playing + .wrow { border-top-color: var(--accent-border); }
     .wrow.is-learned .word-text,
-    .wrow.is-learned .zh-box {
-      opacity: 0.58;
-    }
-
+    .wrow.is-learned .zh-box { opacity: 0.58; }
     .wrow.is-learned.is-playing .word-text,
-    .wrow.is-learned.is-playing .zh-box {
-      opacity: 0.94;
-    }
+    .wrow.is-learned.is-playing .zh-box { opacity: 0.94; }
 
     .wrow-grid {
       display: grid;
@@ -904,47 +419,17 @@
       transition: all 140ms ease;
     }
 
-    .spk-btn:hover {
-      border-color: var(--accent-border);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-    }
-
+    .spk-btn:hover { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
     .spk-btn:active { transform: scale(0.94); }
-
-    .wrow.is-playing .spk-btn {
-      border-color: var(--accent);
-      background: var(--accent);
-      color: #ffffff;
-    }
-
+    .wrow.is-playing .spk-btn { border-color: var(--accent); background: var(--accent); color: #ffffff; }
     [data-theme="dark"] .wrow.is-playing .spk-btn { color: #0b1120; }
 
-    .wave {
-      display: inline-flex;
-      align-items: center;
-      gap: 2.5px;
-      height: 14px;
-    }
-
-    .wave i {
-      display: block;
-      width: 2.5px;
-      height: 6px;
-      border-radius: 2px;
-      background: currentColor;
-      animation: wavePulse 0.75s ease-in-out infinite alternate;
-    }
-
+    .wave { display: inline-flex; align-items: center; gap: 2.5px; height: 14px; }
+    .wave i { display: block; width: 2.5px; height: 6px; border-radius: 2px; background: currentColor; animation: wavePulse 0.75s ease-in-out infinite alternate; }
     .wave i:nth-child(2) { height: 13px; animation-delay: 0.16s; }
     .wave i:nth-child(3) { height: 8px; animation-delay: 0.32s; }
+    @keyframes wavePulse { from { transform: scaleY(0.45); } to { transform: scaleY(1); } }
 
-    @keyframes wavePulse {
-      from { transform: scaleY(0.45); }
-      to { transform: scaleY(1); }
-    }
-
-    /* Word & Phonetic Cell */
     .word-cell {
       min-width: 0;
       cursor: pointer;
@@ -1006,27 +491,28 @@
       line-height: 1.45;
     }
 
-    .fam-toggle {
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--muted);
+    .var-toggle {
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
       border-radius: 6px;
-      padding: 1px 6px;
-      font-size: 11px;
+      padding: 1px 7px;
+      font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
-      line-height: 1.45;
-      transition: color 140ms ease, border-color 140ms ease, background-color 140ms ease;
+      line-height: 1.5;
+      transition: all 140ms ease;
     }
 
-    .fam-toggle:hover,
-    .fam-toggle.open {
-      color: var(--accent-text);
-      border-color: var(--accent-border);
-      background: var(--accent-soft);
+    .var-toggle.open {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
     }
 
-    /* Chinese Meaning Cell */
+    [data-theme="dark"] .var-toggle.open { color: #0b1120; }
+
+    /* Chinese Cell */
     .zh-cell { min-width: 0; }
 
     .zh-box {
@@ -1039,11 +525,7 @@
       gap: 4px 10px;
     }
 
-    .zh-sense {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5px;
-    }
+    .zh-sense { display: inline-flex; align-items: baseline; gap: 5px; }
 
     .pos-tag {
       display: inline-block;
@@ -1055,7 +537,6 @@
       border-radius: 5px;
       padding: 0 5px;
       line-height: 1.55;
-      letter-spacing: 0.01em;
       flex-shrink: 0;
     }
 
@@ -1075,14 +556,10 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+      transition: all 140ms ease;
     }
 
-    .zh-mask-btn:hover {
-      border-color: var(--accent-border);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-    }
+    .zh-mask-btn:hover { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
 
     .zh-revealed-btn {
       width: 100%;
@@ -1100,14 +577,9 @@
       gap: 8px;
     }
 
-    .zh-revealed-hint {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--accent-text);
-      flex-shrink: 0;
-    }
+    .zh-revealed-hint { font-size: 11px; font-weight: 600; color: var(--accent-text); flex-shrink: 0; }
 
-    /* Row Action Buttons: 记不住 + 已学过 */
+    /* Row Action Buttons */
     .row-actions {
       display: inline-flex;
       align-items: center;
@@ -1130,22 +602,89 @@
     }
 
     .act-btn:active { transform: scale(0.94); }
+    .act-btn.hard:hover, .act-btn.hard.on { border-color: var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
+    .act-btn.learned:hover, .act-btn.learned.on { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
 
-    .act-btn.hard:hover,
-    .act-btn.hard.on {
-      border-color: var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
+    /* Expanded Variant Sub-List (中考词汇) */
+    .var-panel {
+      margin-top: 9px;
+      margin-left: 52px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: grid;
+      gap: 6px;
     }
 
-    .act-btn.learned:hover,
-    .act-btn.learned.on {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
+    .var-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      padding: 4px 6px;
+      border-radius: 8px;
     }
 
-    /* Derivative Family Panel */
+    .var-row.is-match {
+      background: var(--accent-soft);
+    }
+
+    .var-spk {
+      width: 28px;
+      height: 28px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .var-spk:hover,
+    .var-spk.is-speaking {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .var-word {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .var-phon {
+      font-family: var(--font-ipa);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .var-zh {
+      font-size: 13.5px;
+      color: var(--text-2);
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 8px;
+    }
+
+    .var-mask {
+      border: 1px dashed var(--border-strong);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* AWL Derivative Chips */
     .fam-panel {
       margin-top: 9px;
       margin-left: 52px;
@@ -1157,12 +696,7 @@
       gap: 6px;
     }
 
-    .fam-label {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-right: 2px;
-    }
+    .fam-label { font-size: 11.5px; font-weight: 600; color: var(--muted); margin-right: 2px; }
 
     .fam-chip {
       border: 1px solid var(--border);
@@ -1173,49 +707,26 @@
       font-size: 12.5px;
       font-weight: 500;
       cursor: pointer;
-      transition: all 130ms ease;
     }
 
-    .fam-chip:hover,
-    .fam-chip.is-speaking {
-      border-color: var(--accent-border);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-    }
+    .fam-chip:hover, .fam-chip.is-speaking { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
 
-    .load-more-wrap {
-      margin-top: 12px;
-      text-align: center;
-    }
+    .load-more-wrap { margin-top: 12px; text-align: center; }
 
-    /* Responsive Mobile Layout */
     @media (max-width: 599px) {
       .topbar-inner { padding: 8px 12px; gap: 6px; }
-      .menu-btn { padding: 5px 8px; font-size: 13px; gap: 4px; }
-      .menu-label { max-width: 84px; }
-      .menu-count { font-size: 11px; padding: 1px 5px; }
-      .seg button { padding: 4px 9px; font-size: 12.5px; }
-      .tool-btn { padding: 0 8px; font-size: 12px; }
-      .wrap { padding: 10px 12px calc(44px + env(safe-area-inset-bottom)); }
-      .book-strip { flex-wrap: nowrap; gap: 6px; }
-      .book-tabs { padding: 3px; gap: 2px; min-width: 0; }
-      .book-tab { padding: 4px 8px; font-size: 12px; gap: 4px; min-height: 28px; }
-      .book-tab-cnt { font-size: 10.5px; }
-      .hard-shortcut { padding: 0 9px; font-size: 12px; min-height: 34px; gap: 4px; flex-shrink: 0; }
+      .top-pill { padding: 5px 9px; font-size: 13px; max-width: calc(100vw - 126px); }
+      .wrap { padding: 10px 12px calc(86px + env(safe-area-inset-bottom)); }
       .wrow { padding: 11px 12px; }
-      .wrow-grid {
-        grid-template-columns: 40px 1fr auto;
-        gap: 8px 10px;
-      }
+      .wrow-grid { grid-template-columns: 40px 1fr auto; gap: 8px 10px; }
       .spk-btn { grid-column: 1; grid-row: 1; width: 40px; height: 40px; }
       .word-cell { grid-column: 2; grid-row: 1; }
       .row-actions { grid-column: 3; grid-row: 1; }
-      .act-btn { width: 36px; height: 36px; }
       .zh-cell { grid-column: 1 / -1; grid-row: 2; }
-      .fam-panel { margin-left: 0; }
+      .var-panel, .fam-panel { margin-left: 0; }
     }
 
-    /* Empty / Completion State */
+    /* Empty / Completion Card */
     .empty-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1237,35 +748,11 @@
       justify-content: center;
     }
 
-    .empty-icon.amber {
-      background: var(--amber-soft);
-      color: var(--amber-text);
-    }
-
-    .empty-icon.neutral {
-      background: var(--surface-2);
-      color: var(--muted);
-    }
-
-    .empty-title {
-      font-size: 16.5px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .empty-desc {
-      font-size: 13.5px;
-      color: var(--text-2);
-      max-width: 420px;
-      margin: 0 auto 18px;
-    }
-
-    .empty-actions {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .empty-icon.amber { background: var(--amber-soft); color: var(--amber-text); }
+    .empty-icon.neutral { background: var(--surface-2); color: var(--muted); }
+    .empty-title { font-size: 16.5px; font-weight: 700; margin-bottom: 6px; }
+    .empty-desc { font-size: 13.5px; color: var(--text-2); max-width: 420px; margin: 0 auto 18px; }
+    .empty-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
 
     .primary-btn {
       border: none;
@@ -1278,34 +765,92 @@
       cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
     }
 
     [data-theme="dark"] .primary-btn { color: #0b1120; }
     .primary-btn:hover { filter: brightness(1.06); }
 
-    .kbd-hint {
-      margin-top: 12px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .kbd-hint { margin-top: 12px; text-align: center; font-size: 12px; color: var(--muted); }
+    @media (hover: none), (max-width: 640px) { .kbd-hint { display: none; } }
 
-    @media (hover: none), (max-width: 640px) {
-      .kbd-hint { display: none; }
-    }
-
-    /* Sticky Bottom Mini-Player Bar */
-    .player-bar {
+    /* Fixed Bottom 4-Tab Bar (Mobile App Navigation) */
+    .tabbar {
       position: fixed;
       left: 0;
       right: 0;
       bottom: 0;
       z-index: 50;
+      background: var(--tab-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 4px 8px calc(6px + env(safe-area-inset-bottom));
+    }
+
+    .tabbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 5px 4px;
+      min-height: 46px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      position: relative;
+      transition: color 140ms ease, background-color 140ms ease;
+    }
+
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn:active { transform: scale(0.96); }
+    .tab-btn.active { color: var(--accent-text); }
+    .tab-btn.active.is-hard { color: var(--amber-text); }
+
+    .tab-label { font-size: 11px; font-weight: 600; line-height: 1; }
+    .tab-btn.active .tab-label { font-weight: 700; }
+
+    .tab-badge {
+      position: absolute;
+      top: 2px;
+      left: 50%;
+      transform: translateX(8px);
+      background: var(--amber);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1.4;
+      padding: 0 5px;
+      border-radius: 999px;
+      min-width: 16px;
+      text-align: center;
+    }
+
+    [data-theme="dark"] .tab-badge { color: #18181b; }
+
+    /* Floating Mini-Player Bar above TabBar */
+    .player-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: calc(57px + env(safe-area-inset-bottom));
+      z-index: 45;
       background: var(--surface);
       border-top: 1px solid var(--border);
       box-shadow: var(--shadow-player);
-      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      padding: 9px 14px;
     }
 
     .player-inner {
@@ -1317,85 +862,23 @@
       gap: 12px;
     }
 
-    .player-info {
-      min-width: 0;
-      flex: 1;
-      display: grid;
-      gap: 2px;
-    }
-
-    .player-top {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      min-width: 0;
-    }
-
-    .player-word {
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--accent-text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .player-phon {
-      font-family: var(--font-ipa);
-      font-size: 12px;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    .player-pos {
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-left: auto;
-      white-space: nowrap;
-    }
-
-    .player-zh {
-      font-size: 13px;
-      color: var(--text-2);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .player-peek {
-      border: 1px dashed var(--border-strong);
-      background: var(--surface-2);
-      color: var(--muted);
-      border-radius: 7px;
-      padding: 2px 10px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      width: fit-content;
-    }
-
-    .player-peek.revealed {
-      border-style: solid;
-      border-color: var(--accent-border);
-      background: var(--accent-soft);
-      color: var(--text);
-    }
-
-    .player-ctrls {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      flex-shrink: 0;
-    }
+    .player-info { min-width: 0; flex: 1; display: grid; gap: 2px; }
+    .player-top { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+    .player-word { font-size: 15.5px; font-weight: 800; color: var(--accent-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .player-phon { font-family: var(--font-ipa); font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .player-pos { font-size: 11.5px; font-weight: 600; color: var(--muted); margin-left: auto; white-space: nowrap; }
+    .player-zh { font-size: 13px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .player-peek { border: 1px dashed var(--border-strong); background: var(--surface-2); color: var(--muted); border-radius: 7px; padding: 2px 10px; font-size: 12px; font-weight: 600; cursor: pointer; width: fit-content; }
+    .player-peek.revealed { border-style: solid; border-color: var(--accent-border); background: var(--accent-soft); color: var(--text); }
+    .player-ctrls { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
 
     .pbtn {
       border: 1px solid var(--border);
       background: var(--surface-2);
       color: var(--text);
       border-radius: 9px;
-      height: 36px;
-      min-width: 36px;
+      height: 34px;
+      min-width: 34px;
       padding: 0 8px;
       font-size: 12px;
       font-weight: 700;
@@ -1403,31 +886,281 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+    }
+
+    .pbtn.play { background: var(--accent); border-color: var(--accent); color: #ffffff; width: 38px; }
+    [data-theme="dark"] .pbtn.play { color: #0b1120; }
+    .pbtn.on { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-text); }
+
+    @media (max-width: 599px) {
+      .player-inner { flex-direction: column; align-items: stretch; gap: 7px; }
+      .player-ctrls { justify-content: space-between; }
+    }
+
+    /* Slide-up Bottom Sheets (Menu & Group Picker) */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      z-index: 90;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 200ms ease;
+    }
+
+    .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
+
+    .sheet {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-radius: 20px 20px 0 0;
+      box-shadow: var(--shadow-sheet);
+      max-height: 86vh;
+      display: flex;
+      flex-direction: column;
+      transform: translateY(105%);
+      transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+      padding-bottom: calc(14px + env(safe-area-inset-bottom));
+    }
+
+    .sheet.open { transform: translateY(0); }
+
+    @media (min-width: 640px) {
+      .sheet {
+        left: 50%;
+        right: auto;
+        bottom: 24px;
+        width: min(520px, calc(100vw - 32px));
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        max-height: 82vh;
+        transform: translate(-50%, 115%);
+        padding-bottom: 16px;
+      }
+      .sheet.open { transform: translate(-50%, 0); }
+    }
+
+    .sheet-handle {
+      width: 36px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border-strong);
+      margin: 8px auto 4px;
+      flex-shrink: 0;
+    }
+
+    .sheet-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sheet-title { font-size: 16px; font-weight: 800; }
+
+    .sheet-close {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text-2);
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sheet-body {
+      overflow-y: auto;
+      padding: 14px 16px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .sheet-sec-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .menu-books {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mbook-card {
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      gap: 2px;
       transition: all 140ms ease;
     }
 
-    .pbtn:hover { border-color: var(--border-strong); }
-    .pbtn:active { transform: scale(0.95); }
-
-    .pbtn.play {
-      background: var(--accent);
+    .mbook-card.active {
       border-color: var(--accent);
-      color: #ffffff;
-      width: 40px;
-    }
-
-    [data-theme="dark"] .pbtn.play { color: #0b1120; }
-
-    .pbtn.on {
-      border-color: var(--accent-border);
       background: var(--accent-soft);
-      color: var(--accent-text);
     }
 
-    @media (max-width: 599px) {
-      .player-inner { flex-direction: column; align-items: stretch; gap: 8px; }
-      .player-ctrls { justify-content: space-between; }
+    .mbook-name { font-size: 14px; font-weight: 700; color: var(--text); }
+    .mbook-card.active .mbook-name { color: var(--accent-text); }
+    .mbook-sub { font-size: 12px; color: var(--muted); }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
     }
+
+    .mtile {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 11px;
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      gap: 2px;
+      transition: all 140ms ease;
+    }
+
+    .mtile:hover { border-color: var(--border-strong); }
+    .mtile.active { border-color: var(--accent); background: var(--accent-soft); }
+    .mtile-title { font-size: 13.5px; font-weight: 700; }
+    .mtile.active .mtile-title { color: var(--accent-text); }
+    .mtile-sub { font-size: 11.5px; color: var(--muted); }
+
+    .seg-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 11px;
+    }
+
+    .seg-bar.cols-2 { grid-template-columns: 1fr 1fr; }
+    .seg-bar.cols-3 { grid-template-columns: repeat(3, 1fr); }
+
+    .seg-bar button {
+      border: none;
+      background: transparent;
+      color: var(--text-2);
+      padding: 7px 6px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .seg-bar button.active {
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 700;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .menu-actions {
+      display: grid;
+      gap: 8px;
+    }
+
+    .mact-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .mact-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .mact-btn:hover { border-color: var(--border-strong); }
+    .mact-btn.danger { color: var(--red-text); border-color: var(--red-soft); background: var(--red-soft); }
+    .mact-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* Batch Import Inline Panel inside Menu */
+    .import-box {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 12px;
+      padding: 12px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .import-ta {
+      width: 100%;
+      min-height: 92px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 13px;
+      resize: vertical;
+    }
+
+    .import-msg { font-size: 12.5px; color: var(--green-text); font-weight: 600; }
+
+    /* Group Picker Grid */
+    .group-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    @media (min-width: 520px) {
+      .group-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .gcard {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 11px;
+      padding: 9px 11px;
+      text-align: left;
+      cursor: pointer;
+      display: grid;
+      gap: 5px;
+      transition: all 140ms ease;
+    }
+
+    .gcard:hover { border-color: var(--border-strong); }
+    .gcard.active { border-color: var(--accent); background: var(--accent-soft); }
+    .gcard-top { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; }
+    .gcard-name { font-size: 13.5px; font-weight: 700; }
+    .gcard.active .gcard-name { color: var(--accent-text); }
+    .gcard-stat { font-size: 11.5px; font-weight: 600; color: var(--muted); }
+    .gcard-bar { height: 3px; border-radius: 999px; background: var(--surface); overflow: hidden; }
+    .gcard-fill { height: 100%; background: var(--green); border-radius: 999px; }
+    .gcard-hard { font-size: 11px; font-weight: 600; color: var(--amber-text); }
 
     /* 抽查模式 (Recall Prompt: 会 / 不会) */
     .review-bar {
@@ -1439,6 +1172,32 @@
       flex-wrap: wrap;
     }
 
+    .filter-seg {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 10px;
+      flex-wrap: wrap;
+    }
+
+    .filter-seg button {
+      border: none;
+      background: transparent;
+      color: var(--text-2);
+      padding: 4px 9px;
+      min-height: 28px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .filter-seg button.active { background: var(--surface); color: var(--text); font-weight: 700; box-shadow: var(--shadow-sm); }
+
     .review-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1447,43 +1206,11 @@
       box-shadow: var(--shadow-sm);
     }
 
-    .review-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .review-meta-right {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--muted);
-    }
-
-    .source-badge {
-      font-size: 12px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-      color: var(--text-2);
-    }
-
-    .source-badge.learned {
-      border-color: var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
-    }
-
-    .source-badge.hard {
-      border-color: var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
-    }
+    .review-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .review-meta-right { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    .source-badge { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2); }
+    .source-badge.learned { border-color: var(--green-border); background: var(--green-soft); color: var(--green-text); }
+    .source-badge.hard { border-color: var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
 
     .undo-btn {
       border: 1px solid var(--border);
@@ -1499,312 +1226,90 @@
       gap: 4px;
     }
 
-    .undo-btn:hover:not(:disabled) { border-color: var(--border-strong); color: var(--text); }
     .undo-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .review-word-area { text-align: center; margin: 22px 0 20px; }
+    .review-word { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; word-break: break-word; line-height: 1.2; }
+    .review-phon-row { margin-top: 10px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; color: var(--text-2); font-family: var(--font-ipa); font-size: 14.5px; }
+    .review-spk { border: 1px solid var(--accent-border); background: var(--accent-soft); color: var(--accent-text); border-radius: 999px; padding: 5px 13px; font-family: var(--font-sans); font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
 
-    .review-word-area {
-      text-align: center;
-      margin: 24px 0 22px;
-    }
+    .peek-wrap { text-align: center; margin-bottom: 18px; }
+    .peek-toggle { border: 1px dashed var(--border-strong); background: var(--surface-2); color: var(--text-2); border-radius: 9px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .peek-meaning { margin: 10px auto 0; max-width: 520px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px; padding: 10px 14px; display: flex; justify-content: center; }
 
-    .review-word {
-      font-size: 36px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      word-break: break-word;
-      line-height: 1.2;
-    }
-
-    .review-phon-row {
-      margin-top: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      color: var(--text-2);
-      font-family: var(--font-ipa);
-      font-size: 14.5px;
-    }
-
-    .review-spk {
-      border: 1px solid var(--accent-border);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-      border-radius: 999px;
-      padding: 5px 13px;
-      font-family: var(--font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .review-spk:active { transform: scale(0.96); }
-
-    .peek-wrap {
-      text-align: center;
-      margin-bottom: 18px;
-    }
-
-    .peek-toggle {
-      border: 1px dashed var(--border-strong);
-      background: var(--surface-2);
-      color: var(--text-2);
-      border-radius: 9px;
-      padding: 6px 14px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .peek-toggle:hover { border-color: var(--accent-border); color: var(--accent-text); }
-
-    .peek-meaning {
-      margin: 10px auto 0;
-      max-width: 520px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 10px 14px;
-      display: flex;
-      justify-content: center;
-    }
-
-    .recall-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .recall-btn {
-      border-radius: 13px;
-      padding: 14px 14px;
-      cursor: pointer;
-      display: grid;
-      gap: 2px;
-      text-align: center;
-      transition: all 140ms ease;
-    }
-
+    .recall-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .recall-btn { border-radius: 13px; padding: 14px; cursor: pointer; display: grid; gap: 2px; text-align: center; transition: all 140ms ease; }
     .recall-btn:active { transform: scale(0.98); }
+    .recall-btn.no { border: 1.5px solid var(--amber-border); background: var(--amber-soft); color: var(--amber-text); }
+    .recall-btn.yes { border: 1.5px solid var(--green-border); background: var(--green-soft); color: var(--green-text); }
+    .recall-main { font-size: 17px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+    .recall-sub { font-size: 12px; font-weight: 600; opacity: 0.9; }
 
-    .recall-btn.no {
-      border: 1.5px solid var(--amber-border);
-      background: var(--amber-soft);
-      color: var(--amber-text);
-    }
-
-    .recall-btn.no:hover { border-color: var(--amber); }
-
-    .recall-btn.yes {
-      border: 1.5px solid var(--green-border);
-      background: var(--green-soft);
-      color: var(--green-text);
-    }
-
-    .recall-btn.yes:hover { border-color: var(--green); }
-
-    .recall-main {
-      font-size: 17px;
-      font-weight: 800;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .recall-sub {
-      font-size: 12px;
-      font-weight: 600;
-      opacity: 0.9;
-    }
-
-    .review-result {
-      margin-top: 8px;
-      padding-top: 16px;
-      border-top: 1px dashed var(--border);
-      display: grid;
-      gap: 12px;
-    }
-
-    .review-meaning-card {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      display: grid;
-      gap: 8px;
-    }
-
-    .outcome-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      font-weight: 700;
-      padding: 5px 11px;
-      border-radius: 8px;
-      width: fit-content;
-    }
-
-    .outcome-pill.yes {
-      background: var(--green-soft);
-      color: var(--green-text);
-      border: 1px solid var(--green-border);
-    }
-
-    .outcome-pill.no {
-      background: var(--amber-soft);
-      color: var(--amber-text);
-      border: 1px solid var(--amber-border);
-    }
-
-    .review-after-btns {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .review-after-btns .primary-btn {
-      flex: 1;
-      justify-content: center;
-      min-height: 44px;
-      font-size: 14.5px;
-    }
-
-    .review-fix-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-2);
-      border-radius: 10px;
-      padding: 0 14px;
-      min-height: 44px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .review-fix-btn:hover { border-color: var(--border-strong); color: var(--text); }
-
-    .review-foot-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 10px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .link-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-2);
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      padding: 6px 8px;
-      border-radius: 7px;
-    }
-
-    .link-btn:hover { background: var(--surface-2); color: var(--text); }
+    .review-result { margin-top: 8px; padding-top: 16px; border-top: 1px dashed var(--border); display: grid; gap: 12px; }
+    .review-meaning-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: grid; gap: 8px; }
+    .outcome-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; padding: 5px 11px; border-radius: 8px; width: fit-content; }
+    .outcome-pill.yes { background: var(--green-soft); color: var(--green-text); border: 1px solid var(--green-border); }
+    .outcome-pill.no { background: var(--amber-soft); color: var(--amber-text); border: 1px solid var(--amber-border); }
+    .review-after-btns { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .review-after-btns .primary-btn { flex: 1; min-height: 44px; font-size: 14.5px; }
+    .review-fix-btn { border: 1px solid var(--border); background: var(--surface); color: var(--text-2); border-radius: 10px; padding: 0 14px; min-height: 44px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .review-foot-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; font-size: 12px; color: var(--muted); }
+    .link-btn { border: none; background: transparent; color: var(--text-2); font-size: 12.5px; font-weight: 600; cursor: pointer; padding: 6px 8px; border-radius: 7px; }
 
     @media (max-width: 599px) {
       .review-word { font-size: 30px; }
       .review-after-btns { flex-direction: column; align-items: stretch; }
       .review-foot-nav .kbd-inline { display: none; }
+      .review-bar { flex-direction: column; align-items: stretch; }
+      .filter-seg { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; width: 100%; }
+      .filter-seg button { text-align: center; }
     }
   </style>
 </head>
 <body>
-  <div class="backdrop" id="backdrop"></div>
-  <aside class="drawer" id="drawer" aria-label="词库分组目录">
-    <div class="drawer-head">
-      <div class="drawer-title">词库与文件夹</div>
-      <button class="drawer-close" id="btnCloseDrawer" aria-label="关闭目录"></button>
-    </div>
-    <div class="drawer-books" id="drawerBooks">
-      <button data-book="zk">中考词汇</button>
-      <button data-book="awl">AWL 570</button>
-    </div>
-    <div class="drawer-scroll">
-      <div>
-        <div class="drawer-sec-label">专门文件夹</div>
-        <div class="drawer-list" id="drawerFolders"></div>
-      </div>
-      <div>
-        <div class="drawer-sec-label" id="drawerGroupsTitle">分组词表</div>
-        <div class="drawer-list" id="drawerGroups"></div>
-      </div>
-    </div>
-    <div class="drawer-foot" id="drawerFoot"></div>
-  </aside>
-
+  <!-- Minimal Sticky Top Header -->
   <header class="topbar">
     <div class="topbar-inner">
-      <button class="menu-btn" id="btnMenu" aria-label="打开词库目录与文件夹"></button>
-      <div class="top-right">
-        <div class="seg" role="tablist" aria-label="学习模式">
-          <button id="modeList" role="tab">词表</button>
-          <button id="modeReview" role="tab">抽查</button>
-        </div>
-        <button class="tool-btn" id="btnAccent" title="切换英音或美音">英音</button>
-        <button class="tool-btn icon-only" id="btnTheme" aria-label="切换深浅色主题"></button>
+      <button type="button" class="top-pill" id="btnTopGroup" aria-label="切换分组或词库"></button>
+      <div class="top-actions">
+        <button type="button" class="tool-btn icon-only" id="btnSearchToggle" aria-label="搜索单词"></button>
+        <button type="button" class="tool-btn" id="btnAccent" title="切换英音或美音">英音</button>
       </div>
     </div>
   </header>
 
   <main class="wrap">
-    <div class="book-strip">
-      <div class="book-tabs" id="bookTabs" role="tablist" aria-label="切换词库">
-        <button data-book="zk" class="book-tab">中考词汇 <span class="book-tab-cnt num" id="cntBookZk"></span></button>
-        <button data-book="awl" class="book-tab">AWL 570 <span class="book-tab-cnt num" id="cntBookAwl"></span></button>
+    <!-- Collapsible Search Bar -->
+    <div class="search-bar hidden" id="searchBar">
+      <div class="search-wrap">
+        <span class="search-icon" id="searchIcon"></span>
+        <input class="search" id="searchInput" type="text" placeholder="搜索当前词库（英文、变体词或中文）..." autocomplete="off" />
+        <button type="button" class="search-clear" id="btnSearchClose" aria-label="清空并关闭搜索"></button>
       </div>
-      <button class="hard-shortcut" id="btnHardShortcut" title="打开记不住的词专门文件夹"></button>
     </div>
 
-    <!-- 词表模式（默认主工作区） -->
+    <!-- 词表 & 记不住 工作区 -->
     <section id="viewList">
       <div class="controls">
         <div class="ctrl-group" id="leftCtrlGroup">
-          <button class="cbtn" id="btnMask"></button>
-          <button class="cbtn compact hidden" id="btnRehide" title="重新遮住刚才偷看的中文">全遮</button>
-          <div class="filter-seg" id="filterSeg" role="group" aria-label="单词状态筛选">
-            <button data-filter="all" class="num"></button>
-            <button data-filter="todo" class="num"></button>
-            <button data-filter="hard" class="num"></button>
-            <button data-filter="learned" class="num"></button>
-          </div>
-          <div class="folder-banner hidden" id="folderBanner"></div>
+          <button type="button" class="cbtn" id="btnMask"></button>
+          <button type="button" class="cbtn compact hidden" id="btnRehide">全遮</button>
+          <button type="button" class="cbtn compact hidden" id="btnExpandAllVars"></button>
+          <button type="button" class="cbtn compact hidden" id="btnReviewHard">抽查这些词</button>
+          <button type="button" class="filter-chip hidden" id="btnActiveFilter"></button>
         </div>
         <div class="ctrl-group">
-          <button class="cbtn" id="btnAutoPlay"></button>
-          <button class="cbtn compact" id="btnSpeed" title="切换正常语速或慢速发音">1×</button>
-          <button class="cbtn compact" id="btnOrder"></button>
-          <button class="cbtn compact hidden" id="btnReshuffle" aria-label="重新打乱顺序" title="重新打乱顺序"></button>
+          <button type="button" class="cbtn" id="btnAutoPlay"></button>
+          <button type="button" class="cbtn compact" id="btnSpeed">1×</button>
         </div>
       </div>
 
-      <div class="subbar">
-        <div class="prog-row">
-          <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
-          <span class="prog-text num" id="progText"></span>
-        </div>
-        <div class="search-wrap">
-          <span class="search-icon" id="searchIcon"></span>
-          <input class="search" id="searchInput" type="text" placeholder="搜索当前词库（英文或中文释义）..." autocomplete="off" />
-          <button class="search-clear hidden" id="btnClearSearch" aria-label="清空搜索"></button>
-        </div>
+      <div class="prog-row">
+        <div class="prog-track"><div class="prog-fill" id="progFill"></div></div>
+        <span class="prog-text num" id="progText"></span>
       </div>
 
       <div id="listContainer"></div>
-      <div class="kbd-hint" id="kbdHint">快捷键：↑ ↓ 切词并读音 · R 重听 · T 显/隐中文 · M 标已学过 · F 放记不住 · H 全局遮中文 · 空格 连播</div>
+      <div class="kbd-hint">快捷键：↑ ↓ 切词读音 · R 重听 · T 显/隐中文 · M 标已学过 · F 放记不住 · H 全局遮中文 · 空格 连播</div>
     </section>
 
     <!-- 抽查模式（跳词问会/不会） -->
@@ -1817,16 +1322,15 @@
           <button data-scope="group" class="num"></button>
         </div>
         <div class="ctrl-group">
-          <button class="cbtn compact" id="btnRevAutoSpeak" title="跳出新词时自动读音"></button>
-          <button class="cbtn compact" id="btnRevSpeed">1×</button>
-          <button class="cbtn compact" id="btnRevOrder"></button>
+          <button type="button" class="cbtn compact" id="btnRevAutoSpeak"></button>
+          <button type="button" class="cbtn compact" id="btnRevOrder"></button>
         </div>
       </div>
       <div id="reviewBody"></div>
     </section>
   </main>
 
-  <!-- 底部发音连播栏 -->
+  <!-- Floating Mini-Player Bar -->
   <div class="player-bar hidden" id="playerBar" aria-label="连播控制栏">
     <div class="player-inner">
       <div class="player-info">
@@ -1838,15 +1342,48 @@
         <div id="plZhWrap"></div>
       </div>
       <div class="player-ctrls">
-        <button class="pbtn" id="plPrev" aria-label="上一个单词"></button>
-        <button class="pbtn play" id="plToggle" aria-label="暂停或继续"></button>
-        <button class="pbtn" id="plNext" aria-label="下一个单词"></button>
-        <button class="pbtn" id="plRepeat" title="切换每个词读几遍"></button>
-        <button class="pbtn" id="plSpeed" title="切换语速"></button>
-        <button class="pbtn" id="plClose" aria-label="关闭连播"></button>
+        <button type="button" class="pbtn" id="plPrev" aria-label="上一个单词"></button>
+        <button type="button" class="pbtn play" id="plToggle" aria-label="暂停或继续"></button>
+        <button type="button" class="pbtn" id="plNext" aria-label="下一个单词"></button>
+        <button type="button" class="pbtn" id="plRepeat"></button>
+        <button type="button" class="pbtn" id="plSpeed"></button>
+        <button type="button" class="pbtn" id="plClose" aria-label="关闭连播"></button>
       </div>
     </div>
   </div>
+
+  <!-- Fixed Bottom 4-Tab Bar (Mobile App Style) -->
+  <nav class="tabbar" id="tabBar" aria-label="主功能栏">
+    <div class="tabbar-inner">
+      <button type="button" class="tab-btn" data-tab="list" id="tabList"></button>
+      <button type="button" class="tab-btn" data-tab="review" id="tabReview"></button>
+      <button type="button" class="tab-btn is-hard" data-tab="hard" id="tabHard"></button>
+      <button type="button" class="tab-btn" data-tab="menu" id="tabMenu"></button>
+    </div>
+  </nav>
+
+  <!-- Bottom Sheet Backdrop -->
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+
+  <!-- Functional Menu Bottom Sheet -->
+  <section class="sheet" id="menuSheet" aria-label="功能菜单">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div class="sheet-title">功能菜单</div>
+      <button type="button" class="sheet-close" id="btnCloseMenu" aria-label="关闭菜单"></button>
+    </div>
+    <div class="sheet-body" id="menuBody"></div>
+  </section>
+
+  <!-- Group Picker Bottom Sheet -->
+  <section class="sheet" id="groupSheet" aria-label="选择分组">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div class="sheet-title" id="groupSheetTitle">选择分组</div>
+      <button type="button" class="sheet-close" id="btnCloseGroup" aria-label="关闭分组"></button>
+    </div>
+    <div class="sheet-body" id="groupBody"></div>
+  </section>
 
   <script src="./data.js"></script>
   <script src="./zk-data.js"></script>
@@ -1854,50 +1391,15 @@
     const AWL_RAW = window.AWL_WORDS || [];
     const ZK_RAW = window.ZK_WORDS || [];
 
-    function buildGroupLabels(words, kind) {
-      const map = new Map();
-      for (const w of words) {
-        const g = kind === "zk" ? w.group : w.sublist;
-        if (!map.has(g)) map.set(g, []);
-        map.get(g).push(w);
-      }
-      const groups = [];
-      for (const [id, list] of [...map.entries()].sort((a, b) => a[0] - b[0])) {
-        let tag = "";
-        if (kind === "zk") {
-          const first = (list[0].word || "").charAt(0).toUpperCase();
-          const last = (list[list.length - 1].word || "").charAt(0).toUpperCase();
-          tag = first === last ? first : `${first}–${last}`;
-        } else {
-          tag = id <= 3 ? "高频" : id <= 6 ? "进阶" : "拔高";
-        }
-        groups.push({ id, tag, words: list });
-      }
-      return groups;
-    }
-
-    const BOOKS = {
-      zk: {
-        key: "zk",
-        name: "中考词汇",
-        words: ZK_RAW,
-        byId: new Map(ZK_RAW.map(w => [w.id, w])),
-        groups: buildGroupLabels(ZK_RAW, "zk")
-      },
-      awl: {
-        key: "awl",
-        name: "AWL 570",
-        words: AWL_RAW,
-        byId: new Map(AWL_RAW.map(w => [w.id, w])),
-        groups: buildGroupLabels(AWL_RAW, "awl")
-      }
-    };
-
     const SVG = {
-      menu: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>',
+      list: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>',
+      review: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
+      folder: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>',
+      menuGrid: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
       chevDown: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>',
       close: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
       speaker: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>',
+      speakerSm: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>',
       wave: '<span class="wave" aria-hidden="true"><i></i><i></i><i></i></span>',
       eye: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
       eyeOff: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>',
@@ -1907,58 +1409,131 @@
       next: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>',
       listOrder: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>',
       shuffle: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>',
-      refresh: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
       check: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>',
       bookmark: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
-      folder: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>',
-      search: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
-      sun: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>',
-      moon: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
+      search: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>',
+      sun: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>',
+      moon: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
       award: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>',
-      undo: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>'
+      undo: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>',
+      book: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+      upload: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>'
     };
 
-    const PREFS_KEY = "awl_app_prefs_v5";
-    const STATE_KEY = "awl_book_state_v1";
+    const PREFS_KEY = "awl_app_prefs_v6";
+    const STATE_KEY = "awl_vocab_state_v2";
     const LIST_CHUNK = 120;
 
     let prefs = loadPrefs();
+
+    function buildBookCatalog() {
+      const zkByKey = new Map(ZK_RAW.map(w => [w.word.toLowerCase(), w]));
+      const zkLookup = new Map();
+      for (const w of ZK_RAW) {
+        const hk = w.word.toLowerCase();
+        zkLookup.set(hk, hk);
+        if (w.variants) {
+          for (const v of w.variants) zkLookup.set(v.word.toLowerCase(), hk);
+        }
+      }
+
+      // Build ZK groups (50 words per group; custom reshuffle order or pre-shuffled zk-data.js)
+      let zkOrdered = ZK_RAW;
+      if (Array.isArray(prefs.zkShuffleOrder) && prefs.zkShuffleOrder.length === ZK_RAW.length) {
+        const mapped = prefs.zkShuffleOrder.map(k => zkByKey.get(k)).filter(Boolean);
+        if (mapped.length === ZK_RAW.length) zkOrdered = mapped;
+      }
+      const zkGroups = [];
+      for (let i = 0; i < zkOrdered.length; i += 50) {
+        const gId = Math.floor(i / 50) + 1;
+        zkGroups.push({ id: gId, tag: "随机 50 词", words: zkOrdered.slice(i, i + 50) });
+      }
+
+      // Build AWL groups (10 sublists)
+      const awlMap = new Map();
+      const awlLookup = new Map();
+      for (const w of AWL_RAW) {
+        const hk = w.word.toLowerCase();
+        awlLookup.set(hk, hk);
+        if (w.family) {
+          for (const f of w.family) {
+            const fk = f.toLowerCase();
+            if (!awlLookup.has(fk)) awlLookup.set(fk, hk);
+          }
+        }
+        if (!awlMap.has(w.sublist)) awlMap.set(w.sublist, []);
+        awlMap.get(w.sublist).push(w);
+      }
+      const awlGroups = [...awlMap.entries()]
+        .sort((a, b) => a[0] - b[0])
+        .map(([id, words]) => ({
+          id,
+          tag: id <= 3 ? "高频" : id <= 6 ? "进阶" : "拔高",
+          words
+        }));
+
+      return {
+        zk: {
+          key: "zk",
+          name: "中考词汇",
+          words: zkOrdered,
+          byKey: zkByKey,
+          lookup: zkLookup,
+          groups: zkGroups,
+          withVariants: zkOrdered.filter(w => w.variants && w.variants.length)
+        },
+        awl: {
+          key: "awl",
+          name: "AWL 570",
+          words: AWL_RAW,
+          byKey: new Map(AWL_RAW.map(w => [w.word.toLowerCase(), w])),
+          lookup: awlLookup,
+          groups: awlGroups,
+          withVariants: AWL_RAW.filter(w => w.family && w.family.length)
+        }
+      };
+    }
+
+    let BOOKS = buildBookCatalog();
     let bookState = loadBookState();
 
     // Ephemeral UI State
-    let revealedIds = new Set();
-    let expandedIds = new Set();
-    let shuffledIds = [];
-    let shuffledScopeSig = "";
-    let focusedWordId = null;
+    let revealedIds = new Set(); // tracks word keys or variant keys "v:word:variant"
+    let expandedKeys = new Set();
+    let inGroupShuffled = [];
+    let inGroupSig = "";
+    let focusedWordKey = null;
     let listLimit = LIST_CHUNK;
+    let searchOpen = false;
+    let activeSheet = null; // "menu" | "group" | null
+    let menuConfirmMode = null; // "reset" | "reshuffle" | null
+    let menuImportOpen = false;
+    let menuImportText = "";
+    let menuImportMsg = "";
 
     // Audio & Auto-Play State
     const audioPlayer = new Audio();
     audioPlayer.preload = "auto";
     let playToken = 0;
-    let activeWordId = null;
+    let activeWordKey = null;
     let speakingChipText = null;
     let singleTimer = null;
 
     let autoActive = false;
     let autoPaused = false;
-    let autoListIds = [];
+    let autoListKeys = [];
     let autoIndex = 0;
     let autoStepTimer = null;
 
-    // Drawer reset state
-    let confirmReset = false;
-    let confirmResetTimer = null;
-
     // Recall Review (抽查：会/不会) State
-    let reviewScope = "auto"; // "learned" | "hard" | "todo" | "group"
+    let reviewScope = "auto";
     let reviewQueue = [];
     let reviewIdx = 0;
     let reviewAnswered = false;
-    let reviewLastChoice = null; // "yes" | "no"
+    let reviewLastChoice = null;
     let reviewPeek = false;
-    let reviewHistory = []; // undo stack: [{ idx, id, prevStatus, choice }]
+    let reviewShowVariants = false;
+    let reviewHistory = [];
     let reviewSessionStats = { yes: 0, no: 0 };
     let reviewNextTimer = null;
 
@@ -1967,38 +1542,40 @@
         book: "zk",
         accent: "uk",
         theme: "light",
-        mode: "list",
-        order: "seq",
+        tab: "list",
         maskZh: false,
         slow: false,
         repeat: 2,
         reviewAutoSpeak: false,
         reviewScope: "auto",
+        reviewOrder: "seq",
+        expandAllVariants: false,
+        zkShuffleOrder: null,
         books: {
-          zk: { view: 1, filter: "all" },
-          awl: { view: 1, filter: "all" }
+          zk: { view: 1, filter: "all", inGroupShuffle: false },
+          awl: { view: 1, filter: "all", inGroupShuffle: false }
         }
       };
       try {
-        const v5 = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
-        if (v5 && typeof v5 === "object") {
+        const v6 = JSON.parse(localStorage.getItem(PREFS_KEY) || "null");
+        if (v6 && typeof v6 === "object") {
           return {
             ...defaults,
-            ...v5,
+            ...v6,
             books: {
-              zk: { ...defaults.books.zk, ...(v5.books && v5.books.zk ? v5.books.zk : {}) },
-              awl: { ...defaults.books.awl, ...(v5.books && v5.books.awl ? v5.books.awl : {}) }
+              zk: { ...defaults.books.zk, ...(v6.books && v6.books.zk ? v6.books.zk : {}) },
+              awl: { ...defaults.books.awl, ...(v6.books && v6.books.awl ? v6.books.awl : {}) }
             }
           };
         }
-        const v4 = JSON.parse(localStorage.getItem("awl_prefs_v4") || "null");
-        if (v4 && typeof v4 === "object") {
+        const v5 = JSON.parse(localStorage.getItem("awl_app_prefs_v5") || "null");
+        if (v5 && typeof v5 === "object") {
           return {
             ...defaults,
-            accent: v4.accent === "us" ? "us" : "uk",
-            theme: v4.theme === "dark" ? "dark" : "light",
-            slow: Boolean(v4.slow),
-            repeat: v4.repeat === 1 ? 1 : 2
+            accent: v5.accent === "us" ? "us" : "uk",
+            theme: v5.theme === "dark" ? "dark" : "light",
+            slow: Boolean(v5.slow),
+            repeat: v5.repeat === 1 ? 1 : 2
           };
         }
       } catch (e) {}
@@ -2016,19 +1593,30 @@
         if (raw && typeof raw === "object") {
           const st = mkEmpty();
           for (const k of ["zk", "awl"]) {
-            const valid = BOOKS[k].byId;
-            const learnedArr = Array.isArray(raw[k]?.learned) ? raw[k].learned : [];
-            const hardArr = Array.isArray(raw[k]?.hard) ? raw[k].hard : [];
-            for (const id of learnedArr) if (valid.has(id)) st[k].learned.add(id);
-            for (const id of hardArr) if (valid.has(id) && !st[k].learned.has(id)) st[k].hard.add(id);
+            const lookup = BOOKS[k].lookup;
+            for (const wKey of (Array.isArray(raw[k]?.learned) ? raw[k].learned : [])) {
+              const mapped = lookup.get(String(wKey).toLowerCase());
+              if (mapped) st[k].learned.add(mapped);
+            }
+            for (const wKey of (Array.isArray(raw[k]?.hard) ? raw[k].hard : [])) {
+              const mapped = lookup.get(String(wKey).toLowerCase());
+              if (mapped && !st[k].learned.has(mapped)) st[k].hard.add(mapped);
+            }
           }
           return st;
         }
-        // Migrate prior AWL learned list
-        const oldAwl = JSON.parse(localStorage.getItem("awl_mastered_v1") || "[]");
+        // Migrate AWL progress from v1 or mastered_v1
         const st = mkEmpty();
+        const awlById = new Map(AWL_RAW.map(w => [w.id, w.word.toLowerCase()]));
+        const v1 = JSON.parse(localStorage.getItem("awl_book_state_v1") || "null");
+        if (v1 && v1.awl) {
+          for (const id of (v1.awl.learned || [])) if (awlById.has(id)) st.awl.learned.add(awlById.get(id));
+          for (const id of (v1.awl.hard || [])) if (awlById.has(id) && !st.awl.learned.has(awlById.get(id))) st.awl.hard.add(awlById.get(id));
+          return st;
+        }
+        const oldAwl = JSON.parse(localStorage.getItem("awl_mastered_v1") || "[]");
         if (Array.isArray(oldAwl)) {
-          for (const id of oldAwl) if (BOOKS.awl.byId.has(id)) st.awl.learned.add(id);
+          for (const id of oldAwl) if (awlById.has(id)) st.awl.learned.add(awlById.get(id));
         }
         return st;
       } catch (e) {}
@@ -2044,31 +1632,24 @@
       } catch (e) {}
     }
 
-    function curBook() {
-      return BOOKS[prefs.book] || BOOKS.zk;
-    }
+    function curBook() { return BOOKS[prefs.book] || BOOKS.zk; }
+    function curBookPrefs() { return prefs.books[curBook().key]; }
+    function curBookSets() { return bookState[curBook().key]; }
+    function wKeyOf(w) { return w.word.toLowerCase(); }
 
-    function curBookPrefs() {
-      return prefs.books[curBook().key];
-    }
-
-    function curBookSets() {
-      return bookState[curBook().key];
-    }
-
-    function getWordStatus(bookKey, id) {
+    function getWordStatus(bookKey, key) {
       const sets = bookState[bookKey];
-      if (sets.learned.has(id)) return "learned";
-      if (sets.hard.has(id)) return "hard";
+      if (sets.learned.has(key)) return "learned";
+      if (sets.hard.has(key)) return "hard";
       return "";
     }
 
-    function setWordStatus(bookKey, id, nextStatus) {
+    function setWordStatus(bookKey, key, nextStatus) {
       const sets = bookState[bookKey];
-      sets.learned.delete(id);
-      sets.hard.delete(id);
-      if (nextStatus === "learned") sets.learned.add(id);
-      else if (nextStatus === "hard") sets.hard.add(id);
+      sets.learned.delete(key);
+      sets.hard.delete(key);
+      if (nextStatus === "learned") sets.learned.add(key);
+      else if (nextStatus === "hard") sets.hard.add(key);
       saveBookState();
     }
 
@@ -2094,9 +1675,7 @@
       const posHead = /^((?:(?:n|v|vt|vi|adj|adv|prep|conj|pron|art|num|int|aux|modal|abbr)\.\s*(?:\/\s*(?:n|v|vt|vi|adj|adv|prep|conj|pron|art|num|int|aux|modal|abbr)\.\s*)?)+)\s*(.*)$/;
       return senses.map(sense => {
         const m = sense.match(posHead);
-        if (m) {
-          return `<span class="zh-sense"><span class="pos-tag">${esc(m[1].trim())}</span><span>${esc(m[2].trim())}</span></span>`;
-        }
+        if (m) return `<span class="zh-sense"><span class="pos-tag">${esc(m[1].trim())}</span><span>${esc(m[2].trim())}</span></span>`;
         return `<span class="zh-sense"><span>${esc(sense)}</span></span>`;
       }).join("");
     }
@@ -2104,69 +1683,53 @@
     function getViewWords(bookKey = curBook().key, view = curBookPrefs().view) {
       const b = BOOKS[bookKey];
       const sets = bookState[bookKey];
+      if (prefs.tab === "hard") return b.words.filter(w => sets.hard.has(wKeyOf(w)));
       if (view === "all") return b.words;
-      if (view === "hard") return b.words.filter(w => sets.hard.has(w.id));
-      if (view === "learned") return b.words.filter(w => sets.learned.has(w.id));
+      if (view === "variants") return b.withVariants;
+      if (view === "learned") return b.words.filter(w => sets.learned.has(wKeyOf(w)));
       const gObj = b.groups.find(g => g.id === Number(view)) || b.groups[0];
       return gObj ? gObj.words : b.words;
     }
 
-    function getGroupWordsForReview(bookKey = curBook().key) {
-      const bp = prefs.books[bookKey];
-      if (typeof bp.view === "number") return getViewWords(bookKey, bp.view);
-      return BOOKS[bookKey].words;
-    }
-
-    function getScopeCounts() {
-      const kw = document.getElementById("searchInput").value.trim().toLowerCase();
-      const b = curBook();
-      const sets = curBookSets();
-      const base = kw ? filterByKeyword(b.words, kw) : getViewWords();
-      let learned = 0, hard = 0;
-      for (const w of base) {
-        if (sets.learned.has(w.id)) learned++;
-        else if (sets.hard.has(w.id)) hard++;
-      }
-      return { total: base.length, learned, hard, todo: base.length - learned - hard };
-    }
-
-    function filterByKeyword(arr, kw) {
-      return arr.filter(w =>
-        w.word.toLowerCase().includes(kw) ||
-        w.zh.toLowerCase().includes(kw) ||
-        (w.note && w.note.toLowerCase().includes(kw)) ||
-        (w.family && w.family.some(f => f.toLowerCase().includes(kw)))
-      );
+    function matchesSearch(w, kw) {
+      if (w.word.toLowerCase().includes(kw)) return true;
+      if (w.zh.toLowerCase().includes(kw)) return true;
+      if (w.note && w.note.toLowerCase().includes(kw)) return true;
+      if (w.variants && w.variants.some(v => v.word.toLowerCase().includes(kw) || v.zh.toLowerCase().includes(kw))) return true;
+      if (w.family && w.family.some(f => f.toLowerCase().includes(kw))) return true;
+      return false;
     }
 
     function getVisibleWords() {
-      const kw = document.getElementById("searchInput").value.trim().toLowerCase();
+      const kw = searchOpen ? document.getElementById("searchInput").value.trim().toLowerCase() : "";
       const b = curBook();
       const bp = curBookPrefs();
       const sets = curBookSets();
-      let base;
+
       if (kw) {
-        base = filterByKeyword(b.words, kw);
-      } else {
-        base = getViewWords();
-        if (prefs.order === "rand") {
-          const sig = `${b.key}:${bp.view}:${base.length}`;
-          if (shuffledScopeSig !== sig || shuffledIds.length !== base.length) {
-            shuffledIds = shuffleArr(base.map(w => w.id));
-            shuffledScopeSig = sig;
-          }
-          base = shuffledIds.map(id => b.byId.get(id)).filter(Boolean);
-        }
+        const pool = prefs.tab === "hard" ? b.words.filter(w => sets.hard.has(wKeyOf(w))) : b.words;
+        return pool.filter(w => matchesSearch(w, kw));
       }
-      if (bp.view !== "hard" && bp.view !== "learned") {
-        if (bp.filter === "todo") return base.filter(w => !sets.learned.has(w.id) && !sets.hard.has(w.id));
-        if (bp.filter === "hard") return base.filter(w => sets.hard.has(w.id));
-        if (bp.filter === "learned") return base.filter(w => sets.learned.has(w.id));
+
+      let base = getViewWords();
+      if (prefs.tab !== "hard" && bp.inGroupShuffle) {
+        const sig = `${b.key}:${bp.view}:${base.length}`;
+        if (inGroupSig !== sig || inGroupShuffled.length !== base.length) {
+          inGroupShuffled = shuffleArr(base.map(wKeyOf));
+          inGroupSig = sig;
+        }
+        base = inGroupShuffled.map(k => b.byKey.get(k)).filter(Boolean);
+      }
+
+      if (prefs.tab !== "hard" && bp.view !== "learned") {
+        if (bp.filter === "todo") return base.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
+        if (bp.filter === "hard") return base.filter(w => sets.hard.has(wKeyOf(w)));
+        if (bp.filter === "learned") return base.filter(w => sets.learned.has(wKeyOf(w)));
       }
       return base;
     }
 
-    // Reliable Audio Playback (single Audio instance for iOS Safari)
+    // Audio Engine
     function stopAllAudio() {
       playToken++;
       clearTimeout(singleTimer);
@@ -2179,9 +1742,7 @@
         audioPlayer.pause();
         audioPlayer.currentTime = 0;
       } catch (e) {}
-      try {
-        if (window.speechSynthesis) window.speechSynthesis.cancel();
-      } catch (e) {}
+      try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
     }
 
     function playWordOnce(word, onFinished) {
@@ -2202,10 +1763,7 @@
 
       const runFallbackTTS = () => {
         if (finished || myToken !== playToken) return;
-        if (!window.speechSynthesis) {
-          singleTimer = setTimeout(finish, 900);
-          return;
-        }
+        if (!window.speechSynthesis) { singleTimer = setTimeout(finish, 900); return; }
         try {
           window.speechSynthesis.cancel();
           const u = new SpeechSynthesisUtterance(word);
@@ -2216,9 +1774,7 @@
           window.speechSynthesis.speak(u);
           clearTimeout(singleTimer);
           singleTimer = setTimeout(finish, 5000);
-        } catch (e) {
-          finish();
-        }
+        } catch (e) { finish(); }
       };
 
       const applyRate = () => {
@@ -2241,20 +1797,18 @@
       try {
         const p = audioPlayer.play();
         if (p && typeof p.catch === "function") p.catch(() => runFallbackTTS());
-      } catch (e) {
-        runFallbackTTS();
-      }
+      } catch (e) { runFallbackTTS(); }
     }
 
-    function speakSingle(word, wordId = null, chipText = null) {
+    function speakSingle(word, headKey = null, chipText = null) {
       if (!word) return;
       if (autoActive) pauseAutoPlay(false);
-      activeWordId = wordId;
+      activeWordKey = headKey;
       speakingChipText = chipText;
-      if (wordId) focusedWordId = wordId;
+      if (headKey) focusedWordKey = headKey;
       updatePlayingVisuals();
       playWordOnce(word, () => {
-        activeWordId = null;
+        activeWordKey = null;
         speakingChipText = null;
         updatePlayingVisuals();
       });
@@ -2262,16 +1816,16 @@
 
     function updatePlayingVisuals() {
       document.querySelectorAll(".wrow").forEach(row => {
-        const id = Number(row.dataset.id);
-        const isPlay = activeWordId === id;
-        const isFocus = focusedWordId === id;
+        const k = row.dataset.key;
+        const isPlay = activeWordKey === k;
+        const isFocus = focusedWordKey === k;
         row.classList.toggle("is-playing", isPlay);
         row.classList.toggle("is-focused", isFocus);
         const spk = row.querySelector(".spk-btn");
         if (spk) spk.innerHTML = isPlay ? SVG.wave : SVG.speaker;
       });
-      document.querySelectorAll(".fam-chip").forEach(chip => {
-        chip.classList.toggle("is-speaking", Boolean(speakingChipText && chip.dataset.word === speakingChipText));
+      document.querySelectorAll(".var-spk, .fam-chip").forEach(el => {
+        el.classList.toggle("is-speaking", Boolean(speakingChipText && el.dataset.word === speakingChipText));
       });
     }
 
@@ -2279,8 +1833,8 @@
     function startAutoPlay() {
       const visible = getVisibleWords();
       if (!visible.length) return;
-      autoListIds = visible.map(w => w.id);
-      const startIdx = focusedWordId ? autoListIds.indexOf(focusedWordId) : -1;
+      autoListKeys = visible.map(wKeyOf);
+      const startIdx = focusedWordKey ? autoListKeys.indexOf(focusedWordKey) : -1;
       autoIndex = startIdx >= 0 ? startIdx : 0;
       autoActive = true;
       autoPaused = false;
@@ -2293,7 +1847,7 @@
     function pauseAutoPlay(keepBar = true) {
       autoPaused = true;
       stopAllAudio();
-      activeWordId = null;
+      activeWordKey = null;
       if (!keepBar) {
         autoActive = false;
         document.body.classList.remove("has-player");
@@ -2304,10 +1858,7 @@
     }
 
     function resumeAutoPlay() {
-      if (!autoListIds.length) {
-        startAutoPlay();
-        return;
-      }
+      if (!autoListKeys.length) { startAutoPlay(); return; }
       autoActive = true;
       autoPaused = false;
       document.body.classList.add("has-player");
@@ -2319,8 +1870,8 @@
     function stopAutoPlay() {
       autoActive = false;
       autoPaused = false;
-      autoListIds = [];
-      activeWordId = null;
+      autoListKeys = [];
+      activeWordKey = null;
       stopAllAudio();
       document.body.classList.remove("has-player");
       updatePlayingVisuals();
@@ -2331,29 +1882,22 @@
     function playCurrentAutoWord(passNum = 1) {
       if (!autoActive || autoPaused) return;
       if (autoIndex < 0) autoIndex = 0;
-      if (autoIndex >= autoListIds.length) {
+      if (autoIndex >= autoListKeys.length) {
         pauseAutoPlay(true);
         autoIndex = 0;
         renderPlayerBar();
         return;
       }
-      const b = curBook();
-      const id = autoListIds[autoIndex];
-      const w = b.byId.get(id);
-      if (!w) {
-        autoIndex++;
-        playCurrentAutoWord(1);
-        return;
-      }
-      activeWordId = id;
-      focusedWordId = id;
+      const key = autoListKeys[autoIndex];
+      const w = curBook().byKey.get(key);
+      if (!w) { autoIndex++; playCurrentAutoWord(1); return; }
+      activeWordKey = key;
+      focusedWordKey = key;
       updatePlayingVisuals();
       renderPlayerBar();
 
-      const rowEl = document.querySelector(`.wrow[data-id="${id}"]`);
-      if (rowEl && passNum === 1) {
-        rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
-      }
+      const rowEl = document.querySelector(`.wrow[data-key="${CSS.escape(key)}"]`);
+      if (rowEl && passNum === 1) rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
 
       playWordOnce(w.word, () => {
         if (!autoActive || autoPaused) return;
@@ -2364,263 +1908,309 @@
           }, 1000);
         } else {
           autoStepTimer = setTimeout(() => {
-            if (autoActive && !autoPaused) {
-              autoIndex++;
-              playCurrentAutoWord(1);
-            }
+            if (autoActive && !autoPaused) { autoIndex++; playCurrentAutoWord(1); }
           }, 1400);
         }
       });
     }
 
     function stepAutoPlay(delta) {
-      if (!autoListIds.length) return;
+      if (!autoListKeys.length) return;
       clearTimeout(autoStepTimer);
-      autoIndex = Math.max(0, Math.min(autoListIds.length - 1, autoIndex + delta));
-      const w = curBook().byId.get(autoListIds[autoIndex]);
+      autoIndex = Math.max(0, Math.min(autoListKeys.length - 1, autoIndex + delta));
+      const key = autoListKeys[autoIndex];
+      const w = curBook().byKey.get(key);
       if (!w) return;
       if (autoPaused) {
-        focusedWordId = w.id;
-        activeWordId = w.id;
+        focusedWordKey = key;
+        activeWordKey = key;
         updatePlayingVisuals();
         renderPlayerBar();
-        const rowEl = document.querySelector(`.wrow[data-id="${w.id}"]`);
+        const rowEl = document.querySelector(`.wrow[data-key="${CSS.escape(key)}"]`);
         if (rowEl) rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
-        playWordOnce(w.word, () => {
-          activeWordId = null;
-          updatePlayingVisuals();
-        });
+        playWordOnce(w.word, () => { activeWordKey = null; updatePlayingVisuals(); });
       } else {
         playCurrentAutoWord(1);
       }
     }
 
-    // Header & Book Strip Rendering
-    function renderBookStrip() {
-      document.getElementById("cntBookZk").textContent = `${bookState.zk.learned.size}/${BOOKS.zk.words.length}`;
-      document.getElementById("cntBookAwl").textContent = `${bookState.awl.learned.size}/${BOOKS.awl.words.length}`;
-      document.querySelectorAll("#bookTabs button").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.book === curBook().key);
-      });
-
-      const hardCnt = curBookSets().hard.size;
-      const hsBtn = document.getElementById("btnHardShortcut");
-      hsBtn.classList.toggle("has-items", hardCnt > 0);
-      hsBtn.classList.toggle("active", prefs.mode === "list" && curBookPrefs().view === "hard");
-      hsBtn.innerHTML = `${SVG.folder}<span>记不住的词</span><span class="num">${hardCnt}</span>`;
-    }
-
-    function renderTopGroupBtn() {
+    // Minimal Top Bar + Bottom Tab Bar Rendering
+    function renderTopBar() {
       const b = curBook();
       const bp = curBookPrefs();
       const sets = curBookSets();
-      const btn = document.getElementById("btnMenu");
+      const btn = document.getElementById("btnTopGroup");
+      const bookShort = b.key === "zk" ? "中考" : "AWL";
       let label = "", badge = "";
-      if (bp.view === "hard") {
-        label = "记不住的词";
+
+      if (prefs.tab === "hard") {
+        label = `${bookShort} · 记不住的词`;
         badge = `${sets.hard.size}`;
+      } else if (prefs.tab === "review") {
+        label = `${bookShort} · 抽查`;
+        badge = `已学 ${sets.learned.size}`;
+      } else if (bp.view === "variants") {
+        const done = b.withVariants.filter(w => sets.learned.has(wKeyOf(w))).length;
+        label = `${bookShort} · 有变体的词`;
+        badge = `${done}/${b.withVariants.length}`;
       } else if (bp.view === "learned") {
-        label = "已学过的词";
+        label = `${bookShort} · 已学过的词`;
         badge = `${sets.learned.size}`;
       } else if (bp.view === "all") {
-        label = "全部词汇";
+        label = `${bookShort} · 全部词汇`;
         badge = `${sets.learned.size}/${b.words.length}`;
       } else {
         const gw = getViewWords();
-        const done = gw.filter(w => sets.learned.has(w.id)).length;
-        label = `第 ${bp.view} 组`;
+        const done = gw.filter(w => sets.learned.has(wKeyOf(w))).length;
+        label = `${bookShort} · 第 ${bp.view} 组`;
         badge = `${done}/${gw.length}`;
       }
-      btn.classList.toggle("is-hard", bp.view === "hard");
-      btn.innerHTML = `${SVG.menu}<span class="menu-label">${label}</span><span class="menu-count num">${badge}</span>${SVG.chevDown}`;
+
+      btn.classList.toggle("is-hard", prefs.tab === "hard");
+      btn.innerHTML = `${SVG.book}<span class="top-pill-text">${label}</span><span class="top-pill-count num">${badge}</span>${SVG.chevDown}`;
+
+      const sBtn = document.getElementById("btnSearchToggle");
+      sBtn.classList.toggle("on", searchOpen);
+      sBtn.innerHTML = SVG.search;
+      document.getElementById("btnAccent").textContent = prefs.accent === "us" ? "美音" : "英音";
     }
 
-    // Drawer Rendering
-    function openDrawer() {
-      confirmReset = false;
-      clearTimeout(confirmResetTimer);
-      renderDrawer();
-      document.getElementById("drawer").classList.add("open");
-      document.getElementById("backdrop").classList.add("open");
+    function renderTabBar() {
+      const hardCnt = curBookSets().hard.size;
+      document.getElementById("tabList").innerHTML = `${SVG.list}<span class="tab-label">词表</span>`;
+      document.getElementById("tabReview").innerHTML = `${SVG.review}<span class="tab-label">抽查</span>`;
+      document.getElementById("tabHard").innerHTML = `${SVG.folder}<span class="tab-label">记不住</span>${hardCnt > 0 ? `<span class="tab-badge num">${hardCnt}</span>` : ""}`;
+      document.getElementById("tabMenu").innerHTML = `${SVG.menuGrid}<span class="tab-label">菜单</span>`;
+
+      document.getElementById("tabList").classList.toggle("active", prefs.tab === "list" && activeSheet !== "menu");
+      document.getElementById("tabReview").classList.toggle("active", prefs.tab === "review" && activeSheet !== "menu");
+      document.getElementById("tabHard").classList.toggle("active", prefs.tab === "hard" && activeSheet !== "menu");
+      document.getElementById("tabMenu").classList.toggle("active", activeSheet === "menu");
     }
 
-    function closeDrawer() {
-      confirmReset = false;
-      clearTimeout(confirmResetTimer);
-      document.getElementById("drawer").classList.remove("open");
-      document.getElementById("backdrop").classList.remove("open");
+    // Bottom Sheets (Menu & Group Picker)
+    function openSheet(which) {
+      activeSheet = which;
+      menuConfirmMode = null;
+      if (which === "menu") renderMenuSheet();
+      else renderGroupSheet();
+      document.getElementById("sheetBackdrop").classList.add("open");
+      document.getElementById("menuSheet").classList.toggle("open", which === "menu");
+      document.getElementById("groupSheet").classList.toggle("open", which === "group");
+      renderTabBar();
     }
 
-    function renderDrawer() {
-      renderTopGroupBtn();
-      renderBookStrip();
+    function closeSheets() {
+      activeSheet = null;
+      menuConfirmMode = null;
+      document.getElementById("sheetBackdrop").classList.remove("open");
+      document.getElementById("menuSheet").classList.remove("open");
+      document.getElementById("groupSheet").classList.remove("open");
+      renderTabBar();
+    }
+
+    function renderMenuSheet() {
       const b = curBook();
       const bp = curBookPrefs();
       const sets = curBookSets();
+      const zkDone = bookState.zk.learned.size;
+      const awlDone = bookState.awl.learned.size;
 
-      document.querySelectorAll("#drawerBooks button").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.book === b.key);
-      });
+      const filterLabels = { all: "全部", todo: "未学", hard: "记不住", learned: "已学过" };
+      const viewResetLabel = prefs.tab === "hard" ? "记不住文件夹"
+        : bp.view === "variants" ? "有变体的词"
+        : bp.view === "learned" ? "已学过列表"
+        : bp.view === "all" ? "全部词汇"
+        : `第 ${bp.view} 组`;
 
-      const totalDone = sets.learned.size;
-      const totalHard = sets.hard.size;
-      const totalPct = b.words.length ? Math.round((totalDone / b.words.length) * 100) : 0;
+      let importHtml = "";
+      if (menuImportOpen) {
+        importHtml = `
+          <div class="import-box">
+            <div style="font-size:12.5px;color:var(--text-2);">
+              把你在百词斩或表格里已学过的单词粘贴在下面（支持空格、逗号或换行），系统会自动匹配主词并标为「已学过」。
+            </div>
+            <textarea class="import-ta" id="importTextarea" placeholder="例如：ability, careful, better, hello ...">${esc(menuImportText)}</textarea>
+            ${menuImportMsg ? `<div class="import-msg">${esc(menuImportMsg)}</div>` : ""}
+            <div class="mact-row">
+              <button type="button" class="mact-btn" data-mact="import-cancel">收起</button>
+              <button type="button" class="primary-btn" data-mact="import-apply">一键标为已学过</button>
+            </div>
+          </div>`;
+      }
 
-      document.getElementById("drawerFolders").innerHTML = `
-        <button class="ditem is-hard-folder ${bp.view === "hard" ? "active" : ""}" data-view="hard">
-          <div class="ditem-top">
-            <span class="ditem-name-wrap">${SVG.folder}<span class="ditem-name">记不住的词</span></span>
-            <span class="ditem-stat num">${totalHard} 词</span>
+      const resetBtnHtml = menuConfirmMode === "reset"
+        ? `<div class="mact-row">
+             <button type="button" class="mact-btn" data-mact="cancel-confirm">取消</button>
+             <button type="button" class="mact-btn danger" data-mact="do-reset">确认清空${viewResetLabel}？</button>
+           </div>`
+        : `<button type="button" class="mact-btn danger" data-mact="ask-reset">重置当前进度（${viewResetLabel}）</button>`;
+
+      const reshuffleBtnHtml = b.key === "zk"
+        ? (menuConfirmMode === "reshuffle"
+            ? `<div class="mact-row">
+                 <button type="button" class="mact-btn" data-mact="cancel-confirm">取消</button>
+                 <button type="button" class="mact-btn" data-mact="do-reshuffle">确认重分所有 50 词组？</button>
+               </div>`
+            : `<button type="button" class="mact-btn" data-mact="ask-reshuffle">重新洗牌全书 50 词分组</button>`)
+        : "";
+
+      document.getElementById("menuBody").innerHTML = `
+        <div>
+          <div class="sheet-sec-label">切换词库（彼此独立）</div>
+          <div class="menu-books">
+            <button type="button" class="mbook-card ${b.key === "zk" ? "active" : ""}" data-mbook="zk">
+              <span class="mbook-name">中考词汇</span>
+              <span class="mbook-sub num">已学 ${zkDone} / ${BOOKS.zk.words.length} 词</span>
+            </button>
+            <button type="button" class="mbook-card ${b.key === "awl" ? "active" : ""}" data-mbook="awl">
+              <span class="mbook-name">AWL 570</span>
+              <span class="mbook-sub num">已学 ${awlDone} / ${BOOKS.awl.words.length} 词</span>
+            </button>
           </div>
-        </button>
-        <button class="ditem ${bp.view === "learned" ? "active" : ""}" data-view="learned">
-          <div class="ditem-top">
-            <span class="ditem-name-wrap">${SVG.check}<span class="ditem-name">已学过的词</span></span>
-            <span class="ditem-stat num">${totalDone} 词</span>
-          </div>
-        </button>
-        <button class="ditem ${bp.view === "all" ? "active" : ""}" data-view="all">
-          <div class="ditem-top">
-            <span class="ditem-name">全部词汇</span>
-            <span class="ditem-stat num">${totalDone} / ${b.words.length}</span>
-          </div>
-          <div class="ditem-bar"><div class="ditem-fill" style="width:${totalPct}%"></div></div>
-        </button>`;
+        </div>
 
-      document.getElementById("drawerGroupsTitle").textContent = `${b.name} · 分组（共 ${b.groups.length} 组）`;
-      document.getElementById("drawerGroups").innerHTML = b.groups.map(g => {
+        <div>
+          <div class="sheet-sec-label">学习视图（先学主体，再攻变体）</div>
+          <div class="menu-grid">
+            <button type="button" class="mtile ${prefs.tab === "list" && typeof bp.view === "number" ? "active" : ""}" data-mact="open-groups">
+              <span class="mtile-title">选分组（${b.key === "zk" ? "50 词/组" : "10 组"}）</span>
+              <span class="mtile-sub num">当前第 ${typeof bp.view === "number" ? bp.view : 1} 组 · 共 ${b.groups.length} 组</span>
+            </button>
+            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "variants" ? "active" : ""}" data-mview="variants">
+              <span class="mtile-title">有变体的词</span>
+              <span class="mtile-sub num">共 ${b.withVariants.length} 个带变体主词</span>
+            </button>
+            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "learned" ? "active" : ""}" data-mview="learned">
+              <span class="mtile-title">已学过的词</span>
+              <span class="mtile-sub num">已学 ${sets.learned.size} 词</span>
+            </button>
+            <button type="button" class="mtile ${prefs.tab === "list" && bp.view === "all" ? "active" : ""}" data-mview="all">
+              <span class="mtile-title">全部词汇</span>
+              <span class="mtile-sub num">共 ${b.words.length} 词</span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <div class="sheet-sec-label">词表状态筛选</div>
+          <div class="seg-bar">
+            ${["all", "todo", "hard", "learned"].map(f => `
+              <button type="button" class="${bp.filter === f ? "active" : ""}" data-mfilter="${f}">${filterLabels[f]}</button>
+            `).join("")}
+          </div>
+        </div>
+
+        <div>
+          <div class="sheet-sec-label">发音与跟读</div>
+          <div style="display:grid;gap:8px;">
+            <div class="seg-bar cols-2">
+              <button type="button" class="${prefs.accent === "uk" ? "active" : ""}" data-maccent="uk">真人英音</button>
+              <button type="button" class="${prefs.accent === "us" ? "active" : ""}" data-maccent="us">真人美音</button>
+            </div>
+            <div class="seg-bar cols-2">
+              <button type="button" class="${!prefs.slow ? "active" : ""}" data-mslow="0">常速 1×</button>
+              <button type="button" class="${prefs.slow ? "active" : ""}" data-mslow="1">慢速 0.75×</button>
+            </div>
+            <div class="seg-bar cols-2">
+              <button type="button" class="${prefs.repeat === 2 ? "active" : ""}" data-mrepeat="2">连播读 2 遍</button>
+              <button type="button" class="${prefs.repeat === 1 ? "active" : ""}" data-mrepeat="1">连播读 1 遍</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="sheet-sec-label">外观与词库管理</div>
+          <div class="menu-actions">
+            <div class="mact-row">
+              <button type="button" class="mact-btn" data-mact="toggle-theme">
+                ${prefs.theme === "dark" ? SVG.sun : SVG.moon}
+                <span>${prefs.theme === "dark" ? "切回浅色" : "深色模式"}</span>
+              </button>
+              <button type="button" class="mact-btn" data-mact="toggle-ingroup-order">
+                ${bp.inGroupShuffle ? SVG.shuffle : SVG.listOrder}
+                <span>${bp.inGroupShuffle ? "组内随机中" : "组内默认顺序"}</span>
+              </button>
+            </div>
+            ${reshuffleBtnHtml}
+            <button type="button" class="mact-btn" data-mact="toggle-import">${SVG.upload}<span>批量导入已学单词</span></button>
+            ${importHtml}
+            ${resetBtnHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderGroupSheet() {
+      const b = curBook();
+      const bp = curBookPrefs();
+      const sets = curBookSets();
+      document.getElementById("groupSheetTitle").textContent =
+        b.key === "zk" ? `选择分组 · 中考词汇（50 词/组）` : `选择分组 · AWL 570`;
+
+      const shortcutsHtml = `
+        <div class="seg-bar cols-3">
+          <button type="button" class="${prefs.tab === "list" && bp.view === "all" ? "active" : ""}" data-gview="all">全部 (${b.words.length})</button>
+          <button type="button" class="${prefs.tab === "list" && bp.view === "variants" ? "active" : ""}" data-gview="variants">有变体 (${b.withVariants.length})</button>
+          <button type="button" class="${prefs.tab === "list" && bp.view === "learned" ? "active" : ""}" data-gview="learned">已学 (${sets.learned.size})</button>
+        </div>`;
+
+      const cardsHtml = b.groups.map(g => {
         let done = 0, hard = 0;
         for (const w of g.words) {
-          if (sets.learned.has(w.id)) done++;
-          else if (sets.hard.has(w.id)) hard++;
+          const k = wKeyOf(w);
+          if (sets.learned.has(k)) done++;
+          else if (sets.hard.has(k)) hard++;
         }
         const pct = g.words.length ? Math.round((done / g.words.length) * 100) : 0;
+        const isActive = prefs.tab === "list" && bp.view === g.id;
         return `
-          <button class="ditem ${bp.view === g.id ? "active" : ""}" data-view="${g.id}">
-            <div class="ditem-top">
-              <span class="ditem-name">第 ${g.id} 组<span class="ditem-tag">${esc(g.tag)}</span></span>
-              <span class="ditem-right">
-                ${hard > 0 ? `<span class="ditem-hard-dot num">记不住 ${hard}</span>` : ""}
-                <span class="ditem-stat num">${done} / ${g.words.length}</span>
-              </span>
+          <button type="button" class="gcard ${isActive ? "active" : ""}" data-gview="${g.id}">
+            <div class="gcard-top">
+              <span class="gcard-name">第 ${g.id} 组</span>
+              <span class="gcard-stat num">${done}/${g.words.length}</span>
             </div>
-            <div class="ditem-bar"><div class="ditem-fill" style="width:${pct}%"></div></div>
+            <div class="gcard-bar"><div class="gcard-fill" style="width:${pct}%"></div></div>
+            ${hard > 0
+              ? `<span class="gcard-hard num">记不住 ${hard}</span>`
+              : `<span class="gcard-stat">${b.key === "awl" ? g.tag : `${g.words.length} 词随机`}</span>`}
           </button>`;
       }).join("");
 
-      const scope = getViewWords();
-      let markedCount = 0;
-      for (const w of scope) if (sets.learned.has(w.id) || sets.hard.has(w.id)) markedCount++;
-      const viewLabel = bp.view === "hard" ? "记不住文件夹"
-        : bp.view === "learned" ? "已学过列表"
-        : bp.view === "all" ? "全部词库"
-        : `第 ${bp.view} 组`;
-      const actionText = bp.view === "hard"
-        ? `清空记不住文件夹 (${sets.hard.size})`
-        : `重置${viewLabel}进度 (${markedCount})`;
-      const foot = document.getElementById("drawerFoot");
-      if (confirmReset) {
-        foot.innerHTML = `
-          <button class="reset-btn confirming" id="btnConfirmReset">确认${actionText}？</button>
-          <button class="reset-cancel" id="btnCancelReset">取消</button>`;
-      } else {
-        foot.innerHTML = `<button class="reset-btn" id="btnResetGroup" ${markedCount === 0 ? "disabled" : ""}>${actionText}</button>`;
-      }
-    }
-
-    function selectBook(bookKey) {
-      if (!BOOKS[bookKey] || prefs.book === bookKey) return;
-      prefs.book = bookKey;
-      savePrefs();
-      revealedIds.clear();
-      expandedIds.clear();
-      shuffledIds = [];
-      shuffledScopeSig = "";
-      focusedWordId = null;
-      listLimit = LIST_CHUNK;
-      reviewHistory = [];
-      reviewSessionStats = { yes: 0, no: 0 };
-      if (autoActive) stopAutoPlay();
-      renderDrawer();
-      if (prefs.mode === "list") renderListView();
-      else initReviewSession();
-    }
-
-    function selectView(viewVal) {
-      const bp = curBookPrefs();
-      bp.view = (viewVal === "all" || viewVal === "hard" || viewVal === "learned") ? viewVal : Number(viewVal);
-      savePrefs();
-      revealedIds.clear();
-      expandedIds.clear();
-      shuffledIds = [];
-      shuffledScopeSig = "";
-      focusedWordId = null;
-      listLimit = LIST_CHUNK;
-      if (autoActive) stopAutoPlay();
-      closeDrawer();
-      if (prefs.mode !== "list") {
-        prefs.mode = "list";
-        savePrefs();
-        applyPrefs();
-      }
-      renderDrawer();
-      renderListView();
+      document.getElementById("groupBody").innerHTML = `
+        ${shortcutsHtml}
+        <div class="group-grid">${cardsHtml}</div>`;
     }
 
     // List View Rendering
     function renderControlBar() {
+      const b = curBook();
       const bp = curBookPrefs();
+
       const btnMask = document.getElementById("btnMask");
       btnMask.classList.toggle("on", prefs.maskZh);
       btnMask.innerHTML = `${prefs.maskZh ? SVG.eyeOff : SVG.eye}<span>${prefs.maskZh ? "遮中文中" : "遮中文"}</span>`;
       document.getElementById("btnRehide").classList.toggle("hidden", !(prefs.maskZh && revealedIds.size > 0));
 
-      const filterSeg = document.getElementById("filterSeg");
-      const folderBanner = document.getElementById("folderBanner");
-      const kw = document.getElementById("searchInput").value.trim();
+      const showExpandVars = prefs.tab === "list" && bp.view === "variants" && b.key === "zk";
+      const btnExp = document.getElementById("btnExpandAllVars");
+      btnExp.classList.toggle("hidden", !showExpandVars);
+      btnExp.classList.toggle("on", prefs.expandAllVariants);
+      btnExp.textContent = prefs.expandAllVariants ? "收起变体" : "展开全部变体";
 
-      if (!kw && (bp.view === "hard" || bp.view === "learned")) {
-        filterSeg.classList.add("hidden");
-        folderBanner.classList.remove("hidden");
-        folderBanner.classList.toggle("is-learned", bp.view === "learned");
-        const count = getViewWords().length;
-        if (bp.view === "hard") {
-          folderBanner.style.background = "var(--surface)";
-          folderBanner.style.borderColor = "var(--border)";
-          folderBanner.style.color = "var(--text-2)";
-          folderBanner.innerHTML = `<span>正在看「记不住的词」· ${count} 词</span><button type="button" class="folder-back" data-action="back-to-group">回分组</button>`;
-        } else {
-          folderBanner.style.background = "";
-          folderBanner.style.borderColor = "";
-          folderBanner.style.color = "";
-          folderBanner.innerHTML = `${SVG.check}<span>已学过的词 · ${count} 词</span><button type="button" class="folder-back" data-action="back-to-group">回分组</button>`;
-        }
-      } else {
-        filterSeg.classList.remove("hidden");
-        folderBanner.classList.add("hidden");
-        const counts = getScopeCounts();
-        filterSeg.querySelectorAll("button").forEach(btn => {
-          const f = btn.dataset.filter;
-          btn.classList.toggle("active", bp.filter === f);
-          if (f === "all") btn.textContent = `全部 ${counts.total}`;
-          else if (f === "todo") btn.textContent = `未学 ${counts.todo}`;
-          else if (f === "hard") btn.textContent = `记不住 ${counts.hard}`;
-          else btn.textContent = `已学过 ${counts.learned}`;
-        });
-      }
+      const btnRevHard = document.getElementById("btnReviewHard");
+      btnRevHard.classList.toggle("hidden", !(prefs.tab === "hard" && curBookSets().hard.size > 0));
+
+      const kw = searchOpen ? document.getElementById("searchInput").value.trim() : "";
+      const filterNames = { todo: "未学", hard: "记不住", learned: "已学过" };
+      const fChip = document.getElementById("btnActiveFilter");
+      const showFilterChip = !kw && prefs.tab === "list" && bp.view !== "learned" && bp.filter !== "all";
+      fChip.classList.toggle("hidden", !showFilterChip);
+      if (showFilterChip) fChip.textContent = `筛选：${filterNames[bp.filter] || ""} ×`;
 
       const btnSpeed = document.getElementById("btnSpeed");
       btnSpeed.classList.toggle("on", prefs.slow);
-      btnSpeed.textContent = prefs.slow ? "慢速 0.75×" : "1×";
-
-      const btnOrder = document.getElementById("btnOrder");
-      const isRand = prefs.order === "rand";
-      btnOrder.classList.toggle("on", isRand);
-      btnOrder.innerHTML = `${isRand ? SVG.shuffle : SVG.listOrder}<span>${isRand ? "打乱" : "顺序"}</span>`;
-
-      const btnReshuffle = document.getElementById("btnReshuffle");
-      btnReshuffle.classList.toggle("hidden", !isRand);
-      btnReshuffle.innerHTML = `${SVG.refresh}<span>重排</span>`;
+      btnSpeed.textContent = prefs.slow ? "0.75×" : "1×";
 
       renderAutoBtn();
     }
@@ -2631,8 +2221,8 @@
       btn.classList.toggle("playing", isPlaying);
       btn.classList.toggle("on", autoActive && autoPaused);
       btn.innerHTML = isPlaying
-        ? `${SVG.pause}<span>暂停连播</span>`
-        : `${SVG.play}<span>${autoActive && autoPaused ? "继续连播" : "连播"}</span>`;
+        ? `${SVG.pause}<span>暂停</span>`
+        : `${SVG.play}<span>${autoActive && autoPaused ? "继续" : "连播"}</span>`;
     }
 
     function renderProgressBar() {
@@ -2642,84 +2232,106 @@
       const scope = getViewWords();
       let learned = 0, hard = 0;
       for (const w of scope) {
-        if (sets.learned.has(w.id)) learned++;
-        else if (sets.hard.has(w.id)) hard++;
+        const k = wKeyOf(w);
+        if (sets.learned.has(k)) learned++;
+        else if (sets.hard.has(k)) hard++;
       }
       const pct = scope.length ? Math.round((learned / scope.length) * 100) : 0;
       document.getElementById("progFill").style.width = `${pct}%`;
 
-      const title = bp.view === "hard" ? "记不住文件夹"
-        : bp.view === "learned" ? "已学过"
-        : bp.view === "all" ? `${b.name} 全部`
-        : `${b.name} 第 ${bp.view} 组`;
-      document.getElementById("progText").textContent = bp.view === "hard"
-        ? `${title} · 共 ${scope.length} 词（可点「抽查」复习）`
-        : `${title} 已学 ${learned} / ${scope.length}${hard > 0 ? ` · 记不住 ${hard}` : ""}`;
-
-      renderTopGroupBtn();
-      renderBookStrip();
+      if (prefs.tab === "hard") {
+        document.getElementById("progText").textContent = `${b.name} · 记不住文件夹共 ${scope.length} 词`;
+      } else {
+        const name = bp.view === "variants" ? "有变体的词"
+          : bp.view === "learned" ? "已学过的词"
+          : bp.view === "all" ? "全部词汇"
+          : `第 ${bp.view} 组`;
+        document.getElementById("progText").textContent =
+          `${name} 已学 ${learned} / ${scope.length}${hard > 0 ? ` · 记不住 ${hard}` : ""}`;
+      }
+      renderTopBar();
+      renderTabBar();
     }
 
     function renderZhCellHtml(w) {
-      if (!prefs.maskZh) {
-        return `<div class="zh-box">${formatZhHtml(w.zh)}</div>`;
-      }
-      if (revealedIds.has(w.id)) {
+      const k = wKeyOf(w);
+      if (!prefs.maskZh) return `<div class="zh-box">${formatZhHtml(w.zh)}</div>`;
+      if (revealedIds.has(k)) {
         return `
-          <button type="button" class="zh-revealed-btn" data-action="toggle-reveal" data-id="${w.id}">
+          <button type="button" class="zh-revealed-btn" data-action="toggle-reveal" data-key="${esc(k)}">
             <span class="zh-box">${formatZhHtml(w.zh)}</span>
             <span class="zh-revealed-hint">再点遮住</span>
           </button>`;
       }
       return `
-        <button type="button" class="zh-mask-btn" data-action="toggle-reveal" data-id="${w.id}">
+        <button type="button" class="zh-mask-btn" data-action="toggle-reveal" data-key="${esc(k)}">
           <span>点看翻译</span>
           ${SVG.eye}
         </button>`;
     }
 
+    function renderVariantsPanelHtml(w, kw) {
+      const headKey = wKeyOf(w);
+      return `
+        <div class="var-panel">
+          ${w.variants.map(v => {
+            const vk = `v:${headKey}:${v.word.toLowerCase()}`;
+            const isMatch = Boolean(kw && (v.word.toLowerCase().includes(kw) || v.zh.toLowerCase().includes(kw)));
+            const isSpeak = speakingChipText === v.word;
+            const zhHtml = (!prefs.maskZh || revealedIds.has(vk))
+              ? `<span class="var-zh" ${prefs.maskZh ? `data-action="toggle-var-reveal" data-vkey="${esc(vk)}" style="cursor:pointer;"` : ""}>${formatZhHtml(v.zh)}</span>`
+              : `<button type="button" class="var-mask" data-action="toggle-var-reveal" data-vkey="${esc(vk)}">点看变体翻译</button>`;
+            return `
+              <div class="var-row ${isMatch ? "is-match" : ""}">
+                <button type="button" class="var-spk ${isSpeak ? "is-speaking" : ""}" data-action="speak-var" data-word="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
+                <span class="var-word" data-action="speak-var" data-word="${esc(v.word)}">${esc(v.word)}</span>
+                <span class="var-phon">${esc(v.phonetic || "")}</span>
+                ${zhHtml}
+              </div>`;
+          }).join("")}
+        </div>`;
+    }
+
     function renderListRows() {
-      const kw = document.getElementById("searchInput").value.trim();
-      document.getElementById("btnClearSearch").classList.toggle("hidden", !kw);
+      const kw = searchOpen ? document.getElementById("searchInput").value.trim().toLowerCase() : "";
       const b = curBook();
       const bp = curBookPrefs();
       const arr = getVisibleWords();
       const container = document.getElementById("listContainer");
 
       if (!arr.length) {
-        if (!kw && bp.view === "hard") {
+        if (!kw && prefs.tab === "hard") {
           container.innerHTML = `
             <div class="empty-card">
               <div class="empty-icon amber">${SVG.folder}</div>
               <div class="empty-title">「记不住的词」文件夹是空的</div>
-              <div class="empty-desc">在词表点书签图标，或在「抽查」模式点「不会」，记不住的单词就会自动收在这里反复练。</div>
+              <div class="empty-desc">在词表点书签图标，或在「抽查」里点「不会」，记不住的词都会收在这里反复巩固。</div>
               <div class="empty-actions">
-                <button class="primary-btn" data-action="go-review">去抽查单词</button>
-                <button class="cbtn" data-action="back-to-group">回到分组词表</button>
+                <button type="button" class="primary-btn" data-action="go-tab-review">去抽查单词</button>
+                <button type="button" class="cbtn" data-action="go-tab-list">回到词表</button>
               </div>
             </div>`;
         } else if (!kw && bp.view === "learned") {
           container.innerHTML = `
             <div class="empty-card">
               <div class="empty-icon neutral">${SVG.check}</div>
-              <div class="empty-title">还没有标记已学过的单词</div>
-              <div class="empty-desc">可以用「抽查」把原本就会的单词快速标成已学过，或者在词表点右侧对勾。</div>
+              <div class="empty-title">还没有标为「已学过」的单词</div>
+              <div class="empty-desc">你可以在词表点右侧对勾，在「抽查」点「会」，或在「菜单」里批量导入已学过的单词。</div>
               <div class="empty-actions">
-                <button class="primary-btn" data-action="go-review-todo">用抽查快筛已会词</button>
-                <button class="cbtn" data-action="back-to-group">回到分组词表</button>
+                <button type="button" class="primary-btn" data-action="open-import">批量导入已学词</button>
+                <button type="button" class="cbtn" data-action="back-to-group">回到分组词表</button>
               </div>
             </div>`;
         } else if (!kw && bp.filter === "todo") {
-          const hasNextGroup = typeof bp.view === "number" && bp.view < b.groups.length;
+          const hasNext = typeof bp.view === "number" && bp.view < b.groups.length;
           container.innerHTML = `
             <div class="empty-card">
               <div class="empty-icon">${SVG.award}</div>
               <div class="empty-title">这一组没有未学单词了</div>
-              <div class="empty-desc">已全部归入「已学过」或「记不住」文件夹，可以继续下一组，或去抽查巩固。</div>
+              <div class="empty-desc">已经全部归入「已学过」或「记不住」文件夹。</div>
               <div class="empty-actions">
-                ${hasNextGroup ? `<button class="primary-btn" data-action="next-group">进入第 ${bp.view + 1} 组</button>` : ""}
-                <button class="cbtn" data-action="go-review">去抽查巩固</button>
-                <button class="cbtn" data-action="show-all">查看全部</button>
+                ${hasNext ? `<button type="button" class="primary-btn" data-action="next-group">进入第 ${bp.view + 1} 组</button>` : ""}
+                <button type="button" class="cbtn" data-action="clear-filter">查看全部</button>
               </div>
             </div>`;
         } else {
@@ -2727,10 +2339,10 @@
             <div class="empty-card">
               <div class="empty-icon neutral">${SVG.search}</div>
               <div class="empty-title">没有找到匹配的单词</div>
-              <div class="empty-desc">可以换个关键词搜索，或切换筛选条件查看。</div>
+              <div class="empty-desc">换个关键词，或者清除当前筛选后再试。</div>
               <div class="empty-actions">
-                ${kw ? `<button class="primary-btn" data-action="clear-search">清空搜索</button>` : ""}
-                ${bp.filter !== "all" ? `<button class="cbtn" data-action="show-all">查看全部</button>` : ""}
+                ${kw ? `<button type="button" class="primary-btn" data-action="clear-search">清空搜索</button>` : ""}
+                ${bp.filter !== "all" ? `<button type="button" class="cbtn" data-action="clear-filter">查看全部</button>` : ""}
               </div>
             </div>`;
         }
@@ -2739,13 +2351,17 @@
 
       const slice = arr.length > listLimit ? arr.slice(0, listLimit) : arr;
       const rowsHtml = slice.map(w => {
-        const status = getWordStatus(b.key, w.id);
+        const key = wKeyOf(w);
+        const status = getWordStatus(b.key, key);
         const isLearned = status === "learned";
         const isHard = status === "hard";
-        const isPlaying = activeWordId === w.id;
-        const isFocused = focusedWordId === w.id;
-        const isExpanded = expandedIds.has(w.id);
-        const famCount = (w.family && w.family.length) ? w.family.length : 0;
+        const isPlaying = activeWordKey === key;
+        const isFocused = focusedWordKey === key;
+        const hasVars = Boolean(w.variants && w.variants.length);
+        const hasFam = Boolean(w.family && w.family.length);
+        const matchedVar = Boolean(kw && hasVars && w.variants.some(v => v.word.toLowerCase().includes(kw) || v.zh.toLowerCase().includes(kw)));
+        const isVarExpanded = hasVars && (expandedKeys.has(key) || (bp.view === "variants" && prefs.expandAllVariants && !kw) || matchedVar);
+        const isFamExpanded = hasFam && expandedKeys.has(key);
 
         const cls = ["wrow"];
         if (isLearned) cls.push("is-learned");
@@ -2754,36 +2370,38 @@
         if (isFocused) cls.push("is-focused");
 
         return `
-          <div class="${cls.join(" ")}" data-id="${w.id}">
+          <div class="${cls.join(" ")}" data-key="${esc(key)}">
             <div class="wrow-grid">
-              <button type="button" class="spk-btn" data-action="speak" data-id="${w.id}" aria-label="读出 ${esc(w.word)}">
+              <button type="button" class="spk-btn" data-action="speak" data-key="${esc(key)}" aria-label="读出 ${esc(w.word)}">
                 ${isPlaying ? SVG.wave : SVG.speaker}
               </button>
-              <div class="word-cell" data-action="speak" data-id="${w.id}">
+              <div class="word-cell" data-action="speak" data-key="${esc(key)}">
                 <div class="word-line">
                   <span class="word-text">${esc(w.word)}</span>
-                  ${isHard && bp.view !== "hard" ? `<span class="word-hard-tag">记不住</span>` : ""}
+                  ${isHard && prefs.tab !== "hard" ? `<span class="word-hard-tag">记不住</span>` : ""}
                 </div>
                 <div class="phon-line">
                   <span class="phon-text">${esc(w.phonetic || "")}</span>
                   ${w.note ? `<span class="note-pill">${esc(w.note)}</span>` : ""}
-                  ${famCount > 0 ? `<button type="button" class="fam-toggle ${isExpanded ? "open" : ""}" data-action="toggle-family" data-id="${w.id}">+${famCount} 衍生</button>` : ""}
+                  ${hasVars ? `<button type="button" class="var-toggle ${isVarExpanded ? "open" : ""}" data-action="toggle-expand" data-key="${esc(key)}">+${w.variants.length} 变体</button>` : ""}
+                  ${hasFam ? `<button type="button" class="var-toggle ${isFamExpanded ? "open" : ""}" data-action="toggle-expand" data-key="${esc(key)}">+${w.family.length} 衍生</button>` : ""}
                 </div>
               </div>
               <div class="zh-cell">${renderZhCellHtml(w)}</div>
               <div class="row-actions">
-                <button type="button" class="act-btn hard ${isHard ? "on" : ""}" data-action="toggle-hard" data-id="${w.id}" aria-label="${isHard ? "移出记不住文件夹" : "放入记不住文件夹"}" title="${isHard ? "移出记不住" : "放入记不住"}">
+                <button type="button" class="act-btn hard ${isHard ? "on" : ""}" data-action="toggle-hard" data-key="${esc(key)}" aria-label="${isHard ? "移出记不住" : "放进记不住"}" title="${isHard ? "移出记不住" : "放进记不住"}">
                   ${SVG.bookmark}
                 </button>
-                <button type="button" class="act-btn learned ${isLearned ? "on" : ""}" data-action="toggle-learned" data-id="${w.id}" aria-label="${isLearned ? "取消已学过" : "标为已学过"}" title="${isLearned ? "取消已学过" : "标为已学过"}">
+                <button type="button" class="act-btn learned ${isLearned ? "on" : ""}" data-action="toggle-learned" data-key="${esc(key)}" aria-label="${isLearned ? "取消已学过" : "标为已学过"}" title="${isLearned ? "取消已学过" : "标为已学过"}">
                   ${SVG.check}
                 </button>
               </div>
             </div>
-            ${isExpanded && famCount > 0 ? `
+            ${isVarExpanded ? renderVariantsPanelHtml(w, kw) : ""}
+            ${isFamExpanded ? `
               <div class="fam-panel">
                 <span class="fam-label">同源词（点击读音）</span>
-                ${w.family.map(f => `<button type="button" class="fam-chip ${speakingChipText === f ? "is-speaking" : ""}" data-action="speak-fam" data-word="${esc(f)}">${esc(f)}</button>`).join("")}
+                ${w.family.map(f => `<button type="button" class="fam-chip ${speakingChipText === f ? "is-speaking" : ""}" data-action="speak-var" data-word="${esc(f)}">${esc(f)}</button>`).join("")}
               </div>
             ` : ""}
           </div>`;
@@ -2805,26 +2423,23 @@
 
     function renderPlayerBar() {
       const bar = document.getElementById("playerBar");
-      if (!autoActive || prefs.mode !== "list" || !autoListIds.length) {
+      if (!autoActive || prefs.tab === "review" || !autoListKeys.length) {
         bar.classList.add("hidden");
         return;
       }
-      const b = curBook();
-      const w = b.byId.get(autoListIds[autoIndex]) || b.byId.get(autoListIds[0]);
-      if (!w) {
-        bar.classList.add("hidden");
-        return;
-      }
+      const w = curBook().byKey.get(autoListKeys[autoIndex]) || curBook().byKey.get(autoListKeys[0]);
+      if (!w) { bar.classList.add("hidden"); return; }
+      const key = wKeyOf(w);
       bar.classList.remove("hidden");
       document.getElementById("plWord").textContent = w.word;
       document.getElementById("plPhon").textContent = w.phonetic || "";
-      document.getElementById("plPos").textContent = `${autoIndex + 1} / ${autoListIds.length}`;
+      document.getElementById("plPos").textContent = `${autoIndex + 1} / ${autoListKeys.length}`;
 
       const zhWrap = document.getElementById("plZhWrap");
-      if (prefs.maskZh && !revealedIds.has(w.id)) {
-        zhWrap.innerHTML = `<button type="button" class="player-peek" data-action="player-reveal" data-id="${w.id}">点看翻译</button>`;
+      if (prefs.maskZh && !revealedIds.has(key)) {
+        zhWrap.innerHTML = `<button type="button" class="player-peek" data-action="player-reveal" data-key="${esc(key)}">点看翻译</button>`;
       } else if (prefs.maskZh) {
-        zhWrap.innerHTML = `<button type="button" class="player-peek revealed" data-action="player-reveal" data-id="${w.id}">${esc(w.zh)}</button>`;
+        zhWrap.innerHTML = `<button type="button" class="player-peek revealed" data-action="player-reveal" data-key="${esc(key)}">${esc(w.zh)}</button>`;
       } else {
         zhWrap.innerHTML = `<div class="player-zh">${esc(w.zh)}</div>`;
       }
@@ -2848,16 +2463,24 @@
       return "todo";
     }
 
+    function getGroupWordsForReview() {
+      const b = curBook();
+      const bp = curBookPrefs();
+      if (typeof bp.view === "number") return getViewWords(b.key, bp.view);
+      if (bp.view === "variants") return b.withVariants;
+      return b.words;
+    }
+
     function getReviewPool(scope) {
       const b = curBook();
       const sets = curBookSets();
-      if (scope === "learned") return b.words.filter(w => sets.learned.has(w.id));
-      if (scope === "hard") return b.words.filter(w => sets.hard.has(w.id));
+      if (scope === "learned") return b.words.filter(w => sets.learned.has(wKeyOf(w)));
+      if (scope === "hard") return b.words.filter(w => sets.hard.has(wKeyOf(w)));
       if (scope === "todo") {
         const gw = getGroupWordsForReview();
-        const todoInGroup = gw.filter(w => !sets.learned.has(w.id) && !sets.hard.has(w.id));
+        const todoInGroup = gw.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
         if (todoInGroup.length) return todoInGroup;
-        return b.words.filter(w => !sets.learned.has(w.id) && !sets.hard.has(w.id));
+        return b.words.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w)));
       }
       return getGroupWordsForReview();
     }
@@ -2866,13 +2489,16 @@
       clearTimeout(reviewNextTimer);
       reviewScope = forcedScope || pickDefaultReviewScope();
       const pool = getReviewPool(reviewScope);
-      reviewQueue = prefs.order === "rand" ? shuffleArr(pool) : [...pool];
+      reviewQueue = prefs.reviewOrder === "rand" ? shuffleArr(pool) : [...pool];
       reviewIdx = 0;
       reviewAnswered = false;
       reviewLastChoice = null;
       reviewPeek = false;
+      reviewShowVariants = false;
       reviewHistory = [];
       reviewSessionStats = { yes: 0, no: 0 };
+      renderTopBar();
+      renderTabBar();
       renderReviewBar();
       renderReviewCard();
     }
@@ -2881,8 +2507,8 @@
       const b = curBook();
       const sets = curBookSets();
       const gw = getGroupWordsForReview();
-      const todoInGroup = gw.filter(w => !sets.learned.has(w.id) && !sets.hard.has(w.id)).length;
-      const todoAll = b.words.filter(w => !sets.learned.has(w.id) && !sets.hard.has(w.id)).length;
+      const todoInGroup = gw.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w))).length;
+      const todoAll = b.words.filter(w => !sets.learned.has(wKeyOf(w)) && !sets.hard.has(wKeyOf(w))).length;
       const todoCount = todoInGroup || todoAll;
 
       document.querySelectorAll("#reviewScopeSeg button").forEach(btn => {
@@ -2891,21 +2517,17 @@
         if (s === "learned") btn.textContent = `抽查已学过 ${sets.learned.size}`;
         else if (s === "hard") btn.textContent = `专攻记不住 ${sets.hard.size}`;
         else if (s === "todo") btn.textContent = `快筛未学词 ${todoCount}`;
-        else btn.textContent = `本组全部 ${gw.length}`;
+        else btn.textContent = `本组 ${gw.length}`;
       });
 
       const asBtn = document.getElementById("btnRevAutoSpeak");
       asBtn.classList.toggle("on", prefs.reviewAutoSpeak);
-      asBtn.innerHTML = `${SVG.speaker}<span>${prefs.reviewAutoSpeak ? "自动读音 开" : "自动读音 关"}</span>`;
-
-      const spBtn = document.getElementById("btnRevSpeed");
-      spBtn.classList.toggle("on", prefs.slow);
-      spBtn.textContent = prefs.slow ? "慢速 0.75×" : "1×";
+      asBtn.innerHTML = `${SVG.speakerSm}<span>${prefs.reviewAutoSpeak ? "自动读音" : "静音出题"}</span>`;
 
       const ordBtn = document.getElementById("btnRevOrder");
-      const isRand = prefs.order === "rand";
+      const isRand = prefs.reviewOrder === "rand";
       ordBtn.classList.toggle("on", isRand);
-      ordBtn.innerHTML = `${isRand ? SVG.shuffle : SVG.listOrder}<span>${isRand ? "打乱" : "顺序"}</span>`;
+      ordBtn.innerHTML = `${isRand ? SVG.shuffle : SVG.listOrder}<span>${isRand ? "随机" : "顺序"}</span>`;
     }
 
     function renderReviewCard() {
@@ -2915,15 +2537,15 @@
 
       if (!reviewQueue.length) {
         let title = "当前范围还没有单词";
-        let desc = "可以先在「快筛未学词」或「词表」标记一些单词，再来抽查。";
-        let actions = `<button class="primary-btn" data-rev-act="switch-todo">去快筛未学词</button><button class="cbtn" data-rev-act="to-list">回到词表</button>`;
+        let desc = "可以先在「快筛未学词」或「词表」标几个词，再回来抽查。";
+        let actions = `<button type="button" class="primary-btn" data-rev-act="switch-todo">快筛未学词</button><button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>`;
         if (reviewScope === "hard") {
           title = "「记不住的词」文件夹暂时是空的";
-          desc = "抽查时点「不会」的单词会自动收进这里，平时也能随时抽查巩固。";
-          actions = `<button class="primary-btn" data-rev-act="switch-learned">抽查已学过 (${sets.learned.size})</button><button class="cbtn" data-rev-act="switch-todo">快筛未学词</button>`;
+          desc = "抽查时点「不会」的单词会自动收进这里，随时都可以点进来专攻。";
+          actions = `<button type="button" class="primary-btn" data-rev-act="switch-learned">抽查已学过 (${sets.learned.size})</button><button type="button" class="cbtn" data-rev-act="switch-todo">快筛未学词</button>`;
         } else if (reviewScope === "learned") {
           title = "还没有「已学过」的单词";
-          desc = "先点「快筛未学词」把认识的单词标记成「会」，之后就能在这里抽查自己还记不记得。";
+          desc = "先用「快筛未学词」把原本认识的词点成「会」，之后就能在这里定期抽查。";
         }
         body.innerHTML = `
           <div class="empty-card">
@@ -2942,24 +2564,26 @@
             <div class="empty-icon">${SVG.award}</div>
             <div class="empty-title">本轮抽查完成</div>
             <div class="empty-desc">
-              本轮选择「会」<strong class="num">${reviewSessionStats.yes}</strong> 词（已放回已学过） ·
-              选择「不会」<strong class="num">${reviewSessionStats.no}</strong> 词（已放入记不住文件夹）
+              选择「会」<strong class="num">${reviewSessionStats.yes}</strong> 词（已放回已学过） ·
+              选择「不会」<strong class="num">${reviewSessionStats.no}</strong> 词（已收入记不住文件夹）
             </div>
             <div class="empty-actions">
-              ${hardTotal > 0 ? `<button class="primary-btn" data-rev-act="open-hard-folder">去背记不住的词 (${hardTotal})</button>` : ""}
-              <button class="cbtn" data-rev-act="restart">再来一轮</button>
-              <button class="cbtn" data-rev-act="to-list">回到词表</button>
+              ${hardTotal > 0 ? `<button type="button" class="primary-btn" data-rev-act="open-hard-tab">去背记不住的词 (${hardTotal})</button>` : ""}
+              <button type="button" class="cbtn" data-rev-act="restart">再来一轮</button>
+              <button type="button" class="cbtn" data-rev-act="to-list">回到词表</button>
             </div>
           </div>`;
         return;
       }
 
       const target = reviewQueue[reviewIdx];
-      const status = getWordStatus(b.key, target.id);
+      const tKey = wKeyOf(target);
+      const status = getWordStatus(b.key, tKey);
       const sourceText = status === "learned" ? "来自：已学过"
         : status === "hard" ? "来自：记不住的词"
         : "来自：未学";
       const sourceCls = status === "learned" ? "learned" : status === "hard" ? "hard" : "";
+      const hasVars = Boolean(target.variants && target.variants.length);
 
       let actionArea = "";
       if (!reviewAnswered) {
@@ -2982,12 +2606,27 @@
           </div>`;
       } else {
         const isYes = reviewLastChoice === "yes";
-        const famHtml = (target.family && target.family.length)
-          ? `<div class="fam-panel" style="margin-left:0;">
-               <span class="fam-label">同源词</span>
-               ${target.family.slice(0, 8).map(f => `<button type="button" class="fam-chip" data-rfam="${esc(f)}">${esc(f)}</button>`).join("")}
+        const varBlock = hasVars
+          ? `<div style="margin-top:4px;">
+               <button type="button" class="var-toggle ${reviewShowVariants ? "open" : ""}" id="btnRevToggleVars">+${target.variants.length} 变体</button>
+               ${reviewShowVariants ? `
+                 <div class="var-panel" style="margin-left:0;margin-top:8px;">
+                   ${target.variants.map(v => `
+                     <div class="var-row">
+                       <button type="button" class="var-spk" data-rvar="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
+                       <span class="var-word" data-rvar="${esc(v.word)}">${esc(v.word)}</span>
+                       <span class="var-phon">${esc(v.phonetic || "")}</span>
+                       <span class="var-zh">${formatZhHtml(v.zh)}</span>
+                     </div>`).join("")}
+                 </div>` : ""}
              </div>`
-          : "";
+          : (target.family && target.family.length
+              ? `<div class="fam-panel" style="margin-left:0;">
+                   <span class="fam-label">同源词</span>
+                   ${target.family.slice(0, 8).map(f => `<button type="button" class="fam-chip" data-rvar="${esc(f)}">${esc(f)}</button>`).join("")}
+                 </div>`
+              : "");
+
         actionArea = `
           <div class="review-result">
             <div class="outcome-pill ${isYes ? "yes" : "no"}">
@@ -2996,7 +2635,7 @@
             </div>
             <div class="review-meaning-card">
               <div class="zh-box">${formatZhHtml(target.zh)}</div>
-              ${famHtml}
+              ${varBlock}
             </div>
             <div class="review-after-btns">
               <button type="button" class="review-fix-btn" id="btnRevFlip">
@@ -3023,7 +2662,8 @@
             <div class="review-phon-row">
               <span>${esc(target.phonetic || "")}</span>
               ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
-              <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speaker}<span>发音</span></button>
+              ${hasVars && !reviewAnswered ? `<span class="note-pill">含 ${target.variants.length} 变体</span>` : ""}
+              <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
             </div>
           </div>
           ${actionArea}
@@ -3039,31 +2679,30 @@
       clearTimeout(reviewNextTimer);
       const b = curBook();
       const target = reviewQueue[reviewIdx];
-      const prevStatus = getWordStatus(b.key, target.id);
-      const nextStatus = choice === "yes" ? "learned" : "hard";
+      const key = wKeyOf(target);
+      const prevStatus = getWordStatus(b.key, key);
 
-      setWordStatus(b.key, target.id, nextStatus);
-      reviewHistory.push({ idx: reviewIdx, id: target.id, prevStatus, choice });
+      setWordStatus(b.key, key, choice === "yes" ? "learned" : "hard");
+      reviewHistory.push({ idx: reviewIdx, key, prevStatus, choice });
       if (choice === "yes") reviewSessionStats.yes++;
       else reviewSessionStats.no++;
 
       reviewAnswered = true;
       reviewLastChoice = choice;
-      renderBookStrip();
-      renderTopGroupBtn();
+      reviewShowVariants = false;
+      renderTopBar();
+      renderTabBar();
       renderReviewBar();
       renderReviewCard();
 
-      if (choice === "yes") {
-        reviewNextTimer = setTimeout(advanceReview, 1100);
-      }
+      if (choice === "yes") reviewNextTimer = setTimeout(advanceReview, 1100);
     }
 
     function flipLastReviewChoice() {
       clearTimeout(reviewNextTimer);
       if (!reviewAnswered || reviewIdx >= reviewQueue.length) return;
       const b = curBook();
-      const target = reviewQueue[reviewIdx];
+      const key = wKeyOf(reviewQueue[reviewIdx]);
       const nextChoice = reviewLastChoice === "yes" ? "no" : "yes";
       if (reviewLastChoice === "yes") {
         reviewSessionStats.yes = Math.max(0, reviewSessionStats.yes - 1);
@@ -3072,11 +2711,11 @@
         reviewSessionStats.no = Math.max(0, reviewSessionStats.no - 1);
         reviewSessionStats.yes++;
       }
-      setWordStatus(b.key, target.id, nextChoice === "yes" ? "learned" : "hard");
+      setWordStatus(b.key, key, nextChoice === "yes" ? "learned" : "hard");
       if (reviewHistory.length) reviewHistory[reviewHistory.length - 1].choice = nextChoice;
       reviewLastChoice = nextChoice;
-      renderBookStrip();
-      renderTopGroupBtn();
+      renderTopBar();
+      renderTabBar();
       renderReviewBar();
       renderReviewCard();
     }
@@ -3087,6 +2726,7 @@
       reviewAnswered = false;
       reviewLastChoice = null;
       reviewPeek = false;
+      reviewShowVariants = false;
       renderReviewCard();
       if (prefs.reviewAutoSpeak && reviewIdx < reviewQueue.length) {
         speakSingle(reviewQueue[reviewIdx].word);
@@ -3097,146 +2737,313 @@
       clearTimeout(reviewNextTimer);
       if (!reviewHistory.length) return;
       const last = reviewHistory.pop();
-      setWordStatus(curBook().key, last.id, last.prevStatus);
+      setWordStatus(curBook().key, last.key, last.prevStatus);
       if (last.choice === "yes") reviewSessionStats.yes = Math.max(0, reviewSessionStats.yes - 1);
       else reviewSessionStats.no = Math.max(0, reviewSessionStats.no - 1);
       reviewIdx = last.idx;
       reviewAnswered = false;
       reviewLastChoice = null;
       reviewPeek = false;
-      renderBookStrip();
-      renderTopGroupBtn();
+      reviewShowVariants = false;
+      renderTopBar();
+      renderTabBar();
       renderReviewBar();
       renderReviewCard();
     }
 
-    // Mode Switching & Preferences
-    function setMode(m) {
-      prefs.mode = m;
+    // Navigation & State Helpers
+    function setTab(t) {
+      prefs.tab = t;
       savePrefs();
-      if (m !== "list" && autoActive) stopAutoPlay();
-      applyPrefs();
-      renderBookStrip();
-      renderTopGroupBtn();
-      if (m === "list") renderListView();
-      else initReviewSession();
+      if (t === "review" && autoActive) stopAutoPlay();
+      if (t !== "list" && t !== "hard" && autoActive) stopAutoPlay();
+      applyThemeAndShell();
+      if (t === "review") initReviewSession();
+      else renderListView();
     }
 
-    function applyPrefs() {
-      document.documentElement.setAttribute("data-theme", prefs.theme === "dark" ? "dark" : "light");
-      document.getElementById("btnTheme").innerHTML = prefs.theme === "dark" ? SVG.sun : SVG.moon;
-      document.getElementById("btnAccent").textContent = prefs.accent === "us" ? "美音" : "英音";
-
-      const isList = prefs.mode !== "review";
-      document.getElementById("modeList").classList.toggle("active", isList);
-      document.getElementById("modeReview").classList.toggle("active", !isList);
-      document.getElementById("viewList").classList.toggle("hidden", !isList);
-      document.getElementById("viewReview").classList.toggle("hidden", isList);
-      if (!isList) document.getElementById("playerBar").classList.add("hidden");
+    function selectBook(bookKey) {
+      if (!BOOKS[bookKey] || prefs.book === bookKey) return;
+      prefs.book = bookKey;
+      savePrefs();
+      revealedIds.clear();
+      expandedKeys.clear();
+      inGroupShuffled = [];
+      inGroupSig = "";
+      focusedWordKey = null;
+      listLimit = LIST_CHUNK;
+      menuConfirmMode = null;
+      menuImportMsg = "";
+      if (autoActive) stopAutoPlay();
+      if (activeSheet === "menu") renderMenuSheet();
+      else if (activeSheet === "group") renderGroupSheet();
+      if (prefs.tab === "review") initReviewSession();
+      else renderListView();
     }
 
-    function toggleListStatus(id, targetStatus) {
-      const bKey = curBook().key;
-      const cur = getWordStatus(bKey, id);
-      setWordStatus(bKey, id, cur === targetStatus ? "" : targetStatus);
+    function selectView(viewVal) {
+      const bp = curBookPrefs();
+      bp.view = (viewVal === "all" || viewVal === "variants" || viewVal === "learned") ? viewVal : Number(viewVal);
+      if (prefs.tab !== "list") prefs.tab = "list";
+      savePrefs();
+      revealedIds.clear();
+      expandedKeys.clear();
+      inGroupShuffled = [];
+      inGroupSig = "";
+      focusedWordKey = null;
+      listLimit = LIST_CHUNK;
+      if (autoActive) stopAutoPlay();
+      closeSheets();
+      applyThemeAndShell();
       renderListView();
     }
 
-    function toggleReveal(id) {
-      if (revealedIds.has(id)) revealedIds.delete(id);
-      else revealedIds.add(id);
+    function applyThemeAndShell() {
+      document.documentElement.setAttribute("data-theme", prefs.theme === "dark" ? "dark" : "light");
+      const isReview = prefs.tab === "review";
+      document.getElementById("viewList").classList.toggle("hidden", isReview);
+      document.getElementById("viewReview").classList.toggle("hidden", !isReview);
+      document.getElementById("searchBar").classList.toggle("hidden", !searchOpen);
+      if (isReview) document.getElementById("playerBar").classList.add("hidden");
+      renderTopBar();
+      renderTabBar();
+    }
+
+    function toggleListStatus(key, targetStatus) {
+      const bKey = curBook().key;
+      const cur = getWordStatus(bKey, key);
+      setWordStatus(bKey, key, cur === targetStatus ? "" : targetStatus);
+      renderListView();
+    }
+
+    function toggleReveal(key) {
+      if (revealedIds.has(key)) revealedIds.delete(key);
+      else revealedIds.add(key);
       renderControlBar();
       renderListRows();
       renderPlayerBar();
     }
 
     // Event Bindings
-    document.getElementById("btnMenu").onclick = openDrawer;
-    document.getElementById("btnCloseDrawer").onclick = closeDrawer;
-    document.getElementById("backdrop").onclick = closeDrawer;
-
-    document.getElementById("bookTabs").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-book]");
-      if (btn) selectBook(btn.dataset.book);
-    });
-
-    document.getElementById("btnHardShortcut").onclick = () => {
-      if (prefs.mode === "list" && curBookPrefs().view === "hard") {
-        selectView(1);
-      } else {
-        selectView("hard");
-      }
+    document.getElementById("btnTopGroup").onclick = () => {
+      if (prefs.tab === "hard") setTab("list");
+      else openSheet("group");
     };
 
-    document.getElementById("drawerBooks").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-book]");
-      if (btn) selectBook(btn.dataset.book);
-    });
-
-    document.getElementById("drawerFolders").addEventListener("click", (e) => {
-      const btn = e.target.closest(".ditem[data-view]");
-      if (btn) selectView(btn.dataset.view);
-    });
-
-    document.getElementById("drawerGroups").addEventListener("click", (e) => {
-      const btn = e.target.closest(".ditem[data-view]");
-      if (btn) selectView(btn.dataset.view);
-    });
-
-    document.getElementById("drawerFoot").addEventListener("click", (e) => {
-      if (e.target.id === "btnResetGroup") {
-        confirmReset = true;
-        renderDrawer();
-        clearTimeout(confirmResetTimer);
-        confirmResetTimer = setTimeout(() => { confirmReset = false; renderDrawer(); }, 4500);
-      } else if (e.target.id === "btnCancelReset") {
-        confirmReset = false;
-        clearTimeout(confirmResetTimer);
-        renderDrawer();
-      } else if (e.target.id === "btnConfirmReset") {
-        confirmReset = false;
-        clearTimeout(confirmResetTimer);
-        const bp = curBookPrefs();
-        const sets = curBookSets();
-        if (bp.view === "hard") {
-          sets.hard.clear();
-          saveBookState();
-        } else if (bp.view === "learned") {
-          sets.learned.clear();
-          saveBookState();
-        } else {
-          for (const w of getViewWords()) {
-            sets.learned.delete(w.id);
-            sets.hard.delete(w.id);
-          }
-          saveBookState();
+    document.getElementById("btnSearchToggle").onclick = () => {
+      searchOpen = !searchOpen;
+      if (prefs.tab === "review") {
+        prefs.tab = "list";
+        savePrefs();
+        applyThemeAndShell();
+        renderListView();
+      } else {
+        document.getElementById("searchBar").classList.toggle("hidden", !searchOpen);
+        renderTopBar();
+        if (!searchOpen) {
+          document.getElementById("searchInput").value = "";
+          listLimit = LIST_CHUNK;
+          renderListView();
         }
-        renderDrawer();
-        if (prefs.mode === "list") renderListView();
-        else initReviewSession();
       }
-    });
+      if (searchOpen) setTimeout(() => document.getElementById("searchInput").focus(), 40);
+    };
 
-    document.getElementById("modeList").onclick = () => setMode("list");
-    document.getElementById("modeReview").onclick = () => setMode("review");
+    document.getElementById("btnSearchClose").onclick = () => {
+      document.getElementById("searchInput").value = "";
+      searchOpen = false;
+      listLimit = LIST_CHUNK;
+      document.getElementById("searchBar").classList.add("hidden");
+      renderTopBar();
+      renderListView();
+    };
+
+    document.getElementById("searchInput").addEventListener("input", () => {
+      listLimit = LIST_CHUNK;
+      if (autoActive) stopAutoPlay();
+      renderListRows();
+    });
 
     document.getElementById("btnAccent").onclick = () => {
       prefs.accent = prefs.accent === "uk" ? "us" : "uk";
       savePrefs();
-      applyPrefs();
-      if (prefs.mode === "review" && reviewQueue[reviewIdx]) {
-        speakSingle(reviewQueue[reviewIdx].word);
-      } else if (focusedWordId && curBook().byId.has(focusedWordId)) {
-        speakSingle(curBook().byId.get(focusedWordId).word, focusedWordId);
+      renderTopBar();
+      if (activeSheet === "menu") renderMenuSheet();
+      if (prefs.tab === "review" && reviewQueue[reviewIdx]) speakSingle(reviewQueue[reviewIdx].word);
+      else if (focusedWordKey && curBook().byKey.has(focusedWordKey)) speakSingle(curBook().byKey.get(focusedWordKey).word, focusedWordKey);
+    };
+
+    // Tab Bar
+    document.getElementById("tabBar").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn[data-tab]");
+      if (!btn) return;
+      const t = btn.dataset.tab;
+      if (t === "menu") {
+        if (activeSheet === "menu") closeSheets();
+        else openSheet("menu");
+        return;
       }
-    };
+      closeSheets();
+      setTab(t);
+    });
 
-    document.getElementById("btnTheme").onclick = () => {
-      prefs.theme = prefs.theme === "dark" ? "light" : "dark";
-      savePrefs();
-      applyPrefs();
-    };
+    document.getElementById("sheetBackdrop").onclick = closeSheets;
+    document.getElementById("btnCloseMenu").onclick = closeSheets;
+    document.getElementById("btnCloseGroup").onclick = closeSheets;
 
+    // Menu Sheet Events
+    document.getElementById("menuBody").addEventListener("click", (e) => {
+      const bookBtn = e.target.closest("[data-mbook]");
+      if (bookBtn) { selectBook(bookBtn.dataset.mbook); return; }
+
+      const viewBtn = e.target.closest("[data-mview]");
+      if (viewBtn) { selectView(viewBtn.dataset.mview); return; }
+
+      const filterBtn = e.target.closest("[data-mfilter]");
+      if (filterBtn) {
+        curBookPrefs().filter = filterBtn.dataset.mfilter;
+        prefs.tab = "list";
+        if (curBookPrefs().view === "learned") curBookPrefs().view = 1;
+        listLimit = LIST_CHUNK;
+        savePrefs();
+        renderMenuSheet();
+        applyThemeAndShell();
+        renderListView();
+        return;
+      }
+
+      const accBtn = e.target.closest("[data-maccent]");
+      if (accBtn) {
+        prefs.accent = accBtn.dataset.maccent;
+        savePrefs();
+        renderTopBar();
+        renderMenuSheet();
+        return;
+      }
+
+      const slowBtn = e.target.closest("[data-mslow]");
+      if (slowBtn) {
+        prefs.slow = slowBtn.dataset.mslow === "1";
+        savePrefs();
+        renderMenuSheet();
+        renderListView();
+        return;
+      }
+
+      const repBtn = e.target.closest("[data-mrepeat]");
+      if (repBtn) {
+        prefs.repeat = Number(repBtn.dataset.mrepeat);
+        savePrefs();
+        renderMenuSheet();
+        renderPlayerBar();
+        return;
+      }
+
+      const actBtn = e.target.closest("[data-mact]");
+      if (!actBtn) return;
+      const act = actBtn.dataset.mact;
+      if (act === "open-groups") {
+        openSheet("group");
+      } else if (act === "toggle-theme") {
+        prefs.theme = prefs.theme === "dark" ? "light" : "dark";
+        savePrefs();
+        applyThemeAndShell();
+        renderMenuSheet();
+      } else if (act === "toggle-ingroup-order") {
+        const bp = curBookPrefs();
+        bp.inGroupShuffle = !bp.inGroupShuffle;
+        inGroupShuffled = [];
+        inGroupSig = "";
+        savePrefs();
+        renderMenuSheet();
+        if (prefs.tab !== "review") renderListView();
+      } else if (act === "ask-reshuffle") {
+        menuConfirmMode = "reshuffle";
+        renderMenuSheet();
+      } else if (act === "do-reshuffle") {
+        menuConfirmMode = null;
+        prefs.zkShuffleOrder = shuffleArr(ZK_RAW.map(wKeyOf));
+        prefs.books.zk.view = 1;
+        prefs.books.zk.inGroupShuffle = false;
+        inGroupShuffled = [];
+        inGroupSig = "";
+        savePrefs();
+        BOOKS = buildBookCatalog();
+        closeSheets();
+        setTab("list");
+      } else if (act === "ask-reset") {
+        menuConfirmMode = "reset";
+        renderMenuSheet();
+      } else if (act === "cancel-confirm") {
+        menuConfirmMode = null;
+        renderMenuSheet();
+      } else if (act === "do-reset") {
+        menuConfirmMode = null;
+        const b = curBook();
+        const sets = curBookSets();
+        for (const w of getViewWords()) {
+          const k = wKeyOf(w);
+          if (prefs.tab === "hard") sets.hard.delete(k);
+          else if (curBookPrefs().view === "learned") sets.learned.delete(k);
+          else { sets.learned.delete(k); sets.hard.delete(k); }
+        }
+        saveBookState();
+        renderMenuSheet();
+        if (prefs.tab === "review") initReviewSession();
+        else renderListView();
+      } else if (act === "toggle-import") {
+        menuImportOpen = !menuImportOpen;
+        menuImportMsg = "";
+        renderMenuSheet();
+        if (menuImportOpen) setTimeout(() => {
+          const ta = document.getElementById("importTextarea");
+          if (ta) ta.focus();
+        }, 40);
+      } else if (act === "import-cancel") {
+        menuImportOpen = false;
+        menuImportMsg = "";
+        renderMenuSheet();
+      } else if (act === "import-apply") {
+        const ta = document.getElementById("importTextarea");
+        menuImportText = ta ? ta.value : menuImportText;
+        const tokens = menuImportText
+          .toLowerCase()
+          .split(/[\s,;，；、\n\r\t]+/)
+          .map(s => s.replace(/^[^a-z]+|[^a-z.']+$/g, ""))
+          .filter(Boolean);
+        const b = curBook();
+        const sets = curBookSets();
+        let added = 0, already = 0, unknown = 0;
+        const seenHeads = new Set();
+        for (const tok of tokens) {
+          const hk = b.lookup.get(tok);
+          if (!hk) { unknown++; continue; }
+          if (seenHeads.has(hk)) continue;
+          seenHeads.add(hk);
+          if (sets.learned.has(hk)) { already++; continue; }
+          sets.hard.delete(hk);
+          sets.learned.add(hk);
+          added++;
+        }
+        saveBookState();
+        menuImportMsg = `本次新标 ${added} 个主词为已学过${already ? `（另有 ${already} 个原本已学` : ""}${unknown ? `${already ? "，" : "（"}未匹配 ${unknown} 个` : ""}${(already || unknown) ? "）" : ""}`;
+        renderMenuSheet();
+        if (prefs.tab === "review") initReviewSession();
+        else renderListView();
+      }
+    });
+
+    document.getElementById("menuBody").addEventListener("input", (e) => {
+      if (e.target.id === "importTextarea") menuImportText = e.target.value;
+    });
+
+    // Group Picker Sheet Events
+    document.getElementById("groupBody").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-gview]");
+      if (btn) selectView(btn.dataset.gview);
+    });
+
+    // List Strip Controls
     document.getElementById("btnMask").onclick = () => {
       prefs.maskZh = !prefs.maskZh;
       if (!prefs.maskZh) revealedIds.clear();
@@ -3253,19 +3060,25 @@
       renderPlayerBar();
     };
 
-    document.getElementById("filterSeg").addEventListener("click", (e) => {
-      const btn = e.target.closest("button[data-filter]");
-      if (!btn) return;
-      curBookPrefs().filter = btn.dataset.filter;
+    document.getElementById("btnExpandAllVars").onclick = () => {
+      prefs.expandAllVariants = !prefs.expandAllVariants;
+      savePrefs();
+      renderControlBar();
+      renderListRows();
+    };
+
+    document.getElementById("btnReviewHard").onclick = () => {
+      prefs.reviewScope = "hard";
+      savePrefs();
+      setTab("review");
+    };
+
+    document.getElementById("btnActiveFilter").onclick = () => {
+      curBookPrefs().filter = "all";
       listLimit = LIST_CHUNK;
       savePrefs();
-      if (autoActive) stopAutoPlay();
       renderListView();
-    });
-
-    document.getElementById("leftCtrlGroup").addEventListener("click", (e) => {
-      if (e.target.closest("[data-action='back-to-group']")) selectView(1);
-    });
+    };
 
     document.getElementById("btnAutoPlay").onclick = () => {
       if (autoActive && !autoPaused) pauseAutoPlay(true);
@@ -3278,72 +3091,41 @@
       savePrefs();
       renderControlBar();
       renderPlayerBar();
-      renderReviewBar();
+      if (activeSheet === "menu") renderMenuSheet();
     }
 
     document.getElementById("btnSpeed").onclick = toggleSpeed;
-    document.getElementById("btnRevSpeed").onclick = toggleSpeed;
     document.getElementById("plSpeed").onclick = toggleSpeed;
-
-    function toggleOrder() {
-      prefs.order = prefs.order === "rand" ? "seq" : "rand";
-      shuffledIds = [];
-      shuffledScopeSig = "";
-      listLimit = LIST_CHUNK;
-      savePrefs();
-      if (autoActive) stopAutoPlay();
-      if (prefs.mode === "list") renderListView();
-      else initReviewSession(reviewScope);
-    }
-
-    document.getElementById("btnOrder").onclick = toggleOrder;
-    document.getElementById("btnRevOrder").onclick = toggleOrder;
-
-    document.getElementById("btnReshuffle").onclick = () => {
-      shuffledIds = [];
-      shuffledScopeSig = "";
-      listLimit = LIST_CHUNK;
-      if (autoActive) stopAutoPlay();
-      renderListRows();
-    };
-
-    document.getElementById("searchInput").addEventListener("input", () => {
-      listLimit = LIST_CHUNK;
-      if (autoActive) stopAutoPlay();
-      renderControlBar();
-      renderListRows();
-    });
-
-    document.getElementById("btnClearSearch").onclick = () => {
-      document.getElementById("searchInput").value = "";
-      listLimit = LIST_CHUNK;
-      if (autoActive) stopAutoPlay();
-      renderControlBar();
-      renderListRows();
-      document.getElementById("searchInput").focus();
-    };
 
     // Word List Event Delegation
     document.getElementById("listContainer").addEventListener("click", (e) => {
       const actEl = e.target.closest("[data-action]");
       if (!actEl) return;
       const action = actEl.dataset.action;
-      const id = Number(actEl.dataset.id);
+      const key = actEl.dataset.key;
+
       if (action === "speak") {
-        const w = curBook().byId.get(id);
-        if (w) speakSingle(w.word, w.id);
+        const w = curBook().byKey.get(key);
+        if (w) speakSingle(w.word, key);
       } else if (action === "toggle-reveal") {
-        toggleReveal(id);
-      } else if (action === "toggle-learned") {
-        toggleListStatus(id, "learned");
-      } else if (action === "toggle-hard") {
-        toggleListStatus(id, "hard");
-      } else if (action === "toggle-family") {
+        toggleReveal(key);
+      } else if (action === "toggle-var-reveal") {
         e.stopPropagation();
-        if (expandedIds.has(id)) expandedIds.delete(id);
-        else expandedIds.add(id);
+        const vk = actEl.dataset.vkey;
+        if (revealedIds.has(vk)) revealedIds.delete(vk);
+        else revealedIds.add(vk);
+        renderControlBar();
         renderListRows();
-      } else if (action === "speak-fam") {
+      } else if (action === "toggle-learned") {
+        toggleListStatus(key, "learned");
+      } else if (action === "toggle-hard") {
+        toggleListStatus(key, "hard");
+      } else if (action === "toggle-expand") {
+        e.stopPropagation();
+        if (expandedKeys.has(key)) expandedKeys.delete(key);
+        else expandedKeys.add(key);
+        renderListRows();
+      } else if (action === "speak-var") {
         e.stopPropagation();
         const word = actEl.dataset.word;
         if (word) speakSingle(word, null, word);
@@ -3356,21 +3138,22 @@
         if (typeof bp.view === "number" && bp.view < b.groups.length) selectView(bp.view + 1);
       } else if (action === "back-to-group") {
         selectView(1);
-      } else if (action === "show-all") {
+      } else if (action === "clear-filter") {
         curBookPrefs().filter = "all";
         savePrefs();
         renderListView();
       } else if (action === "clear-search") {
         document.getElementById("searchInput").value = "";
+        searchOpen = false;
+        document.getElementById("searchBar").classList.add("hidden");
         renderListView();
-      } else if (action === "go-review") {
-        setMode("review");
-      } else if (action === "go-review-todo") {
-        prefs.mode = "review";
-        prefs.reviewScope = "todo";
-        savePrefs();
-        applyPrefs();
-        initReviewSession("todo");
+      } else if (action === "go-tab-review") {
+        setTab("review");
+      } else if (action === "go-tab-list") {
+        setTab("list");
+      } else if (action === "open-import") {
+        menuImportOpen = true;
+        openSheet("menu");
       }
     });
 
@@ -3389,7 +3172,7 @@
     document.getElementById("plClose").onclick = stopAutoPlay;
     document.getElementById("plZhWrap").addEventListener("click", (e) => {
       const btn = e.target.closest("[data-action='player-reveal']");
-      if (btn) toggleReveal(Number(btn.dataset.id));
+      if (btn) toggleReveal(btn.dataset.key);
     });
 
     // Review Controls & Delegation
@@ -3405,9 +3188,13 @@
       prefs.reviewAutoSpeak = !prefs.reviewAutoSpeak;
       savePrefs();
       renderReviewBar();
-      if (prefs.reviewAutoSpeak && reviewQueue[reviewIdx]) {
-        speakSingle(reviewQueue[reviewIdx].word);
-      }
+      if (prefs.reviewAutoSpeak && reviewQueue[reviewIdx]) speakSingle(reviewQueue[reviewIdx].word);
+    };
+
+    document.getElementById("btnRevOrder").onclick = () => {
+      prefs.reviewOrder = prefs.reviewOrder === "rand" ? "seq" : "rand";
+      savePrefs();
+      initReviewSession(reviewScope);
     };
 
     document.getElementById("reviewBody").addEventListener("click", (e) => {
@@ -3422,20 +3209,21 @@
         answerReview("yes");
       } else if (e.target.closest("#btnRevFlip")) {
         flipLastReviewChoice();
-      } else if (e.target.closest("#btnRevNext")) {
-        advanceReview();
-      } else if (e.target.closest("#btnRevSkip")) {
+      } else if (e.target.closest("#btnRevNext") || e.target.closest("#btnRevSkip")) {
         advanceReview();
       } else if (e.target.closest("#btnRevUndo")) {
         undoReview();
-      } else if (e.target.closest("[data-rfam]")) {
-        speakSingle(e.target.closest("[data-rfam]").dataset.rfam);
-      } else if (e.target.closest("[data-rev-act='open-hard-folder']")) {
-        selectView("hard");
+      } else if (e.target.closest("#btnRevToggleVars")) {
+        reviewShowVariants = !reviewShowVariants;
+        renderReviewCard();
+      } else if (e.target.closest("[data-rvar]")) {
+        speakSingle(e.target.closest("[data-rvar]").dataset.rvar);
+      } else if (e.target.closest("[data-rev-act='open-hard-tab']")) {
+        setTab("hard");
       } else if (e.target.closest("[data-rev-act='restart']")) {
         initReviewSession(reviewScope);
       } else if (e.target.closest("[data-rev-act='to-list']")) {
-        setMode("list");
+        setTab("list");
       } else if (e.target.closest("[data-rev-act='switch-todo']")) {
         prefs.reviewScope = "todo";
         savePrefs();
@@ -3450,13 +3238,14 @@
     // Keyboard Shortcuts
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        if (document.getElementById("drawer").classList.contains("open")) closeDrawer();
+        if (activeSheet) closeSheets();
         return;
       }
+      if (activeSheet) return;
       const tag = document.activeElement ? document.activeElement.tagName : "";
       if (tag === "INPUT" || tag === "TEXTAREA") return;
 
-      if (prefs.mode === "review") {
+      if (prefs.tab === "review") {
         if (e.key === "1" || e.key === "ArrowLeft") {
           if (!reviewAnswered) { e.preventDefault(); answerReview("no"); }
         } else if (e.key === "2" || e.key === "ArrowRight") {
@@ -3472,7 +3261,6 @@
         return;
       }
 
-      // List Mode Shortcuts
       const visible = getVisibleWords();
       if (!visible.length) {
         if (e.key.toLowerCase() === "h") document.getElementById("btnMask").click();
@@ -3481,32 +3269,30 @@
 
       if (e.key === "ArrowDown" || e.key === "ArrowUp") {
         e.preventDefault();
-        const curIdx = focusedWordId ? visible.findIndex(w => w.id === focusedWordId) : -1;
+        const curIdx = focusedWordKey ? visible.findIndex(w => wKeyOf(w) === focusedWordKey) : -1;
         const nextIdx = e.key === "ArrowDown"
           ? Math.min(visible.length - 1, curIdx + 1)
           : Math.max(0, curIdx <= 0 ? 0 : curIdx - 1);
         const w = visible[nextIdx];
         if (w) {
-          speakSingle(w.word, w.id);
-          const rowEl = document.querySelector(`.wrow[data-id="${w.id}"]`);
+          const k = wKeyOf(w);
+          speakSingle(w.word, k);
+          const rowEl = document.querySelector(`.wrow[data-key="${CSS.escape(k)}"]`);
           if (rowEl) rowEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
         }
       } else if (e.key.toLowerCase() === "r") {
-        const w = curBook().byId.get(focusedWordId) || visible[0];
-        if (w) speakSingle(w.word, w.id);
+        const w = curBook().byKey.get(focusedWordKey) || visible[0];
+        if (w) speakSingle(w.word, wKeyOf(w));
       } else if ((e.key === "Enter" || e.key.toLowerCase() === "t") && prefs.maskZh) {
         if (document.activeElement && document.activeElement.tagName === "BUTTON" && e.key === "Enter") return;
-        const w = curBook().byId.get(focusedWordId) || visible[0];
-        if (w) {
-          if (e.key === "Enter") e.preventDefault();
-          toggleReveal(w.id);
-        }
+        const w = curBook().byKey.get(focusedWordKey) || visible[0];
+        if (w) { if (e.key === "Enter") e.preventDefault(); toggleReveal(wKeyOf(w)); }
       } else if (e.key.toLowerCase() === "m") {
-        const w = curBook().byId.get(focusedWordId) || visible[0];
-        if (w) toggleListStatus(w.id, "learned");
+        const w = curBook().byKey.get(focusedWordKey) || visible[0];
+        if (w) toggleListStatus(wKeyOf(w), "learned");
       } else if (e.key.toLowerCase() === "f") {
-        const w = curBook().byId.get(focusedWordId) || visible[0];
-        if (w) toggleListStatus(w.id, "hard");
+        const w = curBook().byKey.get(focusedWordKey) || visible[0];
+        if (w) toggleListStatus(wKeyOf(w), "hard");
       } else if (e.key.toLowerCase() === "h") {
         document.getElementById("btnMask").click();
       } else if (e.code === "Space") {
@@ -3516,18 +3302,17 @@
       }
     });
 
-    // Init Static Icons
-    document.getElementById("btnCloseDrawer").innerHTML = SVG.close;
+    // Init Static Icons & Render
     document.getElementById("searchIcon").innerHTML = SVG.search;
-    document.getElementById("btnClearSearch").innerHTML = SVG.close;
+    document.getElementById("btnSearchClose").innerHTML = SVG.close;
+    document.getElementById("btnCloseMenu").innerHTML = SVG.close;
+    document.getElementById("btnCloseGroup").innerHTML = SVG.close;
     document.getElementById("plPrev").innerHTML = SVG.prev;
     document.getElementById("plNext").innerHTML = SVG.next;
     document.getElementById("plClose").innerHTML = SVG.close;
 
-    // Initial Render (Strictly quiet on load)
-    applyPrefs();
-    renderDrawer();
-    if (prefs.mode === "review") initReviewSession();
+    applyThemeAndShell();
+    if (prefs.tab === "review") initReviewSession();
     else renderListView();
   </script>
 </body>
