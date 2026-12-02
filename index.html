@@ -12,7 +12,7 @@
       --surface: #ffffff;
       --surface-2: #e9edf3;
       --surface-hover: rgba(20, 24, 31, 0.035);
-      --header-bg: rgba(243, 245, 248, 0.88);
+      --header-bg: rgba(243, 245, 248, 0.94);
       --text: #14181f;
       --text-2: #4b5563;
       --muted: #646d7a;
@@ -38,8 +38,8 @@
       --shadow-sm: 0 1px 2px rgba(20, 24, 31, 0.04);
       --shadow-card: 0 1px 2px rgba(20, 24, 31, 0.04), 0 8px 22px -6px rgba(20, 24, 31, 0.06);
       --shadow-float: 0 10px 30px -6px rgba(20, 24, 31, 0.16);
-      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-      --font-ipa: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Lucida Sans Unicode", "Segoe UI", "Helvetica Neue", sans-serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", "Hiragino Sans GB", "WenQuanYi Micro Hei", sans-serif;
+      --font-ipa: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Noto Sans", "Segoe UI", "Lucida Sans Unicode", "Helvetica Neue", sans-serif;
     }
 
     [data-theme="dark"] {
@@ -48,7 +48,7 @@
       --surface: #161a22;
       --surface-2: #202632;
       --surface-hover: rgba(255, 255, 255, 0.045);
-      --header-bg: rgba(14, 17, 22, 0.88);
+      --header-bg: rgba(14, 17, 22, 0.94);
       --text: #f3f5f8;
       --text-2: #b4bcc9;
       --muted: #8f98a8;
@@ -82,6 +82,7 @@
     }
 
     html {
+      scroll-padding-top: 72px;
       scrollbar-color: var(--border-strong) transparent;
       scrollbar-width: thin;
     }
@@ -105,7 +106,7 @@
       -webkit-font-smoothing: antialiased;
       accent-color: var(--accent);
       caret-color: var(--accent);
-      overflow-x: hidden;
+      overflow-x: clip;
       transition: background-color 200ms ease, color 200ms ease;
     }
 
@@ -857,6 +858,7 @@
     }
 
     .wrow {
+      scroll-margin-top: 72px;
       padding: 12px 14px;
       transition: background-color 140ms ease;
     }
@@ -1590,6 +1592,543 @@
     body.has-player .toast-pill {
       bottom: calc(114px + env(safe-area-inset-bottom));
     }
+
+    /* Example Sentences in Word List & Review */
+    .ex-line {
+      margin-top: 8px;
+      margin-left: 54px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .ex-spk {
+      width: 26px;
+      height: 26px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      transition: all 130ms ease;
+    }
+
+    .ex-spk:hover,
+    .ex-spk.is-speaking {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .ex-body {
+      flex: 1;
+      min-width: 0;
+      display: grid;
+      gap: 2px;
+    }
+
+    .ex-en {
+      font-size: 13.5px;
+      color: var(--text);
+      line-height: 1.45;
+    }
+
+    .ex-zh {
+      font-size: 12.5px;
+      color: var(--text-2);
+      line-height: 1.4;
+    }
+
+    .ex-hl {
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-weight: 700;
+      padding: 0 3px;
+      border-radius: 4px;
+    }
+
+    .rev-ex-box {
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      text-align: left;
+    }
+
+    @media (max-width: 599px) {
+      .ex-line { margin-left: 0; }
+    }
+
+    /* Word List Prev/Next Group Pager */
+    .list-pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pager-pos {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Home Today Plan Card */
+    .plan-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      display: grid;
+      gap: 11px;
+      margin-bottom: 14px;
+    }
+
+    .plan-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .plan-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .plan-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .plan-badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .plan-badge.done {
+      border-color: var(--green-border);
+      background: var(--green-soft);
+      color: var(--green-text);
+    }
+
+    .plan-badge.streak {
+      border-color: var(--amber-border);
+      background: var(--amber-soft);
+      color: var(--amber-text);
+    }
+
+    .plan-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .plan-stats {
+      display: grid;
+      gap: 3px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .plan-due {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .plan-due.is-zero { color: var(--green-text); }
+
+    .plan-sub {
+      font-size: 12.5px;
+      color: var(--text-2);
+    }
+
+    .plan-prog-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .plan-prog-track {
+      flex: 1;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      overflow: hidden;
+    }
+
+    .plan-prog-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--green);
+      transition: width 320ms ease;
+    }
+
+    .plan-prog-text {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* Quiz Mode Switcher & Objective Question Cards */
+    .quiz-mode-bar {
+      margin-bottom: 10px;
+    }
+
+    .quiz-opts {
+      display: grid;
+      gap: 8px;
+    }
+
+    .quiz-opt {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 13px;
+      padding: 12px 14px;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      transition: transform 100ms ease, border-color 140ms ease, background-color 140ms ease;
+    }
+
+    .quiz-opt:hover:not(:disabled) {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+    }
+
+    .quiz-opt:active:not(:disabled) { transform: scale(0.985); }
+    .quiz-opt:disabled { cursor: default; }
+
+    .quiz-opt.is-right {
+      border-color: var(--green);
+      background: var(--green-soft);
+      color: var(--green-text);
+    }
+
+    .quiz-opt.is-wrong {
+      border-color: var(--red);
+      background: var(--red-soft);
+      color: var(--red-text);
+    }
+
+    .quiz-opt.is-dim {
+      opacity: 0.55;
+    }
+
+    .quiz-opt-key {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .quiz-opt.is-right .quiz-opt-key {
+      background: var(--green);
+      border-color: var(--green);
+      color: #ffffff;
+    }
+
+    .quiz-opt.is-wrong .quiz-opt-key {
+      background: var(--red);
+      border-color: var(--red);
+      color: #ffffff;
+    }
+
+    .quiz-opt-text {
+      flex: 1;
+      min-width: 0;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+
+    .quiz-opt-word {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .listen-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin: 18px 0 22px;
+    }
+
+    .listen-big-btn {
+      border: 1.5px solid var(--accent-border);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      border-radius: 16px;
+      padding: 14px 26px;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      transition: transform 110ms ease, background-color 140ms ease;
+    }
+
+    .listen-big-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    [data-theme="dark"] .listen-big-btn:hover { color: #0f172a; }
+    .listen-big-btn:active { transform: scale(0.96); }
+
+    .spell-wrap {
+      display: grid;
+      gap: 10px;
+    }
+
+    .spell-input {
+      width: 100%;
+      min-height: 50px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      border-radius: 13px;
+      padding: 10px 14px;
+      font-size: 20px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 0.03em;
+      outline: none;
+    }
+
+    .spell-input:focus { border-color: var(--accent); background: var(--surface); }
+
+    .spell-actions {
+      display: grid;
+      grid-template-columns: auto auto 1fr;
+      gap: 8px;
+    }
+
+    @media (max-width: 500px) {
+      .spell-actions { grid-template-columns: 1fr 1fr; }
+      .spell-actions .primary-btn { grid-column: 1 / -1; }
+    }
+
+    .spell-hint-box {
+      text-align: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--accent-text);
+      letter-spacing: 0.14em;
+    }
+
+    .missed-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin: 0 auto 16px;
+      max-width: 480px;
+    }
+
+    .missed-chip {
+      border: 1px solid var(--amber-border);
+      background: var(--amber-soft);
+      color: var(--amber-text);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .drill-grid.cols-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 680px) {
+      .drill-grid.cols-3 { grid-template-columns: 1fr; }
+    }
+
+    /* Confirmation & Export Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: var(--shadow-float);
+      display: grid;
+      gap: 12px;
+      animation: cardIn 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .modal-title {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .modal-desc {
+      font-size: 13.5px;
+      color: var(--text-2);
+      line-height: 1.55;
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .danger-btn {
+      border: none;
+      background: var(--red);
+      color: #ffffff;
+      border-radius: 11px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .danger-btn:hover { filter: brightness(1.06); }
+
+    .export-opts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .export-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .export-check input {
+      width: 17px;
+      height: 17px;
+    }
+
+    .export-btns {
+      display: grid;
+      gap: 8px;
+    }
+
+    /* Dedicated Print Sheet (PDF via window.print) */
+    #printSheet { display: none; }
+
+    @media print {
+      @page { margin: 14mm 12mm; }
+      body { background: #ffffff !important; color: #111111 !important; overflow: visible !important; }
+      .topbar, .wrap, .player-bar, .toast-pill, .modal-backdrop { display: none !important; }
+      #printSheet {
+        display: block !important;
+        font-family: var(--font-sans);
+        color: #111111;
+        font-size: 11pt;
+        line-height: 1.4;
+      }
+      .ps-head {
+        border-bottom: 1.5px solid #222;
+        padding-bottom: 6px;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+      }
+      .ps-title { font-size: 15pt; font-weight: 800; }
+      .ps-meta { font-size: 9.5pt; color: #555; }
+      .ps-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px 14px;
+      }
+      .ps-grid.single {
+        grid-template-columns: 1fr;
+      }
+      .ps-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        padding: 4px 0;
+        border-bottom: 0.5px solid #ddd;
+      }
+      .ps-top { font-size: 10.5pt; }
+      .ps-num { color: #666; font-size: 9pt; margin-right: 4px; }
+      .ps-word { font-weight: 700; }
+      .ps-phon { color: #555; font-size: 9.5pt; margin-left: 4px; }
+      .ps-zh { font-size: 9.8pt; color: #222; margin-top: 1px; }
+      .ps-ex { font-size: 9pt; color: #444; margin-top: 2px; }
+    }
   </style>
 </head>
 <body>
@@ -1623,10 +2162,14 @@
         <div class="ctrl-group" id="leftCtrlGroup">
           <button type="button" class="cbtn" id="btnMask"></button>
           <button type="button" class="cbtn compact hidden" id="btnRehide">全遮</button>
+          <button type="button" class="cbtn compact" id="btnShowExamples">例句</button>
           <button type="button" class="cbtn compact hidden" id="btnExpandAllVars"></button>
           <button type="button" class="cbtn compact hidden" id="btnDrillFolder">抽查这些词</button>
         </div>
         <div class="ctrl-group">
+          <button type="button" class="cbtn compact hidden" id="btnPrevGroup">‹ 上组</button>
+          <button type="button" class="cbtn compact hidden" id="btnNextGroup">下组 ›</button>
+          <button type="button" class="cbtn compact" id="btnListExport">导出</button>
           <button type="button" class="cbtn" id="btnAutoPlay"></button>
           <button type="button" class="cbtn compact" id="btnSpeed">1×</button>
         </div>
@@ -1644,6 +2187,7 @@
       </div>
 
       <div id="listContainer"></div>
+      <div id="listPager"></div>
       <div class="kbd-hint">快捷键：↑ ↓ 切词读音 · R 重听 · T 显/隐中文 · M 标学过待测 · F 放记不住 · H 全局遮中文 · 空格 连播</div>
     </section>
 
@@ -1684,11 +2228,24 @@
     </div>
   </div>
 
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop hidden" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="modal-card" id="confirmModalCard"></div>
+  </div>
+
+  <!-- Export Modal -->
+  <div class="modal-backdrop hidden" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+    <div class="modal-card" id="exportModalCard"></div>
+  </div>
+
+  <!-- Printable Wordlist Sheet -->
+  <section id="printSheet" aria-hidden="true"></section>
+
   <!-- Floating Toast Feedback Pill -->
   <div class="toast-pill" id="toastPill" role="status" aria-live="polite"></div>
 
-  <script src="./data.js"></script>
-  <script src="./zk-data.js"></script>
+  <script src="./data.js?v=20261202"></script>
+  <script src="./zk-data.js?v=20261202"></script>
   <script>
     const AWL_RAW = window.AWL_WORDS || [];
     const ZK_RAW = window.ZK_WORDS || [];
@@ -1723,7 +2280,12 @@
       folder: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>',
       sliders: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>',
       upload: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>',
-      helpCircle: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>'
+      helpCircle: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+      calendar: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
+      download: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>',
+      printer: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>',
+      alertTriangle: '<svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>',
+      zap: '<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>'
     };
 
     // Procedural Web Audio API SoundFX Engine (subtle tactile chimes, zero external assets)
@@ -1771,6 +2333,23 @@
     const PREFS_KEY = "awl_app_prefs_v6";
     const STATE_KEY = "awl_vocab_state_v3";
     const LIST_CHUNK = 120;
+    const SRS_DAYS = [1, 2, 4, 7, 15, 30];
+    const QUIZ_MODES = [
+      { id: "flashcard", short: "闪卡", label: "闪卡自测", desc: "看词自评会 / 不确定 / 不会" },
+      { id: "en2zh", short: "英→中", label: "英→中四选一", desc: "看英文选中文释义" },
+      { id: "zh2en", short: "中→英", label: "中→英四选一", desc: "看中文选英文单词" },
+      { id: "listen", short: "听音", label: "听音选词", desc: "听发音选出对应单词" },
+      { id: "spelling", short: "拼写", label: "拼写测验", desc: "听音看意拼写单词" }
+    ];
+
+    function getLocalDayNum(ts = Date.now()) {
+      const d = new Date(ts);
+      return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+    }
+
+    function mkEmptyDaily(today = getLocalDayNum()) {
+      return { day: today, reviewed: 0, learned: 0, streak: 0, lastActiveDay: 0 };
+    }
 
     let prefs = loadPrefs();
 
@@ -1902,7 +2481,7 @@
 
     // Recall Review (抽查) State
     const REVIEW_HISTORY_LIMIT = 50;
-    let reviewScope = "round"; // "round" | "hard" | "studied"
+    let reviewScope = "due"; // "due" | "round" | "quick10" | "hard" | "studied"
     let reviewAnswered = false;
     let reviewActiveKey = null;
     let reviewActivePrevStatus = "";
@@ -1910,7 +2489,18 @@
     let reviewUncertain = false;
     let reviewShowVariants = false;
     let reviewLookbackIdx = -1;
-    let drillSession = { queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 }, history: [] };
+    let reviewOptions = [];
+    let reviewOptionsSig = "";
+    let reviewPickedKey = null;
+    let reviewSpellInput = "";
+    let reviewSpellHintLevel = 0;
+    let reviewLastCorrect = null;
+    let drillSession = { queue: [], total: 0, done: 0, stats: { yes: 0, no: 0 }, history: [], missedKeys: [] };
+
+    // Modal & Export State
+    let confirmModalAction = null; // null | "reset"
+    let exportScope = "all-learned";
+    let exportIncludeExamples = false;
 
     // Cloud Sync State
     let cloudEnabled = false;
@@ -1922,11 +2512,16 @@
     let lastPullAt = 0;
 
     function normalizePrefs(base) {
-      const validScopes = new Set(["round", "hard", "studied"]);
+      const validScopes = new Set(["due", "round", "quick10", "hard", "studied"]);
       const validFilters = new Set(["all", "todo", "studied", "remembered", "hard"]);
+      const validQuizModes = new Set(["flashcard", "en2zh", "zh2en", "listen", "spelling"]);
       const p = { ...base };
-      if (!validScopes.has(p.reviewScope)) p.reviewScope = "round";
+      if (!validScopes.has(p.reviewScope)) p.reviewScope = "due";
+      if (!validQuizModes.has(p.quizMode)) p.quizMode = "flashcard";
       if (typeof p.sfx !== "boolean") p.sfx = true;
+      if (typeof p.showExamples !== "boolean") p.showExamples = true;
+      const dg = Number(p.dailyGoal);
+      p.dailyGoal = [20, 30, 50, 80].includes(dg) ? dg : 30;
       delete p.reviewOrder;
       p.books = {
         zk: { view: 1, filter: "all", inGroupShuffle: false, ...(p.books && p.books.zk ? p.books.zk : {}) },
@@ -1947,12 +2542,15 @@
         accent: "uk",
         theme: "light",
         sfx: true,
+        showExamples: true,
+        dailyGoal: 30,
+        quizMode: "flashcard",
         tab: "list",
         maskZh: false,
         slow: false,
         repeat: 2,
         reviewAutoSpeak: false,
-        reviewScope: "round",
+        reviewScope: "due",
         expandAllVariants: false,
         zkShuffleOrder: null,
         zkSplitAt: 0,
@@ -1998,21 +2596,26 @@
         const prevStatus = validPrev.has(item.prevStatus) ? item.prevStatus : "";
         const choice = item.choice === "yes" ? "yes" : item.choice === "no" ? "no" : null;
         if (!choice) continue;
-        out.push({ key: m, prevStatus, choice });
+        const prevSrs = Array.isArray(item.prevSrs) && item.prevSrs.length >= 2 ? item.prevSrs.slice(0, 3).map(Number) : null;
+        out.push({ key: m, prevStatus, choice, prevSrs });
       }
       return out.slice(-REVIEW_HISTORY_LIMIT);
     }
 
     function mkEmptyBookState() {
+      const today = getLocalDayNum();
       return {
-        zk: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound() },
-        awl: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound() }
+        zk: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound(), srs: {}, daily: mkEmptyDaily(today) },
+        awl: { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound(), srs: {}, daily: mkEmptyDaily(today) }
       };
     }
 
     function hydrateBookState(raw) {
       const st = mkEmptyBookState();
       if (!raw || typeof raw !== "object") return st;
+      const today = getLocalDayNum();
+      const batchSize = Math.max(20, Number(prefs.dailyGoal) || 30);
+
       for (const k of ["zk", "awl"]) {
         const src = raw[k];
         if (!src || typeof src !== "object") continue;
@@ -2068,6 +2671,56 @@
             r.history = normalizeRoundHistory(k, src.round.history);
           }
         }
+
+        // Hydrate SRS records
+        const srsObj = {};
+        if (src.srs && typeof src.srs === "object") {
+          for (const [rawKey, arr] of Object.entries(src.srs)) {
+            const m = lookup.get(String(rawKey).toLowerCase());
+            if (!m || !Array.isArray(arr) || arr.length < 2) continue;
+            if (!st[k].studied.has(m) && !st[k].remembered.has(m) && !st[k].hard.has(m)) continue;
+            const stage = Math.max(0, Math.min(SRS_DAYS.length - 1, Number(arr[0]) || 0));
+            const due = Number(arr[1]) || today;
+            const lastDay = Number(arr[2]) || (today - 1);
+            srsObj[m] = [stage, due, lastDay];
+          }
+        }
+
+        // Gentle deterministic cold-start migration for words without SRS entries
+        let stuIdx = 0;
+        let remIdx = 0;
+        for (const w of BOOKS[k].words) {
+          const wk = w.word.toLowerCase();
+          if (srsObj[wk]) continue;
+          if (st[k].hard.has(wk)) {
+            srsObj[wk] = [0, today, today - 1];
+          } else if (st[k].studied.has(wk)) {
+            srsObj[wk] = [0, today + Math.floor(stuIdx / batchSize), today - 1];
+            stuIdx++;
+          } else if (st[k].remembered.has(wk)) {
+            srsObj[wk] = [1, today + 2 + Math.floor(remIdx / batchSize), today - 1];
+            remIdx++;
+          }
+        }
+        st[k].srs = srsObj;
+
+        // Hydrate daily stats
+        if (src.daily && typeof src.daily === "object") {
+          const d = {
+            day: Number(src.daily.day) || today,
+            reviewed: Math.max(0, Number(src.daily.reviewed) || 0),
+            learned: Math.max(0, Number(src.daily.learned) || 0),
+            streak: Math.max(0, Number(src.daily.streak) || 0),
+            lastActiveDay: Number(src.daily.lastActiveDay) || 0
+          };
+          if (d.day !== today) {
+            if (d.lastActiveDay > 0 && (today - d.lastActiveDay) > 1) d.streak = 0;
+            d.day = today;
+            d.reviewed = 0;
+            d.learned = 0;
+          }
+          st[k].daily = d;
+        }
       }
       return st;
     }
@@ -2085,8 +2738,22 @@
     function serializeStateObj() {
       return {
         version: 3,
-        zk: { studied: [...bookState.zk.studied], remembered: [...bookState.zk.remembered], hard: [...bookState.zk.hard], round: bookState.zk.round },
-        awl: { studied: [...bookState.awl.studied], remembered: [...bookState.awl.remembered], hard: [...bookState.awl.hard], round: bookState.awl.round }
+        zk: {
+          studied: [...bookState.zk.studied],
+          remembered: [...bookState.zk.remembered],
+          hard: [...bookState.zk.hard],
+          round: bookState.zk.round,
+          srs: bookState.zk.srs,
+          daily: bookState.zk.daily
+        },
+        awl: {
+          studied: [...bookState.awl.studied],
+          remembered: [...bookState.awl.remembered],
+          hard: [...bookState.awl.hard],
+          round: bookState.awl.round,
+          srs: bookState.awl.srs,
+          daily: bookState.awl.daily
+        }
       };
     }
 
@@ -2255,6 +2922,61 @@
       }
     }
 
+    function getDailyStats(bookKey) {
+      const today = getLocalDayNum();
+      const d = bookState[bookKey].daily || mkEmptyDaily(today);
+      if (d.day !== today) {
+        if (d.lastActiveDay > 0 && (today - d.lastActiveDay) > 1) d.streak = 0;
+        d.day = today;
+        d.reviewed = 0;
+        d.learned = 0;
+      }
+      bookState[bookKey].daily = d;
+      return d;
+    }
+
+    function recordDailyProgress(bookKey, type, delta = 1) {
+      const today = getLocalDayNum();
+      const d = getDailyStats(bookKey);
+      if (delta > 0 && d.lastActiveDay !== today) {
+        d.streak = (d.lastActiveDay === today - 1) ? (d.streak + 1) : 1;
+        d.lastActiveDay = today;
+      }
+      if (type === "review") d.reviewed = Math.max(0, d.reviewed + delta);
+      else if (type === "learn") d.learned = Math.max(0, d.learned + delta);
+    }
+
+    function getDueReviewKeys(bookKey) {
+      const today = getLocalDayNum();
+      const sets = bookState[bookKey];
+      const items = [];
+      for (const w of BOOKS[bookKey].words) {
+        const k = wKeyOf(w);
+        const st = getWordStatus(bookKey, k);
+        if (!st) continue;
+        const rec = sets.srs[k];
+        const due = rec ? rec[1] : today;
+        if (due <= today) {
+          items.push({ key: k, isHard: st === "hard" ? 0 : 1, due });
+        }
+      }
+      items.sort((a, b) => a.isHard - b.isHard || a.due - b.due);
+      return items.map(x => x.key);
+    }
+
+    function getTomorrowDueCount(bookKey) {
+      const tomorrow = getLocalDayNum() + 1;
+      const sets = bookState[bookKey];
+      let cnt = 0;
+      for (const w of BOOKS[bookKey].words) {
+        const k = wKeyOf(w);
+        if (!getWordStatus(bookKey, k)) continue;
+        const rec = sets.srs[k];
+        if (rec && rec[1] === tomorrow) cnt++;
+      }
+      return cnt;
+    }
+
     function setWordStatus(bookKey, key, nextStatus, opts = {}) {
       const sets = bookState[bookKey];
       const prevStatus = getWordStatus(bookKey, key);
@@ -2264,8 +2986,37 @@
       if (nextStatus === "studied") sets.studied.add(key);
       else if (nextStatus === "remembered") sets.remembered.add(key);
       else if (nextStatus === "hard") sets.hard.add(key);
+
+      if (opts.touchSrs !== false) {
+        const today = getLocalDayNum();
+        if (nextStatus === "") {
+          delete sets.srs[key];
+        } else if (nextStatus === "hard") {
+          sets.srs[key] = [0, opts.afterReview ? today + 1 : today, today];
+        } else if (nextStatus === "studied") {
+          if (prevStatus === "" || !sets.srs[key]) {
+            sets.srs[key] = [0, today + 1, today];
+          }
+        } else if (nextStatus === "remembered") {
+          const cur = sets.srs[key];
+          const nextStage = cur ? Math.min(SRS_DAYS.length - 1, (cur[0] || 0) + 1) : 1;
+          sets.srs[key] = [nextStage, today + SRS_DAYS[nextStage], today];
+        }
+      }
+
+      if (opts.countDaily === "learn" && prevStatus === "" && nextStatus !== "") {
+        recordDailyProgress(bookKey, "learn", 1);
+      } else if (opts.countDaily === "review") {
+        recordDailyProgress(bookKey, "review", 1);
+      }
+
       if (opts.syncRound !== false) syncWordToRound(bookKey, key, prevStatus, nextStatus);
       if (opts.save !== false) saveBookState();
+    }
+
+    function getPhonetic(w) {
+      if (!w) return "";
+      return prefs.accent === "us" ? (w.phoneticUs || w.phonetic || "") : (w.phonetic || w.phoneticUs || "");
     }
 
     function esc(str) {
@@ -2274,6 +3025,66 @@
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+    }
+
+    function highlightWordInExample(example, word) {
+      const raw = String(example || "");
+      if (!raw || !word) return esc(raw);
+      const clean = word.split("/")[0].split(",")[0].trim();
+      if (!clean || !/^[A-Za-z][A-Za-z .'-]*$/.test(clean)) return esc(raw);
+      const escBase = clean.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const patterns = [`${escBase}(?:s|es|ed|ing|d|er|est)?`];
+      if (clean.length >= 4 && /e$/i.test(clean)) {
+        const stem = clean.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        patterns.push(`${stem}(?:e|ed|ing|es|er|est)`);
+      } else if (clean.length >= 4 && /y$/i.test(clean)) {
+        const stem = clean.slice(0, -1).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        patterns.push(`${stem}(?:y|ies|ied|ying)`);
+      }
+      const re = new RegExp(`\\b(${patterns.join("|")})\\b`, "gi");
+      let out = "";
+      let last = 0;
+      let m;
+      while ((m = re.exec(raw)) !== null) {
+        out += esc(raw.slice(last, m.index)) + `<mark class="ex-hl">${esc(m[0])}</mark>`;
+        last = m.index + m[0].length;
+        if (re.lastIndex === m.index) re.lastIndex++;
+      }
+      out += esc(raw.slice(last));
+      return out;
+    }
+
+    function formatShortZh(zh) {
+      const senses = String(zh || "").split(";").map(s => s.trim()).filter(Boolean).slice(0, 2);
+      const text = senses.join("；");
+      return text.length > 36 ? text.slice(0, 34) + "…" : text;
+    }
+
+    function normalizeSpell(s) {
+      return String(s || "")
+        .trim()
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[’']/g, "'")
+        .replace(/\s+/g, " ");
+    }
+
+    function getAcceptedSpellings(target) {
+      const acc = new Set();
+      const raw = target.word || "";
+      const addForm = (f) => {
+        const n = normalizeSpell(f);
+        if (!n) return;
+        acc.add(n);
+        if (n.includes(".")) acc.add(n.replace(/\./g, ""));
+      };
+      addForm(raw);
+      for (const part of raw.split(/[/,]/)) addForm(part);
+      const note = target.note || "";
+      const m = note.match(/(?:也作|美式|英式)\s+([A-Za-z-]+)/);
+      if (m) addForm(m[1]);
+      return acc;
     }
 
     function shuffleArr(arr) {
@@ -2431,6 +3242,61 @@
       } catch (e) { runFallbackTTS(); }
     }
 
+    function pickEnglishVoice(accent) {
+      if (!window.speechSynthesis || typeof window.speechSynthesis.getVoices !== "function") return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const targetLang = accent === "us" ? "en-us" : "en-gb";
+      const altLang = accent === "us" ? "en_us" : "en_gb";
+      return (
+        voices.find(v => v.lang && (v.lang.toLowerCase() === targetLang || v.lang.toLowerCase() === altLang)) ||
+        voices.find(v => v.lang && v.lang.toLowerCase().startsWith("en")) ||
+        null
+      );
+    }
+
+    function playSentenceOnce(sentence, onFinished) {
+      if (!sentence) return;
+      stopAllAudio();
+      const myToken = ++playToken;
+      let finished = false;
+      const finish = () => {
+        if (finished || myToken !== playToken) return;
+        finished = true;
+        clearTimeout(singleTimer);
+        if (typeof onFinished === "function") onFinished();
+      };
+      if (!window.speechSynthesis) {
+        showToast("当前浏览器不支持例句朗读");
+        singleTimer = setTimeout(finish, 400);
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(sentence);
+        u.lang = prefs.accent === "us" ? "en-US" : "en-GB";
+        const voice = pickEnglishVoice(prefs.accent);
+        if (voice) u.voice = voice;
+        u.rate = prefs.slow ? 0.75 : 0.95;
+        u.onend = finish;
+        u.onerror = finish;
+        window.speechSynthesis.speak(u);
+        clearTimeout(singleTimer);
+        singleTimer = setTimeout(finish, 10000);
+      } catch (e) { finish(); }
+    }
+
+    function speakSentence(sentence, btnKey = null) {
+      if (!sentence) return;
+      if (autoActive) pauseAutoPlay(false);
+      activeWordKey = null;
+      speakingChipText = btnKey;
+      updatePlayingVisuals();
+      playSentenceOnce(sentence, () => {
+        speakingChipText = null;
+        updatePlayingVisuals();
+      });
+    }
+
     function speakSingle(word, headKey = null, chipText = null) {
       if (!word) return;
       if (autoActive) pauseAutoPlay(false);
@@ -2455,8 +3321,8 @@
         const spk = row.querySelector(".spk-btn");
         if (spk) spk.innerHTML = isPlay ? SVG.wave : SVG.speaker;
       });
-      document.querySelectorAll(".var-spk, .fam-chip").forEach(el => {
-        el.classList.toggle("is-speaking", Boolean(speakingChipText && el.dataset.word === speakingChipText));
+      document.querySelectorAll(".var-spk, .fam-chip, .ex-spk").forEach(el => {
+        el.classList.toggle("is-speaking", Boolean(speakingChipText && (el.dataset.word === speakingChipText || el.dataset.exKey === speakingChipText)));
       });
     }
 
@@ -2666,10 +3532,18 @@
           title = getListViewTitle();
           badge = `${done}/${scope.length}`;
         } else if (s === "review-hub") {
-          title = `${b.name} · 随机抽查`;
-          badge = `第 ${curBookSets().round.num} 轮`;
+          title = `${b.name} · 复习与测验`;
+          const dueCnt = getDueReviewKeys(b.key).length;
+          badge = dueCnt > 0 ? `待复习 ${dueCnt}` : `第 ${curBookSets().round.num} 轮`;
         } else if (s === "review") {
-          title = reviewScope === "round" ? "完整一轮" : reviewScope === "hard" ? "记不住专练" : "待测专练";
+          const scopeTitles = {
+            due: "今日复习",
+            round: "完整一轮",
+            quick10: "快速10题",
+            hard: "记不住专练",
+            studied: "待测专练"
+          };
+          title = scopeTitles[reviewScope] || "单词测验";
           badge = b.key === "zk" ? "中考" : "AWL";
         } else if (s === "folders") {
           title = `${b.name} · 分类词本`;
@@ -2782,15 +3656,60 @@
       const resumeView = typeof bp.view === "number" ? bp.view : 1;
       const r = sets.round;
       const eligible = getEligibleRoundKeys(b.key).length;
+      const dueKeys = getDueReviewKeys(b.key);
+      const dueCnt = dueKeys.length;
+      const tomorrowCnt = getTomorrowDueCount(b.key);
+      const daily = getDailyStats(b.key);
+      const dailyTotal = daily.reviewed + daily.learned;
+      const dailyGoal = prefs.dailyGoal || 30;
+      const goalPct = Math.min(100, Math.round((dailyTotal / dailyGoal) * 100));
+
       const roundSub = eligible === 0
         ? "先去词表勾几个学过的词就能开启抽查"
         : r.queue.length > 0 && r.done > 0
-          ? `第 ${r.num} 轮进行中 · 已抽 ${r.done}/${r.total} 词`
-          : r.done > 0 && r.queue.length === 0
-            ? `第 ${r.num} 轮已完成 · 可点进开启第 ${r.num + 1} 轮`
-            : `共 ${eligible} 个已学词待抽查 · 不重复一轮过`;
+          ? `今日待复习 ${dueCnt} 词 · 第 ${r.num} 轮 ${r.done}/${r.total} · 支持四选一/听音/拼写`
+          : `共 ${eligible} 个已学词 · 支持四选一、听音选词和拼写测验`;
 
-      const settingsSub = `${prefs.accent === "us" ? "美音" : "英音"} · ${prefs.sfx ? "音效开" : "音效关"} · ${cloudEnabled ? "已云同步" : "本地保存"}`;
+      const settingsSub = `${prefs.accent === "us" ? "美音" : "英音"} · 每日目标 ${dailyGoal} 词 · ${cloudEnabled ? "已云同步" : "本地保存"}`;
+
+      let planDueHtml = "";
+      let planSubHtml = "";
+      let planBtnHtml = "";
+      if (studiedTotal === 0) {
+        planDueHtml = `<div class="plan-due">开始你的第一组词</div>`;
+        planSubHtml = `<div class="plan-sub">学过的词会按艾宾浩斯间隔（1 / 2 / 4 / 7 / 15 天）自动提醒复习</div>`;
+        planBtnHtml = `<button type="button" class="primary-btn" data-home-act="resume-group">去背第 ${resumeView} 组 →</button>`;
+      } else if (dueCnt > 0) {
+        planDueHtml = `<div class="plan-due num">今日待复习 ${dueCnt} 词</div>`;
+        planSubHtml = `<div class="plan-sub num">优先巩固记不住的词 · 明日预计 ${tomorrowCnt} 词</div>`;
+        planBtnHtml = `<button type="button" class="primary-btn" data-home-act="start-due">开始今日复习 →</button>`;
+      } else {
+        planDueHtml = `<div class="plan-due is-zero">今日待复习已清零 ✓</div>`;
+        planSubHtml = `<div class="plan-sub num">今天复习全部完成 · 明日预计 ${tomorrowCnt} 词</div>`;
+        planBtnHtml = `<button type="button" class="primary-btn" data-home-act="start-quick10">快速 10 题小测 →</button>`;
+      }
+
+      const planCardHtml = `
+        <div class="plan-card">
+          <div class="plan-top">
+            <div class="plan-title-row">
+              <span class="plan-title">今日复习计划</span>
+              <span class="plan-badge ${dueCnt === 0 && studiedTotal > 0 ? "done" : ""}">艾宾浩斯记忆队列</span>
+            </div>
+            ${daily.streak > 0 ? `<span class="plan-badge streak num">连续 ${daily.streak} 天</span>` : ""}
+          </div>
+          <div class="plan-main">
+            <div class="plan-stats">
+              ${planDueHtml}
+              ${planSubHtml}
+            </div>
+            ${planBtnHtml}
+          </div>
+          <div class="plan-prog-row">
+            <div class="plan-prog-track"><div class="plan-prog-fill" style="width:${goalPct}%"></div></div>
+            <span class="plan-prog-text num">今日 ${dailyTotal} / ${dailyGoal} 词</span>
+          </div>
+        </div>`;
 
       document.getElementById("screenHome").innerHTML = `
         <div class="hero-card">
@@ -2835,12 +3754,14 @@
           </div>
         </div>
 
+        ${planCardHtml}
+
         <div class="hub-list">
           <div class="hub-card" role="button" tabindex="0" data-nav="groups">
             <div class="hub-icon indigo">${SVG.book}</div>
             <div class="hub-main">
               <div class="hub-title-row"><span class="hub-title">背新词 · 词表学习</span></div>
-              <div class="hub-sub">按 50 词分组学新词，支持遮中文、听读音和看变体</div>
+              <div class="hub-sub">按 50 词分组学新词，看例句、遮中文、听读音</div>
             </div>
             <div class="hub-right">
               <button type="button" class="quick-pill num" data-home-act="resume-group">第 ${resumeView} 组 →</button>
@@ -2860,8 +3781,8 @@
           <button type="button" class="hub-card" data-nav="folders">
             <div class="hub-icon amber">${SVG.folder}</div>
             <div class="hub-main">
-              <div class="hub-title-row"><span class="hub-title">分类词本 · 查漏补缺</span></div>
-              <div class="hub-sub num">记不住 ${hardCnt} · 学过待测 ${stuCnt} · 已记住 ${remCnt}</div>
+              <div class="hub-title-row"><span class="hub-title">分类词本 · 导出词表</span></div>
+              <div class="hub-sub num">记不住 ${hardCnt} · 待测 ${stuCnt} · 已记 ${remCnt} · 支持导出 PDF</div>
             </div>
             <div class="hub-right">${SVG.chevRight}</div>
           </button>
@@ -2975,6 +3896,12 @@
       btnMask.innerHTML = `${prefs.maskZh ? SVG.eyeOff : SVG.eye}<span>${prefs.maskZh ? "遮中文中" : "遮中文"}</span>`;
       document.getElementById("btnRehide").classList.toggle("hidden", !(prefs.maskZh && revealedIds.size > 0));
 
+      const btnEx = document.getElementById("btnShowExamples");
+      if (btnEx) {
+        btnEx.classList.toggle("on", prefs.showExamples);
+        btnEx.textContent = prefs.showExamples ? "例句中" : "例句";
+      }
+
       const showExpandVars = viewVal === "variants" && b.key === "zk";
       const btnExp = document.getElementById("btnExpandAllVars");
       btnExp.classList.toggle("hidden", !showExpandVars);
@@ -2986,6 +3913,18 @@
       const btnDrill = document.getElementById("btnDrillFolder");
       btnDrill.classList.toggle("hidden", !showDrillBtn);
       if (showDrillBtn) btnDrill.textContent = viewVal === "hard" ? "抽查记不住" : "抽查待测词";
+
+      const isNumberedGroup = !activeFolderView && typeof viewVal === "number";
+      const btnPrevG = document.getElementById("btnPrevGroup");
+      const btnNextG = document.getElementById("btnNextGroup");
+      if (btnPrevG && btnNextG) {
+        btnPrevG.classList.toggle("hidden", !isNumberedGroup);
+        btnNextG.classList.toggle("hidden", !isNumberedGroup);
+        if (isNumberedGroup) {
+          btnPrevG.disabled = viewVal <= 1;
+          btnNextG.disabled = viewVal >= b.groups.length;
+        }
+      }
 
       const filterBar = document.getElementById("listFilterBar");
       const showFilters = !activeFolderView && viewVal !== "studied" && viewVal !== "remembered";
@@ -3002,6 +3941,29 @@
       btnSpeed.textContent = prefs.slow ? "0.75×" : "1×";
 
       renderAutoBtn();
+    }
+
+    function renderListPager() {
+      const el = document.getElementById("listPager");
+      if (!el) return;
+      const b = curBook();
+      const viewVal = effectiveListView();
+      if (activeFolderView || typeof viewVal !== "number") {
+        el.innerHTML = "";
+        return;
+      }
+      const gId = viewVal;
+      const maxG = b.groups.length;
+      el.innerHTML = `
+        <div class="list-pager">
+          <button type="button" class="foot-nav-btn" data-action="prev-group" ${gId <= 1 ? "disabled" : ""}>
+            ${SVG.back}<span>${gId > 1 ? `第 ${gId - 1} 组` : "已是最前"}</span>
+          </button>
+          <span class="pager-pos num">第 ${gId} / ${maxG} 组</span>
+          <button type="button" class="foot-nav-btn accent" data-action="next-group" ${gId >= maxG ? "disabled" : ""}>
+            <span>${gId < maxG ? `第 ${gId + 1} 组` : "已是最后"}</span>${SVG.chevRight}
+          </button>
+        </div>`;
     }
 
     function renderAutoBtn() {
@@ -3070,7 +4032,7 @@
               <div class="var-row ${isMatch ? "is-match" : ""}">
                 <button type="button" class="var-spk ${isSpeak ? "is-speaking" : ""}" data-action="speak-var" data-word="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
                 <span class="var-word" data-action="speak-var" data-word="${esc(v.word)}">${esc(v.word)}</span>
-                <span class="var-phon">${esc(v.phonetic || "")}</span>
+                <span class="var-phon">${esc(getPhonetic(v))}</span>
                 ${zhHtml}
               </div>`;
           }).join("")}
@@ -3127,7 +4089,7 @@
                   ${statusTag}
                 </div>
                 <div class="phon-line">
-                  <span class="phon-text">${esc(w.phonetic || "")}</span>
+                  <span class="phon-text">${esc(getPhonetic(w))}</span>
                   ${w.note ? `<span class="note-pill">${esc(w.note)}</span>` : ""}
                   ${hasVars ? `<button type="button" class="var-toggle ${isVarExpanded ? "open" : ""}" data-action="toggle-expand" data-key="${esc(key)}">+${w.variants.length} 变体</button>` : ""}
                   ${hasFam ? `<button type="button" class="var-toggle ${isFamExpanded ? "open" : ""}" data-action="toggle-expand" data-key="${esc(key)}">+${w.family.length} 衍生</button>` : ""}
@@ -3143,6 +4105,15 @@
                 </button>
               </div>
             </div>
+            ${prefs.showExamples && w.example ? `
+              <div class="ex-line">
+                <button type="button" class="ex-spk ${speakingChipText === "ex:" + key ? "is-speaking" : ""}" data-action="speak-ex" data-key="${esc(key)}" data-ex-key="ex:${esc(key)}" aria-label="朗读例句">${SVG.speakerSm}</button>
+                <div class="ex-body">
+                  <div class="ex-en">${highlightWordInExample(w.example, w.word)}</div>
+                  ${(!prefs.maskZh || revealedIds.has(key)) && w.exampleZh ? `<div class="ex-zh">${esc(w.exampleZh)}</div>` : ""}
+                </div>
+              </div>
+            ` : ""}
             ${isVarExpanded ? renderVariantsPanelHtml(w, kw) : ""}
             ${isFamExpanded ? `
               <div class="fam-panel">
@@ -3249,6 +4220,7 @@
       renderListControlBar();
       renderProgressBar();
       renderListRows();
+      renderListPager();
       renderPlayerBar();
     }
 
@@ -3263,7 +4235,7 @@
       const key = wKeyOf(w);
       bar.classList.remove("hidden");
       document.getElementById("plWord").textContent = w.word;
-      document.getElementById("plPhon").textContent = w.phonetic || "";
+      document.getElementById("plPhon").textContent = getPhonetic(w);
       document.getElementById("plPos").textContent = `${autoIndex + 1} / ${autoListKeys.length}`;
 
       const zhWrap = document.getElementById("plZhWrap");
@@ -3286,12 +4258,26 @@
     }
 
     // Screen 4: Review Hub
+    function renderQuizModeSelector(dataAttr, cls = "") {
+      return `
+        <div class="seg-bar cols-5 ${cls}">
+          ${QUIZ_MODES.map(m => `<button type="button" class="${prefs.quizMode === m.id ? "active" : ""}" ${dataAttr}="${m.id}">${m.short}</button>`).join("")}
+        </div>`;
+    }
+
     function renderReviewHubScreen() {
       const b = curBook();
       const sets = curBookSets();
       sanitizeMainRound(b.key);
       const r = sets.round;
       const eligible = getEligibleRoundKeys(b.key).length;
+      const dueKeys = getDueReviewKeys(b.key);
+      const dueCnt = dueKeys.length;
+      const tomorrowCnt = getTomorrowDueCount(b.key);
+      const daily = getDailyStats(b.key);
+      const dailyTotal = daily.reviewed + daily.learned;
+      const dailyGoal = prefs.dailyGoal || 30;
+      const activeMode = QUIZ_MODES.find(m => m.id === prefs.quizMode) || QUIZ_MODES[0];
       const pct = r.total > 0 ? Math.round((r.done / r.total) * 100) : (eligible > 0 && r.done > 0 ? 100 : 0);
 
       let ctaText = "开始第 1 轮抽查 →";
@@ -3306,7 +4292,32 @@
         ctaText = `继续第 ${r.num} 轮（还剩 ${r.queue.length} 词） →`;
       }
 
+      const dueDesc = eligible === 0
+        ? "学新词后，系统会按 1 / 2 / 4 / 7 / 15 / 30 天间隔自动把到期单词排入这里。"
+        : dueCnt > 0
+          ? `今日到期 ${dueCnt} 词（记不住的词优先），明日预计 ${tomorrowCnt} 词 · 今日已完成 ${dailyTotal}/${dailyGoal} 词。`
+          : `今日待复习已全部清零！明日预计 ${tomorrowCnt} 词 · 可点下方「快速 10 题」随时加练。`;
+
       document.getElementById("screenReviewHub").innerHTML = `
+        <div class="sec-head first">
+          <span class="sec-title">选择测验题型</span>
+          <span class="sec-sub">${activeMode.desc}</span>
+        </div>
+        ${renderQuizModeSelector("data-hub-mode", "quiz-mode-bar")}
+
+        <div class="round-hero">
+          <div class="round-hero-top">
+            <span class="round-hero-title">今日到期复习（艾宾浩斯队列）</span>
+            <span class="plan-badge ${dueCnt === 0 && eligible > 0 ? "done" : ""} num">${dueCnt > 0 ? `待复习 ${dueCnt} 词` : (eligible > 0 ? "今日已清零 ✓" : "等待学词")}</span>
+          </div>
+          <div class="round-hero-desc">${dueDesc}</div>
+          ${eligible === 0
+            ? `<button type="button" class="primary-btn" data-hub-act="to-groups">先去选分组学词 →</button>`
+            : dueCnt > 0
+              ? `<button type="button" class="primary-btn" data-hub-act="start-due">开始今日复习（${dueCnt} 词） →</button>`
+              : `<button type="button" class="primary-btn" data-hub-act="drill-quick10">快速 10 题小测 →</button>`}
+        </div>
+
         <div class="round-hero">
           <div class="round-hero-top">
             <span class="round-hero-title">完整一轮随机抽查</span>
@@ -3324,22 +4335,31 @@
             <span>记不住 ${sets.hard.size}</span>
           </div>
           ${eligible === 0
-            ? `<button type="button" class="primary-btn" data-hub-act="to-groups">${ctaText}</button>`
+            ? `<button type="button" class="cbtn" data-hub-act="to-groups">${ctaText}</button>`
             : r.queue.length === 0 && r.done > 0
-              ? `<button type="button" class="primary-btn" data-hub-act="next-round">${ctaText}</button>`
-              : `<button type="button" class="primary-btn" data-hub-act="start-round">${ctaText}</button>`}
+              ? `<button type="button" class="cbtn" data-hub-act="next-round">${ctaText}</button>`
+              : `<button type="button" class="cbtn" data-hub-act="start-round">${ctaText}</button>`}
         </div>
 
         <div class="sec-head">
-          <span class="sec-title">专项快练（单独刷题，不打乱完整一轮进度）</span>
+          <span class="sec-title">专项快练（不打乱完整一轮进度）</span>
         </div>
 
-        <div class="drill-grid">
+        <div class="drill-grid cols-3">
+          <button type="button" class="drill-card" data-hub-act="drill-quick10">
+            <div class="hub-icon emerald">${SVG.zap}</div>
+            <div class="hub-main">
+              <div class="hub-title" style="font-size:15px;">快速 10 题</div>
+              <div class="hub-sub num">随机抽 ${Math.min(10, eligible)} 词 · 睡前小测</div>
+            </div>
+            <div class="hub-right">${SVG.chevRight}</div>
+          </button>
+
           <button type="button" class="drill-card" data-hub-act="drill-hard">
             <div class="hub-icon amber">${SVG.folder}</div>
             <div class="hub-main">
               <div class="hub-title" style="font-size:15px;">只抽记不住</div>
-              <div class="hub-sub num">当前 ${sets.hard.size} 词 · 重点攻克错词</div>
+              <div class="hub-sub num">当前 ${sets.hard.size} 词 · 重点攻克</div>
             </div>
             <div class="hub-right">${SVG.chevRight}</div>
           </button>
@@ -3348,7 +4368,7 @@
             <div class="hub-icon indigo">${SVG.check}</div>
             <div class="hub-main">
               <div class="hub-title" style="font-size:15px;">只抽学过待测</div>
-              <div class="hub-sub num">当前 ${sets.studied.size} 词 · 先验刚学的词</div>
+              <div class="hub-sub num">当前 ${sets.studied.size} 词 · 先验新词</div>
             </div>
             <div class="hub-right">${SVG.chevRight}</div>
           </button>
@@ -3356,7 +4376,7 @@
       `;
     }
 
-    // Screen 5: Focused Review Flashcard Engine
+    // Screen 5: Focused Review & Multi-Mode Quiz Engine
     function getActiveReviewObj() {
       return reviewScope === "round" ? curBookSets().round : drillSession;
     }
@@ -3374,6 +4394,21 @@
       if (status === "hard") return { text: "来自：记不住", cls: "hard" };
       if (status === "studied") return { text: "来自：学过待测", cls: "studied" };
       return { text: "来自：未学", cls: "" };
+    }
+
+    function resetQuestionUiState() {
+      reviewAnswered = false;
+      reviewActiveKey = null;
+      reviewActivePrevStatus = "";
+      reviewLastChoice = null;
+      reviewUncertain = false;
+      reviewShowVariants = false;
+      reviewOptions = [];
+      reviewOptionsSig = "";
+      reviewPickedKey = null;
+      reviewSpellInput = "";
+      reviewSpellHintLevel = 0;
+      reviewLastCorrect = null;
     }
 
     function sanitizeMainRound(bookKey) {
@@ -3406,29 +4441,31 @@
       r.done = 0;
       r.stats = { yes: 0, no: 0 };
       r.history = [];
-      reviewAnswered = false;
-      reviewActiveKey = null;
-      reviewActivePrevStatus = "";
-      reviewLastChoice = null;
-      reviewUncertain = false;
-      reviewShowVariants = false;
       reviewLookbackIdx = -1;
+      resetQuestionUiState();
       saveBookState();
     }
 
-    function initReviewSession(forcedScope = null, alreadyNavigated = false) {
-      const b = curBook();
-      const s = forcedScope || prefs.reviewScope || "round";
-      reviewScope = ["round", "hard", "studied"].includes(s) ? s : "round";
-      reviewAnswered = false;
-      reviewActiveKey = null;
-      reviewActivePrevStatus = "";
-      reviewLastChoice = null;
-      reviewUncertain = false;
-      reviewShowVariants = false;
-      reviewLookbackIdx = -1;
+    function triggerQuestionAudioIfNeeded() {
+      const key = getActiveReviewKey();
+      const w = key ? curBook().byKey.get(key) : null;
+      if (!w || reviewAnswered || reviewLookbackIdx >= 0) return;
+      if (prefs.quizMode === "listen" || prefs.reviewAutoSpeak) {
+        speakSingle(w.word);
+      }
+    }
 
-      if (reviewScope === "round") {
+    function initReviewSession(forcedScope = null, alreadyNavigated = false, customPool = null) {
+      const b = curBook();
+      const s = forcedScope || prefs.reviewScope || "due";
+      reviewScope = ["due", "round", "quick10", "hard", "studied"].includes(s) ? s : "due";
+      reviewLookbackIdx = -1;
+      resetQuestionUiState();
+
+      if (Array.isArray(customPool)) {
+        const pool = customPool.filter(k => b.byKey.has(k));
+        drillSession = { queue: shuffleArr(pool), total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [], missedKeys: [] };
+      } else if (reviewScope === "round") {
         sanitizeMainRound(b.key);
         const eligible = getEligibleRoundKeys(b.key);
         const r = bookState[b.key].round;
@@ -3441,9 +4478,16 @@
         } else if (r.queue.length === 0 && r.done === 0) {
           startNewMainRound(b.key, r.num);
         }
+      } else if (reviewScope === "due") {
+        const pool = getDueReviewKeys(b.key);
+        drillSession = { queue: pool, total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [], missedKeys: [] };
+      } else if (reviewScope === "quick10") {
+        const eligible = getEligibleRoundKeys(b.key);
+        const pool = shuffleArr(eligible).slice(0, 10);
+        drillSession = { queue: pool, total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [], missedKeys: [] };
       } else {
         const pool = b.words.map(wKeyOf).filter(k => getWordStatus(b.key, k) === reviewScope);
-        drillSession = { queue: shuffleArr(pool), total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [] };
+        drillSession = { queue: shuffleArr(pool), total: pool.length, done: 0, stats: { yes: 0, no: 0 }, history: [], missedKeys: [] };
       }
 
       if (!alreadyNavigated) renderActiveScreen(true);
@@ -3451,6 +4495,63 @@
         renderHeader();
         renderActiveScreen(true);
       }
+      setTimeout(triggerQuestionAudioIfNeeded, 80);
+    }
+
+    function getQuizOptions(bookKey, targetKey) {
+      const sig = `${bookKey}:${prefs.quizMode}:${targetKey}`;
+      if (reviewOptionsSig === sig && reviewOptions.length === 4) return reviewOptions;
+      const b = BOOKS[bookKey];
+      const target = b.byKey.get(targetKey);
+      if (!target) return [];
+      const posMatch = String(target.zh || "").match(/^((?:n|v|vt|vi|adj|adv|prep|conj|pron|art|num|int|aux|modal|abbr)\.)/);
+      const primaryPos = posMatch ? posMatch[1] : "";
+      const targetZhNorm = String(target.zh || "").trim();
+
+      const samePos = [];
+      const others = [];
+      for (const w of b.words) {
+        const wk = wKeyOf(w);
+        if (wk === targetKey) continue;
+        if (String(w.zh || "").trim() === targetZhNorm) continue;
+        if (primaryPos && String(w.zh || "").startsWith(primaryPos)) samePos.push(w);
+        else others.push(w);
+      }
+
+      const distractors = [];
+      const seenZh = new Set([targetZhNorm]);
+      for (const pool of [shuffleArr(samePos), shuffleArr(others)]) {
+        for (const cand of pool) {
+          if (distractors.length >= 3) break;
+          const cz = String(cand.zh || "").trim();
+          if (seenZh.has(cz)) continue;
+          seenZh.add(cz);
+          distractors.push(cand);
+        }
+        if (distractors.length >= 3) break;
+      }
+
+      reviewOptions = shuffleArr([target, ...distractors]).map(w => ({
+        key: wKeyOf(w),
+        word: w.word,
+        zh: w.zh,
+        phonetic: getPhonetic(w)
+      }));
+      reviewOptionsSig = sig;
+      return reviewOptions;
+    }
+
+    function renderReviewExampleBlock(target) {
+      if (!target || !target.example) return "";
+      const k = wKeyOf(target);
+      return `
+        <div class="rev-ex-box">
+          <button type="button" class="ex-spk ${speakingChipText === "rex:" + k ? "is-speaking" : ""}" data-rex="${esc(target.example)}" data-ex-key="rex:${esc(k)}" aria-label="朗读例句">${SVG.speakerSm}</button>
+          <div class="ex-body">
+            <div class="ex-en">${highlightWordInExample(target.example, target.word)}</div>
+            ${target.exampleZh ? `<div class="ex-zh">${esc(target.exampleZh)}</div>` : ""}
+          </div>
+        </div>`;
     }
 
     function renderReviewVarBlock(target) {
@@ -3464,7 +4565,7 @@
                 <div class="var-row">
                   <button type="button" class="var-spk" data-rvar="${esc(v.word)}" aria-label="读出 ${esc(v.word)}">${SVG.speakerSm}</button>
                   <span class="var-word" data-rvar="${esc(v.word)}">${esc(v.word)}</span>
-                  <span class="var-phon">${esc(v.phonetic || "")}</span>
+                  <span class="var-phon">${esc(getPhonetic(v))}</span>
                   <span class="var-zh">${formatZhHtml(v.zh)}</span>
                 </div>`).join("")}
             </div>` : ""}
@@ -3488,6 +4589,7 @@
       const hist = Array.isArray(obj.history) ? obj.history : [];
       if (reviewLookbackIdx >= hist.length) reviewLookbackIdx = -1;
       const pct = obj.total > 0 ? Math.round((obj.done / obj.total) * 100) : 0;
+      const modeBarHtml = renderQuizModeSelector("data-rev-mode", "quiz-mode-bar");
 
       // Looking back at previously answered word(s)
       if (reviewLookbackIdx >= 0) {
@@ -3505,6 +4607,7 @@
           const nextLabel = isLastHist ? (obj.queue.length ? "回到当前词 →" : "回到本轮结果 →") : "下一个 →";
 
           body.innerHTML = `
+            ${modeBarHtml}
             <div class="review-prog-track"><div class="review-prog-fill" style="width:${pct}%"></div></div>
             <div class="review-card ${animateCard ? "card-anim" : ""}">
               <div class="review-meta">
@@ -3522,7 +4625,7 @@
               <div class="review-word-area">
                 <div class="review-word">${esc(target.word)}</div>
                 <div class="review-phon-row">
-                  <span>${esc(target.phonetic || "")}</span>
+                  <span>${esc(getPhonetic(target))}</span>
                   ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
                   <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
                 </div>
@@ -3534,6 +4637,7 @@
                 </div>
                 <div class="review-meaning-card">
                   <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                  ${renderReviewExampleBlock(target)}
                   ${renderReviewVarBlock(target)}
                 </div>
                 <div class="review-after-btns">
@@ -3562,24 +4666,42 @@
         if (obj.done > 0) {
           const hardTotal = sets.hard.size;
           const roundNum = bookState[b.key].round.num;
-          const title = isMain ? `第 ${roundNum} 轮全部抽完！` : "本轮专项练习完成";
+          const accPct = Math.round((obj.stats.yes / obj.done) * 100);
+          const missed = Array.isArray(obj.missedKeys) ? obj.missedKeys.filter(k => b.byKey.has(k)) : [];
+          let title = "本轮专项练习完成";
+          if (isMain) title = `第 ${roundNum} 轮全部抽完！`;
+          else if (reviewScope === "due") title = "今日到期复习完成！";
+          else if (reviewScope === "quick10") title = `小测完成 · 答对 ${obj.stats.yes}/${obj.done}（${accPct}%）`;
+
           const desc = isMain
             ? `本轮共抽查 <strong class="num">${obj.done}</strong> 词：已记住 <strong class="num">${obj.stats.yes}</strong> · 记不住 <strong class="num">${obj.stats.no}</strong>`
-            : `本次共练习 <strong class="num">${obj.done}</strong> 词：会 <strong class="num">${obj.stats.yes}</strong> · 不会 <strong class="num">${obj.stats.no}</strong>`;
+            : `本次共练习 <strong class="num">${obj.done}</strong> 词：答对/会 <strong class="num">${obj.stats.yes}</strong> · 不会/错 <strong class="num">${obj.stats.no}</strong>`;
+
+          const missedHtml = missed.length > 0
+            ? `<div style="margin-bottom:8px;font-size:12.5px;color:var(--muted);">本次答错单词（点击听读音）：</div>
+               <div class="missed-chips">${missed.map(k => {
+                 const mw = b.byKey.get(k);
+                 return mw ? `<button type="button" class="missed-chip" data-rvar="${esc(mw.word)}">${esc(mw.word)}</button>` : "";
+               }).join("")}</div>`
+            : "";
+
           body.innerHTML = `
+            ${modeBarHtml}
             <div class="review-prog-track"><div class="review-prog-fill" style="width:100%"></div></div>
             <div class="empty-card card-anim">
               <div class="empty-icon">${SVG.award}</div>
               <div class="empty-title">${title}</div>
               <div class="empty-desc">${desc}</div>
+              ${missedHtml}
               <div class="empty-actions">
                 ${isMain
                   ? `<button type="button" class="primary-btn" data-rev-act="next-round">开启第 ${roundNum + 1} 轮（重新随机洗牌）</button>`
-                  : `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button>`}
+                  : missed.length > 0
+                    ? `<button type="button" class="primary-btn" data-rev-act="retry-missed">重练这 ${missed.length} 个错词</button>`
+                    : `<button type="button" class="primary-btn" data-rev-act="restart-drill">${reviewScope === "quick10" ? "再来 10 题" : "再练一次"}</button>`}
                 ${hist.length > 0 ? `<button type="button" class="cbtn" id="btnRevPrev">查看上一词</button>` : ""}
                 ${hardTotal > 0 ? `<button type="button" class="cbtn" data-rev-act="open-hard-folder">去背记不住 (${hardTotal})</button>` : ""}
-                ${!isMain ? `<button type="button" class="cbtn" data-rev-act="restart-drill">再抽一次</button>` : ""}
-                <button type="button" class="cbtn" data-rev-act="back-hub">返回抽查菜单</button>
+                <button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>
               </div>
             </div>`;
           return;
@@ -3587,19 +4709,28 @@
 
         let title = "还没有已学过的单词可抽查";
         let desc = "先去「背新词」标几个词，或去设置里批量导入已学单词。";
-        let actions = `<button type="button" class="primary-btn" data-rev-act="to-groups">去选分组</button><button type="button" class="cbtn" data-rev-act="back-hub">返回抽查菜单</button>`;
-        if (reviewScope === "hard") {
+        let actions = `<button type="button" class="primary-btn" data-rev-act="to-groups">去选分组</button><button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>`;
+        if (reviewScope === "due") {
+          title = getEligibleRoundKeys(b.key).length > 0 ? "今日待复习已全部清零 ✓" : "还没有安排复习的单词";
+          desc = getEligibleRoundKeys(b.key).length > 0
+            ? `明日预计有 ${getTomorrowDueCount(b.key)} 个单词到期，也可以来一轮快速 10 题巩固记忆。`
+            : "在词表勾几个学过的词后，系统会自动按艾宾浩斯曲线安排复习提醒。";
+          actions = getEligibleRoundKeys(b.key).length > 0
+            ? `<button type="button" class="primary-btn" data-rev-act="switch-quick10">快速 10 题小测</button><button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>`
+            : `<button type="button" class="primary-btn" data-rev-act="to-groups">去选分组</button><button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>`;
+        } else if (reviewScope === "hard") {
           title = "「记不住的词」文件夹是空的";
-          desc = "在完整抽查或词表里标为「不会 / 记不住」的词会收进这里。";
-          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="back-hub">返回抽查菜单</button>`;
+          desc = "在复习或词表里标为「不会 / 记不住」的词会收进这里。";
+          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>`;
         } else if (reviewScope === "studied") {
           title = "暂时没有「学过待测」的单词";
           desc = "在词表标新词或批量导入后，会进入「学过待测」。";
-          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="back-hub">返回抽查菜单</button>`;
+          actions = `<button type="button" class="primary-btn" data-rev-act="switch-round">回到完整一轮</button><button type="button" class="cbtn" data-rev-act="back-hub">返回复习菜单</button>`;
         }
         body.innerHTML = `
+          ${modeBarHtml}
           <div class="empty-card">
-            <div class="empty-icon neutral">${SVG.bookmark}</div>
+            <div class="empty-icon ${reviewScope === "due" && getEligibleRoundKeys(b.key).length > 0 ? "" : "neutral"}">${reviewScope === "due" && getEligibleRoundKeys(b.key).length > 0 ? SVG.award : SVG.bookmark}</div>
             <div class="empty-title">${title}</div>
             <div class="empty-desc">${desc}</div>
             <div class="empty-actions">${actions}</div>
@@ -3607,68 +4738,235 @@
         return;
       }
 
+      const mode = prefs.quizMode || "flashcard";
       const displayStatus = reviewAnswered ? reviewActivePrevStatus : getWordStatus(b.key, currentKey);
       const srcInfo = getReviewSourceInfo(displayStatus);
       const hasVars = Boolean(target.variants && target.variants.length);
+      const scopeLabels = { due: "今日复习", quick10: "快速10题", hard: "记不住", studied: "学过待测" };
       const roundBadgeText = isMain
-        ? `第 ${obj.num} 轮 · 已抽 ${obj.done} / ${obj.total}`
-        : `${reviewScope === "hard" ? "只抽记不住" : "只抽待测"} · 已抽 ${obj.done} / ${obj.total}`;
+        ? `第 ${obj.num} 轮 · ${obj.done} / ${obj.total}`
+        : `${scopeLabels[reviewScope] || "抽查"} · ${obj.done} / ${obj.total}`;
 
+      let promptArea = "";
       let actionArea = "";
-      if (!reviewAnswered && !reviewUncertain) {
-        actionArea = `
-          <div class="recall-actions cols-3">
-            <button type="button" class="recall-btn no" id="btnRevNo">
-              <span class="recall-main">${SVG.bookmark}<span>不会</span></span>
-              <span class="recall-sub">进记不住</span>
-            </button>
-            <button type="button" class="recall-btn unsure" id="btnRevUnsure">
-              <span class="recall-main">${SVG.helpCircle}<span>不确定</span></span>
-              <span class="recall-sub">先看意思</span>
-            </button>
-            <button type="button" class="recall-btn yes" id="btnRevYes">
-              <span class="recall-main">${SVG.check}<span>会</span></span>
-              <span class="recall-sub">标已记住</span>
-            </button>
-          </div>`;
-      } else if (!reviewAnswered && reviewUncertain) {
-        actionArea = `
-          <div class="unsure-panel reveal-anim">
-            <div class="review-meaning-card">
-              <div class="zh-box">${formatZhHtml(target.zh)}</div>
-              ${renderReviewVarBlock(target)}
+      let kbdText = "1 不会 · 2 不确定 · 3 会 · [ 上一词 · R 读音 · Z 撤销";
+
+      if (mode === "flashcard") {
+        promptArea = `
+          <div class="review-word-area">
+            <div class="review-word">${esc(target.word)}</div>
+            <div class="review-phon-row">
+              <span>${esc(getPhonetic(target))}</span>
+              ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
+              ${hasVars && !reviewAnswered && !reviewUncertain ? `<span class="note-pill">含 ${target.variants.length} 变体</span>` : ""}
+              <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
             </div>
-            <div class="unsure-hint">对照中文意思，选一下会还是不会</div>
-            <div class="recall-actions">
+          </div>`;
+
+        if (!reviewAnswered && !reviewUncertain) {
+          actionArea = `
+            <div class="recall-actions cols-3">
               <button type="button" class="recall-btn no" id="btnRevNo">
                 <span class="recall-main">${SVG.bookmark}<span>不会</span></span>
-                <span class="recall-sub">放入「记不住」文件夹</span>
+                <span class="recall-sub">进记不住</span>
+              </button>
+              <button type="button" class="recall-btn unsure" id="btnRevUnsure">
+                <span class="recall-main">${SVG.helpCircle}<span>不确定</span></span>
+                <span class="recall-sub">先看意思</span>
               </button>
               <button type="button" class="recall-btn yes" id="btnRevYes">
                 <span class="recall-main">${SVG.check}<span>会</span></span>
-                <span class="recall-sub">标为「已记住」</span>
+                <span class="recall-sub">标已记住</span>
               </button>
-            </div>
+            </div>`;
+        } else if (!reviewAnswered && reviewUncertain) {
+          actionArea = `
+            <div class="unsure-panel reveal-anim">
+              <div class="review-meaning-card">
+                <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                ${renderReviewExampleBlock(target)}
+                ${renderReviewVarBlock(target)}
+              </div>
+              <div class="unsure-hint">对照中文意思，选一下会还是不会</div>
+              <div class="recall-actions">
+                <button type="button" class="recall-btn no" id="btnRevNo">
+                  <span class="recall-main">${SVG.bookmark}<span>不会</span></span>
+                  <span class="recall-sub">放入「记不住」文件夹</span>
+                </button>
+                <button type="button" class="recall-btn yes" id="btnRevYes">
+                  <span class="recall-main">${SVG.check}<span>会</span></span>
+                  <span class="recall-sub">标为「已记住」</span>
+                </button>
+              </div>
+            </div>`;
+        } else {
+          const isYes = reviewLastChoice === "yes";
+          actionArea = `
+            <div class="review-result reveal-anim">
+              <div class="outcome-pill ${isYes ? "yes" : "no"}">
+                ${isYes ? SVG.check : SVG.bookmark}
+                <span>${isYes ? "已放入「已记住」" : "已放入「记不住」文件夹"}</span>
+              </div>
+              <div class="review-meaning-card">
+                <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                ${renderReviewExampleBlock(target)}
+                ${renderReviewVarBlock(target)}
+              </div>
+              <div class="review-after-btns">
+                <button type="button" class="review-fix-btn" id="btnRevFlip">
+                  ${isYes ? "其实记错了，放入「记不住」" : "点错了，其实我会"}
+                </button>
+                <button type="button" class="primary-btn" id="btnRevNext">${obj.queue.length ? "下一个 →" : "查看本轮结果 →"}</button>
+              </div>
+            </div>`;
+        }
+      } else if (mode === "en2zh" || mode === "zh2en" || mode === "listen") {
+        const opts = getQuizOptions(b.key, currentKey);
+        const letters = ["A", "B", "C", "D"];
+        kbdText = reviewAnswered
+          ? "空格 / Enter 下一题 · R 重听 · Z 撤销"
+          : "1~4 选答案 · R 听读音 · Z 撤销";
+
+        if (mode === "en2zh") {
+          promptArea = `
+            <div class="review-word-area">
+              <div class="review-word">${esc(target.word)}</div>
+              <div class="review-phon-row">
+                <span>${esc(getPhonetic(target))}</span>
+                ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
+                <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
+              </div>
+            </div>`;
+        } else if (mode === "zh2en") {
+          promptArea = `
+            <div class="review-word-area" style="margin:18px 0 18px;">
+              <div class="review-meaning-card" style="text-align:left;">
+                <div class="zh-box" style="font-size:17px;">${formatZhHtml(target.zh)}</div>
+              </div>
+            </div>`;
+        } else {
+          // listen mode
+          promptArea = reviewAnswered
+            ? `<div class="review-word-area">
+                 <div class="review-word">${esc(target.word)}</div>
+                 <div class="review-phon-row">
+                   <span>${esc(getPhonetic(target))}</span>
+                   <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
+                 </div>
+               </div>`
+            : `<div class="listen-hero">
+                 <button type="button" class="listen-big-btn" id="btnRevSpeak">
+                   ${SVG.speaker}<span>听发音选单词</span>
+                 </button>
+                 <div style="display:flex;align-items:center;gap:8px;">
+                   <button type="button" class="cbtn compact ${prefs.slow ? "on" : ""}" id="btnRevListenSlow">${prefs.slow ? "慢速 0.75× 中" : "慢速 0.75×"}</button>
+                 </div>
+               </div>`;
+        }
+
+        const optsHtml = `
+          <div class="quiz-opts">
+            ${opts.map((opt, idx) => {
+              let cls = "quiz-opt";
+              if (reviewAnswered) {
+                if (opt.key === currentKey) cls += " is-right";
+                else if (opt.key === reviewPickedKey) cls += " is-wrong";
+                else cls += " is-dim";
+              }
+              const contentHtml = mode === "en2zh"
+                ? `<span class="quiz-opt-text">${esc(formatShortZh(opt.zh))}</span>`
+                : `<span class="quiz-opt-text quiz-opt-word">${esc(opt.word)}</span>`;
+              return `
+                <button type="button" class="${cls}" data-quiz-pick="${esc(opt.key)}" ${reviewAnswered ? "disabled" : ""}>
+                  <span class="quiz-opt-key">${letters[idx]}</span>
+                  ${contentHtml}
+                </button>`;
+            }).join("")}
           </div>`;
-      } else {
-        const isYes = reviewLastChoice === "yes";
-        actionArea = `
-          <div class="review-result reveal-anim">
-            <div class="outcome-pill ${isYes ? "yes" : "no"}">
-              ${isYes ? SVG.check : SVG.bookmark}
-              <span>${isYes ? "已放入「已记住」" : "已放入「记不住」文件夹"}</span>
-            </div>
-            <div class="review-meaning-card">
-              <div class="zh-box">${formatZhHtml(target.zh)}</div>
-              ${renderReviewVarBlock(target)}
-            </div>
-            <div class="review-after-btns">
-              <button type="button" class="review-fix-btn" id="btnRevFlip">
-                ${isYes ? "其实记错了，放入「记不住」" : "点错了，其实我会"}
-              </button>
-              <button type="button" class="primary-btn" id="btnRevNext">${obj.queue.length ? "下一个 →" : "查看本轮结果 →"}</button>
-            </div>
-          </div>`;
+
+        if (!reviewAnswered) {
+          actionArea = optsHtml;
+        } else {
+          const isYes = reviewLastChoice === "yes";
+          actionArea = `
+            ${optsHtml}
+            <div class="review-result reveal-anim" style="margin-top:14px;">
+              <div class="outcome-pill ${isYes ? "yes" : "no"}">
+                ${isYes ? SVG.check : SVG.bookmark}
+                <span>${isYes ? "回答正确 · 已记入进度" : "答错了 · 已放入「记不住」文件夹"}</span>
+              </div>
+              <div class="review-meaning-card">
+                <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                ${renderReviewExampleBlock(target)}
+                ${renderReviewVarBlock(target)}
+              </div>
+              <div class="review-after-btns">
+                <button type="button" class="review-fix-btn" id="btnRevFlip">
+                  ${isYes ? "其实没掌握，放记不住" : "点错了，其实我会"}
+                </button>
+                <button type="button" class="primary-btn" id="btnRevNext">${obj.queue.length ? "下一个 →" : "查看本轮结果 →"}</button>
+              </div>
+            </div>`;
+        }
+      } else if (mode === "spelling") {
+        kbdText = reviewAnswered ? "Enter / 空格 下一题 · R 重听 · Z 撤销" : "输入后按 Enter 提交 · R 听读音";
+        const cleanLetters = (target.word || "").split("/")[0].split(",")[0].trim();
+        const hintMask = reviewSpellHintLevel > 0
+          ? cleanLetters.split("").map((ch, idx) => (idx === 0 || !/[a-zA-Z]/.test(ch)) ? ch : "_").join(" ")
+          : "";
+
+        promptArea = reviewAnswered
+          ? `<div class="review-word-area">
+               <div class="review-word">${esc(target.word)}</div>
+               <div class="review-phon-row">
+                 <span>${esc(getPhonetic(target))}</span>
+                 ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
+                 <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
+               </div>
+             </div>`
+          : `<div class="review-word-area" style="margin:18px 0 18px;">
+               <div class="review-meaning-card" style="text-align:left;margin-bottom:12px;">
+                 <div class="zh-box" style="font-size:16.5px;">${formatZhHtml(target.zh)}</div>
+               </div>
+               <div class="review-phon-row">
+                 <span>${esc(getPhonetic(target))}</span>
+                 <span class="note-pill num">${cleanLetters.replace(/\s+/g, "").length} 个字符</span>
+                 <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>听发音</span></button>
+               </div>
+             </div>`;
+
+        if (!reviewAnswered) {
+          actionArea = `
+            <form class="spell-wrap" id="spellForm">
+              ${hintMask ? `<div class="spell-hint-box">${esc(hintMask)}</div>` : ""}
+              <input class="spell-input" id="spellInput" type="text" value="${esc(reviewSpellInput)}" placeholder="输入对应的英文单词..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />
+              <div class="spell-actions">
+                <button type="button" class="cbtn" id="btnSpellHint">首字母提示</button>
+                <button type="button" class="cbtn" id="btnSpellGiveUp">不会，看答案</button>
+                <button type="submit" class="primary-btn" id="btnSpellSubmit">提交答案</button>
+              </div>
+            </form>`;
+        } else {
+          const isYes = reviewLastChoice === "yes";
+          actionArea = `
+            <div class="review-result reveal-anim">
+              <div class="outcome-pill ${isYes ? "yes" : "no"}">
+                ${isYes ? SVG.check : SVG.bookmark}
+                <span>${isYes ? "拼写正确！" : `拼写有误${reviewPickedKey ? `（你输入：${esc(reviewPickedKey)}）` : ""} · 已入「记不住」`}</span>
+              </div>
+              <div class="review-meaning-card">
+                <div class="zh-box">${formatZhHtml(target.zh)}</div>
+                ${renderReviewExampleBlock(target)}
+                ${renderReviewVarBlock(target)}
+              </div>
+              <div class="review-after-btns">
+                <button type="button" class="review-fix-btn" id="btnRevFlip">
+                  ${isYes ? "其实记不牢，放记不住" : "手误了，其实我会"}
+                </button>
+                <button type="button" class="primary-btn" id="btnRevNext">${obj.queue.length ? "下一个 →" : "查看本轮结果 →"}</button>
+              </div>
+            </div>`;
+        }
       }
 
       const undoDisabled = !hist.length;
@@ -3676,6 +4974,7 @@
       const countText = reviewAnswered ? `${obj.done} / ${obj.total}` : `剩余 ${obj.queue.length}`;
 
       body.innerHTML = `
+        ${modeBarHtml}
         <div class="review-prog-track"><div class="review-prog-fill" style="width:${pct}%"></div></div>
         <div class="review-card ${animateCard ? "card-anim" : ""}">
           <div class="review-meta">
@@ -3690,73 +4989,142 @@
               </button>
             </span>
           </div>
-          <div class="review-word-area">
-            <div class="review-word">${esc(target.word)}</div>
-            <div class="review-phon-row">
-              <span>${esc(target.phonetic || "")}</span>
-              ${target.note ? `<span class="note-pill">${esc(target.note)}</span>` : ""}
-              ${hasVars && !reviewAnswered && !reviewUncertain ? `<span class="note-pill">含 ${target.variants.length} 变体</span>` : ""}
-              <button type="button" class="review-spk" id="btnRevSpeak">${SVG.speakerSm}<span>发音</span></button>
-            </div>
-          </div>
+          ${promptArea}
           ${actionArea}
         </div>
         <div class="review-foot-nav">
           <button type="button" class="foot-nav-btn" id="btnRevPrev" ${canPrev ? "" : "disabled"}>${SVG.back}<span>上一个词</span></button>
-          <span class="kbd-inline">1 不会 · 2 不确定 · 3 会 · [ 上一词 · R 读音 · Z 撤销</span>
+          <span class="kbd-inline">${kbdText}</span>
           ${!reviewAnswered ? `<button type="button" class="foot-nav-btn" id="btnRevSkip">跳过此词 →</button>` : `<span></span>`}
         </div>`;
+
+      if (mode === "spelling" && !reviewAnswered) {
+        const inp = document.getElementById("spellInput");
+        if (inp) setTimeout(() => inp.focus(), 30);
+      }
     }
 
-    function answerReview(choice) {
+    function recordReviewOutcome(choice, opts = {}) {
       const obj = getActiveReviewObj();
-      if (reviewLookbackIdx >= 0 || reviewAnswered || !obj.queue.length) return;
-      const wasUncertain = reviewUncertain;
-      reviewUncertain = false;
-
-      if (choice === "yes") SoundFX.remember();
-      else SoundFX.hard();
-
+      if (reviewLookbackIdx >= 0 || reviewAnswered || !obj.queue.length) return null;
       const b = curBook();
+      const sets = curBookSets();
       const key = obj.queue.shift();
       const prevStatus = getWordStatus(b.key, key);
+      const prevSrs = sets.srs[key] ? [...sets.srs[key]] : null;
 
-      setWordStatus(b.key, key, choice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
+      setWordStatus(b.key, key, choice === "yes" ? "remembered" : "hard", {
+        syncRound: false,
+        save: false,
+        afterReview: true,
+        countDaily: "review"
+      });
       obj.done++;
       if (choice === "yes") obj.stats.yes++;
-      else obj.stats.no++;
+      else {
+        obj.stats.no++;
+        if (Array.isArray(obj.missedKeys) && !obj.missedKeys.includes(key)) obj.missedKeys.push(key);
+      }
       if (reviewScope === "round") obj.total = obj.done + obj.queue.length;
 
       if (!Array.isArray(obj.history)) obj.history = [];
-      obj.history.push({ key, prevStatus, choice });
+      obj.history.push({ key, prevStatus, choice, prevSrs });
       if (obj.history.length > REVIEW_HISTORY_LIMIT) {
         obj.history = obj.history.slice(-REVIEW_HISTORY_LIMIT);
       }
       saveBookState();
+      return { key, prevStatus };
+    }
+
+    function answerReview(choice) {
+      const wasUncertain = reviewUncertain;
+      reviewUncertain = false;
+      const outcome = recordReviewOutcome(choice);
+      if (!outcome) return;
+
+      if (choice === "yes") SoundFX.remember();
+      else SoundFX.hard();
 
       if (wasUncertain) {
+        const obj = getActiveReviewObj();
         showToast(choice === "yes" ? "已标为「已记住」" : "已放入「记不住」");
         if (!obj.queue.length) SoundFX.complete();
-        reviewAnswered = false;
-        reviewActiveKey = null;
-        reviewActivePrevStatus = "";
-        reviewLastChoice = null;
-        reviewShowVariants = false;
+        resetQuestionUiState();
         renderHeader();
         renderReviewCard(true);
-        const nextKey = getActiveReviewKey();
-        const w = nextKey ? curBook().byKey.get(nextKey) : null;
-        if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
+        triggerQuestionAudioIfNeeded();
         return;
       }
 
       reviewAnswered = true;
-      reviewActiveKey = key;
-      reviewActivePrevStatus = prevStatus;
+      reviewActiveKey = outcome.key;
+      reviewActivePrevStatus = outcome.prevStatus;
       reviewLastChoice = choice;
       reviewShowVariants = false;
       renderHeader();
       renderReviewCard(false);
+    }
+
+    function submitObjectiveChoice(pickedKey) {
+      const obj = getActiveReviewObj();
+      if (reviewLookbackIdx >= 0 || reviewAnswered || !obj.queue.length) return;
+      const key = obj.queue[0];
+      const isRight = pickedKey === key;
+      const choice = isRight ? "yes" : "no";
+      const outcome = recordReviewOutcome(choice);
+      if (!outcome) return;
+
+      if (isRight) SoundFX.remember();
+      else SoundFX.hard();
+
+      reviewAnswered = true;
+      reviewActiveKey = outcome.key;
+      reviewActivePrevStatus = outcome.prevStatus;
+      reviewLastChoice = choice;
+      reviewLastCorrect = isRight;
+      reviewPickedKey = pickedKey;
+      reviewShowVariants = false;
+      renderHeader();
+      renderReviewCard(false);
+
+      const target = curBook().byKey.get(outcome.key);
+      if (target && (prefs.quizMode === "zh2en" || prefs.quizMode === "listen")) {
+        speakSingle(target.word);
+      }
+    }
+
+    function submitSpellingAnswer(giveUp = false) {
+      const obj = getActiveReviewObj();
+      if (reviewLookbackIdx >= 0 || reviewAnswered || !obj.queue.length) return;
+      const b = curBook();
+      const key = obj.queue[0];
+      const target = b.byKey.get(key);
+      if (!target) return;
+      const inp = document.getElementById("spellInput");
+      const rawTyped = inp ? inp.value.trim() : reviewSpellInput.trim();
+      if (!giveUp && !rawTyped) {
+        if (inp) inp.focus();
+        return;
+      }
+      const accepted = getAcceptedSpellings(target);
+      const isRight = !giveUp && accepted.has(normalizeSpell(rawTyped));
+      const choice = isRight ? "yes" : "no";
+      const outcome = recordReviewOutcome(choice);
+      if (!outcome) return;
+
+      if (isRight) SoundFX.remember();
+      else SoundFX.hard();
+
+      reviewAnswered = true;
+      reviewActiveKey = outcome.key;
+      reviewActivePrevStatus = outcome.prevStatus;
+      reviewLastChoice = choice;
+      reviewLastCorrect = isRight;
+      reviewPickedKey = giveUp ? "" : rawTyped;
+      reviewShowVariants = false;
+      renderHeader();
+      renderReviewCard(false);
+      speakSingle(target.word);
     }
 
     function applyFlippedHistoryEntry(obj, entry, nextChoice) {
@@ -3770,7 +5138,11 @@
         obj.stats.yes++;
       }
       entry.choice = nextChoice;
-      setWordStatus(curBook().key, entry.key, nextChoice === "yes" ? "remembered" : "hard", { syncRound: false, save: false });
+      setWordStatus(curBook().key, entry.key, nextChoice === "yes" ? "remembered" : "hard", {
+        syncRound: false,
+        save: false,
+        afterReview: true
+      });
       saveBookState();
     }
 
@@ -3806,11 +5178,7 @@
         reviewLookbackIdx--;
       } else if (reviewAnswered) {
         if (hist.length < 2) return;
-        reviewAnswered = false;
-        reviewActiveKey = null;
-        reviewActivePrevStatus = "";
-        reviewLastChoice = null;
-        reviewUncertain = false;
+        resetQuestionUiState();
         reviewLookbackIdx = hist.length - 2;
       } else {
         if (!hist.length) return;
@@ -3844,16 +5212,9 @@
       const obj = getActiveReviewObj();
       if (!obj.queue.length && obj.done > 0) SoundFX.complete();
       reviewLookbackIdx = -1;
-      reviewAnswered = false;
-      reviewActiveKey = null;
-      reviewActivePrevStatus = "";
-      reviewLastChoice = null;
-      reviewUncertain = false;
-      reviewShowVariants = false;
+      resetQuestionUiState();
       renderReviewCard(true);
-      const nextKey = getActiveReviewKey();
-      const w = nextKey ? curBook().byKey.get(nextKey) : null;
-      if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
+      triggerQuestionAudioIfNeeded();
     }
 
     function skipReviewWord() {
@@ -3865,12 +5226,9 @@
         obj.queue.push(obj.queue.shift());
         if (reviewScope === "round") saveBookState();
       }
-      reviewUncertain = false;
-      reviewShowVariants = false;
+      resetQuestionUiState();
       renderReviewCard(true);
-      const nextKey = getActiveReviewKey();
-      const w = nextKey ? curBook().byKey.get(nextKey) : null;
-      if (prefs.reviewAutoSpeak && w) speakSingle(w.word);
+      triggerQuestionAudioIfNeeded();
     }
 
     function undoReview() {
@@ -3879,7 +5237,13 @@
       const last = obj.history.pop();
       SoundFX.undo();
 
-      setWordStatus(curBook().key, last.key, last.prevStatus, { syncRound: false, save: false });
+      const bKey = curBook().key;
+      setWordStatus(bKey, last.key, last.prevStatus, { syncRound: false, save: false, touchSrs: false });
+      const sets = curBookSets();
+      if (last.prevSrs && Array.isArray(last.prevSrs)) sets.srs[last.key] = [...last.prevSrs];
+      else if (last.prevStatus === "") delete sets.srs[last.key];
+      recordDailyProgress(bKey, "review", -1);
+
       if (!obj.queue.includes(last.key)) obj.queue.unshift(last.key);
       obj.done = Math.max(0, obj.done - 1);
       if (last.choice === "yes") obj.stats.yes = Math.max(0, obj.stats.yes - 1);
@@ -3888,21 +5252,18 @@
       saveBookState();
 
       reviewLookbackIdx = -1;
-      reviewAnswered = false;
-      reviewActiveKey = null;
-      reviewActivePrevStatus = "";
-      reviewLastChoice = null;
-      reviewUncertain = false;
-      reviewShowVariants = false;
+      resetQuestionUiState();
       renderHeader();
       renderReviewCard(true);
       showToast("已撤销上一题");
+      triggerQuestionAudioIfNeeded();
     }
 
     // Screen 6: Category Folders (分类词本)
     function renderFoldersScreen() {
       const b = curBook();
       const sets = curBookSets();
+      const studiedTotal = getStudiedTotal(b.key);
 
       document.getElementById("screenFolders").innerHTML = `
         <div class="folder-list">
@@ -3958,16 +5319,27 @@
         </div>
 
         <div class="sec-head" style="margin-top:18px;">
-          <span class="sec-title">批量整理</span>
+          <span class="sec-title">批量整理与导出</span>
         </div>
-        <button type="button" class="hub-card" data-folder-act="open-import">
-          <div class="hub-icon slate">${SVG.upload}</div>
-          <div class="hub-main">
-            <div class="hub-title" style="font-size:15px;">批量导入已学单词</div>
-            <div class="hub-sub">粘贴认识的单词列表，默认帮你标成「学过待测」</div>
-          </div>
-          <div class="hub-right">${SVG.chevRight}</div>
-        </button>
+        <div class="drill-grid">
+          <button type="button" class="hub-card" data-folder-act="open-export">
+            <div class="hub-icon indigo">${SVG.download}</div>
+            <div class="hub-main">
+              <div class="hub-title" style="font-size:15px;">导出词表 / 打印 PDF</div>
+              <div class="hub-sub num">当前已学 ${studiedTotal} 词 · 支持 PDF、表格和纯文本</div>
+            </div>
+            <div class="hub-right">${SVG.chevRight}</div>
+          </button>
+
+          <button type="button" class="hub-card" data-folder-act="open-import">
+            <div class="hub-icon slate">${SVG.upload}</div>
+            <div class="hub-main">
+              <div class="hub-title" style="font-size:15px;">批量导入已学单词</div>
+              <div class="hub-sub">粘贴认识的单词列表，默认帮你标成「学过待测」</div>
+            </div>
+            <div class="hub-right">${SVG.chevRight}</div>
+          </button>
+        </div>
       `;
     }
 
@@ -3985,13 +5357,6 @@
             : `<button type="button" class="mact-btn" data-set-act="ask-reshuffle">重新洗牌未学词分组（保持已学在前）</button>`)
         : "";
 
-      const resetHtml = settingsConfirmMode === "reset"
-        ? `<div class="mact-row">
-             <button type="button" class="mact-btn" data-set-act="cancel-confirm">取消</button>
-             <button type="button" class="mact-btn danger" data-set-act="do-reset">确认清空 ${b.name}？</button>
-           </div>`
-        : `<button type="button" class="mact-btn danger" data-set-act="ask-reset">清空当前词库全部进度（${b.name}）</button>`;
-
       document.getElementById("screenSettings").innerHTML = `
         <div class="sec-head first"><span class="sec-title">声音与跟读手感</span></div>
         <div class="settings-group">
@@ -4003,7 +5368,7 @@
             </div>
           </div>
           <div>
-            <div class="set-row-label">默认真人发音口音</div>
+            <div class="set-row-label">默认真人发音口音（音标同步切换）</div>
             <div class="seg-bar cols-2">
               <button type="button" class="${prefs.accent === "uk" ? "active" : ""}" data-set-accent="uk">真人英音</button>
               <button type="button" class="${prefs.accent === "us" ? "active" : ""}" data-set-accent="us">真人美音</button>
@@ -4032,8 +5397,14 @@
           </div>
         </div>
 
-        <div class="sec-head"><span class="sec-title">外观与分组排序</span></div>
+        <div class="sec-head"><span class="sec-title">复习计划、外观与分组排序</span></div>
         <div class="settings-group">
+          <div>
+            <div class="set-row-label">每日学习 / 复习目标</div>
+            <div class="seg-bar cols-4">
+              ${[20, 30, 50, 80].map(g => `<button type="button" class="${prefs.dailyGoal === g ? "active" : ""}" data-set-goal="${g}">${g} 词</button>`).join("")}
+            </div>
+          </div>
           <div class="mact-row">
             <button type="button" class="mact-btn" data-set-act="toggle-theme">
               ${prefs.theme === "dark" ? SVG.sun : SVG.moon}
@@ -4047,8 +5418,11 @@
           ${reshuffleHtml}
         </div>
 
-        <div class="sec-head"><span class="sec-title">批量导入已学词 & 进度管理</span></div>
+        <div class="sec-head"><span class="sec-title">导出词表、批量导入 & 进度管理</span></div>
         <div class="settings-group">
+          <button type="button" class="mact-btn" data-set-act="open-export">
+            ${SVG.download}<span>导出词表（打印 / PDF / CSV / TXT）</span>
+          </button>
           <div class="import-box">
             <div style="font-size:12.5px;color:var(--text-2);">把认识或已学过的单词粘贴在下面（支持空格、逗号或换行）：</div>
             <div class="seg-bar cols-2">
@@ -4059,7 +5433,7 @@
             ${settingsImportMsg ? `<div class="import-msg">${esc(settingsImportMsg)}</div>` : ""}
             <button type="button" class="primary-btn" data-set-act="import-apply">一键导入标记到「${b.name}」</button>
           </div>
-          ${resetHtml}
+          <button type="button" class="mact-btn danger" data-set-act="ask-reset-modal">清空当前词库全部进度（${b.name}）</button>
         </div>
 
         ${cloudEnabled ? `
@@ -4074,8 +5448,185 @@
       `;
     }
 
+    // Confirmation Modal & Wordlist Export (PDF Print / CSV / TXT)
+    function openConfirmModal(action) {
+      confirmModalAction = action;
+      const b = curBook();
+      const studiedTotal = getStudiedTotal(b.key);
+      const modal = document.getElementById("confirmModal");
+      document.getElementById("confirmModalCard").innerHTML = `
+        <div class="modal-head">
+          <div style="display:flex;align-items:center;gap:10px;color:var(--red-text);">
+            ${SVG.alertTriangle}
+            <span class="modal-title" id="confirmModalTitle">确认清空「${esc(b.name)}」进度？</span>
+          </div>
+        </div>
+        <div class="modal-desc">
+          将清空当前词库下的 <strong class="num">${studiedTotal}</strong> 个已学单词、记不住列表与艾宾浩斯复习记录，并同步到云端，操作后无法恢复。
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="cbtn" id="btnConfirmCancel">取消</button>
+          <button type="button" class="danger-btn" id="btnConfirmDo">确认清空</button>
+        </div>`;
+      modal.classList.remove("hidden");
+      setTimeout(() => document.getElementById("btnConfirmCancel")?.focus(), 20);
+    }
+
+    function closeConfirmModal() {
+      confirmModalAction = null;
+      document.getElementById("confirmModal").classList.add("hidden");
+    }
+
+    function getExportWords(scope = exportScope) {
+      const b = curBook();
+      const sets = curBookSets();
+      if (scope === "hard") return b.words.filter(w => sets.hard.has(wKeyOf(w)));
+      if (scope === "studied") return b.words.filter(w => sets.studied.has(wKeyOf(w)));
+      if (scope === "remembered") return b.words.filter(w => sets.remembered.has(wKeyOf(w)));
+      if (scope === "current") return getVisibleWords();
+      return b.words.filter(w => getWordStatus(b.key, wKeyOf(w)) !== "");
+    }
+
+    function getExportScopeLabel(scope = exportScope) {
+      if (scope === "hard") return "记不住的词";
+      if (scope === "studied") return "学过待测";
+      if (scope === "remembered") return "已记住";
+      if (scope === "current") return getListViewTitle();
+      return "全部已学词";
+    }
+
+    function renderExportModal() {
+      const b = curBook();
+      const showCurrent = currentScreen === "list";
+      const scopes = [
+        { id: "all-learned", label: "全部已学词" },
+        { id: "hard", label: "记不住" },
+        { id: "studied", label: "学过待测" },
+        { id: "remembered", label: "已记住" }
+      ];
+      if (showCurrent) scopes.unshift({ id: "current", label: `当前词表 (${getListViewTitle()})` });
+      if (!scopes.some(s => s.id === exportScope)) exportScope = showCurrent ? "current" : "all-learned";
+
+      const words = getExportWords(exportScope);
+      document.getElementById("exportModalCard").innerHTML = `
+        <div class="modal-head">
+          <span class="modal-title" id="exportModalTitle">导出 ${esc(b.name)} 词表</span>
+          <button type="button" class="search-clear" id="btnExportClose" style="position:static;" aria-label="关闭">${SVG.close}</button>
+        </div>
+        <div class="export-opts">
+          ${scopes.map(s => `<button type="button" class="cbtn compact ${exportScope === s.id ? "on" : ""}" data-exp-scope="${s.id}">${esc(s.label)}</button>`).join("")}
+        </div>
+        <div style="font-size:13px;color:var(--text-2);">
+          当前范围共 <strong class="num">${words.length}</strong> 个单词（按词表顺序导出）
+        </div>
+        <label class="export-check">
+          <input type="checkbox" id="chkExportEx" ${exportIncludeExamples ? "checked" : ""} />
+          <span>包含英文例句与中文翻译</span>
+        </label>
+        <div class="export-btns">
+          <button type="button" class="primary-btn" id="btnExpPrint" ${words.length ? "" : "disabled"}>
+            ${SVG.printer}<span>打印 / 存为 PDF</span>
+          </button>
+          <div class="mact-row">
+            <button type="button" class="mact-btn" id="btnExpCsv" ${words.length ? "" : "disabled"}>
+              ${SVG.download}<span>导出表格 (.csv)</span>
+            </button>
+            <button type="button" class="mact-btn" id="btnExpTxt" ${words.length ? "" : "disabled"}>
+              ${SVG.download}<span>导出文本 (.txt)</span>
+            </button>
+          </div>
+        </div>`;
+    }
+
+    function openExportModal(defaultScope = null) {
+      if (defaultScope) exportScope = defaultScope;
+      else exportScope = currentScreen === "list" ? "current" : "all-learned";
+      renderExportModal();
+      document.getElementById("exportModal").classList.remove("hidden");
+    }
+
+    function closeExportModal() {
+      document.getElementById("exportModal").classList.add("hidden");
+    }
+
+    function downloadBlob(filename, content, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 300);
+    }
+
+    function runExportPrint() {
+      const words = getExportWords(exportScope);
+      if (!words.length) return;
+      const b = curBook();
+      const scopeName = getExportScopeLabel(exportScope);
+      const dateStr = new Date().toLocaleDateString("zh-CN");
+      document.getElementById("printSheet").innerHTML = `
+        <div class="ps-head">
+          <span class="ps-title">${esc(b.name)} · ${esc(scopeName)}</span>
+          <span class="ps-meta">共 ${words.length} 词 · ${esc(dateStr)}</span>
+        </div>
+        <div class="ps-grid ${exportIncludeExamples ? "single" : ""}">
+          ${words.map((w, i) => `
+            <div class="ps-item">
+              <div class="ps-top">
+                <span class="ps-num">${i + 1}.</span>
+                <span class="ps-word">${esc(w.word)}</span>
+                <span class="ps-phon">${esc(getPhonetic(w))}</span>
+              </div>
+              <div class="ps-zh">${esc(w.zh)}</div>
+              ${exportIncludeExamples && w.example ? `<div class="ps-ex">${esc(w.example)} — ${esc(w.exampleZh || "")}</div>` : ""}
+            </div>`).join("")}
+        </div>`;
+      closeExportModal();
+      setTimeout(() => window.print(), 80);
+    }
+
+    function runExportCsv() {
+      const words = getExportWords(exportScope);
+      if (!words.length) return;
+      const b = curBook();
+      const statusText = { studied: "学过待测", remembered: "已记住", hard: "记不住", "": "未学" };
+      const csvEsc = v => `"${String(v || "").replace(/"/g, '""')}"`;
+      const header = exportIncludeExamples
+        ? ["编号", "单词", "英式音标", "美式音标", "释义", "例句", "例句翻译", "状态"]
+        : ["编号", "单词", "英式音标", "美式音标", "释义", "状态"];
+      const rows = [header.map(csvEsc).join(",")];
+      words.forEach((w, i) => {
+        const st = statusText[getWordStatus(b.key, wKeyOf(w))] || "未学";
+        const cols = exportIncludeExamples
+          ? [i + 1, w.word, w.phonetic || "", w.phoneticUs || "", w.zh, w.example || "", w.exampleZh || "", st]
+          : [i + 1, w.word, w.phonetic || "", w.phoneticUs || "", w.zh, st];
+        rows.push(cols.map(csvEsc).join(","));
+      });
+      const scopeName = getExportScopeLabel(exportScope);
+      downloadBlob(`${b.name}-${scopeName}.csv`, "\uFEFF" + rows.join("\r\n"), "text/csv;charset=utf-8");
+      showToast(`已导出 ${words.length} 词 CSV`);
+    }
+
+    function runExportTxt() {
+      const words = getExportWords(exportScope);
+      if (!words.length) return;
+      const b = curBook();
+      const scopeName = getExportScopeLabel(exportScope);
+      const lines = [`${b.name} · ${scopeName}（共 ${words.length} 词）`, ""];
+      words.forEach((w, i) => {
+        lines.push(`${i + 1}. ${w.word} ${getPhonetic(w)}  ${w.zh}`);
+        if (exportIncludeExamples && w.example) {
+          lines.push(`   例：${w.example}${w.exampleZh ? "  " + w.exampleZh : ""}`);
+        }
+      });
+      downloadBlob(`${b.name}-${scopeName}.txt`, lines.join("\n"), "text/plain;charset=utf-8");
+      showToast(`已导出 ${words.length} 词 TXT`);
+    }
+
     // List Actions
-    function openListView(viewVal, folder = null, filterOverride = null) {
+    function openListView(viewVal, folder = null, filterOverride = null, navOpts = {}) {
       activeFolderView = folder;
       if (!folder) {
         const bp = curBookPrefs();
@@ -4089,7 +5640,7 @@
       inGroupSig = "";
       focusedWordKey = null;
       listLimit = LIST_CHUNK;
-      navigateTo("list");
+      navigateTo("list", { replace: Boolean(navOpts.replace) });
     }
 
     function selectBook(bookKey) {
@@ -4114,7 +5665,7 @@
       const bKey = curBook().key;
       const cur = getWordStatus(bKey, key);
       const next = (cur === "studied" || cur === "remembered") ? "" : "studied";
-      setWordStatus(bKey, key, next);
+      setWordStatus(bKey, key, next, { countDaily: next === "studied" ? "learn" : null });
       if (next === "studied") {
         SoundFX.markStudied();
         showToast("已标为「学过待测」");
@@ -4192,7 +5743,13 @@
         SoundFX.tap();
         prefs.accent = prefs.accent === "uk" ? "us" : "uk";
         savePrefs();
-        renderHeader();
+        if (searchOpen && document.getElementById("searchInput").value.trim()) {
+          renderHeader();
+          renderSearchResults();
+        } else {
+          renderActiveScreen(false);
+          if (currentScreen === "list" && autoActive) renderPlayerBar();
+        }
         const revKey = currentScreen === "review" ? getActiveReviewKey() : null;
         if (revKey && curBook().byKey.has(revKey)) speakSingle(curBook().byKey.get(revKey).word);
         else if (focusedWordKey && curBook().byKey.has(focusedWordKey)) speakSingle(curBook().byKey.get(focusedWordKey).word, focusedWordKey);
@@ -4221,27 +5778,33 @@
 
     // Screen 1: Home Event Delegation
     document.getElementById("screenHome").addEventListener("click", (e) => {
-      const resumeBtn = e.target.closest('[data-home-act="resume-group"]');
-      if (resumeBtn) {
+      const actBtn = e.target.closest("[data-home-act]");
+      if (actBtn) {
         e.stopPropagation();
-        const bp = curBookPrefs();
-        openListView(typeof bp.view === "number" ? bp.view : 1, null, "all");
+        const act = actBtn.dataset.homeAct;
+        if (act === "resume-group") {
+          const bp = curBookPrefs();
+          openListView(typeof bp.view === "number" ? bp.view : 1, null, "all");
+        } else if (act === "start-due") {
+          prefs.reviewScope = "due";
+          savePrefs();
+          navigateTo("review", { scope: "due" });
+        } else if (act === "start-quick10") {
+          prefs.reviewScope = "quick10";
+          savePrefs();
+          navigateTo("review", { scope: "quick10" });
+        }
         return;
       }
       const statBtn = e.target.closest("[data-home-stat]");
       if (statBtn) {
         const st = statBtn.dataset.homeStat;
-        if (st === "todo") {
-          navigateTo("groups");
-        } else {
-          openListView(st, st, null);
-        }
+        if (st === "todo") navigateTo("groups");
+        else openListView(st, st, null);
         return;
       }
       const navCard = e.target.closest("[data-nav]");
-      if (navCard) {
-        navigateTo(navCard.dataset.nav);
-      }
+      if (navCard) navigateTo(navCard.dataset.nav);
     });
     document.getElementById("screenHome").addEventListener("keydown", (e) => {
       if ((e.key === "Enter" || e.key === " ") && e.target.matches('.hub-card[data-nav]')) {
@@ -4279,6 +5842,34 @@
       renderListControlBar();
       renderListRows();
       renderPlayerBar();
+    };
+
+    document.getElementById("btnShowExamples").onclick = () => {
+      SoundFX.tap();
+      prefs.showExamples = !prefs.showExamples;
+      savePrefs();
+      renderListControlBar();
+      renderListRows();
+    };
+
+    document.getElementById("btnPrevGroup").onclick = () => {
+      const bp = curBookPrefs();
+      if (!activeFolderView && typeof bp.view === "number" && bp.view > 1) {
+        openListView(bp.view - 1, null, "all", { replace: true });
+      }
+    };
+
+    document.getElementById("btnNextGroup").onclick = () => {
+      const b = curBook();
+      const bp = curBookPrefs();
+      if (!activeFolderView && typeof bp.view === "number" && bp.view < b.groups.length) {
+        openListView(bp.view + 1, null, "all", { replace: true });
+      }
+    };
+
+    document.getElementById("btnListExport").onclick = () => {
+      SoundFX.tap();
+      openExportModal("current");
     };
 
     document.getElementById("btnExpandAllVars").onclick = () => {
@@ -4331,6 +5922,10 @@
       if (action === "speak") {
         const w = curBook().byKey.get(key);
         if (w) speakSingle(w.word, key);
+      } else if (action === "speak-ex") {
+        e.stopPropagation();
+        const w = curBook().byKey.get(key);
+        if (w && w.example) speakSentence(w.example, "ex:" + key);
       } else if (action === "toggle-reveal") {
         toggleReveal(key);
       } else if (action === "toggle-var-reveal") {
@@ -4361,10 +5956,13 @@
         listLimit += LIST_CHUNK;
         if (searchOpen && document.getElementById("searchInput").value.trim()) renderSearchResults();
         else renderListRows();
+      } else if (action === "prev-group") {
+        const bp = curBookPrefs();
+        if (typeof bp.view === "number" && bp.view > 1) openListView(bp.view - 1, null, "all", { replace: true });
       } else if (action === "next-group") {
         const b = curBook();
         const bp = curBookPrefs();
-        if (typeof bp.view === "number" && bp.view < b.groups.length) openListView(bp.view + 1, null, "all");
+        if (typeof bp.view === "number" && bp.view < b.groups.length) openListView(bp.view + 1, null, "all", { replace: true });
       } else if (action === "go-groups") {
         activeFolderView = null;
         navigateTo("groups");
@@ -4384,6 +5982,7 @@
     }
 
     document.getElementById("listContainer").addEventListener("click", handleWordListContainerClick);
+    document.getElementById("listPager").addEventListener("click", handleWordListContainerClick);
     document.getElementById("searchResultsSection").addEventListener("click", handleWordListContainerClick);
 
     // Mini-Player Controls
@@ -4407,11 +6006,23 @@
 
     // Screen 4: Review Hub Events
     document.getElementById("screenReviewHub").addEventListener("click", (e) => {
+      const modeBtn = e.target.closest("[data-hub-mode]");
+      if (modeBtn) {
+        SoundFX.tap();
+        prefs.quizMode = modeBtn.dataset.hubMode;
+        savePrefs();
+        renderReviewHubScreen();
+        return;
+      }
       const actEl = e.target.closest("[data-hub-act]");
       if (!actEl) return;
       const act = actEl.dataset.hubAct;
       if (act === "to-groups") {
         navigateTo("groups");
+      } else if (act === "start-due") {
+        prefs.reviewScope = "due";
+        savePrefs();
+        navigateTo("review", { scope: "due" });
       } else if (act === "next-round") {
         prefs.reviewScope = "round";
         savePrefs();
@@ -4421,6 +6032,10 @@
         prefs.reviewScope = "round";
         savePrefs();
         navigateTo("review", { scope: "round" });
+      } else if (act === "drill-quick10") {
+        prefs.reviewScope = "quick10";
+        savePrefs();
+        navigateTo("review", { scope: "quick10" });
       } else if (act === "drill-hard") {
         prefs.reviewScope = "hard";
         savePrefs();
@@ -4432,12 +6047,65 @@
       }
     });
 
-    // Screen 5: Review Flashcard Events
+    // Screen 5: Review & Quiz Stage Events
+    document.getElementById("reviewBody").addEventListener("input", (e) => {
+      if (e.target.id === "spellInput") reviewSpellInput = e.target.value;
+    });
+    document.getElementById("reviewBody").addEventListener("submit", (e) => {
+      if (e.target.id === "spellForm") {
+        e.preventDefault();
+        submitSpellingAnswer(false);
+      }
+    });
+
     document.getElementById("reviewBody").addEventListener("click", (e) => {
+      const modeBtn = e.target.closest("[data-rev-mode]");
+      if (modeBtn) {
+        const nextMode = modeBtn.dataset.revMode;
+        if (prefs.quizMode !== nextMode) {
+          SoundFX.tap();
+          prefs.quizMode = nextMode;
+          reviewOptionsSig = "";
+          reviewOptions = [];
+          reviewUncertain = false;
+          reviewSpellHintLevel = 0;
+          savePrefs();
+          renderReviewCard(false);
+          triggerQuestionAudioIfNeeded();
+        }
+        return;
+      }
+
+      const pickBtn = e.target.closest("[data-quiz-pick]");
+      if (pickBtn) {
+        submitObjectiveChoice(pickBtn.dataset.quizPick);
+        return;
+      }
+
+      const exBtn = e.target.closest("[data-rex]");
+      if (exBtn) {
+        speakSentence(exBtn.dataset.rex, exBtn.dataset.exKey || null);
+        return;
+      }
+
       if (e.target.closest("#btnRevSpeak")) {
         const revKey = getActiveReviewKey();
         const w = revKey ? curBook().byKey.get(revKey) : null;
         if (w) speakSingle(w.word);
+      } else if (e.target.closest("#btnRevListenSlow")) {
+        SoundFX.tap();
+        prefs.slow = !prefs.slow;
+        savePrefs();
+        renderReviewCard(false);
+        const revKey = getActiveReviewKey();
+        const w = revKey ? curBook().byKey.get(revKey) : null;
+        if (w) speakSingle(w.word);
+      } else if (e.target.closest("#btnSpellHint")) {
+        SoundFX.tap();
+        reviewSpellHintLevel = 1;
+        renderReviewCard(false);
+      } else if (e.target.closest("#btnSpellGiveUp")) {
+        submitSpellingAnswer(true);
       } else if (e.target.closest("#btnRevPrev")) {
         goPrevReviewWord();
       } else if (e.target.closest("#btnRevLookbackNext")) {
@@ -4477,6 +6145,11 @@
         startNewMainRound(curBook().key, curBookSets().round.num + 1);
         renderHeader();
         renderReviewCard(true);
+        triggerQuestionAudioIfNeeded();
+      } else if (e.target.closest("[data-rev-act='retry-missed']")) {
+        SoundFX.tap();
+        const missed = (drillSession.missedKeys || []).slice();
+        initReviewSession("quick10", true, missed);
       } else if (e.target.closest("[data-rev-act='restart-drill']")) {
         SoundFX.tap();
         initReviewSession(reviewScope, true);
@@ -4484,6 +6157,11 @@
         navigateTo("review-hub");
       } else if (e.target.closest("[data-rev-act='to-groups']")) {
         navigateTo("groups");
+      } else if (e.target.closest("[data-rev-act='switch-quick10']")) {
+        SoundFX.tap();
+        prefs.reviewScope = "quick10";
+        savePrefs();
+        initReviewSession("quick10", true);
       } else if (e.target.closest("[data-rev-act='switch-round']")) {
         SoundFX.tap();
         prefs.reviewScope = "round";
@@ -4506,6 +6184,11 @@
         prefs.reviewScope = sc;
         savePrefs();
         navigateTo("review", { scope: sc });
+        return;
+      }
+      if (e.target.closest('[data-folder-act="open-export"]')) {
+        SoundFX.tap();
+        openExportModal("all-learned");
         return;
       }
       if (e.target.closest('[data-folder-act="open-import"]')) {
@@ -4560,6 +6243,15 @@
         renderSettingsScreen();
         return;
       }
+      const goalBtn = e.target.closest("[data-set-goal]");
+      if (goalBtn) {
+        SoundFX.tap();
+        prefs.dailyGoal = Number(goalBtn.dataset.setGoal) || 30;
+        savePrefs();
+        renderSettingsScreen();
+        showToast(`每日目标已设为 ${prefs.dailyGoal} 词`);
+        return;
+      }
       const impTgtBtn = e.target.closest("[data-import-target]");
       if (impTgtBtn) {
         SoundFX.tap();
@@ -4609,22 +6301,16 @@
         BOOKS = buildBookCatalog();
         showToast("已重洗未学新词分组");
         renderSettingsScreen();
-      } else if (act === "ask-reset") {
+      } else if (act === "ask-reset-modal") {
         SoundFX.tap();
-        settingsConfirmMode = "reset";
-        renderSettingsScreen();
+        openConfirmModal("reset");
       } else if (act === "cancel-confirm") {
         SoundFX.tap();
         settingsConfirmMode = null;
         renderSettingsScreen();
-      } else if (act === "do-reset") {
+      } else if (act === "open-export") {
         SoundFX.tap();
-        settingsConfirmMode = null;
-        const b = curBook();
-        bookState[b.key] = { studied: new Set(), remembered: new Set(), hard: new Set(), round: mkEmptyRound() };
-        saveBookState();
-        showToast(`已清空 ${b.name} 进度`);
-        renderSettingsScreen();
+        openExportModal("all-learned");
       } else if (act === "import-apply") {
         const ta = document.getElementById("importTextarea");
         settingsImportText = ta ? ta.value : settingsImportText;
@@ -4674,49 +6360,138 @@
       if (e.target.id === "importTextarea") settingsImportText = e.target.value;
     });
 
+    // Confirmation Modal Events
+    document.getElementById("confirmModal").addEventListener("click", (e) => {
+      if (e.target.id === "confirmModal" || e.target.closest("#btnConfirmCancel")) {
+        SoundFX.tap();
+        closeConfirmModal();
+        return;
+      }
+      if (e.target.closest("#btnConfirmDo")) {
+        SoundFX.tap();
+        const act = confirmModalAction;
+        closeConfirmModal();
+        if (act === "reset") {
+          const b = curBook();
+          bookState[b.key] = {
+            studied: new Set(),
+            remembered: new Set(),
+            hard: new Set(),
+            round: mkEmptyRound(),
+            srs: {},
+            daily: mkEmptyDaily()
+          };
+          saveBookState();
+          showToast(`已清空 ${b.name} 进度`);
+          renderActiveScreen(false);
+        }
+      }
+    });
+
+    // Export Modal Events
+    document.getElementById("exportModal").addEventListener("click", (e) => {
+      if (e.target.id === "exportModal" || e.target.closest("#btnExportClose")) {
+        SoundFX.tap();
+        closeExportModal();
+        return;
+      }
+      const scBtn = e.target.closest("[data-exp-scope]");
+      if (scBtn) {
+        SoundFX.tap();
+        exportScope = scBtn.dataset.expScope;
+        renderExportModal();
+        return;
+      }
+      if (e.target.closest("#btnExpPrint")) { SoundFX.tap(); runExportPrint(); }
+      else if (e.target.closest("#btnExpCsv")) { SoundFX.tap(); runExportCsv(); }
+      else if (e.target.closest("#btnExpTxt")) { SoundFX.tap(); runExportTxt(); }
+    });
+    document.getElementById("exportModal").addEventListener("change", (e) => {
+      if (e.target.id === "chkExportEx") exportIncludeExamples = Boolean(e.target.checked);
+    });
+
     // Keyboard Shortcuts
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
-        if (searchOpen) closeSearch();
+        if (!document.getElementById("confirmModal").classList.contains("hidden")) closeConfirmModal();
+        else if (!document.getElementById("exportModal").classList.contains("hidden")) closeExportModal();
+        else if (searchOpen) closeSearch();
         else if (currentScreen === "review" && reviewLookbackIdx >= 0) exitLookback();
         else if (currentScreen !== "home") navigateBack();
         return;
       }
-      const tag = document.activeElement ? document.activeElement.tagName : "";
-      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      if (!document.getElementById("confirmModal").classList.contains("hidden") || !document.getElementById("exportModal").classList.contains("hidden")) {
+        return;
+      }
+      const activeEl = document.activeElement;
+      const tag = activeEl ? activeEl.tagName : "";
+      if (tag === "INPUT" || tag === "TEXTAREA") {
+        if (activeEl && activeEl.id === "spellInput" && e.key === "Enter" && currentScreen === "review" && !reviewAnswered) {
+          e.preventDefault();
+          submitSpellingAnswer(false);
+        }
+        return;
+      }
 
       if (currentScreen === "review") {
+        const mode = prefs.quizMode || "flashcard";
         if (reviewLookbackIdx >= 0) {
           if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
             e.preventDefault(); goPrevReviewWord();
           } else if (e.key === "ArrowRight" || e.code === "Space" || e.key === "Enter") {
             e.preventDefault(); goNextLookbackWord();
           }
-        } else if (!reviewAnswered && !reviewUncertain) {
-          if (e.key === "1" || e.key === "ArrowLeft") {
-            e.preventDefault(); answerReview("no");
-          } else if (e.key === "2" || e.code === "Space" || e.key === "ArrowDown") {
-            e.preventDefault(); SoundFX.unsure(); reviewUncertain = true; reviewShowVariants = false; renderReviewCard(false);
-          } else if (e.key === "3" || e.key === "ArrowRight") {
-            e.preventDefault(); answerReview("yes");
-          } else if (e.key === "Backspace" || e.key === "[") {
-            e.preventDefault(); goPrevReviewWord();
+        } else if (mode === "flashcard") {
+          if (!reviewAnswered && !reviewUncertain) {
+            if (e.key === "1" || e.key === "ArrowLeft") {
+              e.preventDefault(); answerReview("no");
+            } else if (e.key === "2" || e.code === "Space" || e.key === "ArrowDown") {
+              e.preventDefault(); SoundFX.unsure(); reviewUncertain = true; reviewShowVariants = false; renderReviewCard(false);
+            } else if (e.key === "3" || e.key === "ArrowRight") {
+              e.preventDefault(); answerReview("yes");
+            } else if (e.key === "Backspace" || e.key === "[") {
+              e.preventDefault(); goPrevReviewWord();
+            }
+          } else if (!reviewAnswered && reviewUncertain) {
+            if (e.key === "1" || e.key === "ArrowLeft") {
+              e.preventDefault(); answerReview("no");
+            } else if (e.key === "2" || e.key === "3" || e.key === "ArrowRight") {
+              e.preventDefault(); answerReview("yes");
+            } else if (e.key === "Backspace" || e.key === "[") {
+              e.preventDefault(); goPrevReviewWord();
+            }
+          } else {
+            if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
+              e.preventDefault(); advanceReview();
+            } else if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
+              e.preventDefault(); goPrevReviewWord();
+            }
           }
-        } else if (!reviewAnswered && reviewUncertain) {
-          if (e.key === "1" || e.key === "ArrowLeft") {
-            e.preventDefault(); answerReview("no");
-          } else if (e.key === "2" || e.key === "3" || e.key === "ArrowRight") {
-            e.preventDefault(); answerReview("yes");
-          } else if (e.key === "Backspace" || e.key === "[") {
-            e.preventDefault(); goPrevReviewWord();
+        } else if (mode === "en2zh" || mode === "zh2en" || mode === "listen") {
+          if (!reviewAnswered) {
+            const idx = ["1", "2", "3", "4"].indexOf(e.key);
+            if (idx >= 0) {
+              const curKey = getActiveReviewKey();
+              const opts = curKey ? getQuizOptions(curBook().key, curKey) : [];
+              if (opts[idx]) { e.preventDefault(); submitObjectiveChoice(opts[idx].key); }
+            } else if (e.key === "Backspace" || e.key === "[") {
+              e.preventDefault(); goPrevReviewWord();
+            }
+          } else {
+            if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
+              e.preventDefault(); advanceReview();
+            } else if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
+              e.preventDefault(); goPrevReviewWord();
+            }
           }
-        } else {
-          if (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight") {
+        } else if (mode === "spelling") {
+          if (reviewAnswered && (e.code === "Space" || e.key === "Enter" || e.key === "ArrowRight")) {
             e.preventDefault(); advanceReview();
           } else if (e.key === "ArrowLeft" || e.key === "Backspace" || e.key === "[") {
             e.preventDefault(); goPrevReviewWord();
           }
         }
+
         if (e.key.toLowerCase() === "r") {
           const revKey = getActiveReviewKey();
           const w = revKey ? curBook().byKey.get(revKey) : null;

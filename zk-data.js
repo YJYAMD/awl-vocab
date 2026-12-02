@@ -4,8 +4,11 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "wood",
     "note": "",
-    "phonetic": "/wud/",
-    "zh": "n. 木头, 木材, (复)树木, 森林"
+    "phonetic": "/wʊd/",
+    "phoneticUs": "/wʊd/",
+    "zh": "n. 木头, 木材, 树林",
+    "example": "The old table in our kitchen is made of wood.",
+    "exampleZh": "我们厨房里的那张旧桌子是木头做的。"
   },
   {
     "id": 2,
@@ -13,15 +16,21 @@ window.ZK_WORDS = [
     "word": "practice",
     "note": "也作 practise",
     "phonetic": "/ˈpræktɪs/",
-    "zh": "n. 练习"
+    "phoneticUs": "/ˈpræktɪs/",
+    "zh": "n. 练习, 实践, 惯例; v. 练习, 实践",
+    "example": "You need more practice to play the piano well.",
+    "exampleZh": "你需要多加练习才能把钢琴弹好。"
   },
   {
     "id": 3,
     "group": 1,
     "word": "ancient",
     "note": "",
-    "phonetic": "/ˈeɪnʃ(ə)nt/",
-    "zh": "adj. 古代的, 古老的, 过时的, 年老的; n. 古代人, 老人"
+    "phonetic": "/ˈeɪnʃənt/",
+    "phoneticUs": "/ˈeɪnʃənt/",
+    "zh": "adj. 古代的, 古老的",
+    "example": "We learned a lot about ancient Chinese history today.",
+    "exampleZh": "今天我们学了很多关于中国古代历史的知识。"
   },
   {
     "id": 4,
@@ -29,7 +38,10 @@ window.ZK_WORDS = [
     "word": "effort",
     "note": "",
     "phonetic": "/ˈefət/",
-    "zh": "n. 努力, 成就"
+    "phoneticUs": "/ˈefərt/",
+    "zh": "n. 努力, 尽力",
+    "example": "She made a great effort to finish the work on time.",
+    "exampleZh": "她尽了很大努力按时完成了这项工作。"
   },
   {
     "id": 5,
@@ -37,12 +49,16 @@ window.ZK_WORDS = [
     "word": "certain",
     "note": "",
     "phonetic": "/ˈsɜːt(ə)n/",
-    "zh": "adj. （未指明真实名称的）某…, 确定的, 无疑的, 一定会…",
+    "phoneticUs": "/ˈsɜːrt(ə)n/",
+    "zh": "adj. 确定的, 无疑的, 某一个",
+    "example": "I am certain that he will pass the English exam.",
+    "exampleZh": "我确信他会通过这次英语考试。",
     "variants": [
       {
         "word": "certainly",
-        "phonetic": "/ˈsɜːtənlɪ/",
-        "zh": "adv. 当然, 一定, 无疑"
+        "phonetic": "/ˈsɜːt(ə)nli/",
+        "phoneticUs": "/ˈsɜːrt(ə)nli/",
+        "zh": "adv. 当然, 确定, 无疑"
       }
     ]
   },
@@ -51,13 +67,17 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "create",
     "note": "",
-    "phonetic": "/kriːˈeɪt/",
+    "phonetic": "/kriˈeɪt/",
+    "phoneticUs": "/kriˈeɪt/",
     "zh": "v. 创造, 创作, 造成",
+    "example": "The artist wants to create a painting about nature.",
+    "exampleZh": "这位艺术家想创作一幅关于自然的画作。",
     "variants": [
       {
         "word": "creative",
         "phonetic": "/kriˈeɪtɪv/",
-        "zh": "adj. 创造性的， 具有创造力的"
+        "phoneticUs": "/kriˈeɪtɪv/",
+        "zh": "adj. 创造性的, 有创造力的"
       }
     ]
   },
@@ -66,13 +86,17 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "produce",
     "note": "",
-    "phonetic": "/prəˈdjuːs; (US) -ˈduːs/",
-    "zh": "vt. 生产, 制造",
+    "phonetic": "/prəˈdjuːs/",
+    "phoneticUs": "/prəˈduːs/",
+    "zh": "v. 生产, 制造, 产生; n. 农产品",
+    "example": "This factory can produce thousands of bicycles every month.",
+    "exampleZh": "这家工厂每个月能生产数千辆自行车。",
     "variants": [
       {
         "word": "product",
         "phonetic": "/ˈprɒdʌkt/",
-        "zh": "n. 产品， 产物,  乘积"
+        "phoneticUs": "/ˈprɑːdʌkt/",
+        "zh": "n. 产品, 制品, 产物"
       }
     ]
   },
@@ -82,12 +106,16 @@ window.ZK_WORDS = [
     "word": "solve",
     "note": "",
     "phonetic": "/sɒlv/",
-    "zh": "v. 解决， 处理,  解答",
+    "phoneticUs": "/sɑːlv/",
+    "zh": "v. 解决, 处理, 解答",
+    "example": "Can you help me solve this difficult math problem?",
+    "exampleZh": "你能帮我解决这道很难的数学题吗？",
     "variants": [
       {
         "word": "solution",
-        "phonetic": "/səˈluːʃn/",
-        "zh": "n. 解决， 解答， 解决办法,  溶液"
+        "phonetic": "/səˈluːʃ(ə)n/",
+        "phoneticUs": "/səˈluːʃ(ə)n/",
+        "zh": "n. 解决办法, 答案, 溶液"
       }
     ]
   },
@@ -96,13 +124,17 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "medicine",
     "note": "",
-    "phonetic": "/ˈmeds(ə)n; ˈmedɪsɪn/",
-    "zh": "n. 药, 医学, 内科, 巫术; v. 用药物治疗, 给…用药",
+    "phonetic": "/ˈmedsn/",
+    "phoneticUs": "/ˈmedɪs(ə)n/",
+    "zh": "n. 药, 医学",
+    "example": "Take this medicine three times a day after meals.",
+    "exampleZh": "这种药每天饭后吃三次。",
     "variants": [
       {
         "word": "medical",
         "phonetic": "/ˈmedɪk(ə)l/",
-        "zh": "adj. 医学的, 药的, 内科的; n. 医生, 体格检查"
+        "phoneticUs": "/ˈmedɪk(ə)l/",
+        "zh": "adj. 医学的, 医疗的"
       }
     ]
   },
@@ -111,8 +143,11 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "secret",
     "note": "",
-    "phonetic": "/ˈsiːkrɪt/",
-    "zh": "n. 秘密, 内情"
+    "phonetic": "/ˈsiːkrət/",
+    "phoneticUs": "/ˈsiːkrət/",
+    "zh": "n. 秘密, 秘诀; adj. 秘密的, 保密的",
+    "example": "Please keep this a secret between the two of us.",
+    "exampleZh": "请为我们俩保守这个秘密。"
   },
   {
     "id": 11,
@@ -120,12 +155,16 @@ window.ZK_WORDS = [
     "word": "run",
     "note": "ran, run",
     "phonetic": "/rʌn/",
-    "zh": "vi. 跑, 奔跑, （颜色）褪色",
+    "phoneticUs": "/rʌn/",
+    "zh": "v. 跑, 奔跑, 经营, 运转; n. 跑步, 赛跑",
+    "example": "I usually run in the park every morning before school.",
+    "exampleZh": "我通常每天早上上学前在公园跑步。",
     "variants": [
       {
         "word": "runner",
         "phonetic": "/ˈrʌnə(r)/",
-        "zh": "n. 赛跑者, 操作者, 滑行装置"
+        "phoneticUs": "/ˈrʌnər/",
+        "zh": "n. 跑步者, 赛跑选手"
       }
     ]
   },
@@ -135,7 +174,10 @@ window.ZK_WORDS = [
     "word": "muscle",
     "note": "",
     "phonetic": "/ˈmʌs(ə)l/",
-    "zh": "n. 肌肉, 体力，力气, 权力，影响力, <非正式>身强力壮的男子（们）; v. 用力搬动, 挤, <美，非正式> 以经济（或政治）压力迫使, 加强"
+    "phoneticUs": "/ˈmʌs(ə)l/",
+    "zh": "n. 肌肉, 体力, 力量",
+    "example": "Doing regular exercise helps make your muscles strong.",
+    "exampleZh": "经常锻炼有助于让你的肌肉变得强壮。"
   },
   {
     "id": 13,
@@ -143,12 +185,16 @@ window.ZK_WORDS = [
     "word": "discover",
     "note": "",
     "phonetic": "/dɪˈskʌvə(r)/",
-    "zh": "vt. 发现",
+    "phoneticUs": "/dɪˈskʌvər/",
+    "zh": "v. 发现, 发觉, 查明",
+    "example": "Scientists hope to discover more planets like the Earth.",
+    "exampleZh": "科学家们希望能发现更多像地球一样的行星。",
     "variants": [
       {
         "word": "discovery",
-        "phonetic": "/dɪˈskʌvərɪ/",
-        "zh": "n. 发现"
+        "phonetic": "/dɪˈskʌvəri/",
+        "phoneticUs": "/dɪˈskʌvəri/",
+        "zh": "n. 发现, 被发现的事物"
       }
     ]
   },
@@ -158,7 +204,10 @@ window.ZK_WORDS = [
     "word": "refuse",
     "note": "",
     "phonetic": "/rɪˈfjuːz/",
-    "zh": "vi. 拒绝, 不愿"
+    "phoneticUs": "/rɪˈfjuːz/",
+    "zh": "v. 拒绝, 回绝",
+    "example": "He refused to give up even after failing twice.",
+    "exampleZh": "即使失败了两次，他仍拒绝放弃。"
   },
   {
     "id": 15,
@@ -166,7 +215,10 @@ window.ZK_WORDS = [
     "word": "speed",
     "note": "",
     "phonetic": "/spiːd/",
-    "zh": "n. 速度; v. （使）加速"
+    "phoneticUs": "/spiːd/",
+    "zh": "n. 速度, 迅速; v. 加速, 快速移动",
+    "example": "The car was moving at a very high speed.",
+    "exampleZh": "那辆汽车当时正以很高的速度行驶。"
   },
   {
     "id": 16,
@@ -174,7 +226,10 @@ window.ZK_WORDS = [
     "word": "polite",
     "note": "",
     "phonetic": "/pəˈlaɪt/",
-    "zh": "adj. 有礼貌的, 有教养的"
+    "phoneticUs": "/pəˈlaɪt/",
+    "zh": "adj. 有礼貌的, 客气的",
+    "example": "It is polite to say thank you when someone helps you.",
+    "exampleZh": "别人帮助你时说声谢谢是有礼貌的。"
   },
   {
     "id": 17,
@@ -182,7 +237,10 @@ window.ZK_WORDS = [
     "word": "receive",
     "note": "",
     "phonetic": "/rɪˈsiːv/",
-    "zh": "v. 收到, 得到"
+    "phoneticUs": "/rɪˈsiːv/",
+    "zh": "v. 收到, 得到, 接待",
+    "example": "I was happy to receive a letter from my pen pal.",
+    "exampleZh": "收到笔友的来信我感到很开心。"
   },
   {
     "id": 18,
@@ -190,7 +248,10 @@ window.ZK_WORDS = [
     "word": "respect",
     "note": "",
     "phonetic": "/rɪˈspekt/",
-    "zh": "n. 尊敬，敬重, 重视，尊重, 方面，着眼点, 问候，敬意（respects）; v. 尊敬，敬佩, 慎重对待，尊重, 遵守, 避免破坏（或干扰）; int. <非正式> 真了不起（因敬重或赞同而发出的感叹）"
+    "phoneticUs": "/rɪˈspekt/",
+    "zh": "n. 尊敬, 尊重, 方面; v. 尊敬, 尊重, 遵守",
+    "example": "We should always respect our parents and teachers.",
+    "exampleZh": "我们应该始终尊重父母和老师。"
   },
   {
     "id": 19,
@@ -198,17 +259,22 @@ window.ZK_WORDS = [
     "word": "teenager",
     "note": "",
     "phonetic": "/ˈtiːneɪdʒə(r)/",
-    "zh": "n. （13～19岁的）青少年, 十几岁的少年",
+    "phoneticUs": "/ˈtiːneɪdʒər/",
+    "zh": "n. 青少年, 十几岁的少年",
+    "example": "Many teenagers enjoy listening to pop music after school.",
+    "exampleZh": "许多青少年放学后喜欢听流行音乐。",
     "variants": [
       {
         "word": "teenage",
         "phonetic": "/ˈtiːneɪdʒ/",
-        "zh": "adj. （用于名词前）十几岁的，青少年的（指13至19岁）, 关于青少年的，面向青少年的"
+        "phoneticUs": "/ˈtiːneɪdʒ/",
+        "zh": "adj. 青少年的, 十几岁的"
       },
       {
         "word": "teen",
-        "phonetic": "/ˈtiːn/",
-        "zh": "adj. 青少年的; n. 少年男女，青少年"
+        "phonetic": "/tiːn/",
+        "phoneticUs": "/tiːn/",
+        "zh": "n. 青少年, 十几岁; adj. 青少年的"
       }
     ]
   },
@@ -218,7 +284,10 @@ window.ZK_WORDS = [
     "word": "bite",
     "note": "bit, bitten",
     "phonetic": "/baɪt/",
-    "zh": "v. 咬，咬伤, 叮，蜇, 卡紧，咬住, 产生不良影响, 接受，相信, 咬饵，上钩, （酸）腐蚀, <非正式>使生气，使烦恼; n. 咬, 一口的量, 咬伤，叮伤, 少量吃的东西，小吃, 寒冷，刺骨, 浓烈的味道, 影响力，感染力, 吞饵，上钩, 咬合, 简短的信息; 【名】 （Bite）（匈）比泰（人名）"
+    "phoneticUs": "/baɪt/",
+    "zh": "v. 咬, 叮, 蛰; n. 咬, 一口",
+    "example": "Be careful not to let that dog bite you.",
+    "exampleZh": "小心别让那只狗咬到你。"
   },
   {
     "id": 21,
@@ -226,7 +295,10 @@ window.ZK_WORDS = [
     "word": "outer",
     "note": "",
     "phonetic": "/ˈaʊtə(r)/",
-    "zh": "adj. 外面的，外部的, 远离中心的，外围的, 客观外界的，非主观的, （尤用于地名）更远的; n. <英>外衣，穿在外面的服饰的一部分, <英>靶子的外圈，外圈命中, <英>货箱，转运箱, <澳，非正式>跑马场围栏外部"
+    "phoneticUs": "/ˈaʊtər/",
+    "zh": "adj. 外面的, 外部的, 外围的",
+    "example": "Astronauts travel in rockets to explore outer space.",
+    "exampleZh": "宇航员乘火箭去探索外太空。"
   },
   {
     "id": 22,
@@ -234,7 +306,10 @@ window.ZK_WORDS = [
     "word": "purpose",
     "note": "",
     "phonetic": "/ˈpɜːpəs/",
-    "zh": "n. 目的， 意图,  用途,  效果"
+    "phoneticUs": "/ˈpɜːrpəs/",
+    "zh": "n. 目的, 意图, 用途",
+    "example": "The purpose of this meeting is to plan our trip.",
+    "exampleZh": "这次会议的目的是计划我们的旅行。"
   },
   {
     "id": 23,
@@ -242,7 +317,10 @@ window.ZK_WORDS = [
     "word": "nerve",
     "note": "",
     "phonetic": "/nɜːv/",
-    "zh": "n. 神经, 勇气，胆量, 神经紧张，情绪不安, 鲁莽，冒失, （叶）脉; v. 使鼓起勇气，使振作精神"
+    "phoneticUs": "/nɜːrv/",
+    "zh": "n. 神经, 勇气, 胆量",
+    "example": "It takes a lot of nerve to speak on stage.",
+    "exampleZh": "在台上发言需要很大的勇气。"
   },
   {
     "id": 24,
@@ -250,7 +328,10 @@ window.ZK_WORDS = [
     "word": "imagine",
     "note": "",
     "phonetic": "/ɪˈmædʒɪn/",
-    "zh": "vt. 想像, 设想"
+    "phoneticUs": "/ɪˈmædʒɪn/",
+    "zh": "v. 想象, 设想, 料想",
+    "example": "Can you imagine living on Mars in the future?",
+    "exampleZh": "你能想象未来住在火星上的生活吗？"
   },
   {
     "id": 25,
@@ -258,12 +339,16 @@ window.ZK_WORDS = [
     "word": "normal",
     "note": "",
     "phonetic": "/ˈnɔːm(ə)l/",
-    "zh": "n. / adj. 正常的（状态）",
+    "phoneticUs": "/ˈnɔːrm(ə)l/",
+    "zh": "adj. 正常的, 平常的; n. 常态, 正常",
+    "example": "Everything returned to normal soon after the heavy rain stopped.",
+    "exampleZh": "大雨停了不久，一切就恢复了正常。",
     "variants": [
       {
         "word": "normally",
         "phonetic": "/ˈnɔːməli/",
-        "zh": "adv. 通常，平常, 正常地, 正交地"
+        "phoneticUs": "/ˈnɔːrməli/",
+        "zh": "adv. 通常, 平常, 正常地"
       }
     ]
   },
@@ -273,7 +358,10 @@ window.ZK_WORDS = [
     "word": "state",
     "note": "",
     "phonetic": "/steɪt/",
-    "zh": "n. 状态, 情形, 国家, （美国的）州"
+    "phoneticUs": "/steɪt/",
+    "zh": "n. 状态, 国家, 州; v. 陈述, 说明",
+    "example": "She is in a good state of health now.",
+    "exampleZh": "她现在的健康状况很好。"
   },
   {
     "id": 27,
@@ -281,17 +369,22 @@ window.ZK_WORDS = [
     "word": "noise",
     "note": "",
     "phonetic": "/nɔɪz/",
-    "zh": "n. 声音, 噪声, 喧闹声",
+    "phoneticUs": "/nɔɪz/",
+    "zh": "n. 声音, 噪音, 喧闹声",
+    "example": "Don't make so much noise in the library.",
+    "exampleZh": "别在图书馆里制造这么多噪音。",
     "variants": [
       {
         "word": "noisy",
-        "phonetic": "/ˈnɔɪzɪ/",
-        "zh": "adj. 喧闹的, 嘈杂的"
+        "phonetic": "/ˈnɔɪzi/",
+        "phoneticUs": "/ˈnɔɪzi/",
+        "zh": "adj. 吵闹的, 嘈杂的"
       },
       {
         "word": "noisily",
-        "phonetic": "/ˈnɔɪzɪlɪ/",
-        "zh": "adv. 喧闹地"
+        "phonetic": "/ˈnɔɪzɪli/",
+        "phoneticUs": "/ˈnɔɪzɪli/",
+        "zh": "adv. 吵闹地, 喧闹地"
       }
     ]
   },
@@ -301,12 +394,16 @@ window.ZK_WORDS = [
     "word": "laugh",
     "note": "",
     "phonetic": "/lɑːf/",
-    "zh": "n. / v. 笑, 大笑, 嘲笑",
+    "phoneticUs": "/læf/",
+    "zh": "v. 笑, 大笑, 嘲笑; n. 笑, 笑声",
+    "example": "His funny story made everyone in the room laugh.",
+    "exampleZh": "他讲的有趣故事让房间里的每个人都笑了。",
     "variants": [
       {
         "word": "laughter",
         "phonetic": "/ˈlɑːftə(r)/",
-        "zh": "n. 笑，笑声"
+        "phoneticUs": "/ˈlæftər/",
+        "zh": "n. 笑, 笑声"
       }
     ]
   },
@@ -315,13 +412,17 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "migrate",
     "note": "",
-    "phonetic": "/ˈmaɪɡreɪt/",
-    "zh": "v. 迁移, 移居",
+    "phonetic": "/maɪˈɡreɪt/",
+    "phoneticUs": "/ˈmaɪɡreɪt/",
+    "zh": "v. 迁徙, 迁移, 移居",
+    "example": "Many birds migrate to warmer places every winter.",
+    "exampleZh": "许多鸟类每年冬天都会迁徙到更温暖的地方。",
     "variants": [
       {
         "word": "migration",
         "phonetic": "/maɪˈɡreɪʃn/",
-        "zh": "n. 移民，迁徙, （计算机系统的）改变，（程序或硬件的）迁移，转移"
+        "phoneticUs": "/maɪˈɡreɪʃ(ə)n/",
+        "zh": "n. 迁徙, 迁移, 移民"
       }
     ]
   },
@@ -330,8 +431,11 @@ window.ZK_WORDS = [
     "group": 1,
     "word": "fond",
     "note": "",
-    "phonetic": "/fɔnd/",
-    "zh": "adj. 喜爱的, 爱好的"
+    "phonetic": "/fɒnd/",
+    "phoneticUs": "/fɑːnd/",
+    "zh": "adj. 喜爱的, 爱好的",
+    "example": "My little sister is very fond of reading picture books.",
+    "exampleZh": "我妹妹非常喜欢看图画书。"
   },
   {
     "id": 31,
@@ -339,12 +443,16 @@ window.ZK_WORDS = [
     "word": "pain",
     "note": "",
     "phonetic": "/peɪn/",
-    "zh": "n. 疼痛, 疼",
+    "phoneticUs": "/peɪn/",
+    "zh": "n. 疼痛, 痛苦, 苦恼",
+    "example": "He felt a sharp pain in his left knee.",
+    "exampleZh": "他感到左膝一阵剧痛。",
     "variants": [
       {
         "word": "painful",
-        "phonetic": "/ˈpeɪnfʊl/",
-        "zh": "adj. 使痛的, 使痛苦的"
+        "phonetic": "/ˈpeɪnf(ə)l/",
+        "phoneticUs": "/ˈpeɪnf(ə)l/",
+        "zh": "adj. 疼痛的, 令人痛苦的"
       }
     ]
   },
@@ -354,12 +462,16 @@ window.ZK_WORDS = [
     "word": "sick",
     "note": "",
     "phonetic": "/sɪk/",
-    "zh": "adj. 有病, 患病的, （想）呕吐",
+    "phoneticUs": "/sɪk/",
+    "zh": "adj. 生病的, 患病的, 厌烦的",
+    "example": "Tom stayed at home because he was sick today.",
+    "exampleZh": "汤姆今天生病了，所以待在家里。",
     "variants": [
       {
         "word": "sickness",
         "phonetic": "/ˈsɪknəs/",
-        "zh": "n. 疾病, 生病, 某种疾病, 恶心、想吐的感觉, 呕吐, 弊病、弊端"
+        "phoneticUs": "/ˈsɪknəs/",
+        "zh": "n. 疾病, 生病, 恶心"
       }
     ]
   },
@@ -369,7 +481,10 @@ window.ZK_WORDS = [
     "word": "bumpy",
     "note": "",
     "phonetic": "/ˈbʌmpi/",
-    "zh": "adj. （旅程）颠簸的, 不平的，多凸块的, 经历困难，处境艰难; 【名】 （Bu）（柬、缅）布（人名）, （越）补（人名）"
+    "phoneticUs": "/ˈbʌmpi/",
+    "zh": "adj. 颠簸的, 凹凸不平的",
+    "example": "We had a bumpy bus ride on the mountain road.",
+    "exampleZh": "我们在山路上坐了一趟颠簸的公交车。"
   },
   {
     "id": 34,
@@ -377,12 +492,16 @@ window.ZK_WORDS = [
     "word": "pollute",
     "note": "",
     "phonetic": "/pəˈluːt/",
-    "zh": "vt. 污染",
+    "phoneticUs": "/pəˈluːt/",
+    "zh": "v. 污染, 弄脏",
+    "example": "We must stop factories from polluting the clean river.",
+    "exampleZh": "我们必须阻止工厂污染这条清澈的河流。",
     "variants": [
       {
         "word": "pollution",
-        "phonetic": "/pəˈluːʃn/",
-        "zh": "n. 污染"
+        "phonetic": "/pəˈluːʃ(ə)n/",
+        "phoneticUs": "/pəˈluːʃ(ə)n/",
+        "zh": "n. 污染, 污染物"
       }
     ]
   },
@@ -392,7 +511,10 @@ window.ZK_WORDS = [
     "word": "scream",
     "note": "",
     "phonetic": "/skriːm/",
-    "zh": "v. （因伤痛、害怕、激动等）尖叫, （向某人或为某事）高声喊，大声叫, 发出尖锐的响声, 呼啸而过; n. （因疼痛、惊恐、兴奋等发出的）尖叫声, （动物的）高声尖叫, 尖锐刺耳的声音, <非正式，旧>极其滑稽可笑的人（或事物、场面）"
+    "phoneticUs": "/skriːm/",
+    "zh": "v. 尖叫, 高声喊; n. 尖叫声",
+    "example": "The girl began to scream when she saw a mouse.",
+    "exampleZh": "那个女孩看到老鼠时尖叫了起来。"
   },
   {
     "id": 36,
@@ -400,7 +522,10 @@ window.ZK_WORDS = [
     "word": "track",
     "note": "",
     "phonetic": "/træk/",
-    "zh": "n. 轨道, 田径"
+    "phoneticUs": "/træk/",
+    "zh": "n. 轨道, 跑道, 足迹; v. 追踪, 跟踪",
+    "example": "The train is running smoothly along the railway track.",
+    "exampleZh": "火车正沿着铁轨平稳地行驶。"
   },
   {
     "id": 37,
@@ -408,7 +533,10 @@ window.ZK_WORDS = [
     "word": "swap",
     "note": "",
     "phonetic": "/swɒp/",
-    "zh": "v. 交换，交易,  用……替换，把……换成, 交换（工作或岗位）,  交流（各自的经历、想法等）, 停下（手头的事）改做; n. 交易，交换, 交易物，交换物, 交换工作, （财政）换期，互惠信贷"
+    "phoneticUs": "/swɑːp/",
+    "zh": "v. 交换, 互换; n. 交换, 交易",
+    "example": "Would you like to swap seats with me?",
+    "exampleZh": "你愿意和我交换座位吗？"
   },
   {
     "id": 38,
@@ -416,7 +544,10 @@ window.ZK_WORDS = [
     "word": "adult",
     "note": "",
     "phonetic": "/ˈædʌlt/",
-    "zh": "n. 成年人; adj. 成年的"
+    "phoneticUs": "/əˈdʌlt/",
+    "zh": "n. 成年人; adj. 成年的, 成人的",
+    "example": "Children need an adult to go swimming with them.",
+    "exampleZh": "孩子们去游泳需要有成年人陪同。"
   },
   {
     "id": 39,
@@ -424,7 +555,10 @@ window.ZK_WORDS = [
     "word": "hire",
     "note": "",
     "phonetic": "/ˈhaɪə(r)/",
-    "zh": "v. <英>租用，租借, 聘用，录用; n. 租借，租金, <美>被雇用的人; 【名】 （Hire）（美、印）希尔（人名）"
+    "phoneticUs": "/ˈhaɪər/",
+    "zh": "v. 雇佣, 聘用, 租用; n. 租借, 租金",
+    "example": "The company plans to hire more young teachers.",
+    "exampleZh": "这家机构计划聘用更多年轻老师。"
   },
   {
     "id": 40,
@@ -432,12 +566,16 @@ window.ZK_WORDS = [
     "word": "mystery",
     "note": "",
     "phonetic": "/ˈmɪstri/",
-    "zh": "n. 秘密， 神秘的事物",
+    "phoneticUs": "/ˈmɪstəri/",
+    "zh": "n. 神秘的事物, 奥秘, 谜",
+    "example": "How the pyramids were built still remains a mystery.",
+    "exampleZh": "金字塔是如何建造的至今仍是一个谜。",
     "variants": [
       {
         "word": "mysterious",
         "phonetic": "/mɪˈstɪəriəs/",
-        "zh": "adj. 神秘的， 难以理解的"
+        "phoneticUs": "/mɪˈstɪriəs/",
+        "zh": "adj. 神秘的, 难以理解的"
       }
     ]
   },
@@ -447,12 +585,16 @@ window.ZK_WORDS = [
     "word": "symbol",
     "note": "",
     "phonetic": "/ˈsɪmb(ə)l/",
-    "zh": "n. 象征, 符号, 标志",
+    "phoneticUs": "/ˈsɪmb(ə)l/",
+    "zh": "n. 象征, 标志, 符号",
+    "example": "The dove is widely known as a symbol of peace.",
+    "exampleZh": "鸽子作为和平的象征而广为人知。",
     "variants": [
       {
         "word": "symbolize",
         "phonetic": "/ˈsɪmbəlaɪz/",
-        "zh": "v. 象征，用符号代表, 采用象征，使用符号"
+        "phoneticUs": "/ˈsɪmbəlaɪz/",
+        "zh": "v. 象征, 代表"
       }
     ]
   },
@@ -462,12 +604,16 @@ window.ZK_WORDS = [
     "word": "magic",
     "note": "",
     "phonetic": "/ˈmædʒɪk/",
-    "zh": "adj. 有魔力的",
+    "phoneticUs": "/ˈmædʒɪk/",
+    "zh": "n. 魔法, 魔术, 魔力; adj. 有魔力的, 神奇的",
+    "example": "The magician showed us some amazing magic tricks.",
+    "exampleZh": "魔术师给我们表演了一些精彩的魔术。",
     "variants": [
       {
         "word": "magical",
         "phonetic": "/ˈmædʒɪk(ə)l/",
-        "zh": "adj. 魔法的，魔术的, 神奇的，迷人的"
+        "phoneticUs": "/ˈmædʒɪk(ə)l/",
+        "zh": "adj. 魔法的, 神奇的, 迷人的"
       }
     ]
   },
@@ -477,20 +623,27 @@ window.ZK_WORDS = [
     "word": "nag",
     "note": "",
     "phonetic": "/næɡ/",
-    "zh": "n. 爱唠叨的人，挑剔的人, 老马，疲惫的马, 竞赛马; v. 不断地唠叨，唠叨催促，不断要求, （疑虑、担忧等）烦扰，困扰，使烦恼"
+    "phoneticUs": "/næɡ/",
+    "zh": "v. 唠叨, 不断催促, 烦扰; n. 爱唠叨的人",
+    "example": "My mom often nags me about cleaning my bedroom.",
+    "exampleZh": "我妈妈经常唠叨着让我打扫卧室。"
   },
   {
     "id": 44,
     "group": 1,
     "word": "record",
     "note": "",
-    "phonetic": "/ˈrekɔːd; (US) ˈrekərd/",
-    "zh": "n. 记录, 唱片",
+    "phonetic": "/ˈrekɔːd/",
+    "phoneticUs": "/ˈrekərd/",
+    "zh": "n. 记录, 纪录, 唱片; v. 记录, 录制",
+    "example": "He broke the school record in the high jump.",
+    "exampleZh": "他打破了学校跳高纪录。",
     "variants": [
       {
         "word": "recorder",
-        "phonetic": "/rɪˈkɔːdə/",
-        "zh": "n. 录音机, 记录器, 记录员, 八孔直笛"
+        "phonetic": "/rɪˈkɔːdə(r)/",
+        "phoneticUs": "/rɪˈkɔːrdər/",
+        "zh": "n. 录音机, 记录员, 竖笛"
       }
     ]
   },
@@ -500,7 +653,10 @@ window.ZK_WORDS = [
     "word": "breed",
     "note": "bred, bred",
     "phonetic": "/briːd/",
-    "zh": "v. 交配繁殖, 饲养，培育, 养育，培养, 引起，酿成, （通过核反应）增殖可裂变物质; n. 品种, （人的）类型，种类; 【名】 （Breed）（美）布里德（人名）"
+    "phoneticUs": "/briːd/",
+    "zh": "v. 饲养, 繁殖, 培育; n. 品种, 类型",
+    "example": "He used to breed dogs for the police.",
+    "exampleZh": "他过去曾为警察部门训养警犬。"
   },
   {
     "id": 46,
@@ -508,17 +664,22 @@ window.ZK_WORDS = [
     "word": "paint",
     "note": "",
     "phonetic": "/peɪnt/",
-    "zh": "n. 油漆; vt. 油漆, 粉刷, 绘画",
+    "phoneticUs": "/peɪnt/",
+    "zh": "n. 油漆, 颜料; v. 油漆, 粉刷, 绘画",
+    "example": "We are going to paint the classroom walls blue.",
+    "exampleZh": "我们打算把教室的墙刷成蓝色。",
     "variants": [
       {
         "word": "painter",
         "phonetic": "/ˈpeɪntə(r)/",
-        "zh": "n. 绘画者, （油）画家"
+        "phoneticUs": "/ˈpeɪntər/",
+        "zh": "n. 画家, 油漆匠"
       },
       {
         "word": "painting",
         "phonetic": "/ˈpeɪntɪŋ/",
-        "zh": "n. 油画, 水彩画"
+        "phoneticUs": "/ˈpeɪntɪŋ/",
+        "zh": "n. 油画, 水彩画, 绘画"
       }
     ]
   },
@@ -528,15 +689,21 @@ window.ZK_WORDS = [
     "word": "matter",
     "note": "",
     "phonetic": "/ˈmætə(r)/",
-    "zh": "n. 要紧事, 要紧, 事情, 问题; vi. 要紧, 有重大关系"
+    "phoneticUs": "/ˈmætər/",
+    "zh": "n. 事情, 问题, 物质; v. 要紧, 有关系",
+    "example": "It doesn't matter if you make a small mistake.",
+    "exampleZh": "如果你犯了个小错误也没关系。"
   },
   {
     "id": 48,
     "group": 1,
     "word": "outdoors",
     "note": "",
-    "phonetic": "/aʊtˈdɔːz/",
-    "zh": "adv. 在户外, 在野外"
+    "phonetic": "/ˌaʊtˈdɔːz/",
+    "phoneticUs": "/ˌaʊtˈdɔːrz/",
+    "zh": "adv. 在户外, 在野外; n. 户外, 野外",
+    "example": "Children should spend more time playing games outdoors.",
+    "exampleZh": "孩子们应该多花些时间在户外玩游戏。"
   },
   {
     "id": 49,
@@ -544,7 +711,10 @@ window.ZK_WORDS = [
     "word": "awkward",
     "note": "",
     "phonetic": "/ˈɔːkwəd/",
-    "zh": "adj. 令人尴尬的，使人难堪的, 难对付的，难处理的, 局促不安的, 不方便的, 笨拙的，不雅观的, 不舒适的"
+    "phoneticUs": "/ˈɔːkwərd/",
+    "zh": "adj. 令人尴尬的, 局促不安的, 笨拙的",
+    "example": "There was an awkward silence after he told that joke.",
+    "exampleZh": "他讲完那个笑话后，现场一阵尴尬的沉默。"
   },
   {
     "id": 50,
@@ -552,20 +722,27 @@ window.ZK_WORDS = [
     "word": "sail",
     "note": "",
     "phonetic": "/seɪl/",
-    "zh": "n. 航行; v. 航行, 开航"
+    "phoneticUs": "/seɪl/",
+    "zh": "v. 航行, 启航; n. 帆, 航行",
+    "example": "The ship will sail across the ocean next week.",
+    "exampleZh": "这艘船下周将航行穿越大洋。"
   },
   {
     "id": 51,
     "group": 2,
     "word": "introduce",
     "note": "",
-    "phonetic": "/ɪntrəˈdjuːs; (US) -duːs/",
-    "zh": "vt. 介绍",
+    "phonetic": "/ˌɪntrəˈdjuːs/",
+    "phoneticUs": "/ˌɪntrəˈduːs/",
+    "zh": "v. 介绍, 引见, 引进",
+    "example": "Let me introduce my new friend Lucy to you.",
+    "exampleZh": "让我把我的新朋友露西介绍给你。",
     "variants": [
       {
         "word": "introduction",
-        "phonetic": "/,ɪntrəˈdʌkʃ(ə)n/",
-        "zh": "n. 介绍, 引进, 采用, 入门"
+        "phonetic": "/ˌɪntrəˈdʌkʃn/",
+        "phoneticUs": "/ˌɪntrəˈdʌkʃ(ə)n/",
+        "zh": "n. 介绍, 引进, 入门"
       }
     ]
   },
@@ -575,36 +752,49 @@ window.ZK_WORDS = [
     "word": "jog",
     "note": "",
     "phonetic": "/dʒɒɡ/",
-    "zh": "v. 慢跑, 轻推，轻撞, （多指缓慢地）颠簸着行进, （上下）颠动, 使颠簸; n. 慢跑锻炼, 轻推, 平稳的慢速; 【名】 （Jog）（尼）乔格（人名）"
+    "phoneticUs": "/dʒɑːɡ/",
+    "zh": "v. 慢跑, 轻推; n. 慢跑",
+    "example": "My grandfather goes to jog in the park every morning.",
+    "exampleZh": "我爷爷每天早上去公园慢跑。"
   },
   {
     "id": 53,
     "group": 2,
     "word": "original",
     "note": "",
-    "phonetic": "/əˈrɪdʒənl/",
-    "zh": "adj. 最初的，原始的, 新颖的，有创意的, 原创性的; n. 原件"
+    "phonetic": "/əˈrɪdʒən(ə)l/",
+    "phoneticUs": "/əˈrɪdʒən(ə)l/",
+    "zh": "adj. 最初的, 原始的, 原创的; n. 原件, 原作",
+    "example": "This is the original painting, not a copy.",
+    "exampleZh": "这是原画，不是复制品。"
   },
   {
     "id": 54,
     "group": 2,
     "word": "nurse",
     "note": "",
-    "phonetic": "/nəːs/",
-    "zh": "n. 护士, 保姆, 保育员"
+    "phonetic": "/nɜːs/",
+    "phoneticUs": "/nɝs/",
+    "zh": "n. 护士, 保育员; v. 护理, 照料",
+    "example": "The kind nurse took good care of the sick boy.",
+    "exampleZh": "那位善良的护士悉心照料着那个生病的男孩。"
   },
   {
     "id": 55,
     "group": 2,
     "word": "suggest",
     "note": "",
-    "phonetic": "/səˈdʒest; (US) sə ˈdʒest/",
-    "zh": "vt. 建议, 提议",
+    "phonetic": "/səˈdʒest/",
+    "phoneticUs": "/səˈdʒest/",
+    "zh": "v. 建议, 提议, 表明",
+    "example": "I suggest going to the science museum this Sunday.",
+    "exampleZh": "我建议这个星期天去科学博物馆。",
     "variants": [
       {
         "word": "suggestion",
-        "phonetic": "/səˈdʒestʃ(ə)n/",
-        "zh": "n. 建议"
+        "phonetic": "/səˈdʒestʃən/",
+        "phoneticUs": "/səˈdʒestʃən/",
+        "zh": "n. 建议, 提议, 意见"
       }
     ]
   },
@@ -614,7 +804,10 @@ window.ZK_WORDS = [
     "word": "boil",
     "note": "",
     "phonetic": "/bɔɪl/",
-    "zh": "v. 沸腾，煮沸; n. 沸腾"
+    "phoneticUs": "/bɔɪl/",
+    "zh": "v. 沸腾, 煮沸, 烧开; n. 沸腾",
+    "example": "Please boil some water so we can make tea.",
+    "exampleZh": "请烧点水，这样我们就可以泡茶了。"
   },
   {
     "id": 57,
@@ -622,7 +815,10 @@ window.ZK_WORDS = [
     "word": "intrude",
     "note": "",
     "phonetic": "/ɪnˈtruːd/",
-    "zh": "v. 闯入, 打扰，侵扰, （火成岩）侵入（已生成构造）"
+    "phoneticUs": "/ɪnˈtruːd/",
+    "zh": "v. 闯入, 打扰, 侵扰",
+    "example": "I am sorry to intrude on your private conversation.",
+    "exampleZh": "很抱歉打扰你们的私人谈话。"
   },
   {
     "id": 58,
@@ -630,7 +826,10 @@ window.ZK_WORDS = [
     "word": "leg",
     "note": "",
     "phonetic": "/leɡ/",
-    "zh": "n. 腿, 腿脚, 支柱"
+    "phoneticUs": "/leɡ/",
+    "zh": "n. 腿, 裤腿, 支柱",
+    "example": "He hurt his right leg while playing football yesterday.",
+    "exampleZh": "他昨天踢足球时伤了右腿。"
   },
   {
     "id": 59,
@@ -638,7 +837,10 @@ window.ZK_WORDS = [
     "word": "pitch",
     "note": "",
     "phonetic": "/pɪtʃ/",
-    "zh": "n. <英>体育场地，球场, 程度，强度, 音准，音高, 推销用语, 投球, 沥青，柏油, （船或飞机的）颠簸, 倾斜度，高度; v. 扔，抛，掷, （棒球中）投（球）, 击地，（使球）定点落地, 重跌，坠落, （船或飞机）颠簸, 把……定于某水平"
+    "phoneticUs": "/pɪtʃ/",
+    "zh": "n. 球场, 音高, 投球; v. 扔, 投, 搭建",
+    "example": "The players walked onto the football pitch before the match.",
+    "exampleZh": "比赛前球员们走上了足球场。"
   },
   {
     "id": 60,
@@ -646,7 +848,10 @@ window.ZK_WORDS = [
     "word": "entrance",
     "note": "",
     "phonetic": "/ˈentrəns/",
-    "zh": "n. 入口, 入场, 进入的权利, 入学许可"
+    "phoneticUs": "/ˈentrəns/",
+    "zh": "n. 入口, 进口, 入场",
+    "example": "Let's meet at the main entrance of the zoo.",
+    "exampleZh": "我们在动物园正门入口处见面吧。"
   },
   {
     "id": 61,
@@ -654,7 +859,10 @@ window.ZK_WORDS = [
     "word": "insist",
     "note": "",
     "phonetic": "/ɪnˈsɪst/",
-    "zh": "vi. 坚持, 坚决认为"
+    "phoneticUs": "/ɪnˈsɪst/",
+    "zh": "v. 坚持, 坚决要求, 坚称",
+    "example": "She insisted on paying for our lunch today.",
+    "exampleZh": "她坚持今天由她来付我们的午饭钱。"
   },
   {
     "id": 62,
@@ -662,12 +870,16 @@ window.ZK_WORDS = [
     "word": "frighten",
     "note": "",
     "phonetic": "/ˈfraɪt(ə)n/",
-    "zh": "vt. 使惊恐, 吓唬",
+    "phoneticUs": "/ˈfraɪt(ə)n/",
+    "zh": "v. 使惊吓, 使惊恐, 吓唬",
+    "example": "The sudden loud thunder might frighten the little dog.",
+    "exampleZh": "突然的巨响雷声可能会吓到那只小狗。",
     "variants": [
       {
         "word": "frightened",
         "phonetic": "/ˈfraɪt(ə)nd/",
-        "zh": "adj. 受惊的，害怕的; v. 使惊吓，使惊恐（frighten 的过去分词形式）"
+        "phoneticUs": "/ˈfraɪt(ə)nd/",
+        "zh": "adj. 受惊的, 害怕的"
       }
     ]
   },
@@ -676,18 +888,23 @@ window.ZK_WORDS = [
     "group": 2,
     "word": "possible",
     "note": "",
-    "phonetic": "/ˈpɔsɪb(ə)l/",
-    "zh": "adj. 可能的",
+    "phonetic": "/ˈpɒsəb(ə)l/",
+    "phoneticUs": "/ˈpɑːsəb(ə)l/",
+    "zh": "adj. 可能的, 可能做到的",
+    "example": "Please finish your homework as soon as possible.",
+    "exampleZh": "请尽快完成你的家庭作业。",
     "variants": [
       {
         "word": "impossible",
-        "phonetic": "/ɪmˈpɔsɪb(ə)l/",
-        "zh": "adj. 不可能的"
+        "phonetic": "/ɪmˈpɒsəb(ə)l/",
+        "phoneticUs": "/ɪmˈpɑːsəb(ə)l/",
+        "zh": "adj. 不可能的, 办不到的"
       },
       {
         "word": "possibly",
         "phonetic": "/ˈpɒsəbli/",
-        "zh": "adv. 大概， 也许"
+        "phoneticUs": "/ˈpɑsəbli/",
+        "zh": "adv. 可能, 大概, 也许"
       }
     ]
   },
@@ -696,8 +913,11 @@ window.ZK_WORDS = [
     "group": 2,
     "word": "excuse",
     "note": "",
-    "phonetic": "/ɪkˈskjuːz/",
-    "zh": "n. 借口, 辩解; vt. 原谅, 宽恕"
+    "phonetic": "/ɪkˈskjuːs/",
+    "phoneticUs": "/ɪkˈskjuːs/",
+    "zh": "n. 借口, 理由; v. 原谅, 宽恕",
+    "example": "Being stuck in traffic is not a good excuse.",
+    "exampleZh": "堵车并不是一个好借口。"
   },
   {
     "id": 65,
@@ -705,7 +925,10 @@ window.ZK_WORDS = [
     "word": "appointment",
     "note": "",
     "phonetic": "/əˈpɔɪntmənt/",
-    "zh": "n. 约会,  约定,  任命， 委派,  职务， 职位"
+    "phoneticUs": "/əˈpɔɪntmənt/",
+    "zh": "n. 约会, 预约, 任命",
+    "example": "I have an appointment with the dentist at three.",
+    "exampleZh": "我三点钟和牙医有个预约。"
   },
   {
     "id": 66,
@@ -713,7 +936,10 @@ window.ZK_WORDS = [
     "word": "text",
     "note": "",
     "phonetic": "/tekst/",
-    "zh": "n. 文本, 课文"
+    "phoneticUs": "/tekst/",
+    "zh": "n. 文本, 课文, 正文; v. 发短信",
+    "example": "Please read the text aloud and answer the questions.",
+    "exampleZh": "请大声朗读课文并回答问题。"
   },
   {
     "id": 67,
@@ -721,16 +947,21 @@ window.ZK_WORDS = [
     "word": "science",
     "note": "",
     "phonetic": "/ˈsaɪəns/",
-    "zh": "n. 科学, 自然科学",
+    "phoneticUs": "/ˈsaɪəns/",
+    "zh": "n. 科学, 自然科学, 学科",
+    "example": "Science is my favorite subject at school this term.",
+    "exampleZh": "这学期科学是我在学校最喜欢的科目。",
     "variants": [
       {
         "word": "scientific",
-        "phonetic": "/saɪənˈtɪfɪk/",
-        "zh": "adj. 科学的"
+        "phonetic": "/ˌsaɪənˈtɪfɪk/",
+        "phoneticUs": "/ˌsaɪənˈtɪfɪk/",
+        "zh": "adj. 科学的, 严谨的"
       },
       {
         "word": "scientist",
         "phonetic": "/ˈsaɪəntɪst/",
+        "phoneticUs": "/ˈsaɪəntɪst/",
         "zh": "n. 科学家"
       }
     ]
@@ -741,17 +972,22 @@ window.ZK_WORDS = [
     "word": "invent",
     "note": "",
     "phonetic": "/ɪnˈvent/",
-    "zh": "vt. 发明, 创造",
+    "phoneticUs": "/ɪnˈvent/",
+    "zh": "v. 发明, 创造, 编造",
+    "example": "Thomas Edison helped invent the practical electric light bulb.",
+    "exampleZh": "托马斯·爱迪生帮助发明了实用的电灯泡。",
     "variants": [
       {
         "word": "invention",
         "phonetic": "/ɪnˈvenʃ(ə)n/",
-        "zh": "n. 发明, 创造"
+        "phoneticUs": "/ɪnˈvenʃ(ə)n/",
+        "zh": "n. 发明, 发明物, 创造"
       },
       {
         "word": "inventor",
         "phonetic": "/ɪnˈventə(r)/",
-        "zh": "n. 发明者, 创造者"
+        "phoneticUs": "/ɪnˈventər/",
+        "zh": "n. 发明家, 发明者"
       }
     ]
   },
@@ -761,7 +997,10 @@ window.ZK_WORDS = [
     "word": "spoiled",
     "note": "",
     "phonetic": "/spɔɪld/",
-    "zh": "adj. （尤指小孩）惯坏的，宠坏的, （食物）不可食用的; v. 破坏，糟蹋, 溺爱，宠坏, 善待，格外关照（spoil 的过去式和过去分词）"
+    "phoneticUs": "/spɔɪld/",
+    "zh": "adj. 宠坏的, 惯坏的, 变质的",
+    "example": "The spoiled boy always cries when he doesn't get toys.",
+    "exampleZh": "那个被宠坏的男孩一没得到玩具就哭。"
   },
   {
     "id": 70,
@@ -769,7 +1008,10 @@ window.ZK_WORDS = [
     "word": "proud",
     "note": "",
     "phonetic": "/praʊd/",
-    "zh": "adj. 自豪的, 骄傲的"
+    "phoneticUs": "/praʊd/",
+    "zh": "adj. 自豪的, 骄傲的, 得意的",
+    "example": "My parents are very proud of my good grades.",
+    "exampleZh": "我的父母为我的好成绩感到非常自豪。"
   },
   {
     "id": 71,
@@ -777,12 +1019,16 @@ window.ZK_WORDS = [
     "word": "waste",
     "note": "",
     "phonetic": "/weɪst/",
-    "zh": "n. / vt. 浪费",
+    "phoneticUs": "/weɪst/",
+    "zh": "n. 浪费, 废物; v. 浪费, 滥用",
+    "example": "We should never waste food or clean drinking water.",
+    "exampleZh": "我们绝不应该浪费食物或干净的饮用水。",
     "variants": [
       {
         "word": "wasteful",
         "phonetic": "/ˈweɪstfl/",
-        "zh": "adj. 浪费的，挥霍的"
+        "phoneticUs": "/ˈweɪstfl/",
+        "zh": "adj. 浪费的, 挥霍的"
       }
     ]
   },
@@ -792,7 +1038,10 @@ window.ZK_WORDS = [
     "word": "retire",
     "note": "",
     "phonetic": "/rɪˈtaɪə(r)/",
-    "zh": "v. 退休， 退役,  退下， 退出,  退却， 撤退,  就寝"
+    "phoneticUs": "/rɪˈtaɪər/",
+    "zh": "v. 退休, 退役, 退出",
+    "example": "My father plans to retire at the age of sixty.",
+    "exampleZh": "我父亲计划在六十岁时退休。"
   },
   {
     "id": 73,
@@ -800,15 +1049,21 @@ window.ZK_WORDS = [
     "word": "maintain",
     "note": "",
     "phonetic": "/meɪnˈteɪn/",
-    "zh": "v. 维持, 保养"
+    "phoneticUs": "/meɪnˈteɪn/",
+    "zh": "v. 维持, 保持, 保养",
+    "example": "It is important to maintain a healthy eating habit.",
+    "exampleZh": "保持健康的饮食习惯非常重要。"
   },
   {
     "id": 74,
     "group": 2,
     "word": "whether",
     "note": "",
-    "phonetic": "/ˈweðə(r); (US) ˈhweðər/",
-    "zh": "conj. 是否"
+    "phonetic": "/ˈweðə(r)/",
+    "phoneticUs": "/ˈweðər/",
+    "zh": "conj. 是否, 不管",
+    "example": "I am not sure whether it will rain tomorrow.",
+    "exampleZh": "我不确定明天是否会下雨。"
   },
   {
     "id": 75,
@@ -816,12 +1071,16 @@ window.ZK_WORDS = [
     "word": "garden",
     "note": "",
     "phonetic": "/ˈɡɑːd(ə)n/",
-    "zh": "n. 花园, 果园, 菜园",
+    "phoneticUs": "/ˈɡɑːrdn/",
+    "zh": "n. 花园, 果园, 菜园; v. 做园艺",
+    "example": "My grandma grows many colorful flowers in her garden.",
+    "exampleZh": "我奶奶在她的花园里种了许多五颜六色的花。",
     "variants": [
       {
         "word": "gardening",
         "phonetic": "/ˈɡɑːdnɪŋ/",
-        "zh": "n. 园艺，园艺活（在花园、菜园中栽培和养护花木的活动，不可数名词）"
+        "phoneticUs": "/ˈɡɑːrdnɪŋ/",
+        "zh": "n. 园艺, 园艺活"
       }
     ]
   },
@@ -831,7 +1090,10 @@ window.ZK_WORDS = [
     "word": "cage",
     "note": "",
     "phonetic": "/keɪdʒ/",
-    "zh": "n. 笼, 鸟笼"
+    "phoneticUs": "/keɪdʒ/",
+    "zh": "n. 笼子, 鸟笼; v. 把……关进笼中",
+    "example": "It is cruel to keep wild birds in a small cage.",
+    "exampleZh": "把野生鸟类关在小笼子里是很残忍的。"
   },
   {
     "id": 77,
@@ -839,17 +1101,22 @@ window.ZK_WORDS = [
     "word": "encourage",
     "note": "",
     "phonetic": "/ɪnˈkʌrɪdʒ/",
-    "zh": "vt. 鼓励",
+    "phoneticUs": "/ɪnˈkɜːrɪdʒ/",
+    "zh": "v. 鼓励, 激励, 促进",
+    "example": "Our English teacher always encourages us to speak more.",
+    "exampleZh": "我们的英语老师总是鼓励我们多开口说。",
     "variants": [
       {
         "word": "encouragement",
         "phonetic": "/ɪnˈkʌrɪdʒmənt/",
-        "zh": "n. 鼓励"
+        "phoneticUs": "/ɪnˈkɜːrɪdʒmənt/",
+        "zh": "n. 鼓励, 激励"
       },
       {
         "word": "encouraging",
         "phonetic": "/ɪnˈkʌrɪdʒɪŋ/",
-        "zh": "adj. 鼓舞人心的，鼓励的; v. 鼓励，激励, 鼓动，怂恿，支持, 刺激，促进（encourage 的现在分词形式）"
+        "phoneticUs": "/ɪnˈkɜːrɪdʒɪŋ/",
+        "zh": "adj. 鼓舞人心的, 令人鼓舞的"
       }
     ]
   },
@@ -859,17 +1126,22 @@ window.ZK_WORDS = [
     "word": "hope",
     "note": "",
     "phonetic": "/həʊp/",
-    "zh": "n. / v. 希望",
+    "phoneticUs": "/hoʊp/",
+    "zh": "v. 希望, 期望; n. 希望, 期望",
+    "example": "I hope to visit Beijing with my family next summer.",
+    "exampleZh": "我希望明年夏天能和家人一起去北京游玩。",
     "variants": [
       {
         "word": "hopeful",
-        "phonetic": "/ˈhəʊpfʊl/",
-        "zh": "adj. 有希望的, 有前途的"
+        "phonetic": "/ˈhəʊpf(ə)l/",
+        "phoneticUs": "/ˈhoʊpf(ə)l/",
+        "zh": "adj. 怀有希望的, 有前途的"
       },
       {
         "word": "hopeless",
-        "phonetic": "/ˈhəʊplis/",
-        "zh": "adj. 没有希望的"
+        "phonetic": "/ˈhəʊpləs/",
+        "phoneticUs": "/ˈhoʊpləs/",
+        "zh": "adj. 没有希望的, 绝望的"
       }
     ]
   },
@@ -878,13 +1150,17 @@ window.ZK_WORDS = [
     "group": 2,
     "word": "world",
     "note": "",
-    "phonetic": "/wəːld/",
-    "zh": "n. 世界",
+    "phonetic": "/wɜːld/",
+    "phoneticUs": "/wɜːrld/",
+    "zh": "n. 世界, 地球, 领域",
+    "example": "People all over the world love to watch the Olympics.",
+    "exampleZh": "全世界的人们都喜欢看奥运会。",
     "variants": [
       {
         "word": "worldwide",
-        "phonetic": "/ˈwɜːldwaɪd/",
-        "zh": "adv. 在世界各地， 在全世界; adj. 世界范围的，全世界的"
+        "phonetic": "/ˌwɜːldˈwaɪd/",
+        "phoneticUs": "/ˌwɜːrldˈwaɪd/",
+        "zh": "adj. 全世界的, 世界范围的; adv. 在全世界, 在世界各地"
       }
     ]
   },
@@ -894,7 +1170,10 @@ window.ZK_WORDS = [
     "word": "dare",
     "note": "",
     "phonetic": "/deə(r)/",
-    "zh": "v. / aux. 敢, 敢于"
+    "phoneticUs": "/der/",
+    "zh": "v. 敢, 敢于; aux. 敢",
+    "example": "She didn't dare to walk home alone at night.",
+    "exampleZh": "她晚上不敢独自走回家。"
   },
   {
     "id": 81,
@@ -902,15 +1181,21 @@ window.ZK_WORDS = [
     "word": "monarch",
     "note": "",
     "phonetic": "/ˈmɒnək/",
-    "zh": "n. 君主，女王, 黑脉金斑蝶, 王鹟"
+    "phoneticUs": "/ˈmɑːnərk/",
+    "zh": "n. 君主, 女王, 黑脉金斑蝶",
+    "example": "The monarch ruled the country for over thirty years.",
+    "exampleZh": "这位君主统治了这个国家三十多年。"
   },
   {
     "id": 82,
     "group": 2,
     "word": "junior",
     "note": "",
-    "phonetic": "/ˈdʒuːnɪə(r)/",
-    "zh": "adj. 初级的, 年少的"
+    "phonetic": "/ˈdʒuːniə(r)/",
+    "phoneticUs": "/ˈdʒuːniər/",
+    "zh": "adj. 初级的, 年少的, 较低级的; n. 年少者, 晚辈",
+    "example": "My brother is a student in junior high school.",
+    "exampleZh": "我哥哥是一名初中生。"
   },
   {
     "id": 83,
@@ -918,20 +1203,27 @@ window.ZK_WORDS = [
     "word": "folk",
     "note": "",
     "phonetic": "/fəʊk/",
-    "zh": "n. 人们, 家人，双亲, 民间音乐, 诸位，大伙儿; adj. 民俗的，传统的, 流传民间的，普通百姓的; 【名】 （Folk）（英、匈、捷）福克（人名）"
+    "phoneticUs": "/foʊk/",
+    "zh": "n. 人们, 亲属, 民间音乐; adj. 民间的, 传统的",
+    "example": "We enjoyed listening to traditional folk music.",
+    "exampleZh": "我们很喜欢听传统民间音乐。"
   },
   {
     "id": 84,
     "group": 2,
     "word": "environment",
     "note": "",
-    "phonetic": "/ɪnˈvaɪərənmənt/",
-    "zh": "n. 环境",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "phoneticUs": "/ɪnˈvaɪrənmənt/",
+    "zh": "n. 环境, 自然环境",
+    "example": "We should plant more trees to protect the environment.",
+    "exampleZh": "我们应该多植树来保护环境。",
     "variants": [
       {
         "word": "environmental",
         "phonetic": "/ɪnˌvaɪrənˈment(ə)l/",
-        "zh": "adj. 自然环境的，生态环境的, 环保的，生态环境保护的, 与周围环境有关的，由生存环境引起的"
+        "phoneticUs": "/ɪnˌvaɪrənˈment(ə)l/",
+        "zh": "adj. 环境的, 自然环境的, 环保的"
       }
     ]
   },
@@ -941,30 +1233,39 @@ window.ZK_WORDS = [
     "word": "letter",
     "note": "",
     "phonetic": "/ˈletə(r)/",
-    "zh": "n. 信, 字母"
+    "phoneticUs": "/ˈletər/",
+    "zh": "n. 信, 字母",
+    "example": "I received a long letter from my pen pal yesterday.",
+    "exampleZh": "我昨天收到了笔友寄来的一封长信。"
   },
   {
     "id": 86,
     "group": 2,
     "word": "neighbour",
     "note": "美式 neighbor",
-    "phonetic": "/ˈneibə(r)/",
+    "phonetic": "/ˈneɪbə(r)/",
+    "phoneticUs": "/ˈneɪbər/",
     "zh": "n. 邻居, 邻人",
+    "example": "Our new neighbour is very kind and helpful.",
+    "exampleZh": "我们的新邻居非常善良且乐于助人。",
     "variants": [
       {
         "word": "neighbourhood",
-        "phonetic": "/ˈneibəhud/",
-        "zh": "n. 四邻, 邻近地区"
+        "phonetic": "/ˈneɪbəhʊd/",
+        "phoneticUs": "/ˈneɪbərhʊd/",
+        "zh": "n. 街区, 邻近地区, 四邻"
       },
       {
         "word": "neighborhood",
         "phonetic": "/ˈneɪbəhʊd/",
-        "zh": "n. 街区, 邻近地区 (美式拼写)"
+        "phoneticUs": "/ˈneɪbərhʊd/",
+        "zh": "n. 街区, 邻近地区, 社区"
       },
       {
         "word": "neighbor",
         "phonetic": "/ˈneɪbə(r)/",
-        "zh": "n. 邻居 (美式拼写)"
+        "phoneticUs": "/ˈneɪbər/",
+        "zh": "n. 邻居, 邻人"
       }
     ]
   },
@@ -974,7 +1275,10 @@ window.ZK_WORDS = [
     "word": "data",
     "note": "",
     "phonetic": "/ˈdeɪtə/",
-    "zh": "n. 数据, 资料"
+    "phoneticUs": "/ˈdeɪtə/",
+    "zh": "n. 数据, 资料",
+    "example": "Scientists collected a lot of data for the study.",
+    "exampleZh": "科学家们为这项研究收集了大量数据。"
   },
   {
     "id": 88,
@@ -982,7 +1286,10 @@ window.ZK_WORDS = [
     "word": "obvious",
     "note": "",
     "phonetic": "/ˈɒbviəs/",
-    "zh": "adj. 明显的, 清楚的"
+    "phoneticUs": "/ˈɑːbviəs/",
+    "zh": "adj. 明显的, 显而易见的, 清楚的",
+    "example": "It is obvious that she spent hours practicing English.",
+    "exampleZh": "很明显她花了好几个小时练习英语。"
   },
   {
     "id": 89,
@@ -990,20 +1297,27 @@ window.ZK_WORDS = [
     "word": "logo",
     "note": "",
     "phonetic": "/ˈləʊɡəʊ/",
-    "zh": "n. （公司或组织的）标识，徽标, （Logo）<美>洛戈（人名）"
+    "phoneticUs": "/ˈloʊɡoʊ/",
+    "zh": "n. 标识, 徽标, 商标",
+    "example": "The company designed a simple logo for its new product.",
+    "exampleZh": "这家公司为其新产品设计了一个简洁的徽标。"
   },
   {
     "id": 90,
     "group": 2,
     "word": "organize",
     "note": "",
-    "phonetic": "/ˈɔːgənaɪz/",
-    "zh": "v. 组织， 安排,  使有条理,  使有机化",
+    "phonetic": "/ˈɔːɡənaɪz/",
+    "phoneticUs": "/ˈɔːrɡənaɪz/",
+    "zh": "v. 组织, 筹备, 安排, 使有条理",
+    "example": "Our class will organize a charity sale this Friday.",
+    "exampleZh": "我们班这周五将组织一次慈善义卖。",
     "variants": [
       {
         "word": "organization",
         "phonetic": "/ˌɔːɡənaɪˈzeɪʃn/",
-        "zh": "n. 组织，机构, 组织工作，筹备工作, 编排，配置，结构, 条理，逻辑性"
+        "phoneticUs": "/ˌɔːrɡənaɪˈzeɪʃn/",
+        "zh": "n. 组织, 机构, 筹备工作"
       }
     ]
   },
@@ -1012,18 +1326,23 @@ window.ZK_WORDS = [
     "group": 2,
     "word": "popular",
     "note": "",
-    "phonetic": "/ˈpɔpjʊlə(r)/",
-    "zh": "adj. 流行, 大众, 受欢迎的",
+    "phonetic": "/ˈpɒpjələ(r)/",
+    "phoneticUs": "/ˈpɑːpjələr/",
+    "zh": "adj. 受欢迎的, 流行的, 大众的",
+    "example": "Basketball is one of the most popular sports here.",
+    "exampleZh": "篮球是这里最受欢迎的运动之一。",
     "variants": [
       {
         "word": "pop",
-        "phonetic": "/pɔp/",
-        "zh": "adj. (口语) （音乐、艺术等）大众的, 通俗的"
+        "phonetic": "/pɒp/",
+        "phoneticUs": "/pɑːp/",
+        "zh": "adj. 流行的, 大众的, 通俗的; n. 流行音乐"
       },
       {
         "word": "popularity",
         "phonetic": "/ˌpɒpjuˈlærəti/",
-        "zh": "n. 普及,  流行"
+        "phoneticUs": "/ˌpɑːpjuˈlærəti/",
+        "zh": "n. 流行, 普及, 受欢迎"
       }
     ]
   },
@@ -1033,12 +1352,16 @@ window.ZK_WORDS = [
     "word": "move",
     "note": "",
     "phonetic": "/muːv/",
-    "zh": "v. 移动, 搬动, 搬家",
+    "phoneticUs": "/muːv/",
+    "zh": "v. 移动, 搬家, 打动; n. 移动, 行动, 搬家",
+    "example": "My family will move to a bigger house next month.",
+    "exampleZh": "我们家下个月要搬进一个更大的房子。",
     "variants": [
       {
         "word": "movement",
         "phonetic": "/ˈmuːvmənt/",
-        "zh": "n. 运动, 活动"
+        "phoneticUs": "/ˈmuːvmənt/",
+        "zh": "n. 移动, 运动, 活动"
       }
     ]
   },
@@ -1047,13 +1370,17 @@ window.ZK_WORDS = [
     "group": 2,
     "word": "heavy",
     "note": "",
-    "phonetic": "/ˈhevɪ/",
-    "zh": "adj. 重的",
+    "phonetic": "/ˈhevi/",
+    "phoneticUs": "/ˈhevi/",
+    "zh": "adj. 重的, 沉重的, 大量的",
+    "example": "This box is too heavy for me to carry alone.",
+    "exampleZh": "这个箱子太重了，我一个人搬不动。",
     "variants": [
       {
         "word": "heavily",
-        "phonetic": "/ˈhevɪlɪ/",
-        "zh": "adv. 重地, 大量地"
+        "phonetic": "/ˈhevɪli/",
+        "phoneticUs": "/ˈhevɪli/",
+        "zh": "adv. 沉重地, 大量地, 猛烈地"
       }
     ]
   },
@@ -1063,7 +1390,10 @@ window.ZK_WORDS = [
     "word": "fancy",
     "note": "",
     "phonetic": "/ˈfænsi/",
-    "zh": "v. <英，非正式> 喜欢，想要, <英，非正式> 爱恋，爱慕, <英，非正式> 认为……会成功（赢）, <文> 认为，想象; n. 喜欢，想要, 想象，想象力，想象的事物, <旧> （无根据的）想法，空想, 花色小蛋糕; adj. 时髦的，奢华的, 华丽的，花哨的, 复杂的，高难度的, （食品）特级的，优质的, 娴熟的，巧妙的, （花）杂色的"
+    "phoneticUs": "/ˈfænsi/",
+    "zh": "adj. 华丽的, 精致的, 高档的; v. 想要, 喜欢, 想象; n. 喜爱, 想象",
+    "example": "They celebrated her birthday at a fancy restaurant.",
+    "exampleZh": "他们在一家高档餐厅庆祝了她的生日。"
   },
   {
     "id": 95,
@@ -1071,15 +1401,21 @@ window.ZK_WORDS = [
     "word": "adore",
     "note": "",
     "phonetic": "/əˈdɔː(r)/",
-    "zh": "v. 非常喜欢，热爱, 爱慕，疼爱, 崇拜，崇敬; 【名】 （Adore）（法）阿多尔（人名）"
+    "phoneticUs": "/əˈdɔːr/",
+    "zh": "v. 热爱, 非常喜欢, 爱慕",
+    "example": "All the children adore their kind and patient teacher.",
+    "exampleZh": "所有的孩子都非常喜欢他们善良又有耐心的老师。"
   },
   {
     "id": 96,
     "group": 2,
     "word": "lady",
     "note": "",
-    "phonetic": "/ˈleɪdɪ/",
-    "zh": "n. 女士, 夫人"
+    "phonetic": "/ˈleɪdi/",
+    "phoneticUs": "/ˈleɪdi/",
+    "zh": "n. 女士, 夫人, 淑女",
+    "example": "The young lady helped the old man cross the street.",
+    "exampleZh": "这位年轻女士扶着老人过了马路。"
   },
   {
     "id": 97,
@@ -1087,20 +1423,27 @@ window.ZK_WORDS = [
     "word": "comedy",
     "note": "",
     "phonetic": "/ˈkɒmədi/",
-    "zh": "n. 喜剧， 喜剧性"
+    "phoneticUs": "/ˈkɑːmədi/",
+    "zh": "n. 喜剧, 喜剧片",
+    "example": "We watched a funny comedy together on Saturday night.",
+    "exampleZh": "我们周六晚上一起看了一部搞笑的喜剧片。"
   },
   {
     "id": 98,
     "group": 2,
     "word": "understand",
     "note": "understood, understood",
-    "phonetic": "/ʌndəˈstænd/",
-    "zh": "v. 懂得, 明白, 理解",
+    "phonetic": "/ˌʌndəˈstænd/",
+    "phoneticUs": "/ˌʌndərˈstænd/",
+    "zh": "v. 理解, 明白, 懂得",
+    "example": "Speak slowly so that everyone can understand you clearly.",
+    "exampleZh": "说慢一点，这样大家就能听清楚你的意思。",
     "variants": [
       {
         "word": "understanding",
-        "phonetic": "/ʌndəˈstændɪŋ/",
-        "zh": "n. 领会, 理解"
+        "phonetic": "/ˌʌndəˈstændɪŋ/",
+        "phoneticUs": "/ˌʌndərˈstændɪŋ/",
+        "zh": "n. 理解, 领会, 谅解; adj. 善解人意的, 体谅的"
       }
     ]
   },
@@ -1110,23 +1453,32 @@ window.ZK_WORDS = [
     "word": "packet",
     "note": "",
     "phonetic": "/ˈpækɪt/",
-    "zh": "n. 小包裹, 袋"
+    "phoneticUs": "/ˈpækɪt/",
+    "zh": "n. 小包, 小袋, 小包裹",
+    "example": "Please buy a packet of salt on your way home.",
+    "exampleZh": "请在回家的路上买一袋盐。"
   },
   {
     "id": 100,
     "group": 2,
     "word": "area",
     "note": "",
-    "phonetic": "/ˈeərɪə/",
-    "zh": "n. 面积, 地域, 区域, 范围, 领域"
+    "phonetic": "/ˈeəriə/",
+    "phoneticUs": "/ˈeriə/",
+    "zh": "n. 地区, 区域, 面积, 领域",
+    "example": "Many wild animals live in this forest area.",
+    "exampleZh": "许多野生动物生活在这片森林区域。"
   },
   {
     "id": 101,
     "group": 3,
     "word": "several",
     "note": "",
-    "phonetic": "/ˈsevr(ə)l/",
-    "zh": "pron. 几个, 数个; adj. 若干"
+    "phonetic": "/ˈsevrəl/",
+    "phoneticUs": "/ˈsevrəl/",
+    "zh": "adj. 几个的, 若干的; pron. 几个, 数个",
+    "example": "She stayed in Beijing for several days last summer.",
+    "exampleZh": "去年夏天她在北京待了几天。"
   },
   {
     "id": 102,
@@ -1134,7 +1486,10 @@ window.ZK_WORDS = [
     "word": "classmate",
     "note": "",
     "phonetic": "/ˈklɑːsmeɪt/",
-    "zh": "n. 同班同学"
+    "phoneticUs": "/ˈklæsmeɪt/",
+    "zh": "n. 同班同学",
+    "example": "Tom often helps his classmates with their math homework.",
+    "exampleZh": "汤姆经常帮他的同班同学辅导数学作业。"
   },
   {
     "id": 103,
@@ -1142,12 +1497,16 @@ window.ZK_WORDS = [
     "word": "breath",
     "note": "",
     "phonetic": "/breθ/",
-    "zh": "n. 呼吸, 气息, 一口气, （呼吸的）一次",
+    "phoneticUs": "/breθ/",
+    "zh": "n. 呼吸, 气息, 一口气",
+    "example": "Take a deep breath and try to relax yourself.",
+    "exampleZh": "深吸一口气，试着放松自己。",
     "variants": [
       {
         "word": "breathe",
         "phonetic": "/briːð/",
-        "zh": "vi. 呼吸"
+        "phoneticUs": "/briːð/",
+        "zh": "v. 呼吸, 吸入, 呼出"
       }
     ]
   },
@@ -1157,7 +1516,10 @@ window.ZK_WORDS = [
     "word": "among",
     "note": "",
     "phonetic": "/əˈmʌŋ/",
-    "zh": "prep. 在…中间, 在（三个以上）之间"
+    "phoneticUs": "/əˈmʌŋ/",
+    "zh": "prep. 在……之中, 在……之间",
+    "example": "The little girl was sitting among her best friends.",
+    "exampleZh": "那个小女孩正坐在她最好的朋友们中间。"
   },
   {
     "id": 105,
@@ -1165,7 +1527,10 @@ window.ZK_WORDS = [
     "word": "show",
     "note": "showed, shown 或 showed",
     "phonetic": "/ʃəʊ/",
-    "zh": "n. 展示, 展览（会）, 演出; v. 给…看, 出示, 显示"
+    "phoneticUs": "/ʃoʊ/",
+    "zh": "v. 给……看, 出示, 展示, 表明; n. 演出, 节目, 展览",
+    "example": "Please show your ticket before entering the museum.",
+    "exampleZh": "进入博物馆前请出示您的门票。"
   },
   {
     "id": 106,
@@ -1173,12 +1538,16 @@ window.ZK_WORDS = [
     "word": "excite",
     "note": "",
     "phonetic": "/ɪkˈsaɪt/",
-    "zh": "vt. 使兴奋, 使激动",
+    "phoneticUs": "/ɪkˈsaɪt/",
+    "zh": "v. 使兴奋, 使激动, 激起",
+    "example": "The good news about the trip excited all the students.",
+    "exampleZh": "关于旅行的好消息让所有学生都兴奋不已。",
     "variants": [
       {
         "word": "excited",
         "phonetic": "/ɪkˈsaɪtɪd/",
-        "zh": "adj. 激动的，兴奋的, 忧虑的，气愤的, 已激发的，受激的, 性兴奋的; v. 使兴奋，使激动, 激发，引起（excite 过去式和过去分词形式）"
+        "phoneticUs": "/ɪkˈsaɪtɪd/",
+        "zh": "adj. 兴奋的, 激动的"
       }
     ]
   },
@@ -1188,7 +1557,10 @@ window.ZK_WORDS = [
     "word": "suck",
     "note": "",
     "phonetic": "/sʌk/",
-    "zh": "v. 吸，吮，啜, 含在嘴里吸食, 抽，吸（空气或液体）, （空气或液体的压力）将……卷入，吞没, 使卷入, <非正式>糟糕，差劲; n. 吮，吸，啜, （水流的）冲刷声"
+    "phoneticUs": "/sʌk/",
+    "zh": "v. 吸, 吮, 吸取; n. 吮吸",
+    "example": "The little boy used a straw to suck the juice.",
+    "exampleZh": "小男孩用吸管吸果汁。"
   },
   {
     "id": 108,
@@ -1196,15 +1568,21 @@ window.ZK_WORDS = [
     "word": "look",
     "note": "",
     "phonetic": "/lʊk/",
-    "zh": "n. 看, 瞧; v. 看, 观看; v. link 看起来"
+    "phoneticUs": "/lʊk/",
+    "zh": "v. 看, 观看, 看起来; n. 看, 外貌, 神情",
+    "example": "Please look at the blackboard and listen carefully.",
+    "exampleZh": "请看黑板并认真听讲。"
   },
   {
     "id": 109,
     "group": 3,
     "word": "crowd",
     "note": "",
-    "phonetic": "/kraʊd/",
-    "zh": "n. 人群; vt. 拥挤, 群聚"
+    "phonetic": "/kraud/",
+    "phoneticUs": "/kraʊd/",
+    "zh": "n. 人群, 群众; v. 拥挤, 聚集",
+    "example": "A large crowd gathered in the square to watch the show.",
+    "exampleZh": "一大群人聚集在广场上看演出。"
   },
   {
     "id": 110,
@@ -1212,7 +1590,10 @@ window.ZK_WORDS = [
     "word": "earn",
     "note": "",
     "phonetic": "/ɜːn/",
-    "zh": "v. 赚得，挣钱, 盈（利），生（利）, 赢得，博得,  【名】 （Earn）（泰）炎（人名）"
+    "phoneticUs": "/ɜːrn/",
+    "zh": "v. 赚得, 挣钱, 赢得, 获得",
+    "example": "She works hard to earn money for her family.",
+    "exampleZh": "她努力工作为家里挣钱。"
   },
   {
     "id": 111,
@@ -1220,17 +1601,22 @@ window.ZK_WORDS = [
     "word": "person",
     "note": "",
     "phonetic": "/ˈpɜːs(ə)n/",
-    "zh": "n. 人",
+    "phoneticUs": "/ˈpɜːrs(ə)n/",
+    "zh": "n. 人, 个人",
+    "example": "She is the kindest person I have ever met.",
+    "exampleZh": "她是我见过的最善良的人。",
     "variants": [
       {
         "word": "personal",
         "phonetic": "/ˈpɜːsən(ə)l/",
+        "phoneticUs": "/ˈpɜːrsən(ə)l/",
         "zh": "adj. 个人的, 私人的"
       },
       {
         "word": "personality",
         "phonetic": "/ˌpɜːsəˈnæləti/",
-        "zh": "n. 个性，性格, 魅力，品格（如活力、友好、幽默等）, （地方或事物的）特色, 有突出个性的人, 名人"
+        "phoneticUs": "/ˌpɜːrsəˈnæləti/",
+        "zh": "n. 个性, 性格, 名人"
       }
     ]
   },
@@ -1240,12 +1626,16 @@ window.ZK_WORDS = [
     "word": "amaze",
     "note": "",
     "phonetic": "/əˈmeɪz/",
-    "zh": "v. 惊奇, 惊叹, 震惊",
+    "phoneticUs": "/əˈmeɪz/",
+    "zh": "v. 使惊奇, 使惊叹, 使震惊",
+    "example": "The magician's wonderful tricks never fail to amaze the audience.",
+    "exampleZh": "魔术师精彩的戏法总是让观众惊叹不已。",
     "variants": [
       {
         "word": "amazing",
         "phonetic": "/əˈmeɪzɪŋ/",
-        "zh": "adj. 惊叹的, 震惊的, 令人惊讶的"
+        "phoneticUs": "/əˈmeɪzɪŋ/",
+        "zh": "adj. 令人惊奇的, 惊人的, 了不起的"
       }
     ]
   },
@@ -1255,7 +1645,10 @@ window.ZK_WORDS = [
     "word": "coin",
     "note": "",
     "phonetic": "/kɔɪn/",
-    "zh": "n. 硬币"
+    "phoneticUs": "/kɔɪn/",
+    "zh": "n. 硬币",
+    "example": "I found a silver coin on the ground this morning.",
+    "exampleZh": "今天早上我在地上发现了一枚银硬币。"
   },
   {
     "id": 114,
@@ -1263,15 +1656,21 @@ window.ZK_WORDS = [
     "word": "belong",
     "note": "",
     "phonetic": "/bɪˈlɒŋ/",
-    "zh": "v. 属于， 应归入"
+    "phoneticUs": "/bɪˈlɔːŋ/",
+    "zh": "v. 属于, 归……所有, 适应",
+    "example": "This blue backpack must belong to my deskmate Lily.",
+    "exampleZh": "这个蓝色的书包一定是属于我同桌莉莉的。"
   },
   {
     "id": 115,
     "group": 3,
     "word": "idiom",
     "note": "",
-    "phonetic": "/ˈɪdɪəm/",
-    "zh": "n. 习语, 成语"
+    "phonetic": "/ˈɪdiəm/",
+    "phoneticUs": "/ˈɪdiəm/",
+    "zh": "n. 习语, 成语",
+    "example": "Our English teacher taught us a useful idiom today.",
+    "exampleZh": "我们英语老师今天教了我们一个有用的习语。"
   },
   {
     "id": 116,
@@ -1279,7 +1678,10 @@ window.ZK_WORDS = [
     "word": "child",
     "note": "复数 children",
     "phonetic": "/tʃaɪld/",
-    "zh": "n. 孩子, 儿童"
+    "phoneticUs": "/tʃaɪld/",
+    "zh": "n. 孩子, 儿童, 子女",
+    "example": "Every child needs love and care from their parents.",
+    "exampleZh": "每个孩子都需要来自父母的爱与关照。"
   },
   {
     "id": 117,
@@ -1287,15 +1689,21 @@ window.ZK_WORDS = [
     "word": "eyesight",
     "note": "",
     "phonetic": "/ˈaɪsaɪt/",
-    "zh": "n. 目力，视力"
+    "phoneticUs": "/ˈaɪsaɪt/",
+    "zh": "n. 视力, 目力",
+    "example": "Reading in dim light is bad for your eyesight.",
+    "exampleZh": "在昏暗的灯光下看书对你的视力不好。"
   },
   {
     "id": 118,
     "group": 3,
     "word": "complain",
     "note": "",
-    "phonetic": "/kəmˈplein/",
-    "zh": "v. 抱怨, 投诉"
+    "phonetic": "/kəmˈpleɪn/",
+    "phoneticUs": "/kəmˈpleɪn/",
+    "zh": "v. 抱怨, 投诉, 诉苦",
+    "example": "Customers often complain about the slow service at that store.",
+    "exampleZh": "顾客经常抱怨那家店的服务太慢。"
   },
   {
     "id": 119,
@@ -1303,7 +1711,10 @@ window.ZK_WORDS = [
     "word": "market",
     "note": "",
     "phonetic": "/ˈmɑːkɪt/",
-    "zh": "n. 市场, 集市"
+    "phoneticUs": "/ˈmɑːrkɪt/",
+    "zh": "n. 市场, 集市; v. 推销, 出售",
+    "example": "My mother goes to the morning market to buy vegetables.",
+    "exampleZh": "我妈妈去早市买菜。"
   },
   {
     "id": 120,
@@ -1311,7 +1722,10 @@ window.ZK_WORDS = [
     "word": "put",
     "note": "put, put",
     "phonetic": "/pʊt/",
-    "zh": "vt. 放, 摆"
+    "phoneticUs": "/pʊt/",
+    "zh": "v. 放, 放置, 摆",
+    "example": "Please put your books back on the shelf after reading.",
+    "exampleZh": "看完书后请把书放回书架上。"
   },
   {
     "id": 121,
@@ -1319,12 +1733,16 @@ window.ZK_WORDS = [
     "word": "present",
     "note": "",
     "phonetic": "/ˈprez(ə)nt/",
-    "zh": "adj. 出现的, 出席的; n. 礼物, 赠品; vt. 呈奉, 奉送",
+    "phoneticUs": "/ˈprez(ə)nt/",
+    "zh": "n. 礼物, 现在; adj. 出席的, 现在的; v. 赠送, 颁发, 提出",
+    "example": "My parents gave me a watch as a birthday present.",
+    "exampleZh": "我父母送了我一块手表作为生日礼物。",
     "variants": [
       {
         "word": "presence",
         "phonetic": "/ˈprez(ə)ns/",
-        "zh": "n. 出席，存在, <正式>（某人的）所在地方, <文>感觉中的存在物（如鬼魂）, 驻扎部队，驻扎的警力, 风度，气质"
+        "phoneticUs": "/ˈprez(ə)ns/",
+        "zh": "n. 出席, 到场, 存在"
       }
     ]
   },
@@ -1334,12 +1752,16 @@ window.ZK_WORDS = [
     "word": "strange",
     "note": "",
     "phonetic": "/streɪndʒ/",
-    "zh": "adj. 奇怪, 奇特的, 陌生的",
+    "phoneticUs": "/streɪndʒ/",
+    "zh": "adj. 奇怪的, 奇特的, 陌生的",
+    "example": "I heard a strange noise outside the window last night.",
+    "exampleZh": "昨晚我听到窗外传来一阵奇怪的声音。",
     "variants": [
       {
         "word": "stranger",
-        "phonetic": "/ˈstreɪn(d)ʒə/",
-        "zh": "n. 陌生人, 外地人, 局外人"
+        "phonetic": "/ˈstreɪndʒə(r)/",
+        "phoneticUs": "/ˈstreɪndʒər/",
+        "zh": "n. 陌生人, 外地人"
       }
     ]
   },
@@ -1349,7 +1771,10 @@ window.ZK_WORDS = [
     "word": "so-called",
     "note": "",
     "phonetic": "/ˌsəʊ ˈkɔːld/",
-    "zh": "adj. 所谓的, 号称的"
+    "phoneticUs": "/ˌsoʊ ˈkɔːld/",
+    "zh": "adj. 所谓的, 号称的",
+    "example": "The so-called secret recipe is actually very easy to make.",
+    "exampleZh": "这个所谓的秘方其实做起来很简单。"
   },
   {
     "id": 124,
@@ -1357,12 +1782,16 @@ window.ZK_WORDS = [
     "word": "sleep",
     "note": "slept, slept",
     "phonetic": "/sliːp/",
-    "zh": "vi. 睡觉",
+    "phoneticUs": "/sliːp/",
+    "zh": "v. 睡, 睡觉; n. 睡眠, 睡觉",
+    "example": "I usually go to bed early and sleep very well.",
+    "exampleZh": "我通常早睡，而且睡得很香。",
     "variants": [
       {
         "word": "sleepy",
-        "phonetic": "/ˈsliːpɪ/",
-        "zh": "adj. 欲睡的, 困乏的, 不活跃的"
+        "phonetic": "/ˈsliːpi/",
+        "phoneticUs": "/ˈsliːpi/",
+        "zh": "adj. 困倦的, 想睡的"
       }
     ]
   },
@@ -1372,12 +1801,16 @@ window.ZK_WORDS = [
     "word": "exact",
     "note": "",
     "phonetic": "/ɪɡˈzækt/",
-    "zh": "adj. 精确的, 确切的",
+    "phoneticUs": "/ɪɡˈzækt/",
+    "zh": "adj. 精确的, 确切的, 准确的",
+    "example": "Can you tell me the exact time of the train?",
+    "exampleZh": "你能告诉我火车的准确时间吗？",
     "variants": [
       {
         "word": "exactly",
-        "phonetic": "/ɪɡˈzæktlɪ/",
-        "zh": "adv. 精确地, 确切地"
+        "phonetic": "/ɪɡˈzæktli/",
+        "phoneticUs": "/ɪɡˈzæktli/",
+        "zh": "adv. 精确地, 确切地, 恰好"
       }
     ]
   },
@@ -1387,7 +1820,10 @@ window.ZK_WORDS = [
     "word": "diminish",
     "note": "",
     "phonetic": "/dɪˈmɪnɪʃ/",
-    "zh": "v. 减少, 削弱"
+    "phoneticUs": "/dɪˈmɪnɪʃ/",
+    "zh": "v. 减少, 减弱, 削弱",
+    "example": "The heavy rain did not diminish our love for camping.",
+    "exampleZh": "大雨并没有削弱我们对露营的热爱。"
   },
   {
     "id": 127,
@@ -1395,7 +1831,10 @@ window.ZK_WORDS = [
     "word": "sand",
     "note": "",
     "phonetic": "/sænd/",
-    "zh": "n. 沙, 沙子"
+    "phoneticUs": "/sænd/",
+    "zh": "n. 沙, 沙子, 沙滩",
+    "example": "The children built a huge castle out of wet sand.",
+    "exampleZh": "孩子们用湿沙子堆了一座大城堡。"
   },
   {
     "id": 128,
@@ -1403,17 +1842,22 @@ window.ZK_WORDS = [
     "word": "train",
     "note": "",
     "phonetic": "/treɪn/",
-    "zh": "n. 火车; v. 培训, 训练",
+    "phoneticUs": "/treɪn/",
+    "zh": "n. 火车, 列车; v. 训练, 培训",
+    "example": "We took the high-speed train to Shanghai last weekend.",
+    "exampleZh": "上周末我们坐高铁去了上海。",
     "variants": [
       {
         "word": "trainer",
-        "phonetic": "/treɪnə(r)/",
-        "zh": "n. 训练人, 教练"
+        "phonetic": "/ˈtreɪnə(r)/",
+        "phoneticUs": "/ˈtreɪnər/",
+        "zh": "n. 教练, 驯兽师, 运动鞋"
       },
       {
         "word": "training",
         "phonetic": "/ˈtreɪnɪŋ/",
-        "zh": "n. 培训"
+        "phoneticUs": "/ˈtreɪnɪŋ/",
+        "zh": "n. 训练, 培训"
       }
     ]
   },
@@ -1422,8 +1866,11 @@ window.ZK_WORDS = [
     "group": 3,
     "word": "rope",
     "note": "",
-    "phonetic": "/rəʊp/",
-    "zh": "n. 绳, 绳索; v. 捆, 绑"
+    "phonetic": "/rəup/",
+    "phoneticUs": "/rop/",
+    "zh": "n. 绳, 绳索; v. 用绳捆, 绑",
+    "example": "The climbers used a strong rope to cross the river.",
+    "exampleZh": "登山者们用一根结实的绳索过了河。"
   },
   {
     "id": 130,
@@ -1431,7 +1878,10 @@ window.ZK_WORDS = [
     "word": "title",
     "note": "",
     "phonetic": "/ˈtaɪt(ə)l/",
-    "zh": "n. （书籍、诗歌、图画、乐曲等的）名称，标题, （书刊的）一种，一本, （人名前表示地位、职业或婚姻状况的）头衔，称谓, 职位名称; v. （给书籍、乐曲等）加标题，定题目, 赋予头衔，把……称为; adj. 与（电影、戏剧等）同名的, 冠军的"
+    "phoneticUs": "/ˈtaɪt(ə)l/",
+    "zh": "n. 标题, 题目, 头衔; v. 给……加标题",
+    "example": "What is the title of your favorite English book?",
+    "exampleZh": "你最喜欢的英文书叫什么书名？"
   },
   {
     "id": 131,
@@ -1439,7 +1889,10 @@ window.ZK_WORDS = [
     "word": "repeat",
     "note": "",
     "phonetic": "/rɪˈpiːt/",
-    "zh": "vt. 重说, 重做"
+    "phoneticUs": "/rɪˈpiːt/",
+    "zh": "v. 重复, 重说, 重做; n. 重复, 重播",
+    "example": "Could you please repeat that phone number more slowly?",
+    "exampleZh": "请您把那个电话号码再慢点说一遍好吗？"
   },
   {
     "id": 132,
@@ -1447,30 +1900,39 @@ window.ZK_WORDS = [
     "word": "send",
     "note": "sent, sent",
     "phonetic": "/send/",
-    "zh": "v. 打发, 派遣, 送, 邮寄"
+    "phoneticUs": "/send/",
+    "zh": "v. 发送, 邮寄, 派遣, 送",
+    "example": "Don't forget to send me a postcard from London.",
+    "exampleZh": "别忘了从伦敦给我寄一张明信片。"
   },
   {
     "id": 133,
     "group": 3,
     "word": "direct",
     "note": "",
-    "phonetic": "/dɪˈrekt, daɪˈrekt/",
-    "zh": "adj. 直接的, 直截了当的; vt. 指挥, 指导, 导演（电影）",
+    "phonetic": "/dəˈrekt/",
+    "phoneticUs": "/dəˈrekt/",
+    "zh": "adj. 直接的, 径直的, 坦率的; v. 指导, 指挥, 导演; adv. 直接地, 径直地",
+    "example": "We took a direct flight from Beijing to Paris.",
+    "exampleZh": "我们乘坐直飞航班从北京飞往巴黎。",
     "variants": [
       {
         "word": "direction",
-        "phonetic": "/dɪˈrekʃ(ə)n, daɪˈrekʃ(ə)n/",
-        "zh": "n. 方向, 方位"
+        "phonetic": "/dəˈrekʃ(ə)n/",
+        "phoneticUs": "/dəˈrekʃn/",
+        "zh": "n. 方向, 方位, 指导"
       },
       {
         "word": "director",
-        "phonetic": "/dɪˈrektə(r)/",
-        "zh": "n. 所长, 处长, 主任, 董事, 导演"
+        "phonetic": "/dəˈrektə(r)/",
+        "phoneticUs": "/dəˈrektər/",
+        "zh": "n. 导演, 负责人, 主任"
       },
       {
         "word": "directory",
-        "phonetic": "/dɪˈrektərɪ/",
-        "zh": "n. 姓名地址录"
+        "phonetic": "/dəˈrektəri/",
+        "phoneticUs": "/dəˈrektəri/",
+        "zh": "n. 名址录, 电话号码簿, 目录"
       }
     ]
   },
@@ -1479,21 +1941,28 @@ window.ZK_WORDS = [
     "group": 3,
     "word": "watch",
     "note": "",
-    "phonetic": "/wɔtʃ/",
-    "zh": "vt. 观看, 注视, 当心, 注意; n. 手表, 表"
+    "phonetic": "/wɒtʃ/",
+    "phoneticUs": "/wɑːtʃ/",
+    "zh": "v. 观看, 注视, 当心; n. 手表, 值班",
+    "example": "My father likes to watch football matches on TV.",
+    "exampleZh": "我爸爸喜欢在电视上看足球比赛。"
   },
   {
     "id": 135,
     "group": 3,
     "word": "shop",
     "note": "",
-    "phonetic": "/ʃɔp/",
-    "zh": "vi. 买东西; n. 商店, 车间",
+    "phonetic": "/ʃɒp/",
+    "phoneticUs": "/ʃɑːp/",
+    "zh": "n. 商店, 店铺, 车间; v. 购物, 买东西",
+    "example": "There is a small flower shop near our school.",
+    "exampleZh": "我们学校附近有一家小花店。",
     "variants": [
       {
         "word": "shopping",
-        "phonetic": "/ˈʃɔpɪŋ/",
-        "zh": "n. 买东西"
+        "phonetic": "/ˈʃɒpɪŋ/",
+        "phoneticUs": "/ˈʃɑːpɪŋ/",
+        "zh": "n. 购物, 买东西"
       }
     ]
   },
@@ -1502,8 +1971,11 @@ window.ZK_WORDS = [
     "group": 3,
     "word": "volleyball",
     "note": "",
-    "phonetic": "/vɔlibɔːl/",
-    "zh": "n. 排球"
+    "phonetic": "/ˈvɒlibɔːl/",
+    "phoneticUs": "/ˈvɑːlibɔːl/",
+    "zh": "n. 排球, 排球运动",
+    "example": "Our school girls' volleyball team won first prize yesterday.",
+    "exampleZh": "我们学校女子排球队昨天获得了一等奖。"
   },
   {
     "id": 137,
@@ -1511,7 +1983,10 @@ window.ZK_WORDS = [
     "word": "beach",
     "note": "",
     "phonetic": "/biːtʃ/",
-    "zh": "n. 海滨, 海滩"
+    "phoneticUs": "/biːtʃ/",
+    "zh": "n. 海滩, 海滨",
+    "example": "We walked along the sandy beach and watched the sunset.",
+    "exampleZh": "我们沿着沙滩散步并观看了日落。"
   },
   {
     "id": 138,
@@ -1519,31 +1994,43 @@ window.ZK_WORDS = [
     "word": "spend",
     "note": "spent, spent",
     "phonetic": "/spend/",
-    "zh": "v. [spent-spent] 花费， 用,  花,  度过， 消磨,  消耗， 用尽"
+    "phoneticUs": "/spend/",
+    "zh": "v. 花费, 度过, 消耗",
+    "example": "I usually spend an hour reading books before going to bed.",
+    "exampleZh": "我通常睡前花一个小时看书。"
   },
   {
     "id": 139,
     "group": 3,
     "word": "Monday",
     "note": "",
-    "phonetic": "/ˈmʌndeɪ, ˈmʌndɪ/",
-    "zh": "n. 星期一"
+    "phonetic": "/ˈmʌndeɪ/",
+    "phoneticUs": "/ˈmʌndeɪ/",
+    "zh": "n. 星期一",
+    "example": "We have a flag-raising ceremony every Monday morning.",
+    "exampleZh": "我们每周一早上都有升旗仪式。"
   },
   {
     "id": 140,
     "group": 3,
     "word": "past",
     "note": "",
-    "phonetic": "/pɑːst; (US) pæst/",
-    "zh": "adv. 过; n. 过去, 昔日, 往事; prep. 过…, 走过某处"
+    "phonetic": "/pɑːst/",
+    "phoneticUs": "/pæst/",
+    "zh": "prep. 经过, 晚于, 超过; n. 过去, 往事; adj. 过去的, 昔日的",
+    "example": "It is already half past seven, so hurry up.",
+    "exampleZh": "已经七点半了，快点吧。"
   },
   {
     "id": 141,
     "group": 3,
     "word": "entry",
     "note": "",
-    "phonetic": "/ˈentrɪ/",
-    "zh": "n. 进入"
+    "phonetic": "/ˈentri/",
+    "phoneticUs": "/ˈentri/",
+    "zh": "n. 进入, 入口, 参赛作品",
+    "example": "The sign says there is no entry after nine o'clock.",
+    "exampleZh": "牌子上写着九点以后禁止入内。"
   },
   {
     "id": 142,
@@ -1551,7 +2038,10 @@ window.ZK_WORDS = [
     "word": "cream",
     "note": "",
     "phonetic": "/kriːm/",
-    "zh": "n. 奶油, 乳脂"
+    "phoneticUs": "/kriːm/",
+    "zh": "n. 奶油, 乳脂, 霜",
+    "example": "Would you like some strawberries with fresh cream?",
+    "exampleZh": "你想吃点配鲜奶油的草莓吗？"
   },
   {
     "id": 143,
@@ -1559,15 +2049,21 @@ window.ZK_WORDS = [
     "word": "manner",
     "note": "",
     "phonetic": "/ˈmænə(r)/",
-    "zh": "n. 方式，方法, 态度，举止, "
+    "phoneticUs": "/ˈmænər/",
+    "zh": "n. 方式, 态度, 举止, 礼貌",
+    "example": "It is polite to speak to elders in a gentle manner.",
+    "exampleZh": "用温和的态度和长辈说话是有礼貌的。"
   },
   {
     "id": 144,
     "group": 3,
     "word": "degree",
     "note": "",
-    "phonetic": "/dɪˈgriː/",
-    "zh": "n. 度， 度数,  程度,  学位,  地位， 身份"
+    "phonetic": "/dɪˈɡriː/",
+    "phoneticUs": "/dɪˈɡriː/",
+    "zh": "n. 度数, 程度, 学位",
+    "example": "Water freezes when the temperature drops below zero degrees.",
+    "exampleZh": "当温度降到零度以下时，水会结冰。"
   },
   {
     "id": 145,
@@ -1575,7 +2071,10 @@ window.ZK_WORDS = [
     "word": "recognize",
     "note": "",
     "phonetic": "/ˈrekəɡnaɪz/",
-    "zh": "v. 认识，辨别出, 承认，意识到, （正式或在法律上）认可，承认, 赞赏，公认, 表扬，表彰, （会议或辩论主席）邀请……发言"
+    "phoneticUs": "/ˈrekəɡnaɪz/",
+    "zh": "v. 认出, 辨别出, 承认, 认可",
+    "example": "I didn't recognize him at first because he wore sunglasses.",
+    "exampleZh": "起初我没认出他，因为他戴着墨镜。"
   },
   {
     "id": 146,
@@ -1583,7 +2082,10 @@ window.ZK_WORDS = [
     "word": "such",
     "note": "",
     "phonetic": "/sʌtʃ/",
-    "zh": "adv. 那么; pron. （泛指）人, 事物; adj. 这样的, 那样的"
+    "phoneticUs": "/sʌtʃ/",
+    "zh": "adj. 这样的, 如此的; pron. 这样的人, 这样的事物; adv. 那么",
+    "example": "It was such a warm day that we went swimming.",
+    "exampleZh": "那天天气这么暖和，我们去游泳了。"
   },
   {
     "id": 147,
@@ -1591,12 +2093,16 @@ window.ZK_WORDS = [
     "word": "true",
     "note": "",
     "phonetic": "/truː/",
-    "zh": "adj. 真的, 真实的, 忠诚的",
+    "phoneticUs": "/truː/",
+    "zh": "adj. 真的, 真实的, 正确的, 忠诚的",
+    "example": "If you work hard, your dream will come true.",
+    "exampleZh": "如果你努力学习，你的梦想就会实现。",
     "variants": [
       {
         "word": "truth",
         "phonetic": "/truːθ/",
-        "zh": "n. 真理, 事实, 真相, 实际"
+        "phoneticUs": "/trʊθ/",
+        "zh": "n. 事实, 真相, 真理"
       }
     ]
   },
@@ -1606,7 +2112,10 @@ window.ZK_WORDS = [
     "word": "earth",
     "note": "",
     "phonetic": "/ɜːθ/",
-    "zh": "n. 地球, 土, 泥, 大地"
+    "phoneticUs": "/ɜːrθ/",
+    "zh": "n. 地球, 大地, 泥土",
+    "example": "The earth moves around the sun once every year.",
+    "exampleZh": "地球每年绕太阳转一圈。"
   },
   {
     "id": 149,
@@ -1614,7 +2123,10 @@ window.ZK_WORDS = [
     "word": "welcome",
     "note": "",
     "phonetic": "/ˈwelkəm/",
-    "zh": "int. / n. / v. 欢迎; adj. 受欢迎的"
+    "phoneticUs": "/ˈwɛlkəm/",
+    "zh": "v. 欢迎, 迎接; adj. 受欢迎的; n. 欢迎",
+    "example": "Our teachers stood at the gate to welcome new students.",
+    "exampleZh": "我们的老师们站在校门口迎接新生。"
   },
   {
     "id": 150,
@@ -1622,17 +2134,22 @@ window.ZK_WORDS = [
     "word": "sun",
     "note": "",
     "phonetic": "/sʌn/",
+    "phoneticUs": "/sʌn/",
     "zh": "n. 太阳, 阳光",
+    "example": "The sun rises in the east every morning.",
+    "exampleZh": "太阳每天早晨从东方升起。",
     "variants": [
       {
         "word": "sunny",
-        "phonetic": "/ˈsʌnɪ/",
-        "zh": "adj. 晴朗的, 阳光充足的"
+        "phonetic": "/ˈsʌni/",
+        "phoneticUs": "/ˈsʌni/",
+        "zh": "adj. 晴朗的, 阳光充足的, 开朗的"
       },
       {
         "word": "sunshine",
         "phonetic": "/ˈsʌnʃaɪn/",
-        "zh": "n. 阳光"
+        "phoneticUs": "/ˈsʌnʃaɪn/",
+        "zh": "n. 阳光, 日照"
       }
     ]
   },
@@ -1642,12 +2159,16 @@ window.ZK_WORDS = [
     "word": "pack",
     "note": "",
     "phonetic": "/pæk/",
-    "zh": "n. 包, 捆, （猎犬、野兽的）一群; v. (为运输或储存而)打包",
+    "phoneticUs": "/pæk/",
+    "zh": "v. 打包, 收拾, 包装; n. 包, 小盒, 一群",
+    "example": "Remember to pack your clothes before we leave tonight.",
+    "exampleZh": "今晚出发前记得收拾好你的衣服。",
     "variants": [
       {
         "word": "package",
         "phonetic": "/ˈpækɪdʒ/",
-        "zh": "n. 包, 包裹, 套装软件, 程序包; adj. 一揽子的; v. 打包, 将…包装"
+        "phoneticUs": "/ˈpækɪdʒ/",
+        "zh": "n. 包裹, 包装盒, 软件包; v. 打包, 包装"
       }
     ]
   },
@@ -1657,7 +2178,10 @@ window.ZK_WORDS = [
     "word": "repair",
     "note": "",
     "phonetic": "/rɪˈpeə(r)/",
-    "zh": "n. / vt. 修理, 修补"
+    "phoneticUs": "/rɪˈper/",
+    "zh": "v. 修理, 修补; n. 修理, 修补",
+    "example": "My uncle helped me repair my broken bicycle yesterday.",
+    "exampleZh": "昨天我叔叔帮我修好了坏掉的自行车。"
   },
   {
     "id": 153,
@@ -1665,7 +2189,10 @@ window.ZK_WORDS = [
     "word": "stand",
     "note": "stood, stood",
     "phonetic": "/stænd/",
-    "zh": "n. 站, 立, 停止, 立场, 地位, 台, 坛, 摊; v. 站, 立, 起立, 坐落, 经受, 持久"
+    "phoneticUs": "/stænd/",
+    "zh": "v. 站立, 起立, 位于, 忍受; n. 立场, 货摊, 看台",
+    "example": "All students stand up when the teacher enters the classroom.",
+    "exampleZh": "老师走进教室时，所有学生都站起来。"
   },
   {
     "id": 154,
@@ -1673,12 +2200,16 @@ window.ZK_WORDS = [
     "word": "weigh",
     "note": "",
     "phonetic": "/weɪ/",
-    "zh": "vt. 称…的重量, 重（若干）",
+    "phoneticUs": "/weɪ/",
+    "zh": "v. 称……的重量, 重（若干）, 权衡",
+    "example": "How much does this big watermelon weigh?",
+    "exampleZh": "这个大西瓜有多重？",
     "variants": [
       {
         "word": "weight",
         "phonetic": "/weɪt/",
-        "zh": "n. 重, 重量"
+        "phoneticUs": "/weɪt/",
+        "zh": "n. 重量, 体重, 分量"
       }
     ]
   },
@@ -1687,13 +2218,17 @@ window.ZK_WORDS = [
     "group": 4,
     "word": "thirst",
     "note": "",
-    "phonetic": "/θəːst/",
-    "zh": "n. 渴, 口渴",
+    "phonetic": "/θɜːst/",
+    "phoneticUs": "/θɜːrst/",
+    "zh": "n. 口渴, 渴望",
+    "example": "A glass of cold water quickly satisfied his thirst.",
+    "exampleZh": "一杯凉水很快解了他的口渴。",
     "variants": [
       {
         "word": "thirsty",
-        "phonetic": "/ˈθəːstɪ/",
-        "zh": "adj. 渴"
+        "phonetic": "/ˈθɜːsti/",
+        "phoneticUs": "/ˈθɜːrsti/",
+        "zh": "adj. 渴的, 口渴的, 渴望的"
       }
     ]
   },
@@ -1703,7 +2238,10 @@ window.ZK_WORDS = [
     "word": "scan",
     "note": "",
     "phonetic": "/skæn/",
-    "zh": "vt. 细看，审视, 粗略看，浏览, 扫描检查（物体或身体部位等）, （机器或计算机程序）扫描，察看, 将（文件、照片等）扫描进计算机; n. 快速查阅，浏览, （医疗）扫描检查, 扫描图, 胎儿扫描检查"
+    "phoneticUs": "/skæn/",
+    "zh": "v. 浏览, 细看, 扫描; n. 浏览, 扫描检查",
+    "example": "You can scan the QR code to pay for lunch.",
+    "exampleZh": "你可以扫描二维码来支付午餐费用。"
   },
   {
     "id": 157,
@@ -1711,15 +2249,21 @@ window.ZK_WORDS = [
     "word": "become",
     "note": "became, become",
     "phonetic": "/bɪˈkʌm/",
-    "zh": "v. 变得, 成为"
+    "phoneticUs": "/bɪˈkʌm/",
+    "zh": "v. 变得, 成为",
+    "example": "She wants to become a doctor when she grows up.",
+    "exampleZh": "她长大后想成为一名医生。"
   },
   {
     "id": 158,
     "group": 4,
     "word": "argue",
     "note": "",
-    "phonetic": "/ˈɑːgjuː/",
-    "zh": "v. 争论， 争吵， 争辩,  提出理由证明， 主张,  说服， 劝说"
+    "phonetic": "/ˈɑːɡjuː/",
+    "phoneticUs": "/ˈɑːrɡjuː/",
+    "zh": "v. 争论, 争吵, 主张, 论证",
+    "example": "Brothers and sisters sometimes argue about small things.",
+    "exampleZh": "兄弟姐妹有时会为小事争吵。"
   },
   {
     "id": 159,
@@ -1727,20 +2271,27 @@ window.ZK_WORDS = [
     "word": "bridge",
     "note": "",
     "phonetic": "/brɪdʒ/",
-    "zh": "n. 桥"
+    "phoneticUs": "/brɪdʒ/",
+    "zh": "n. 桥, 桥梁, 纽带",
+    "example": "We walked across the old stone bridge over the river.",
+    "exampleZh": "我们走过河上的那座古老石桥。"
   },
   {
     "id": 160,
     "group": 4,
     "word": "chemistry",
     "note": "",
-    "phonetic": "/ˈkemistri/",
+    "phonetic": "/ˈkemɪstri/",
+    "phoneticUs": "/ˈkɛmɪstri/",
     "zh": "n. 化学",
+    "example": "Chemistry is my favorite subject at school this term.",
+    "exampleZh": "化学是我这学期在学校最喜欢的科目。",
     "variants": [
       {
         "word": "chemical",
-        "phonetic": "/ˈkɛmɪkl/",
-        "zh": "adj. 化学的; n. 化学物质"
+        "phonetic": "/ˈkemɪk(ə)l/",
+        "phoneticUs": "/ˈkemɪk(ə)l/",
+        "zh": "adj. 化学的; n. 化学品, 化学物质"
       }
     ]
   },
@@ -1749,8 +2300,11 @@ window.ZK_WORDS = [
     "group": 4,
     "word": "try",
     "note": "",
-    "phonetic": "/trai/",
-    "zh": "v. 试, 试图, 努力"
+    "phonetic": "/traɪ/",
+    "phoneticUs": "/traɪ/",
+    "zh": "v. 尝试, 试图, 努力; n. 尝试, 努力",
+    "example": "Please try your best to finish the work on time.",
+    "exampleZh": "请尽最大努力按时完成这项工作。"
   },
   {
     "id": 162,
@@ -1758,7 +2312,10 @@ window.ZK_WORDS = [
     "word": "tea",
     "note": "",
     "phonetic": "/tiː/",
-    "zh": "n. 茶, 茶叶"
+    "phoneticUs": "/tiː/",
+    "zh": "n. 茶, 茶叶, 茶水",
+    "example": "My grandfather likes to drink green tea every morning.",
+    "exampleZh": "我爷爷喜欢每天早上喝绿茶。"
   },
   {
     "id": 163,
@@ -1766,16 +2323,21 @@ window.ZK_WORDS = [
     "word": "loud",
     "note": "",
     "phonetic": "/laʊd/",
-    "zh": "adj. 大声的",
+    "phoneticUs": "/laʊd/",
+    "zh": "adj. 大声的, 响亮的; adv. 大声地, 响亮地",
+    "example": "The music was too loud, so I turned it down.",
+    "exampleZh": "音乐声太大了，所以我把它关小了。",
     "variants": [
       {
         "word": "loudly",
-        "phonetic": "/laʊdlɪ/",
-        "zh": "adv. 大声地"
+        "phonetic": "/ˈlaʊdli/",
+        "phoneticUs": "/ˈlaʊdli/",
+        "zh": "adv. 大声地, 响亮地"
       },
       {
         "word": "aloud",
         "phonetic": "/əˈlaʊd/",
+        "phoneticUs": "/əˈlaʊd/",
         "zh": "adv. 大声地, 出声地"
       }
     ]
@@ -1786,12 +2348,16 @@ window.ZK_WORDS = [
     "word": "collect",
     "note": "",
     "phonetic": "/kəˈlekt/",
-    "zh": "vt. 收集, 搜集",
+    "phoneticUs": "/kəˈlekt/",
+    "zh": "v. 收集, 采集, 聚集",
+    "example": "My brother likes to collect stamps in his free time.",
+    "exampleZh": "我哥哥喜欢在空闲时间集邮。",
     "variants": [
       {
         "word": "collection",
         "phonetic": "/kəˈlekʃ(ə)n/",
-        "zh": "n. 收藏品，收集物, 募捐, 一堆（东西），一群（人）, 系列时装, 专辑，作品集, 领取，收取, 收集，采集, 收账，收债"
+        "phoneticUs": "/kəˈlekʃ(ə)n/",
+        "zh": "n. 收藏品, 收集, 专辑"
       }
     ]
   },
@@ -1801,20 +2367,27 @@ window.ZK_WORDS = [
     "word": "balloon",
     "note": "",
     "phonetic": "/bəˈluːn/",
-    "zh": "n. 气球"
+    "phoneticUs": "/bəˈluːn/",
+    "zh": "n. 气球, 热气球",
+    "example": "The little girl held a red balloon in her hand.",
+    "exampleZh": "小女孩手里拿着一个红色的气球。"
   },
   {
     "id": 166,
     "group": 4,
     "word": "serious",
     "note": "",
-    "phonetic": "/ˈsɪərɪəs/",
+    "phonetic": "/ˈsɪəriəs/",
+    "phoneticUs": "/ˈsɪriəs/",
     "zh": "adj. 严肃的, 严重的, 认真的",
+    "example": "You should be serious about your studies before the exam.",
+    "exampleZh": "考试前你应该认真对待学习。",
     "variants": [
       {
         "word": "seriously",
         "phonetic": "/ˈsɪəriəsli/",
-        "zh": "adv. 严重地，恶劣地, 严肃地，认真地, 说正经的，说实在的, <非正式>真的，当真, <非正式>非常，极其"
+        "phoneticUs": "/ˈsɪriəsli/",
+        "zh": "adv. 严重地, 严肃地, 认真地"
       }
     ]
   },
@@ -1823,8 +2396,11 @@ window.ZK_WORDS = [
     "group": 4,
     "word": "January",
     "note": "",
-    "phonetic": "/ˈdʒænjʊərɪ; (US) ˈdʒænjʊerɪ/",
-    "zh": "n. 1月"
+    "phonetic": "/ˈdʒænjuəri/",
+    "phoneticUs": "/ˈdʒænjueri/",
+    "zh": "n. 一月",
+    "example": "The winter holiday usually begins in late January.",
+    "exampleZh": "寒假通常在一月下旬开始。"
   },
   {
     "id": 168,
@@ -1832,15 +2408,21 @@ window.ZK_WORDS = [
     "word": "cancel",
     "note": "",
     "phonetic": "/ˈkæns(ə)l/",
-    "zh": "v. 取消, 删去; n. 取消, 撤销"
+    "phoneticUs": "/ˈkæns(ə)l/",
+    "zh": "v. 取消, 撤销; n. 取消, 撤销",
+    "example": "They had to cancel the picnic because of heavy rain.",
+    "exampleZh": "因为下大雨，他们不得不取消野餐。"
   },
   {
     "id": 169,
     "group": 4,
     "word": "many",
     "note": "more, most",
-    "phonetic": "/ˈmenɪ/",
-    "zh": "pron. 许多人（或物）; adj. 许多的"
+    "phonetic": "/ˈmeni/",
+    "phoneticUs": "/ˈmeni/",
+    "zh": "adj. 许多的; pron. 许多人, 许多",
+    "example": "There are many interesting books in our school library.",
+    "exampleZh": "我们学校图书馆里有许多有趣的书。"
   },
   {
     "id": 170,
@@ -1848,7 +2430,10 @@ window.ZK_WORDS = [
     "word": "fit",
     "note": "",
     "phonetic": "/fɪt/",
-    "zh": "adj. 健康的, 适合的; v. （使）适合, 安装"
+    "phoneticUs": "/fɪt/",
+    "zh": "adj. 健康的, 适合的; v. 适合, 合身, 安装",
+    "example": "Running every morning helps me keep fit and happy.",
+    "exampleZh": "每天早上跑步有助于我保持健康和快乐。"
   },
   {
     "id": 171,
@@ -1856,7 +2441,10 @@ window.ZK_WORDS = [
     "word": "dialect",
     "note": "",
     "phonetic": "/ˈdaɪəlekt/",
-    "zh": "n. 方言，土话"
+    "phoneticUs": "/ˈdaɪəlekt/",
+    "zh": "n. 方言, 土话",
+    "example": "People in this small town speak a local dialect.",
+    "exampleZh": "这个小镇上的人们说一种当地的方言。"
   },
   {
     "id": 172,
@@ -1864,15 +2452,21 @@ window.ZK_WORDS = [
     "word": "hat",
     "note": "",
     "phonetic": "/hæt/",
-    "zh": "n. 帽子(一般指有边的), 礼帽"
+    "phoneticUs": "/hæt/",
+    "zh": "n. 帽子, 礼帽",
+    "example": "Put on your warm hat before going out in winter.",
+    "exampleZh": "冬天出门前请戴上你的暖和帽子。"
   },
   {
     "id": 173,
     "group": 4,
     "word": "nearly",
     "note": "",
-    "phonetic": "/ˈnɪəlɪ/",
-    "zh": "adv. 将近, 几乎"
+    "phonetic": "/ˈnɪəli/",
+    "phoneticUs": "/ˈnɪrli/",
+    "zh": "adv. 几乎, 差不多, 将近",
+    "example": "It took us nearly two hours to reach the top.",
+    "exampleZh": "我们花了将近两个小时才到达山顶。"
   },
   {
     "id": 174,
@@ -1880,12 +2474,16 @@ window.ZK_WORDS = [
     "word": "miss",
     "note": "",
     "phonetic": "/mɪs/",
-    "zh": "vt. 失去, 错过, 缺",
+    "phoneticUs": "/mɪs/",
+    "zh": "v. 错过, 想念, 缺席; n. 小姐, 女士",
+    "example": "Hurry up, or you will miss the early school bus.",
+    "exampleZh": "快点，否则你会错过早班校车的。",
     "variants": [
       {
         "word": "missing",
         "phonetic": "/ˈmɪsɪŋ/",
-        "zh": "adj. 找不到的，丢失的, 缺少的，缺损的, （人）失踪的，下落不明的, 遗漏的，未被包括在内的,  v...."
+        "phoneticUs": "/ˈmɪsɪŋ/",
+        "zh": "adj. 丢失的, 缺少的, 失踪的"
       }
     ]
   },
@@ -1895,15 +2493,21 @@ window.ZK_WORDS = [
     "word": "support",
     "note": "",
     "phonetic": "/səˈpɔːt/",
-    "zh": "v. 支撑， 扶持， 拥护,  供养， 赡养,  维持"
+    "phoneticUs": "/səˈpɔːrt/",
+    "zh": "v. 支持, 拥护, 供养; n. 支持, 帮助, 支撑",
+    "example": "My parents always support me when I face hard choices.",
+    "exampleZh": "当我面临艰难选择时，父母总是支持我。"
   },
   {
     "id": 176,
     "group": 4,
     "word": "although",
     "note": "",
-    "phonetic": "/ɔːlˈðəʊ/",
-    "zh": "conj. 虽然, 尽管"
+    "phonetic": "/ɔːlˈðəu/",
+    "phoneticUs": "/ɔlˈðo/",
+    "zh": "conj. 虽然, 尽管, 然而",
+    "example": "Although it was raining hard, they kept on walking.",
+    "exampleZh": "虽然雨下得很大，他们还是继续往前走。"
   },
   {
     "id": 177,
@@ -1911,7 +2515,10 @@ window.ZK_WORDS = [
     "word": "dark",
     "note": "",
     "phonetic": "/dɑːk/",
-    "zh": "n. 黑暗, 暗处, 日暮; adj. 黑暗的, 暗淡的, 深色的"
+    "phoneticUs": "/dɑrk/",
+    "zh": "adj. 黑暗的, 暗淡的, 深色的; n. 黑暗, 暗处",
+    "example": "It gets dark very early in winter in the north.",
+    "exampleZh": "北方冬天的天黑得很早。"
   },
   {
     "id": 178,
@@ -1919,15 +2526,21 @@ window.ZK_WORDS = [
     "word": "elementary",
     "note": "",
     "phonetic": "/ˌelɪˈmentri/",
-    "zh": "adj. 基本的， 基础的,  初级的， 小学的"
+    "phoneticUs": "/ˌelɪˈmentri/",
+    "zh": "adj. 基本的, 初级的, 小学的",
+    "example": "She teaches English at a small elementary school nearby.",
+    "exampleZh": "她在附近的一所小学教英语。"
   },
   {
     "id": 179,
     "group": 4,
     "word": "carry",
     "note": "",
-    "phonetic": "/ˈkærɪ/",
-    "zh": "vt. 拿, 搬, 带, 提, 抬, 背, 抱, 运等"
+    "phonetic": "/ˈkæri/",
+    "phoneticUs": "/ˈkæri/",
+    "zh": "v. 拿, 搬运, 携带, 运送",
+    "example": "Could you help me carry this heavy box upstairs?",
+    "exampleZh": "你能帮我把这个重箱子搬到楼上吗？"
   },
   {
     "id": 180,
@@ -1935,7 +2548,10 @@ window.ZK_WORDS = [
     "word": "wet",
     "note": "",
     "phonetic": "/wet/",
-    "zh": "adj. 湿的, 潮的, 多雨的"
+    "phoneticUs": "/wet/",
+    "zh": "adj. 湿的, 潮湿的, 多雨的; v. 弄湿, 变湿",
+    "example": "My shoes got wet when I walked in the rain.",
+    "exampleZh": "我在雨中走路时鞋子湿了。"
   },
   {
     "id": 181,
@@ -1943,22 +2559,28 @@ window.ZK_WORDS = [
     "word": "act",
     "note": "",
     "phonetic": "/ækt/",
-    "zh": "n. 法令, 条例; v. 行动, （戏）表演, 扮演（角色）",
+    "phoneticUs": "/ækt/",
+    "zh": "v. 行动, 表现, 表演; n. 行为, 法令, 一幕",
+    "example": "We should act quickly to protect the wild animals.",
+    "exampleZh": "我们应该迅速采取行动保护野生动物。",
     "variants": [
       {
         "word": "action",
         "phonetic": "/ˈækʃ(ə)n/",
+        "phoneticUs": "/ˈækʃ(ə)n/",
         "zh": "n. 行动, 行为, 举动"
       },
       {
         "word": "active",
         "phonetic": "/ˈæktɪv/",
-        "zh": "adj. 积极的, 主动的"
+        "phoneticUs": "/ˈæktɪv/",
+        "zh": "adj. 积极的, 主动的, 活跃的"
       },
       {
         "word": "activity",
-        "phonetic": "/ækˈtɪvɪtɪ/",
-        "zh": "n. 活动"
+        "phonetic": "/ækˈtɪvəti/",
+        "phoneticUs": "/ækˈtɪvəti/",
+        "zh": "n. 活动, 活跃"
       }
     ]
   },
@@ -1968,15 +2590,21 @@ window.ZK_WORDS = [
     "word": "tone",
     "note": "",
     "phonetic": "/təʊn/",
-    "zh": "n. 语气，腔调，口吻, 气氛，基调，风格, （尤指乐器或电子音响设备的）音质，音色, 色调，明暗, 强健状况，（尤指肌肉的）紧实度; v. 使强健，使结实, 与……协调，与……相配, （用化学溶液使黑白照片在润色时）变色, 用某种调子说; 【名】 （Tone）（罗、塞、乍）托内，（英）托恩（人名）"
+    "phoneticUs": "/toʊn/",
+    "zh": "n. 语气, 腔调, 音色, 色调",
+    "example": "She spoke to the lost child in a gentle tone.",
+    "exampleZh": "她用温和的语气对迷路的孩子说话。"
   },
   {
     "id": 183,
     "group": 4,
     "word": "study",
     "note": "",
-    "phonetic": "/ˈstʌdɪ/",
-    "zh": "v. 学习, 研究; n. 书房"
+    "phonetic": "/ˈstʌdi/",
+    "phoneticUs": "/ˈstʌdi/",
+    "zh": "v. 学习, 研究; n. 学习, 研究, 书房",
+    "example": "You must study hard if you want to pass.",
+    "exampleZh": "如果你想通过考试，就必须努力学习。"
   },
   {
     "id": 184,
@@ -1984,7 +2612,10 @@ window.ZK_WORDS = [
     "word": "prove",
     "note": "",
     "phonetic": "/pruːv/",
-    "zh": "v. 证明, 检验, 显示"
+    "phoneticUs": "/pruv/",
+    "zh": "v. 证明, 证实, 结果是",
+    "example": "The experiment helped prove that his idea was right.",
+    "exampleZh": "这个实验帮助证明了他的想法是正确的。"
   },
   {
     "id": 185,
@@ -1992,7 +2623,10 @@ window.ZK_WORDS = [
     "word": "kitchen",
     "note": "",
     "phonetic": "/ˈkɪtʃɪn/",
-    "zh": "n. 厨房"
+    "phoneticUs": "/ˈkɪtʃɪn/",
+    "zh": "n. 厨房",
+    "example": "My mother is cooking dinner in the kitchen right now.",
+    "exampleZh": "我妈妈现在正在厨房里做晚饭。"
   },
   {
     "id": 186,
@@ -2000,7 +2634,10 @@ window.ZK_WORDS = [
     "word": "stare",
     "note": "",
     "phonetic": "/steə(r)/",
-    "zh": "v. 凝视，盯着看, 瞪眼看，茫然地看, （事物）惹眼，显眼; n. 凝视，注视; 【名】 （Stare）（瑞典）斯塔勒（人名）"
+    "phoneticUs": "/ster/",
+    "zh": "v. 凝视, 盯着看; n. 凝视, 注视",
+    "example": "It is impolite to stare at strangers on the bus.",
+    "exampleZh": "在公交车上盯着陌生人看是不礼貌的。"
   },
   {
     "id": 187,
@@ -2008,12 +2645,16 @@ window.ZK_WORDS = [
     "word": "camp",
     "note": "",
     "phonetic": "/kæmp/",
-    "zh": "n. （夏令）营; vi. 野营, 宿营",
+    "phoneticUs": "/kæmp/",
+    "zh": "n. 营地, 度假营; v. 野营, 露营",
+    "example": "We plan to camp by the quiet lake this weekend.",
+    "exampleZh": "我们计划这个周末在安静的湖边露营。",
     "variants": [
       {
         "word": "camper",
         "phonetic": "/ˈkæmpə(r)/",
-        "zh": "n. 露营者，野营者, 夏令营营员, 露营车，野营车, happy camper：快乐的人，乐天派（常用于否定句）"
+        "phoneticUs": "/ˈkæmpər/",
+        "zh": "n. 露营者, 营员, 露营车"
       }
     ]
   },
@@ -2023,7 +2664,10 @@ window.ZK_WORDS = [
     "word": "roll",
     "note": "",
     "phonetic": "/rəʊl/",
-    "zh": "v. （使）翻滚，滚动, （使）翻身，翻转, 行驶，开动, （机器）转动，运转, （液体）滚落，滑落, 使……成球状（或管状）; n. 卷，卷轴, 卷状食品, 赘肉，肥肉, 名单，花名册, 一管, 滚动，翻滚, 左右摇晃，振荡, 隆隆声，轰轰响, 掷骰子; 【名】 （Roll）（美、挪、加）罗尔（人名）"
+    "phoneticUs": "/roʊl/",
+    "zh": "v. 滚动, 翻滚, 翻转; n. 卷, 名单, 滚动",
+    "example": "The soccer ball began to roll down the grassy hill.",
+    "exampleZh": "足球开始沿着长满草的山坡滚下去。"
   },
   {
     "id": 189,
@@ -2031,15 +2675,21 @@ window.ZK_WORDS = [
     "word": "arctic",
     "note": "",
     "phonetic": "/ˈɑːktɪk/",
-    "zh": "adj. 北极的, 严寒的，极冷的; n. 北极，北极地区, 防水套鞋; 【名】 （Arctic）（英）阿克蒂克（人名）"
+    "phoneticUs": "/ˈɑːrktɪk/",
+    "zh": "adj. 北极的, 极冷的; n. 北极, 北极地区",
+    "example": "Polar bears live in the cold arctic regions.",
+    "exampleZh": "北极熊生活在寒冷的北极地区。"
   },
   {
     "id": 190,
     "group": 4,
     "word": "tomato",
     "note": "",
-    "phonetic": "/təˈmɑːtəʊ; (US) təˈmeɪtəʊ/",
-    "zh": "n. 西红柿, 番茄"
+    "phonetic": "/təˈmɑːtəʊ/",
+    "phoneticUs": "/təˈmeɪtoʊ/",
+    "zh": "n. 西红柿, 番茄",
+    "example": "Would you like some fresh tomato soup for lunch?",
+    "exampleZh": "午餐你想喝点新鲜的西红柿汤吗？"
   },
   {
     "id": 191,
@@ -2047,23 +2697,32 @@ window.ZK_WORDS = [
     "word": "within",
     "note": "",
     "phonetic": "/wɪˈðɪn/",
-    "zh": "prep. 在（某段时间）之内, 在……限度内, 在（某段距离）内, 在（某区域或空间）里, 在（群体或组织）内部, 在自己内心，在心灵深处; adv. 在里面，在内部, 在内心深处，在思想上, 在（某段时间）之内, （距离）在……之内, （某个地方）之内, 在（群体或组织）内部; n. 里面，内部"
+    "phoneticUs": "/wɪˈðɪn/",
+    "zh": "prep. 在……之内, 不超过; adv. 在里面, 在内部",
+    "example": "Please finish writing your report within two hours.",
+    "exampleZh": "请在两小时内写完你的报告。"
   },
   {
     "id": 192,
     "group": 4,
     "word": "nod",
     "note": "",
-    "phonetic": "/nɔd/",
-    "zh": "vi. 点头"
+    "phonetic": "/nɒd/",
+    "phoneticUs": "/nɑːd/",
+    "zh": "v. 点头, 点头示意; n. 点头",
+    "example": "She nodded her head to show that she agreed.",
+    "exampleZh": "她点了点头，表示同意。"
   },
   {
     "id": 193,
     "group": 4,
     "word": "recycle",
     "note": "",
-    "phonetic": "/riːˈsaɪk(ə)l/",
-    "zh": "vt. 回收, 再循环"
+    "phonetic": "/ˌriːˈsaɪkl/",
+    "phoneticUs": "/ˌriːˈsaɪk(ə)l/",
+    "zh": "v. 回收利用, 再循环",
+    "example": "We should recycle old paper and glass bottles every day.",
+    "exampleZh": "我们应该每天回收利用旧纸张和玻璃瓶。"
   },
   {
     "id": 194,
@@ -2071,12 +2730,16 @@ window.ZK_WORDS = [
     "word": "play",
     "note": "",
     "phonetic": "/pleɪ/",
-    "zh": "v. 玩, 打（球）, 游戏, 播放; n. 玩耍, 戏剧",
+    "phoneticUs": "/pleɪ/",
+    "zh": "v. 玩, 打球, 演奏, 播放; n. 玩耍, 戏剧, 比赛",
+    "example": "The children like to play basketball after school.",
+    "exampleZh": "孩子们喜欢放学后打篮球。",
     "variants": [
       {
         "word": "player",
         "phonetic": "/ˈpleɪə(r)/",
-        "zh": "n. 比赛者, 选手"
+        "phoneticUs": "/ˈpleɪər/",
+        "zh": "n. 选手, 运动员, 演奏者, 播放器"
       }
     ]
   },
@@ -2085,8 +2748,11 @@ window.ZK_WORDS = [
     "group": 4,
     "word": "maybe",
     "note": "",
-    "phonetic": "/ˈmeɪbiː/",
-    "zh": "adv. 可能, 大概, 也许"
+    "phonetic": "/ˈmeɪbi/",
+    "phoneticUs": "/ˈmeɪbi/",
+    "zh": "adv. 大概, 也许, 可能",
+    "example": "Maybe we can go to the museum tomorrow afternoon.",
+    "exampleZh": "也许我们明天下午可以去博物馆。"
   },
   {
     "id": 196,
@@ -2094,16 +2760,21 @@ window.ZK_WORDS = [
     "word": "west",
     "note": "",
     "phonetic": "/west/",
-    "zh": "adj. (在)西, 向西, 从西来的; adv. 在西方, 向西方; n. 西部, 西方",
+    "phoneticUs": "/wɛst/",
+    "zh": "n. 西, 西方, 西部; adj. 西方的, 西部的; adv. 向西方, 在西方",
+    "example": "The sun always sets in the west every evening.",
+    "exampleZh": "太阳每天傍晚总是从西边落下。",
     "variants": [
       {
         "word": "western",
-        "phonetic": "/ˈwest(ə)n/",
+        "phonetic": "/ˈwestən/",
+        "phoneticUs": "/ˈwestərn/",
         "zh": "adj. 西方的, 西部的"
       },
       {
         "word": "westerner",
-        "phonetic": "/ˈwestənə/",
+        "phonetic": "/ˈwestənə(r)/",
+        "phoneticUs": "/ˈwestərnər/",
         "zh": "n. 西方人"
       }
     ]
@@ -2114,7 +2785,10 @@ window.ZK_WORDS = [
     "word": "headline",
     "note": "",
     "phonetic": "/ˈhedlaɪn/",
-    "zh": "n. （报纸的）标题，大字标题, （广播或电视里的）新闻提要，头条新闻; v. 给（报道、文章）加标题, 在（演出）中担任主演, 大肆宣传"
+    "phoneticUs": "/ˈhedlaɪn/",
+    "zh": "n. 大字标题, 头条新闻; v. 加标题",
+    "example": "The big news made the front page headline today.",
+    "exampleZh": "这条重大新闻今天登上了头版头条。"
   },
   {
     "id": 198,
@@ -2122,7 +2796,10 @@ window.ZK_WORDS = [
     "word": "alive",
     "note": "",
     "phonetic": "/əˈlaɪv/",
-    "zh": "adj. 活着的, 存在的"
+    "phoneticUs": "/əˈlaɪv/",
+    "zh": "adj. 活着的, 存在的, 有活力的",
+    "example": "Luckily, the lost dog was still alive after three days.",
+    "exampleZh": "幸运的是，那只走失的狗三天后还活着。"
   },
   {
     "id": 199,
@@ -2130,7 +2807,10 @@ window.ZK_WORDS = [
     "word": "reduce",
     "note": "",
     "phonetic": "/rɪˈdjuːs/",
-    "zh": "v. 减少，降低, （烹调中）使变浓稠，收汁, <美>节食减肥, 使沦为，使陷入（不好的境地）, 迫使，使不得不（做）"
+    "phoneticUs": "/rɪˈduːs/",
+    "zh": "v. 减少, 降低, 缩小",
+    "example": "Riding a bike helps reduce air pollution in cities.",
+    "exampleZh": "骑自行车有助于减少城市里的空气污染。"
   },
   {
     "id": 200,
@@ -2138,7 +2818,10 @@ window.ZK_WORDS = [
     "word": "coach",
     "note": "",
     "phonetic": "/kəʊtʃ/",
-    "zh": "n. 教练, 旅客车厢, 长途公车, 四轮大马车; v. 训练, 指导"
+    "phoneticUs": "/koʊtʃ/",
+    "zh": "n. 教练, 长途客车, 火车车厢; v. 训练, 指导",
+    "example": "Our basketball coach asked us to practice harder today.",
+    "exampleZh": "我们的篮球教练让我们今天更努力地训练。"
   },
   {
     "id": 201,
@@ -2146,7 +2829,10 @@ window.ZK_WORDS = [
     "word": "hurt",
     "note": "hurt, hurt",
     "phonetic": "/hɜːt/",
-    "zh": "vt. 伤害, 受伤, 伤人感情"
+    "phoneticUs": "/hɜːrt/",
+    "zh": "v. 伤害, 使受伤, 使疼痛; n. 伤, 痛苦",
+    "example": "Be careful not to hurt yourself with the knife.",
+    "exampleZh": "小心别让刀伤到你自己。"
   },
   {
     "id": 202,
@@ -2154,15 +2840,21 @@ window.ZK_WORDS = [
     "word": "plan",
     "note": "",
     "phonetic": "/plæn/",
-    "zh": "n. / v. 计划, 打算"
+    "phoneticUs": "/plæn/",
+    "zh": "n. 计划, 打算, 方案; v. 计划, 打算, 筹划",
+    "example": "We need to make a good plan for the trip.",
+    "exampleZh": "我们需要为这次旅行制定一个好计划。"
   },
   {
     "id": 203,
     "group": 5,
     "word": "local",
     "note": "",
-    "phonetic": "/ˈləukl/",
-    "zh": "adj. 地方性的，本地的, 局部的, 狭隘的; n. 当地人， 本地人"
+    "phonetic": "/ˈləʊk(ə)l/",
+    "phoneticUs": "/ˈloʊk(ə)l/",
+    "zh": "adj. 当地的, 本地的, 地方的; n. 当地人, 本地人",
+    "example": "We tried some delicious local food during our trip.",
+    "exampleZh": "我们在旅行期间品尝了一些美味的当地食物。"
   },
   {
     "id": 204,
@@ -2170,17 +2862,22 @@ window.ZK_WORDS = [
     "word": "tour",
     "note": "",
     "phonetic": "/tʊə(r)/",
-    "zh": "n. 参观, 观光, 旅行",
+    "phoneticUs": "/tʊr/",
+    "zh": "n. 观光, 旅行, 参观; v. 旅游, 观光, 参观",
+    "example": "They went on a guided tour of the old palace.",
+    "exampleZh": "他们跟随导游参观了这座古老的宫殿。",
     "variants": [
       {
         "word": "tourism",
-        "phonetic": "/ˈtʊərɪz(ə)m/",
-        "zh": "n. 旅游业, 观光"
+        "phonetic": "/ˈtʊərɪzəm/",
+        "phoneticUs": "/ˈtʊrɪzəm/",
+        "zh": "n. 旅游业, 观光业"
       },
       {
         "word": "tourist",
         "phonetic": "/ˈtʊərɪst/",
-        "zh": "n. 旅行者, 观光者"
+        "phoneticUs": "/ˈtʊrɪst/",
+        "zh": "n. 旅行者, 观光客, 游客"
       }
     ]
   },
@@ -2190,15 +2887,21 @@ window.ZK_WORDS = [
     "word": "likely",
     "note": "",
     "phonetic": "/ˈlaɪkli/",
-    "zh": "adj. 可能发生的, 似乎合适的，仿佛恰当的, 似乎真实的，可信的, 看上去精力充沛（或有能力）的; adv. 大概，很可能"
+    "phoneticUs": "/ˈlaɪkli/",
+    "zh": "adj. 可能的, 合适的; adv. 大概, 很可能",
+    "example": "It is very likely to rain later this afternoon.",
+    "exampleZh": "今天下午晚些时候很可能会下雨。"
   },
   {
     "id": 206,
     "group": 5,
     "word": "wheel",
     "note": "",
-    "phonetic": "/wiːl; (US) hwiːl/",
-    "zh": "n. 轮, 机轮"
+    "phonetic": "/wiːl/",
+    "phoneticUs": "/wiːl/",
+    "zh": "n. 轮子, 车轮, 方向盘; v. 推, 转动",
+    "example": "One wheel of his bicycle was broken on the road.",
+    "exampleZh": "他自行车的一个轮子在路上坏了。"
   },
   {
     "id": 207,
@@ -2206,12 +2909,16 @@ window.ZK_WORDS = [
     "word": "swim",
     "note": "swam, swum",
     "phonetic": "/swɪm/",
-    "zh": "vi. 游泳, 游; n. 游泳, 游",
+    "phoneticUs": "/swɪm/",
+    "zh": "v. 游泳, 游; n. 游泳",
+    "example": "I learned to swim when I was seven years old.",
+    "exampleZh": "我七岁的时候学会了游泳。",
     "variants": [
       {
         "word": "swimming",
         "phonetic": "/ˈswɪmɪŋ/",
-        "zh": "n. 游泳"
+        "phoneticUs": "/ˈswɪmɪŋ/",
+        "zh": "n. 游泳, 游泳运动; adj. 游泳的"
       }
     ]
   },
@@ -2221,7 +2928,10 @@ window.ZK_WORDS = [
     "word": "insect",
     "note": "",
     "phonetic": "/ˈɪnsekt/",
-    "zh": "n. 昆虫"
+    "phoneticUs": "/ˈɪnsekt/",
+    "zh": "n. 昆虫",
+    "example": "A bee is a useful insect that makes honey.",
+    "exampleZh": "蜜蜂是一种会酿蜜的益虫。"
   },
   {
     "id": 209,
@@ -2229,7 +2939,10 @@ window.ZK_WORDS = [
     "word": "change",
     "note": "",
     "phonetic": "/tʃeɪndʒ/",
-    "zh": "n. 零钱, 找头; v. 改变, 变化, 更换, 兑换"
+    "phoneticUs": "/tʃeɪndʒ/",
+    "zh": "v. 改变, 变化, 更换, 兑换; n. 变化, 零钱",
+    "example": "I need to change my wet clothes right now.",
+    "exampleZh": "我现在需要把湿衣服换掉。"
   },
   {
     "id": 210,
@@ -2237,7 +2950,10 @@ window.ZK_WORDS = [
     "word": "risk",
     "note": "",
     "phonetic": "/rɪsk/",
-    "zh": "n. 风险, 危险, 冒险; v. 冒…的危险"
+    "phoneticUs": "/rɪsk/",
+    "zh": "n. 风险, 危险; v. 冒……的危险, 冒险做",
+    "example": "You take a big risk if you drive too fast.",
+    "exampleZh": "如果你开车太快，就会冒很大的风险。"
   },
   {
     "id": 211,
@@ -2245,7 +2961,10 @@ window.ZK_WORDS = [
     "word": "hunt",
     "note": "",
     "phonetic": "/hʌnt/",
-    "zh": "v. 打猎，猎取, 搜寻，搜索, 追踪，追捕, （骑马用猎犬）猎（狐）, 摆动，振荡; n. 搜索，寻找, 打猎，狩猎, （英国）猎狐活动, （英国经常举行猎狐运动的）猎狐队伍, 猎区，狩猎场, 摆动，振荡; 【名】 （Hunt）（美）安（人名）"
+    "phoneticUs": "/hʌnt/",
+    "zh": "v. 打猎, 搜寻, 追捕; n. 打猎, 搜索",
+    "example": "Lions usually hunt for food at night on the grassland.",
+    "exampleZh": "狮子通常在夜晚的草原上猎食。"
   },
   {
     "id": 212,
@@ -2253,12 +2972,16 @@ window.ZK_WORDS = [
     "word": "performance",
     "note": "",
     "phonetic": "/pəˈfɔːməns/",
-    "zh": "n. 演出, 表演",
+    "phoneticUs": "/pərˈfɔːrməns/",
+    "zh": "n. 演出, 表演, 表现",
+    "example": "Everyone clapped warmly after her wonderful piano performance.",
+    "exampleZh": "她精彩的钢琴表演结束后，大家都热烈鼓掌。",
     "variants": [
       {
         "word": "perform",
         "phonetic": "/pəˈfɔːm/",
-        "zh": "v. 做， 履行， 完成,  演出， 表演"
+        "phoneticUs": "/pərˈfɔːrm/",
+        "zh": "v. 表演, 演出, 执行, 履行"
       }
     ]
   },
@@ -2267,16 +2990,22 @@ window.ZK_WORDS = [
     "group": 5,
     "word": "necessary",
     "note": "",
-    "phonetic": "/ˈnesisərɪ; (US) ˈnesəserɪ/",
-    "zh": "adj. 必需的, 必要的"
+    "phonetic": "/ˈnesəsəri/",
+    "phoneticUs": "/ˈnesəseri/",
+    "zh": "adj. 必要的, 必需的",
+    "example": "Sleep is necessary for students to stay healthy and active.",
+    "exampleZh": "睡眠对学生保持健康和精力充沛是必要的。"
   },
   {
     "id": 214,
     "group": 5,
     "word": "major",
     "note": "",
-    "phonetic": "/ˈmeɪdʒər/",
-    "zh": "adj. 主要的; n. 主修"
+    "phonetic": "/ˈmeɪdʒə(r)/",
+    "phoneticUs": "/ˈmeɪdʒər/",
+    "zh": "adj. 主要的, 重大的; n. 专业, 主修科目; v. 主修",
+    "example": "Air pollution has become a major problem in big cities.",
+    "exampleZh": "空气污染已经成为大城市里的一个主要问题。"
   },
   {
     "id": 215,
@@ -2284,7 +3013,10 @@ window.ZK_WORDS = [
     "word": "fossil",
     "note": "",
     "phonetic": "/ˈfɒs(ə)l/",
-    "zh": "n. 化石, <非正式>思想僵化的人, 僵化的事物; adj. 化石的，从地下采掘出的, 不变的，古老的"
+    "phoneticUs": "/ˈfɑːs(ə)l/",
+    "zh": "n. 化石; adj. 化石的, 古老的",
+    "example": "Scientists found a dinosaur fossil in that dry valley.",
+    "exampleZh": "科学家们在那个干燥的山谷里发现了一块恐龙化石。"
   },
   {
     "id": 216,
@@ -2292,15 +3024,21 @@ window.ZK_WORDS = [
     "word": "remote",
     "note": "",
     "phonetic": "/rɪˈməʊt/",
-    "zh": "adj. 边远的，偏僻的, （距离或空间上）遥远的, （时间上）久远的, （机会或可能性）渺茫的, 差别很大的，很不相同的; n. 遥控装置，遥控器"
+    "phoneticUs": "/rɪˈmoʊt/",
+    "zh": "adj. 偏僻的, 遥远的, 渺茫的; n. 遥控器",
+    "example": "They traveled to a remote village in the mountains.",
+    "exampleZh": "他们去了山区里的一个偏远村庄。"
   },
   {
     "id": 217,
     "group": 5,
     "word": "energy",
     "note": "",
-    "phonetic": "/ˈenədʒɪ/",
-    "zh": "n. 能量, 精力, 活力, 精神"
+    "phonetic": "/ˈenədʒi/",
+    "phoneticUs": "/ˈenərdʒi/",
+    "zh": "n. 能量, 精力, 活力, 能源",
+    "example": "Eating a good breakfast gives you energy for the morning.",
+    "exampleZh": "吃一顿丰盛的早餐能给你一上午的精力。"
   },
   {
     "id": 218,
@@ -2308,7 +3046,10 @@ window.ZK_WORDS = [
     "word": "world-famous",
     "note": "",
     "phonetic": "/ˌwɜːld ˈfeɪməs/",
-    "zh": "adj. 举世闻名的"
+    "phoneticUs": "/ˌwɜːrld ˈfeɪməs/",
+    "zh": "adj. 举世闻名的, 世界闻名的",
+    "example": "The Great Wall is a world-famous place of interest.",
+    "exampleZh": "长城是一处举世闻名的名胜古迹。"
   },
   {
     "id": 219,
@@ -2316,7 +3057,10 @@ window.ZK_WORDS = [
     "word": "special",
     "note": "",
     "phonetic": "/ˈspeʃ(ə)l/",
-    "zh": "adj. 特别的, 专门的"
+    "phoneticUs": "/ˈspeʃ(ə)l/",
+    "zh": "adj. 特别的, 特殊的, 专门的; n. 特色菜, 特别节目",
+    "example": "My mom made a special cake for my fourteenth birthday.",
+    "exampleZh": "我妈妈为我的十四岁生日做了一个特别的蛋糕。"
   },
   {
     "id": 220,
@@ -2324,23 +3068,32 @@ window.ZK_WORDS = [
     "word": "flow",
     "note": "",
     "phonetic": "/fləʊ/",
-    "zh": "v. 流动，流淌, （人，物）涌向，涌进, （车辆）畅通无阻, 持续抵达，持续供应, （信息）传播，（资金）..."
+    "phoneticUs": "/floʊ/",
+    "zh": "v. 流动, 流淌, 涌向; n. 流动, 水流",
+    "example": "Clear rivers flow through the green valley all year round.",
+    "exampleZh": "清澈的河流一年四季流经这片绿色的山谷。"
   },
   {
     "id": 221,
     "group": 5,
     "word": "especially",
     "note": "",
-    "phonetic": "/ɪˈspeʃəlɪ/",
-    "zh": "adv. 特别, 尤其"
+    "phonetic": "/ɪˈspeʃəli/",
+    "phoneticUs": "/ɪˈspeʃəli/",
+    "zh": "adv. 尤其, 特别, 专门",
+    "example": "I love all kinds of fruit, especially sweet strawberries.",
+    "exampleZh": "我喜欢各种水果，尤其是甜甜的草莓。"
   },
   {
     "id": 222,
     "group": 5,
     "word": "require",
     "note": "",
-    "phonetic": "/rɪˈkwaɪə/",
-    "zh": "v. 需要, 要求, 命令"
+    "phonetic": "/rɪˈkwaɪə(r)/",
+    "phoneticUs": "/rɪˈkwaɪər/",
+    "zh": "v. 需要, 要求, 规定",
+    "example": "Most plants require plenty of sunlight and water to grow.",
+    "exampleZh": "大多数植物需要充足的阳光和水分才能生长。"
   },
   {
     "id": 223,
@@ -2348,7 +3101,10 @@ window.ZK_WORDS = [
     "word": "flag",
     "note": "",
     "phonetic": "/flæɡ/",
-    "zh": "n. 旗, 标志, 旗舰"
+    "phoneticUs": "/flæɡ/",
+    "zh": "n. 旗, 国旗, 标志; v. 做标记",
+    "example": "Students watch the national flag rise every Monday morning.",
+    "exampleZh": "学生们每周一早上观看升国旗。"
   },
   {
     "id": 224,
@@ -2356,15 +3112,21 @@ window.ZK_WORDS = [
     "word": "wash",
     "note": "",
     "phonetic": "/wɒʃ/",
-    "zh": "n. 洗涤, 洗的衣服, 化妆水, 冲积物; v. 洗涤, 洗刷, 冲走, 拍打"
+    "phoneticUs": "/wɑːʃ/",
+    "zh": "v. 洗, 洗涤, 冲刷; n. 洗涤, 洗的衣服",
+    "example": "Remember to wash your hands before having every meal.",
+    "exampleZh": "记得每顿饭前都要洗手。"
   },
   {
     "id": 225,
     "group": 5,
     "word": "basket",
     "note": "",
-    "phonetic": "/ˈbɑːskɪt; (US) ˈbæskɪt/",
-    "zh": "n. 篮子"
+    "phonetic": "/ˈbɑːskɪt/",
+    "phoneticUs": "/ˈbæskɪt/",
+    "zh": "n. 篮子, 筐",
+    "example": "Grandma carried a basket of fresh apples from the garden.",
+    "exampleZh": "奶奶从园子里提了一篮新鲜苹果。"
   },
   {
     "id": 226,
@@ -2372,7 +3134,10 @@ window.ZK_WORDS = [
     "word": "bowl",
     "note": "",
     "phonetic": "/bəʊl/",
-    "zh": "n. 碗"
+    "phoneticUs": "/boʊl/",
+    "zh": "n. 碗, 盆",
+    "example": "I would like a hot bowl of beef noodles.",
+    "exampleZh": "我想要一碗热腾腾的牛肉面。"
   },
   {
     "id": 227,
@@ -2380,7 +3145,10 @@ window.ZK_WORDS = [
     "word": "improve",
     "note": "",
     "phonetic": "/ɪmˈpruːv/",
-    "zh": "vt. 改进, 更新"
+    "phoneticUs": "/ɪmˈpruːv/",
+    "zh": "v. 改进, 改善, 提高",
+    "example": "Reading English stories every day helps improve your writing.",
+    "exampleZh": "每天读英语故事有助于提高你的写作水平。"
   },
   {
     "id": 228,
@@ -2388,7 +3156,10 @@ window.ZK_WORDS = [
     "word": "teahouse",
     "note": "",
     "phonetic": "/ˈtiːhaʊs/",
-    "zh": "n. 茶馆，茶室"
+    "phoneticUs": "/ˈtiːhaʊs/",
+    "zh": "n. 茶馆, 茶室",
+    "example": "Old friends often meet and chat at the traditional teahouse.",
+    "exampleZh": "老朋友们经常在传统茶馆见面聊天。"
   },
   {
     "id": 229,
@@ -2396,7 +3167,10 @@ window.ZK_WORDS = [
     "word": "knife",
     "note": "复数 knives",
     "phonetic": "/naɪf/",
-    "zh": "n. 小刀, 匕首, 刀片"
+    "phoneticUs": "/naɪf/",
+    "zh": "n. 刀, 小刀, 餐刀",
+    "example": "He used a sharp knife to cut the watermelon.",
+    "exampleZh": "他用一把锋利的刀切西瓜。"
   },
   {
     "id": 230,
@@ -2404,20 +3178,27 @@ window.ZK_WORDS = [
     "word": "composer",
     "note": "",
     "phonetic": "/kəmˈpəʊzə(r)/",
-    "zh": "n. 创作者，作曲家"
+    "phoneticUs": "/kəmˈpoʊzər/",
+    "zh": "n. 作曲家, 创作者",
+    "example": "Mozart was a famous composer of classical music.",
+    "exampleZh": "莫扎特是一位著名的古典音乐作曲家。"
   },
   {
     "id": 231,
     "group": 5,
     "word": "India",
     "note": "",
-    "phonetic": "/ˈɪndɪə/",
+    "phonetic": "/ˈɪndiə/",
+    "phoneticUs": "/ˈɪndiə/",
     "zh": "n. 印度",
+    "example": "India is a large country in South Asia.",
+    "exampleZh": "印度是南亚的一个大国。",
     "variants": [
       {
         "word": "Indian",
-        "phonetic": "/ˈɪndɪən/",
-        "zh": "adj. （美洲）印地安人的, 印度人的; n. 印地安人, 印度人"
+        "phonetic": "/ˈɪndiən/",
+        "phoneticUs": "/ˈɪndiən/",
+        "zh": "adj. 印度的, 印度人的, 印第安人的; n. 印度人, 印第安人"
       }
     ]
   },
@@ -2427,7 +3208,10 @@ window.ZK_WORDS = [
     "word": "fan",
     "note": "",
     "phonetic": "/fæn/",
-    "zh": "n. （电影、运动等的）迷, 热心的爱好者（支持者）; n. 风扇"
+    "phoneticUs": "/fæn/",
+    "zh": "n. 迷, 爱好者, 风扇, 扇子; v. 扇风",
+    "example": "Please turn on the electric fan because it is hot.",
+    "exampleZh": "天太热了，请把电风扇打开。"
   },
   {
     "id": 233,
@@ -2435,15 +3219,21 @@ window.ZK_WORDS = [
     "word": "loss",
     "note": "",
     "phonetic": "/lɒs/",
-    "zh": "n. 失去，丧失, 亏损, 死亡，去世, 失落，伤感, （因某人的离去或某物的挪移而造成的）损失, （比赛等的）失败，失利; 【名】 （Loss）（匈）洛什，（法、德、意）洛斯（人名）"
+    "phoneticUs": "/lɔːs/",
+    "zh": "n. 失去, 丧失, 损失, 亏损",
+    "example": "The loss of his favorite watch made him very sad.",
+    "exampleZh": "心爱手表的丢失让他非常难过。"
   },
   {
     "id": 234,
     "group": 5,
     "word": "potato",
     "note": "",
-    "phonetic": "/pəʊteɪtəʊ/",
-    "zh": "n. 土豆, 马铃薯"
+    "phonetic": "/pəˈteɪtəʊ/",
+    "phoneticUs": "/pəˈteɪtoʊ/",
+    "zh": "n. 土豆, 马铃薯",
+    "example": "My mom peeled three potatoes to make potato soup.",
+    "exampleZh": "我妈妈削了三个土豆来做土豆汤。"
   },
   {
     "id": 235,
@@ -2451,15 +3241,21 @@ window.ZK_WORDS = [
     "word": "gas",
     "note": "",
     "phonetic": "/ɡæs/",
-    "zh": "n. 气体, 气体燃料, （手术）麻醉气, 毒气，瓦斯, 汽油, 有趣的人（或事）, 胀气，胃气; v. 用毒气杀死, 闲聊，空谈; 【名】 （Gas）（法、德、西）加斯（人名）"
+    "phoneticUs": "/ɡæs/",
+    "zh": "n. 气体, 煤气, 汽油",
+    "example": "We use natural gas to cook meals in our home.",
+    "exampleZh": "我们家里用天然气做饭。"
   },
   {
     "id": 236,
     "group": 5,
     "word": "turkey",
     "note": "",
-    "phonetic": "/ˈtɜːkɪ/",
-    "zh": "n. 火鸡"
+    "phonetic": "/ˈtɜːki/",
+    "phoneticUs": "/ˈtɜːrki/",
+    "zh": "n. 火鸡, 火鸡肉",
+    "example": "Families often eat roast turkey together on Thanksgiving Day.",
+    "exampleZh": "家人们经常在感恩节一起吃烤火鸡。"
   },
   {
     "id": 237,
@@ -2467,7 +3263,10 @@ window.ZK_WORDS = [
     "word": "vocabulary",
     "note": "",
     "phonetic": "/vəˈkæbjələri/",
-    "zh": "n. 词汇,  词汇量,  词汇表"
+    "phoneticUs": "/vəˈkæbjəleri/",
+    "zh": "n. 词汇, 词汇量, 词汇表",
+    "example": "Reading widely is a great way to build your vocabulary.",
+    "exampleZh": "广泛阅读是扩大词汇量的好方法。"
   },
   {
     "id": 238,
@@ -2475,15 +3274,21 @@ window.ZK_WORDS = [
     "word": "list",
     "note": "",
     "phonetic": "/lɪst/",
-    "zh": "n. 一览表, 清单"
+    "phoneticUs": "/lɪst/",
+    "zh": "n. 清单, 列表; v. 列清单, 把……列入名单",
+    "example": "Please write a shopping list before we go to the supermarket.",
+    "exampleZh": "去超市前请先写一张购物清单。"
   },
   {
     "id": 239,
     "group": 5,
     "word": "piano",
     "note": "",
-    "phonetic": "/pɪˈænəʊ/",
-    "zh": "n. 钢琴"
+    "phonetic": "/piˈænəʊ/",
+    "phoneticUs": "/piˈænoʊ/",
+    "zh": "n. 钢琴",
+    "example": "My sister practices playing the piano for an hour every day.",
+    "exampleZh": "我妹妹每天练习弹一小时钢琴。"
   },
   {
     "id": 240,
@@ -2491,15 +3296,21 @@ window.ZK_WORDS = [
     "word": "character",
     "note": "",
     "phonetic": "/ˈkærəktə(r)/",
-    "zh": "n. 性格,  特色， 特性,  人物， 角色,  符号， 字"
+    "phoneticUs": "/ˈkærəktər/",
+    "zh": "n. 性格, 角色, 特征, 文字",
+    "example": "The main character in this storybook is very brave and kind.",
+    "exampleZh": "这本故事书里的主角非常勇敢善良。"
   },
   {
     "id": 241,
     "group": 5,
     "word": "mobile",
     "note": "",
-    "phonetic": "/ˈməubaɪl; (US) məubl/",
-    "zh": "adj. 活动的, 可移动的"
+    "phonetic": "/ˈməʊbaɪl/",
+    "phoneticUs": "/ˈmoʊbəl/",
+    "zh": "adj. 可移动的, 活动的; n. 手机, 移动电话",
+    "example": "People use mobile phones to send messages and take photos easily.",
+    "exampleZh": "人们用手机可以方便地发信息和拍照。"
   },
   {
     "id": 242,
@@ -2507,7 +3318,10 @@ window.ZK_WORDS = [
     "word": "rest",
     "note": "",
     "phonetic": "/rest/",
-    "zh": "n. 休息, 剩余的部分, 其余的人（物）; vi. 休息, 歇息"
+    "phoneticUs": "/rest/",
+    "zh": "n. 休息, 剩余部分, 其余的人; v. 休息, 歇息",
+    "example": "You look very tired, so you should take a short rest.",
+    "exampleZh": "你看起来很累，应该短暂休息一下。"
   },
   {
     "id": 243,
@@ -2515,12 +3329,16 @@ window.ZK_WORDS = [
     "word": "face",
     "note": "",
     "phonetic": "/feɪs/",
-    "zh": "n. 脸; vt. 面向, 面对",
+    "phoneticUs": "/feɪs/",
+    "zh": "n. 脸, 面容, 表面; v. 面对, 面临, 面向",
+    "example": "She smiled with a happy look on her face this morning.",
+    "exampleZh": "今天早上她脸上带着开心的笑容。",
     "variants": [
       {
         "word": "facial",
         "phonetic": "/ˈfeɪʃ(ə)l/",
-        "zh": "adj. 面部的，面部用的; n. 面部护理，美容"
+        "phoneticUs": "/ˈfeɪʃ(ə)l/",
+        "zh": "adj. 面部的, 面部用的; n. 面部护理, 美容"
       }
     ]
   },
@@ -2530,23 +3348,32 @@ window.ZK_WORDS = [
     "word": "career",
     "note": "",
     "phonetic": "/kəˈrɪə(r)/",
-    "zh": "n. 职业，事业, 职业生涯, <古>速度，行程; adj. 就业的，职业的, 终身从事的; v. 猛冲"
+    "phoneticUs": "/kəˈrɪr/",
+    "zh": "n. 职业, 事业, 生涯",
+    "example": "She started her teaching career five years ago.",
+    "exampleZh": "她五年前开始了她的教师职业生涯。"
   },
   {
     "id": 245,
     "group": 5,
     "word": "unlike",
     "note": "",
-    "phonetic": "/ʌnˈlaɪk/",
-    "zh": "prep. 不像, 和…不同"
+    "phonetic": "/ˌʌnˈlaɪk/",
+    "phoneticUs": "/ˌʌnˈlaɪk/",
+    "zh": "prep. 不像, 和……不同; adj. 不同的, 不相似的",
+    "example": "Unlike his quiet brother, Tom loves talking to new friends.",
+    "exampleZh": "不像他文静的哥哥，汤姆喜欢和新朋友聊天。"
   },
   {
     "id": 246,
     "group": 5,
     "word": "offer",
     "note": "",
-    "phonetic": "/ˈɔfə(r)/",
-    "zh": "n. / vt. 提供, 建议"
+    "phonetic": "/ˈɒfə(r)/",
+    "phoneticUs": "/ˈɔːfər/",
+    "zh": "v. 提供, 主动提出, 提议; n. 提议, 提供, 报价",
+    "example": "He was kind enough to offer me his seat on the bus.",
+    "exampleZh": "他很友善，在公交车上给我让座。"
   },
   {
     "id": 247,
@@ -2554,7 +3381,10 @@ window.ZK_WORDS = [
     "word": "disturb",
     "note": "",
     "phonetic": "/dɪˈstɜːb/",
-    "zh": "vt. 扰乱, 打扰"
+    "phoneticUs": "/dɪˈstɜːrb/",
+    "zh": "v. 打扰, 扰乱, 妨碍, 使烦恼",
+    "example": "Please keep quiet in the library and do not disturb others.",
+    "exampleZh": "在图书馆请保持安静，不要打扰别人。"
   },
   {
     "id": 248,
@@ -2562,12 +3392,16 @@ window.ZK_WORDS = [
     "word": "clear",
     "note": "",
     "phonetic": "/klɪə(r)/",
-    "zh": "adj. 清晰, 明亮的, 清楚的",
+    "phoneticUs": "/klɪr/",
+    "zh": "adj. 清楚的, 清晰的, 晴朗的, 清澈的; v. 清理, 清除; adv. 清楚地",
+    "example": "The water in the mountain lake is very clean and clear.",
+    "exampleZh": "山里湖泊的水非常干净清澈。",
     "variants": [
       {
         "word": "clearly",
-        "phonetic": "/ˈklɪəlɪ/",
-        "zh": "adv. 清楚地, 无疑地"
+        "phonetic": "/ˈklɪəli/",
+        "phoneticUs": "/ˈklɪrli/",
+        "zh": "adv. 清楚地, 清晰地, 显然"
       }
     ]
   },
@@ -2576,8 +3410,11 @@ window.ZK_WORDS = [
     "group": 5,
     "word": "unless",
     "note": "",
-    "phonetic": "/ʌnˈles/",
-    "zh": "conj. 如果不, 除非"
+    "phonetic": "/ənˈles/",
+    "phoneticUs": "/ənˈles/",
+    "zh": "conj. 除非, 如果不",
+    "example": "You will miss the early bus unless you get up now.",
+    "exampleZh": "除非你现在起床，否则你会错过早班车。"
   },
   {
     "id": 250,
@@ -2585,7 +3422,10 @@ window.ZK_WORDS = [
     "word": "after",
     "note": "",
     "phonetic": "/ˈɑːftə(r)/",
-    "zh": "adv. 在后, 后来; prep. 在…之后; conj. 在…以后"
+    "phoneticUs": "/ˈæftər/",
+    "zh": "prep. 在……之后, 紧接着; conj. 在……以后; adv. 后来, 以后",
+    "example": "We usually play basketball together after school on Friday afternoons.",
+    "exampleZh": "我们通常在周五下午放学后一起打篮球。"
   },
   {
     "id": 251,
@@ -2593,15 +3433,21 @@ window.ZK_WORDS = [
     "word": "Christmas",
     "note": "",
     "phonetic": "/ˈkrɪsməs/",
-    "zh": "n. 圣诞节"
+    "phoneticUs": "/ˈkrɪsməs/",
+    "zh": "n. 圣诞节, 圣诞节期间",
+    "example": "Children often receive nice gifts from their parents at Christmas.",
+    "exampleZh": "孩子们经常在圣诞节收到父母送的精美礼物。"
   },
   {
     "id": 252,
     "group": 6,
     "word": "shout",
     "note": "",
-    "phonetic": "/ˈʃaut/",
-    "zh": "n. / v. 喊, 高声呼喊"
+    "phonetic": "/ʃaʊt/",
+    "phoneticUs": "/ʃaʊt/",
+    "zh": "v. 喊叫, 呼喊, 大声说; n. 呼喊, 喊叫声",
+    "example": "Do not shout in the classroom when the teacher is speaking.",
+    "exampleZh": "老师讲话时不要在教室里大声喊叫。"
   },
   {
     "id": 253,
@@ -2609,7 +3455,10 @@ window.ZK_WORDS = [
     "word": "interview",
     "note": "",
     "phonetic": "/ˈɪntəvjuː/",
-    "zh": "n. 接见, 采访, 面试, 面谈; v. 采访, 接见, 对…进行面谈, 对某人进行面试"
+    "phoneticUs": "/ˈɪntərvjuː/",
+    "zh": "n. 面试, 面谈, 采访, 访谈; v. 面试, 采访, 会见",
+    "example": "She practiced answering questions carefully before her first job interview.",
+    "exampleZh": "她在第一次求职面试前认真练习了回答问题。"
   },
   {
     "id": 254,
@@ -2617,17 +3466,22 @@ window.ZK_WORDS = [
     "word": "help",
     "note": "",
     "phonetic": "/help/",
-    "zh": "n. / vt. 帮助, 帮忙",
+    "phoneticUs": "/help/",
+    "zh": "v. 帮助, 援助, 有助于; n. 帮助, 协助, 有用的东西",
+    "example": "Can you help me carry this heavy box to the classroom?",
+    "exampleZh": "你能帮我把这个重箱子搬到教室吗？",
     "variants": [
       {
         "word": "helpful",
-        "phonetic": "/ˈhelpfʊl/",
-        "zh": "adj. 有帮助的, 有益的"
+        "phonetic": "/ˈhelpf(ə)l/",
+        "phoneticUs": "/ˈhelpf(ə)l/",
+        "zh": "adj. 有帮助的, 有益的, 愿意帮忙的"
       },
       {
         "word": "helpless",
         "phonetic": "/ˈhelpləs/",
-        "zh": "adj. 无助的，无奈的, 情不自禁的"
+        "phoneticUs": "/ˈhelpləs/",
+        "zh": "adj. 无助的, 无奈的"
       }
     ]
   },
@@ -2636,13 +3490,17 @@ window.ZK_WORDS = [
     "group": 6,
     "word": "angry",
     "note": "",
-    "phonetic": "/ˈænɡrɪ/",
+    "phonetic": "/ˈæŋɡri/",
+    "phoneticUs": "/ˈæŋɡri/",
     "zh": "adj. 生气的, 愤怒的",
+    "example": "Mom was angry because I forgot to clean my messy room.",
+    "exampleZh": "妈妈生气了，因为我忘了打扫乱糟糟的房间。",
     "variants": [
       {
         "word": "angrily",
         "phonetic": "/ˈæŋɡrəli/",
-        "zh": "adv. 愤怒地，生气地"
+        "phoneticUs": "/ˈæŋɡrəli/",
+        "zh": "adv. 愤怒地, 生气地"
       }
     ]
   },
@@ -2652,23 +3510,32 @@ window.ZK_WORDS = [
     "word": "charm",
     "note": "",
     "phonetic": "/tʃɑːm/",
-    "zh": "n. 魅力，魔力, 护身符，咒语, 小挂件，小饰物, 粲，粲数; v. 吸引，迷住, 诱使，哄诱, 向……施魔法，用魔法控制, 有魔力"
+    "phoneticUs": "/tʃɑːrm/",
+    "zh": "n. 魅力, 魔力, 护身符; v. 吸引, 迷住",
+    "example": "The old town still keeps its special charm.",
+    "exampleZh": "这座古镇依然保留着它独特的魅力。"
   },
   {
     "id": 257,
     "group": 6,
     "word": "guard",
     "note": "",
-    "phonetic": "/gɑːd/",
-    "zh": "n. 守卫, 警戒, 护卫队, 防护装置; v. 警惕"
+    "phonetic": "/ɡɑːd/",
+    "phoneticUs": "/ɡɑːrd/",
+    "zh": "n. 卫兵, 警卫, 警戒, 防护装置; v. 守卫, 保卫, 警惕",
+    "example": "A friendly guard stands at the school gate every morning.",
+    "exampleZh": "每天早上都有一位友好的保安站在校门口。"
   },
   {
     "id": 258,
     "group": 6,
     "word": "common",
     "note": "",
-    "phonetic": "/ˈkɔmən/",
-    "zh": "adj. 普通, 一般, 共有的"
+    "phonetic": "/ˈkɒmən/",
+    "phoneticUs": "/ˈkɑːmən/",
+    "zh": "adj. 常见的, 普遍的, 普通的, 共同的",
+    "example": "It is very common for students to feel nervous before exams.",
+    "exampleZh": "学生在考试前感到紧张是很常见的。"
   },
   {
     "id": 259,
@@ -2676,7 +3543,10 @@ window.ZK_WORDS = [
     "word": "guess",
     "note": "",
     "phonetic": "/ɡes/",
-    "zh": "vi. 猜"
+    "phoneticUs": "/ɡes/",
+    "zh": "v. 猜测, 估计, 猜中; n. 猜测, 推测",
+    "example": "Can you guess what present is inside this small red box?",
+    "exampleZh": "你能猜到这个小红盒子里是什么礼物吗？"
   },
   {
     "id": 260,
@@ -2684,7 +3554,10 @@ window.ZK_WORDS = [
     "word": "price",
     "note": "",
     "phonetic": "/praɪs/",
-    "zh": "n. 价格, 价钱"
+    "phoneticUs": "/praɪs/",
+    "zh": "n. 价格, 价钱, 代价; v. 为……定价, 标价",
+    "example": "The price of this blue jacket is reasonable for most students.",
+    "exampleZh": "这件蓝色夹克的价格对大多数学生来说很合理。"
   },
   {
     "id": 261,
@@ -2692,20 +3565,27 @@ window.ZK_WORDS = [
     "word": "apartment",
     "note": "",
     "phonetic": "/əˈpɑːtmənt/",
-    "zh": "n. 公寓套房, （总统等要人的）房间，套间"
+    "phoneticUs": "/əˈpɑːrtmənt/",
+    "zh": "n. 公寓套房, 房间",
+    "example": "My uncle lives in a bright apartment near the city park.",
+    "exampleZh": "我叔叔住在城市公园附近一套明亮的公寓里。"
   },
   {
     "id": 262,
     "group": 6,
     "word": "can",
     "note": "could",
-    "phonetic": "/ken, kæn/",
-    "zh": "v. 可能, 能够, 可以; n. （美）罐头, 罐子",
+    "phonetic": "/kæn/",
+    "phoneticUs": "/kæn/",
+    "zh": "v. 能, 能够, 可以; n. 罐头, 金属罐",
+    "example": "She can speak both English and Chinese very well now.",
+    "exampleZh": "她现在英语和汉语都能说得很好。",
     "variants": [
       {
         "word": "could",
-        "phonetic": "/kʊdˈ/",
-        "zh": "v. （can的过去式）可以…, （表示许可或请求）可以…, 行"
+        "phonetic": "/kud/",
+        "phoneticUs": "/kəd/",
+        "zh": "v. 能, 可以, 行"
       }
     ]
   },
@@ -2714,16 +3594,22 @@ window.ZK_WORDS = [
     "group": 6,
     "word": "piece",
     "note": "",
-    "phonetic": "/pɪs/",
-    "zh": "n. 一块（片, 张, 件…）"
+    "phonetic": "/piːs/",
+    "phoneticUs": "/piːs/",
+    "zh": "n. 块, 张, 片, 件",
+    "example": "Would you like another piece of chocolate cake after dinner?",
+    "exampleZh": "晚饭后你想要再来一块巧克力蛋糕吗？"
   },
   {
     "id": 264,
     "group": 6,
     "word": "upstairs",
     "note": "",
-    "phonetic": "/ʌpˈsteəz/",
-    "zh": "adv. 在楼上, 到楼上"
+    "phonetic": "/ˌʌpˈsteəz/",
+    "phoneticUs": "/ˌʌpˈsterz/",
+    "zh": "adv. 在楼上, 往楼上; adj. 楼上的",
+    "example": "My grandparents went upstairs to take a nap after lunch.",
+    "exampleZh": "我的祖父母午饭后上楼睡午觉去了。"
   },
   {
     "id": 265,
@@ -2731,7 +3617,10 @@ window.ZK_WORDS = [
     "word": "thick",
     "note": "",
     "phonetic": "/θɪk/",
-    "zh": "adj. 厚的"
+    "phoneticUs": "/θɪk/",
+    "zh": "adj. 厚的, 粗的, 浓密的; adv. 厚地, 浓密地",
+    "example": "You should wear a thick coat on such a snowy morning.",
+    "exampleZh": "在这样下雪的早晨，你应该穿一件厚外套。"
   },
   {
     "id": 266,
@@ -2739,12 +3628,16 @@ window.ZK_WORDS = [
     "word": "Africa",
     "note": "",
     "phonetic": "/ˈæfrɪkə/",
+    "phoneticUs": "/ˈæfrɪkə/",
     "zh": "n. 非洲",
+    "example": "Many wild animals like lions and giraffes live in Africa.",
+    "exampleZh": "许多野生动物，如狮子和长颈鹿，生活在非洲。",
     "variants": [
       {
         "word": "African",
         "phonetic": "/ˈæfrɪkən/",
-        "zh": "adj. （与）非洲（有关）的, 非洲人的, 非洲裔的; n. 非洲人（尤指黑人）, 非洲黑人后裔"
+        "phoneticUs": "/ˈæfrɪkən/",
+        "zh": "adj. 非洲的, 非洲人的; n. 非洲人"
       }
     ]
   },
@@ -2753,8 +3646,11 @@ window.ZK_WORDS = [
     "group": 6,
     "word": "lie",
     "note": "lay, lain",
-    "phonetic": "/lai/",
-    "zh": "v. 躺, 卧, 平放, 位于n. /; vi. (lied, lied) 说谎"
+    "phonetic": "/laɪ/",
+    "phoneticUs": "/laɪ/",
+    "zh": "v. 躺, 位于, 说谎; n. 谎言",
+    "example": "I like to lie on the soft grass and watch the clouds.",
+    "exampleZh": "我喜欢躺在柔软的草地上看云朵。"
   },
   {
     "id": 268,
@@ -2762,7 +3658,10 @@ window.ZK_WORDS = [
     "word": "public",
     "note": "",
     "phonetic": "/ˈpʌblɪk/",
-    "zh": "adj. 公共, 公众的; n. 公众"
+    "phoneticUs": "/ˈpʌblɪk/",
+    "zh": "adj. 公共的, 公众的, 公开的; n. 公众, 大众",
+    "example": "People should not talk loudly in public places like museums.",
+    "exampleZh": "人们不应该在博物馆这样的公共场所大声喧哗。"
   },
   {
     "id": 269,
@@ -2770,7 +3669,10 @@ window.ZK_WORDS = [
     "word": "gift",
     "note": "",
     "phonetic": "/ɡɪft/",
-    "zh": "n. 赠品, 礼物"
+    "phoneticUs": "/ɡɪft/",
+    "zh": "n. 礼物, 赠品, 天赋, 才能",
+    "example": "My best friend gave me a handmade birthday gift yesterday.",
+    "exampleZh": "我最好的朋友昨天送了我一份手工制作的生日礼物。"
   },
   {
     "id": 270,
@@ -2778,7 +3680,10 @@ window.ZK_WORDS = [
     "word": "trust",
     "note": "",
     "phonetic": "/trʌst/",
-    "zh": "n. 信任, 信赖, 责任, 托拉斯; v. 信任, 信赖, 盼望, 赊卖给"
+    "phoneticUs": "/trʌst/",
+    "zh": "n. 信任, 信赖; v. 信任, 相信, 盼望",
+    "example": "True friends always trust and support each other in hard times.",
+    "exampleZh": "真正的朋友在困难时期总是互相信任和支持。"
   },
   {
     "id": 271,
@@ -2786,12 +3691,16 @@ window.ZK_WORDS = [
     "word": "Egypt",
     "note": "",
     "phonetic": "/ˈiːdʒɪpt/",
+    "phoneticUs": "/ˈiːdʒɪpt/",
     "zh": "n. 埃及",
+    "example": "We learned about the ancient pyramids in Egypt during history class.",
+    "exampleZh": "我们在历史课上了解了埃及的古老金字塔。",
     "variants": [
       {
         "word": "Egyptian",
-        "phonetic": "/ɪˈdʒɪpʃ(ə)n/",
-        "zh": "adj. 埃及的, 埃及人的, 埃及语的; n. 埃及人"
+        "phonetic": "/iˈdʒɪpʃn/",
+        "phoneticUs": "/iˈdʒɪpʃn/",
+        "zh": "adj. 埃及的, 埃及人的; n. 埃及人"
       }
     ]
   },
@@ -2801,7 +3710,10 @@ window.ZK_WORDS = [
     "word": "pretend",
     "note": "",
     "phonetic": "/prɪˈtend/",
-    "zh": "v. 假装， 佯作"
+    "phoneticUs": "/prɪˈtend/",
+    "zh": "v. 假装, 伪装, 装扮",
+    "example": "The little boy likes to pretend he is a brave astronaut.",
+    "exampleZh": "这个小男孩喜欢假装自己是一名勇敢的宇航员。"
   },
   {
     "id": 273,
@@ -2809,7 +3721,10 @@ window.ZK_WORDS = [
     "word": "space",
     "note": "",
     "phonetic": "/speɪs/",
-    "zh": "n. 空间"
+    "phoneticUs": "/speɪs/",
+    "zh": "n. 空间, 空地, 太空",
+    "example": "Astronauts travel into space to do interesting science experiments.",
+    "exampleZh": "宇航员进入太空做有趣的科学实验。"
   },
   {
     "id": 274,
@@ -2817,7 +3732,10 @@ window.ZK_WORDS = [
     "word": "quite",
     "note": "",
     "phonetic": "/kwaɪt/",
-    "zh": "adv. 完全, 十分"
+    "phoneticUs": "/kwaɪt/",
+    "zh": "adv. 相当, 十分, 完全",
+    "example": "The math problem was quite easy for most students in class.",
+    "exampleZh": "这道数学题对班里大多数学生来说相当简单。"
   },
   {
     "id": 275,
@@ -2825,33 +3743,44 @@ window.ZK_WORDS = [
     "word": "suffer",
     "note": "",
     "phonetic": "/ˈsʌfə(r)/",
-    "zh": "v. （因疾病、痛苦、悲伤等）受苦，受折磨, 经受，遭受（坏事）, 变差，变糟, <古>容许，允许, <古>受处决"
+    "phoneticUs": "/ˈsʌfər/",
+    "zh": "v. 受苦, 遭受, 经受, 变差",
+    "example": "Many old people suffer from back pain in cold weather.",
+    "exampleZh": "许多老人在寒冷的天气里遭受背痛之苦。"
   },
   {
     "id": 276,
     "group": 6,
     "word": "question",
     "note": "",
-    "phonetic": "/ˈkwestʃ(ə)n/",
-    "zh": "vt. 询问; n. 问题"
+    "phonetic": "/ˈkwestʃən/",
+    "phoneticUs": "/ˈkwestʃən/",
+    "zh": "n. 问题, 疑问, 题目; v. 询问, 质疑, 怀疑",
+    "example": "Please raise your hand if you have any question to ask.",
+    "exampleZh": "如果你有任何问题要问，请举手。"
   },
   {
     "id": 277,
     "group": 6,
     "word": "speak",
     "note": "spoke, spoken",
-    "phonetic": "/ˈspiːk/",
+    "phonetic": "/spiːk/",
+    "phoneticUs": "/spiːk/",
     "zh": "v. 说, 讲, 谈话, 发言",
+    "example": "Please speak a little slower so everyone can hear you clearly.",
+    "exampleZh": "请说慢一点，这样大家都能听清楚。",
     "variants": [
       {
         "word": "speaker",
-        "phonetic": "/ˈspiːkə/",
-        "zh": "n. 演讲者, 扬声器, 说话者, 说某种语言的人"
+        "phonetic": "/ˈspiːkə(r)/",
+        "phoneticUs": "/ˈspiːkər/",
+        "zh": "n. 演讲者, 说话者, 扬声器, 喇叭"
       },
       {
         "word": "speech",
         "phonetic": "/spiːtʃ/",
-        "zh": "n. 演讲"
+        "phoneticUs": "/spiːtʃ/",
+        "zh": "n. 演讲, 演说, 发言, 说话能力"
       }
     ]
   },
@@ -2861,12 +3790,16 @@ window.ZK_WORDS = [
     "word": "invite",
     "note": "",
     "phonetic": "/ɪnˈvaɪt/",
-    "zh": "vt. 邀请, 招待",
+    "phoneticUs": "/ɪnˈvaɪt/",
+    "zh": "v. 邀请, 约请, 招致",
+    "example": "I want to invite my classmates to my birthday party.",
+    "exampleZh": "我想邀请同学们参加我的生日聚会。",
     "variants": [
       {
         "word": "invitation",
         "phonetic": "/ˌɪnvɪˈteɪʃ(ə)n/",
-        "zh": "n. 邀请, 引起，招致, （尤指正式地）征求，请求, 请帖，请柬"
+        "phoneticUs": "/ˌɪnvɪˈteɪʃ(ə)n/",
+        "zh": "n. 邀请, 请帖, 请柬"
       }
     ]
   },
@@ -2875,13 +3808,17 @@ window.ZK_WORDS = [
     "group": 6,
     "word": "congratulate",
     "note": "",
-    "phonetic": "/kənˈɡrætjʊleɪt/",
-    "zh": "vt. 祝贺",
+    "phonetic": "/kənˈɡrætʃəleɪt/",
+    "phoneticUs": "/kənˈɡrætʃəleɪt/",
+    "zh": "v. 祝贺, 向……道贺",
+    "example": "Let us congratulate Lucy on winning first prize in the race.",
+    "exampleZh": "让我们祝贺露西在赛跑中获得第一名。",
     "variants": [
       {
         "word": "congratulation",
-        "phonetic": "/kənɡrætjʊˈleɪʃ(ə)n/",
-        "zh": "n. 祝贺, 庆贺"
+        "phonetic": "/kənˌɡrætʃəˈleɪʃ(ə)n/",
+        "phoneticUs": "/kənˌɡrætʃəˈleɪʃ(ə)n/",
+        "zh": "n. 祝贺, 恭喜, 贺辞"
       }
     ]
   },
@@ -2891,12 +3828,16 @@ window.ZK_WORDS = [
     "word": "difficult",
     "note": "",
     "phonetic": "/ˈdɪfɪkəlt/",
-    "zh": "adj. 难, 艰难, 不易相处的",
+    "phoneticUs": "/ˈdɪfɪkəlt/",
+    "zh": "adj. 困难的, 费力的, 难相处的",
+    "example": "Learning a new language is difficult at first, but very rewarding.",
+    "exampleZh": "学习一门新语言起初很困难，但很有收获。",
     "variants": [
       {
         "word": "difficulty",
-        "phonetic": "/ˈdɪfɪkəltɪ/",
-        "zh": "n. 困难, 费力"
+        "phonetic": "/ˈdɪfɪkəlti/",
+        "phoneticUs": "/ˈdɪfɪkəlti/",
+        "zh": "n. 困难, 难题, 费力"
       }
     ]
   },
@@ -2906,12 +3847,16 @@ window.ZK_WORDS = [
     "word": "late",
     "note": "",
     "phonetic": "/leɪt/",
-    "zh": "adj. 晚的, 迟的; adv. 晚地, 迟地",
+    "phoneticUs": "/leɪt/",
+    "zh": "adj. 晚的, 迟的, 最近的; adv. 晚, 迟, 接近末了",
+    "example": "Hurry up, or we will be late for the morning class.",
+    "exampleZh": "快点，不然我们早课就要迟到了。",
     "variants": [
       {
         "word": "latest",
         "phonetic": "/ˈleɪtɪst/",
-        "zh": "adj. 最近的"
+        "phoneticUs": "/ˈleɪtɪst/",
+        "zh": "adj. 最近的, 最新的; n. 最新消息, 最迟"
       }
     ]
   },
@@ -2921,12 +3866,16 @@ window.ZK_WORDS = [
     "word": "own",
     "note": "",
     "phonetic": "/əʊn/",
-    "zh": "adj. 自己的; v. 拥有, 所有",
+    "phoneticUs": "/oʊn/",
+    "zh": "adj. 自己的, 属于自己的; v. 拥有, 所有; pron. 自己的东西",
+    "example": "Every student in our class has their own study desk.",
+    "exampleZh": "我们班每个学生都有自己的学习课桌。",
     "variants": [
       {
         "word": "owner",
         "phonetic": "/ˈəʊnə(r)/",
-        "zh": "n. 物主, 所有人"
+        "phoneticUs": "/ˈoʊnər/",
+        "zh": "n. 所有人, 物主"
       }
     ]
   },
@@ -2936,7 +3885,10 @@ window.ZK_WORDS = [
     "word": "hostess",
     "note": "",
     "phonetic": "/ˈhəʊstəs/",
-    "zh": "n. 女主人，女东道主, 女主持人, （餐馆的）女迎宾，女门迎, （夜总会的）女招待, （飞机，火车等上的）女服务员"
+    "phoneticUs": "/ˈhoʊstəs/",
+    "zh": "n. 女主人, 女东道主, 女主持人, 女服务员",
+    "example": "The warm hostess welcomed all the guests at the front door.",
+    "exampleZh": "热情的女主人在前门迎接了所有客人。"
   },
   {
     "id": 284,
@@ -2944,7 +3896,10 @@ window.ZK_WORDS = [
     "word": "voice",
     "note": "",
     "phonetic": "/vɔɪs/",
-    "zh": "n. 说话声, 语态"
+    "phoneticUs": "/vɔɪs/",
+    "zh": "n. 嗓音, 说话声, 意见, 语态; v. 表达, 吐露",
+    "example": "She has a sweet voice and sings well in the choir.",
+    "exampleZh": "她嗓音甜美，在合唱团唱得很好。"
   },
   {
     "id": 285,
@@ -2952,12 +3907,16 @@ window.ZK_WORDS = [
     "word": "manage",
     "note": "",
     "phonetic": "/ˈmænɪdʒ/",
-    "zh": "v. 管理, 设法对付",
+    "phoneticUs": "/ˈmænɪdʒ/",
+    "zh": "v. 管理, 处理, 设法做到, 勉力完成",
+    "example": "Although the box was heavy, he managed to carry it upstairs.",
+    "exampleZh": "虽然箱子很重，他还是设法把它搬上了楼。",
     "variants": [
       {
         "word": "manager",
         "phonetic": "/ˈmænɪdʒə(r)/",
-        "zh": "n. 经理"
+        "phoneticUs": "/ˈmænɪdʒər/",
+        "zh": "n. 经理, 经纪人, 管理人"
       }
     ]
   },
@@ -2967,12 +3926,16 @@ window.ZK_WORDS = [
     "word": "treat",
     "note": "",
     "phonetic": "/triːt/",
-    "zh": "vt. 对待, 看待",
+    "phoneticUs": "/triːt/",
+    "zh": "v. 对待, 看待, 治疗, 请客; n. 款待, 乐事, 美味",
+    "example": "We should always treat animals with kindness and care.",
+    "exampleZh": "我们应该始终善待并关爱动物。",
     "variants": [
       {
         "word": "treatment",
-        "phonetic": "/ˈtriːtm(ə)nt/",
-        "zh": "n. 治疗, 疗法, 处理, 对待"
+        "phonetic": "/ˈtriːtmənt/",
+        "phoneticUs": "/ˈtriːtmənt/",
+        "zh": "n. 治疗, 疗法, 对待, 处理"
       }
     ]
   },
@@ -2982,7 +3945,10 @@ window.ZK_WORDS = [
     "word": "board",
     "note": "",
     "phonetic": "/bɔːd/",
-    "zh": "n. 木板, 布告牌, （政府的）部; v. 上（船、火车、飞机）"
+    "phoneticUs": "/bɔːrd/",
+    "zh": "n. 木板, 布告牌, 董事会, 膳食; v. 登上, 登机, 寄宿",
+    "example": "All passengers began to board the plane twenty minutes before takeoff.",
+    "exampleZh": "所有乘客在起飞前二十分钟开始登机。"
   },
   {
     "id": 288,
@@ -2990,15 +3956,21 @@ window.ZK_WORDS = [
     "word": "justice",
     "note": "",
     "phonetic": "/ˈdʒʌstɪs/",
-    "zh": "n. 公平，正义, 公道，合理, 司法，法律制裁, <美>法官; 【名】 （Justice）（英）贾斯蒂斯，贾斯蒂丝（人名）"
+    "phoneticUs": "/ˈdʒʌstɪs/",
+    "zh": "n. 公平, 正义, 公道, 司法",
+    "example": "The brave hero fought for truth and justice in the story.",
+    "exampleZh": "故事中那位勇敢的英雄为真理与正义而战。"
   },
   {
     "id": 289,
     "group": 6,
     "word": "any",
     "note": "",
-    "phonetic": "/ˈenɪ/",
-    "zh": "pron. 任何的, （用于疑问句、否定句）一些, 什么"
+    "phonetic": "/ˈeni/",
+    "phoneticUs": "/ˈeni/",
+    "zh": "pron. 任何, 一些; adj. 任何的, 一些的; adv. 丝毫, 一点",
+    "example": "Do you have any questions about today's English homework?",
+    "exampleZh": "你对今天的英语作业有什么问题吗？"
   },
   {
     "id": 290,
@@ -3006,12 +3978,16 @@ window.ZK_WORDS = [
     "word": "game",
     "note": "",
     "phonetic": "/ɡeɪm/",
-    "zh": "n. 游戏, 运动, 比赛",
+    "phoneticUs": "/ɡeɪm/",
+    "zh": "n. 游戏, 比赛, 运动",
+    "example": "Our school team won the exciting basketball game last Saturday.",
+    "exampleZh": "我们校队上周六赢得了那场激动人心的篮球比赛。",
     "variants": [
       {
         "word": "gamer",
         "phonetic": "/ˈɡeɪmə(r)/",
-        "zh": "n. 玩家，博弈者, （英）盖默, （德）加默尔, （法）加梅"
+        "phoneticUs": "/ˈɡeɪmər/",
+        "zh": "n. 玩家, 游戏者"
       }
     ]
   },
@@ -3020,8 +3996,11 @@ window.ZK_WORDS = [
     "group": 6,
     "word": "blow",
     "note": "blew, blown",
-    "phonetic": "/bləʊ/",
-    "zh": "v. 吹, 刮风, 吹气; n. 击, 打击"
+    "phonetic": "/bləu/",
+    "phoneticUs": "/blo/",
+    "zh": "v. 吹, 刮风, 吹气; n. 打击, 击打",
+    "example": "The strong autumn wind started to blow the yellow leaves away.",
+    "exampleZh": "强劲的秋风开始把黄叶吹走。"
   },
   {
     "id": 292,
@@ -3029,7 +4008,10 @@ window.ZK_WORDS = [
     "word": "postman",
     "note": "",
     "phonetic": "/ˈpəʊstmən/",
-    "zh": "n. 邮递员"
+    "phoneticUs": "/ˈpoʊstmən/",
+    "zh": "n. 邮递员, 邮差",
+    "example": "The postman delivers letters and parcels to our neighborhood every afternoon.",
+    "exampleZh": "邮递员每天下午都会把信件和包裹送到我们小区。"
   },
   {
     "id": 293,
@@ -3037,12 +4019,16 @@ window.ZK_WORDS = [
     "word": "forget",
     "note": "forgot, forgotten",
     "phonetic": "/fəˈɡet/",
-    "zh": "v. 忘记, 忘掉",
+    "phoneticUs": "/fərˈɡet/",
+    "zh": "v. 忘记, 遗忘, 忽略",
+    "example": "Do not forget to bring your umbrella because it might rain.",
+    "exampleZh": "别忘了带雨伞，因为可能会下雨。",
     "variants": [
       {
         "word": "forgetful",
-        "phonetic": "/fəˈɡetfʊl/",
-        "zh": "adj. 健忘的, 不留心的"
+        "phonetic": "/fəˈɡetfl/",
+        "phoneticUs": "/fərˈɡetfl/",
+        "zh": "adj. 健忘的, 记性差的, 疏忽的"
       }
     ]
   },
@@ -3052,7 +4038,10 @@ window.ZK_WORDS = [
     "word": "route",
     "note": "",
     "phonetic": "/ruːt/",
-    "zh": "n. 路线, 途径"
+    "phoneticUs": "/ruːt/",
+    "zh": "n. 路线, 航线, 途径",
+    "example": "We took a shorter route through the forest to reach camp.",
+    "exampleZh": "我们走了一条穿过森林的近路到达营地。"
   },
   {
     "id": 295,
@@ -3060,15 +4049,21 @@ window.ZK_WORDS = [
     "word": "glad",
     "note": "",
     "phonetic": "/ɡlæd/",
-    "zh": "adj. 高兴的, 乐意的"
+    "phoneticUs": "/ɡlæd/",
+    "zh": "adj. 高兴的, 乐意的, 令人愉快的",
+    "example": "I am very glad to hear that you passed the exam.",
+    "exampleZh": "听到你通过了考试，我非常高兴。"
   },
   {
     "id": 296,
     "group": 6,
     "word": "absent",
     "note": "",
-    "phonetic": "/ˈæbs(ə)nt/",
-    "zh": "adj. 缺席的, 缺少的, 心不在焉的, 茫然的; v. 使缺席"
+    "phonetic": "/ˈæbsənt/",
+    "phoneticUs": "/ˈæbsənt/",
+    "zh": "adj. 缺席的, 缺乏的, 心不在焉的; v. 缺席, 离开",
+    "example": "Tom was absent from school today because he caught a cold.",
+    "exampleZh": "汤姆今天没来上学，因为他感冒了。"
   },
   {
     "id": 297,
@@ -3076,7 +4071,10 @@ window.ZK_WORDS = [
     "word": "few",
     "note": "",
     "phonetic": "/fjuː/",
-    "zh": "pron. 不多, 少数, 不多的, 少数的"
+    "phoneticUs": "/fjuː/",
+    "zh": "pron. 少数, 几个, 几乎没有; adj. 很少的, 少数的",
+    "example": "Only a few students stayed in the classroom after the bell.",
+    "exampleZh": "铃响后只有几个学生留在了教室里。"
   },
   {
     "id": 298,
@@ -3084,7 +4082,10 @@ window.ZK_WORDS = [
     "word": "forward",
     "note": "",
     "phonetic": "/ˈfɔːwəd/",
-    "zh": "adj. 向前的, 早的, 迅速的; adv. 向前地, 向将来; v. 促进, 转寄, 运送; n. 前锋"
+    "phoneticUs": "/ˈfɔːrwərd/",
+    "zh": "adv. 向前, 往后, 提前; adj. 向前的, 前进的; v. 转寄, 促进",
+    "example": "I am looking forward to visiting the science museum next weekend.",
+    "exampleZh": "我期待着下周末去参观科学博物馆。"
   },
   {
     "id": 299,
@@ -3092,7 +4093,10 @@ window.ZK_WORDS = [
     "word": "event",
     "note": "",
     "phonetic": "/ɪˈvent/",
-    "zh": "n. 事件, 大事"
+    "phoneticUs": "/ɪˈvent/",
+    "zh": "n. 事件, 大事, 比赛项目, 社交活动",
+    "example": "The school sports meeting is the biggest event of this term.",
+    "exampleZh": "学校运动会是本学期最大的一次活动。"
   },
   {
     "id": 300,
@@ -3100,7 +4104,10 @@ window.ZK_WORDS = [
     "word": "distant",
     "note": "",
     "phonetic": "/ˈdɪstənt/",
-    "zh": "adj. 遥远的，久远的, 冷淡的, 心不在焉的, 远亲的, 不相似的，不同的"
+    "phoneticUs": "/ˈdɪstənt/",
+    "zh": "adj. 遥远的, 久远的, 冷淡的, 心不在焉的",
+    "example": "We could see the snowy mountains in the distant blue sky.",
+    "exampleZh": "我们能看到远处蔚蓝天空下的雪山。"
   },
   {
     "id": 301,
@@ -3108,20 +4115,27 @@ window.ZK_WORDS = [
     "word": "card",
     "note": "",
     "phonetic": "/kɑːd/",
-    "zh": "n. 卡片, 名片, 纸牌"
+    "phoneticUs": "/kɑrd/",
+    "zh": "n. 卡片, 贺卡, 名片, 纸牌",
+    "example": "Lisa made a colorful thank-you card for her favorite English teacher.",
+    "exampleZh": "丽莎为她最喜欢的英语老师制作了一张彩色感谢卡。"
   },
   {
     "id": 302,
     "group": 7,
     "word": "foreign",
     "note": "",
-    "phonetic": "/ˈfɔrən; (US) ˈfɔrɪn/",
-    "zh": "adj. 外国的",
+    "phonetic": "/ˈfɒrən/",
+    "phoneticUs": "/ˈfɔːrən/",
+    "zh": "adj. 外国的, 涉外的, 陌生的",
+    "example": "Speaking a foreign language helps us learn about other cultures.",
+    "exampleZh": "说一门外语有助于我们了解其他文化。",
     "variants": [
       {
         "word": "foreigner",
-        "phonetic": "/ˈfɔrənə(r)/",
-        "zh": "n. 外国人"
+        "phonetic": "/ˈfɒrɪnə/",
+        "phoneticUs": "/ˈfɔrənɚ/",
+        "zh": "n. 外国人, 外地人"
       }
     ]
   },
@@ -3131,12 +4145,16 @@ window.ZK_WORDS = [
     "word": "electric",
     "note": "",
     "phonetic": "/ɪˈlektrɪk/",
-    "zh": "adj. 电的, 电动的, 发电的, 导电的; n. 电, 电气车辆, 带电体",
+    "phoneticUs": "/ɪˈlektrɪk/",
+    "zh": "adj. 电的, 电动的, 发电的",
+    "example": "My father drives a quiet electric car to work every morning.",
+    "exampleZh": "我爸爸每天早上开着一辆安静的电动汽车去上班。",
     "variants": [
       {
         "word": "electricity",
-        "phonetic": "/ɪlekˈtrɪsɪtɪ/",
-        "zh": "n. 电, 电流"
+        "phonetic": "/ɪˌlekˈtrɪsəti/",
+        "phoneticUs": "/ɪˌlekˈtrɪsəti/",
+        "zh": "n. 电, 电流, 电力"
       }
     ]
   },
@@ -3146,7 +4164,10 @@ window.ZK_WORDS = [
     "word": "store",
     "note": "",
     "phonetic": "/stɔː(r)/",
-    "zh": "n. 商店; vt. 储藏, 存储"
+    "phoneticUs": "/stɔːr/",
+    "zh": "n. 商店, 仓库, 储备; v. 储藏, 储存",
+    "example": "We bought fresh fruit and milk at the corner grocery store.",
+    "exampleZh": "我们在街角杂货店买了新鲜水果和牛奶。"
   },
   {
     "id": 305,
@@ -3154,12 +4175,16 @@ window.ZK_WORDS = [
     "word": "meet",
     "note": "met, met",
     "phonetic": "/miːt/",
-    "zh": "vt. / n. 遇见, 见到 会, 集会",
+    "phoneticUs": "/miːt/",
+    "zh": "v. 遇见, 会面, 迎接, 满足; n. 运动会, 赛事",
+    "example": "Let us meet at the school gate at eight tomorrow morning.",
+    "exampleZh": "我们明天早上八点在校门口碰面吧。",
     "variants": [
       {
         "word": "meeting",
         "phonetic": "/ˈmiːtɪŋ/",
-        "zh": "n. 会, 集会, 会见, 汇合点"
+        "phoneticUs": "/ˈmiːtɪŋ/",
+        "zh": "n. 会议, 集会, 会面"
       }
     ]
   },
@@ -3168,13 +4193,17 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "education",
     "note": "",
-    "phonetic": "/edjʊːkeɪʃ (ə)n/",
-    "zh": "n. 教育, 培养",
+    "phonetic": "/ˌedʒuˈkeɪʃ(ə)n/",
+    "phoneticUs": "/ˌedʒuˈkeɪʃ(ə)n/",
+    "zh": "n. 教育, 培养, 训练",
+    "example": "A good education gives young people more choices for the future.",
+    "exampleZh": "良好的教育让年轻人对未来有更多选择。",
     "variants": [
       {
         "word": "educate",
         "phonetic": "/ˈedʒukeɪt/",
-        "zh": "v. 教育,  培养， 训练"
+        "phoneticUs": "/ˈedʒukeɪt/",
+        "zh": "v. 教育, 教导, 培养"
       }
     ]
   },
@@ -3184,7 +4213,10 @@ window.ZK_WORDS = [
     "word": "lack",
     "note": "",
     "phonetic": "/læk/",
-    "zh": "n. 缺乏，不足; v. 缺乏，不足, 需要; 【名】 （Lack）（美、德）拉克（人名）"
+    "phoneticUs": "/læk/",
+    "zh": "n. 缺乏, 不足; v. 缺乏, 不足, 需要",
+    "example": "The plants died quickly because of a lack of fresh water.",
+    "exampleZh": "由于缺乏淡水，这些植物很快就枯死了。"
   },
   {
     "id": 308,
@@ -3192,15 +4224,21 @@ window.ZK_WORDS = [
     "word": "surprise",
     "note": "",
     "phonetic": "/səˈpraɪz/",
-    "zh": "vt. 使惊奇, 使诧异; n. 惊奇, 诧异"
+    "phoneticUs": "/sərˈpraɪz/",
+    "zh": "v. 使惊奇, 使吃惊; n. 惊奇, 惊讶, 意外之事",
+    "example": "The birthday party was a big surprise for our English teacher.",
+    "exampleZh": "这场生日派对给了我们英语老师一个大大的惊喜。"
   },
   {
     "id": 309,
     "group": 7,
     "word": "project",
     "note": "",
-    "phonetic": "/ˈprɒdʒɛkt/",
-    "zh": "n. 项目, 工程"
+    "phonetic": "/ˈprɒdʒekt/",
+    "phoneticUs": "/ˈprɑːdʒekt/",
+    "zh": "n. 项目, 计划, 课题, 工程; v. 预计, 规划, 投射",
+    "example": "Our group finished the science project about solar energy on time.",
+    "exampleZh": "我们小组按时完成了关于太阳能的科学课题。"
   },
   {
     "id": 310,
@@ -3208,7 +4246,10 @@ window.ZK_WORDS = [
     "word": "winter",
     "note": "",
     "phonetic": "/ˈwɪntə(r)/",
-    "zh": "n. 冬天, 冬季"
+    "phoneticUs": "/ˈwɪntər/",
+    "zh": "n. 冬天, 冬季; adj. 冬天的, 冬季的",
+    "example": "Children love making snowmen outside during the cold winter holidays.",
+    "exampleZh": "孩子们喜欢在寒冷的寒假里去外面堆雪人。"
   },
   {
     "id": 311,
@@ -3216,7 +4257,10 @@ window.ZK_WORDS = [
     "word": "kid",
     "note": "",
     "phonetic": "/kɪd/",
-    "zh": "n. 小孩"
+    "phoneticUs": "/kɪd/",
+    "zh": "n. 小孩, 儿童; v. 开玩笑, 戏弄",
+    "example": "Every kid in the park was laughing and chasing soap bubbles.",
+    "exampleZh": "公园里的每个孩子都在笑着追逐肥皂泡。"
   },
   {
     "id": 312,
@@ -3224,7 +4268,10 @@ window.ZK_WORDS = [
     "word": "watermelon",
     "note": "",
     "phonetic": "/ˈwɔːtəmelən/",
-    "zh": "n. 西瓜"
+    "phoneticUs": "/ˈwɔːtərmelən/",
+    "zh": "n. 西瓜",
+    "example": "Nothing tastes better than cold sweet watermelon on a summer afternoon.",
+    "exampleZh": "夏天的午后，没有什么比冰镇甜西瓜更美味了。"
   },
   {
     "id": 313,
@@ -3232,15 +4279,21 @@ window.ZK_WORDS = [
     "word": "plate",
     "note": "",
     "phonetic": "/pleɪt/",
-    "zh": "n. 板, 片, 牌, 盘子, 盆子"
+    "phoneticUs": "/pleɪt/",
+    "zh": "n. 盘子, 碟, 金属板, 牌",
+    "example": "Please put the clean plate carefully back into the kitchen cupboard.",
+    "exampleZh": "请把干净的盘子小心放回厨房橱柜里。"
   },
   {
     "id": 314,
     "group": 7,
     "word": "dynasty",
     "note": "",
-    "phonetic": "/daineist/",
-    "zh": "n. 王朝, 朝代"
+    "phonetic": "/ˈdɪnəsti/",
+    "phoneticUs": "/ˈdaɪnəsti/",
+    "zh": "n. 王朝, 朝代",
+    "example": "The Tang Dynasty is famous for its wonderful poems and art.",
+    "exampleZh": "唐朝以其精彩绝伦的诗歌和艺术而闻名。"
   },
   {
     "id": 315,
@@ -3248,12 +4301,16 @@ window.ZK_WORDS = [
     "word": "know",
     "note": "knew, known",
     "phonetic": "/nəʊ/",
+    "phoneticUs": "/noʊ/",
     "zh": "v. 知道, 了解, 认识, 懂得",
+    "example": "Do you know how long it takes to walk to school?",
+    "exampleZh": "你知道步行到学校需要多长时间吗？",
     "variants": [
       {
         "word": "knowledge",
-        "phonetic": "/ˈnɔlɪdʒ/",
-        "zh": "n. 知识, 学问"
+        "phonetic": "/ˈnɒlɪdʒ/",
+        "phoneticUs": "/ˈnɑːlɪdʒ/",
+        "zh": "n. 知识, 学问, 了解"
       }
     ]
   },
@@ -3263,32 +4320,40 @@ window.ZK_WORDS = [
     "word": "use",
     "note": "",
     "phonetic": "/juːz/",
-    "zh": "vt. 利用, 使用, 应用; n. [juːs] 用法, 应用, 运用",
+    "phoneticUs": "/juːz/",
+    "zh": "v. 使用, 利用, 应用, 耗费; n. 使用, 用途, 用法",
+    "example": "You can use a dictionary whenever you meet new English words.",
+    "exampleZh": "每当遇到新的英语单词时，你都可以查词典。",
     "variants": [
       {
         "word": "used",
-        "phonetic": "/juːzd/",
-        "zh": "adj. 用过的, 旧的, 二手的"
+        "phonetic": "/juːst/",
+        "phoneticUs": "/juːst/",
+        "zh": "adj. 用过的, 二手的, 习惯于; v. 使用, 利用"
       },
       {
         "word": "useful",
-        "phonetic": "/ˈjuːsful/",
+        "phonetic": "/ˈjuːsf(ə)l/",
+        "phoneticUs": "/ˈjuːsf(ə)l/",
         "zh": "adj. 有用的, 有益的"
       },
       {
         "word": "useless",
-        "phonetic": "/ˈjuːslɪs/",
-        "zh": "adj. 无用的"
+        "phonetic": "/ˈjuːsləs/",
+        "phoneticUs": "/ˈjuːsləs/",
+        "zh": "adj. 无用的, 无价值的, 徒劳的"
       },
       {
         "word": "user",
-        "phonetic": "/ˈjuːzə/",
-        "zh": "n. 使用者, 用户"
+        "phonetic": "/ˈjuːzə(r)/",
+        "phoneticUs": "/ˈjuːzər/",
+        "zh": "n. 用户, 使用者"
       },
       {
         "word": "reuse",
         "phonetic": "/ˌriːˈjuːz/",
-        "zh": "v. 再次使用，重复使用; n. 再次使用，重复使用"
+        "phoneticUs": "/ˌriːˈjuːz/",
+        "zh": "v. 再次使用, 重复使用; n. 再次使用, 重复使用"
       }
     ]
   },
@@ -3297,8 +4362,11 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "surf",
     "note": "",
-    "phonetic": "/ˈsɜːf/",
-    "zh": "v. 冲浪"
+    "phonetic": "/sɜːf/",
+    "phoneticUs": "/sɜːrf/",
+    "zh": "v. 冲浪, 上网; n. 拍岸浪花",
+    "example": "He loves to surf on the sea in summer.",
+    "exampleZh": "他喜欢在夏天去海上冲浪。"
   },
   {
     "id": 318,
@@ -3306,15 +4374,21 @@ window.ZK_WORDS = [
     "word": "age",
     "note": "",
     "phonetic": "/eɪdʒ/",
-    "zh": "n. 年龄, 时代"
+    "phoneticUs": "/eɪdʒ/",
+    "zh": "n. 年龄, 时代, 时期; v. 变老, 老化",
+    "example": "At the age of ten, she started learning piano.",
+    "exampleZh": "她在十岁时开始学弹钢琴。"
   },
   {
     "id": 319,
     "group": 7,
     "word": "biology",
     "note": "",
-    "phonetic": "/baiɔlədʒɪ/",
-    "zh": "n. 生物（学）"
+    "phonetic": "/baɪˈɒlədʒi/",
+    "phoneticUs": "/baɪˈɑːlədʒi/",
+    "zh": "n. 生物学",
+    "example": "My favorite subject at school is biology.",
+    "exampleZh": "我在学校最喜欢的科目是生物学。"
   },
   {
     "id": 320,
@@ -3322,15 +4396,21 @@ window.ZK_WORDS = [
     "word": "intelligence",
     "note": "",
     "phonetic": "/ɪnˈtelɪdʒəns/",
-    "zh": "n. 智力，才智, 智能, 情报，谍报, 情报机构"
+    "phoneticUs": "/ɪnˈtelɪdʒəns/",
+    "zh": "n. 智力, 才智, 智能",
+    "example": "Reading more books helps develop children's intelligence.",
+    "exampleZh": "多读书有助于开发孩子的智力。"
   },
   {
     "id": 321,
     "group": 7,
     "word": "dozen",
     "note": "",
-    "phonetic": "/ˈdʌzn/",
-    "zh": "n. 十二个, 几十, 许多"
+    "phonetic": "/ˈdʌz(ə)n/",
+    "phoneticUs": "/ˈdʌz(ə)n/",
+    "zh": "n. 一打, 十二个, 许多",
+    "example": "My mother bought a dozen eggs from the supermarket.",
+    "exampleZh": "我妈妈从超市买了一打鸡蛋。"
   },
   {
     "id": 322,
@@ -3338,20 +4418,27 @@ window.ZK_WORDS = [
     "word": "silver",
     "note": "",
     "phonetic": "/ˈsɪlvə(r)/",
-    "zh": "v. 镀银; n. 银, 银器, 银币"
+    "phoneticUs": "/ˈsɪlvər/",
+    "zh": "n. 银, 银器, 银牌; adj. 银色的, 银制的",
+    "example": "She won a silver medal in the swimming race.",
+    "exampleZh": "她在游泳比赛中赢得了一枚银牌。"
   },
   {
     "id": 323,
     "group": 7,
     "word": "birth",
     "note": "",
-    "phonetic": "/bəːθ/",
-    "zh": "n. 出生, 诞生",
+    "phonetic": "/bɜːθ/",
+    "phoneticUs": "/bɜːrθ/",
+    "zh": "n. 出生, 诞生, 出身",
+    "example": "The baby weighed three kilograms at birth.",
+    "exampleZh": "这个婴儿出生时重三公斤。",
     "variants": [
       {
         "word": "born",
         "phonetic": "/bɔːn/",
-        "zh": "adj. 出生的"
+        "phoneticUs": "/bɔːrn/",
+        "zh": "adj. 出生的, 天生的"
       }
     ]
   },
@@ -3360,13 +4447,17 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "marry",
     "note": "",
-    "phonetic": "/ˈmærɪ/",
-    "zh": "v. （使）成婚, 结婚",
+    "phonetic": "/ˈmæri/",
+    "phoneticUs": "/ˈmæri/",
+    "zh": "v. 结婚, 嫁, 娶",
+    "example": "My cousin plans to marry her best friend next year.",
+    "exampleZh": "我表姐计划明年和她最好的朋友结婚。",
     "variants": [
       {
         "word": "marriage",
         "phonetic": "/ˈmærɪdʒ/",
-        "zh": "n. 结婚, 婚姻生活, 密切结合, 合并"
+        "phoneticUs": "/ˈmærɪdʒ/",
+        "zh": "n. 结婚, 婚姻, 婚礼"
       }
     ]
   },
@@ -3376,15 +4467,21 @@ window.ZK_WORDS = [
     "word": "false",
     "note": "",
     "phonetic": "/fɔːls/",
-    "zh": "adj. 错误的，不真实的, 伪造的, 人造的, 站不住脚的，全无根据的, 不真诚的, 不忠诚的, 外表上与……相似的, 非法的, 妄动的; adv. 欺诈地"
+    "phoneticUs": "/fɔːls/",
+    "zh": "adj. 错误的, 不真实的, 虚假的",
+    "example": "Please check whether the statement is true or false.",
+    "exampleZh": "请检查这个说法是对还是错。"
   },
   {
     "id": 326,
     "group": 7,
     "word": "bamboo",
     "note": "",
-    "phonetic": "/bæmˈbuː/",
-    "zh": "n. 竹子"
+    "phonetic": "/ˌbæmˈbuː/",
+    "phoneticUs": "/ˌbæmˈbuː/",
+    "zh": "n. 竹, 竹子; adj. 竹制的",
+    "example": "Giant pandas mainly feed on fresh bamboo leaves.",
+    "exampleZh": "大熊猫主要以新鲜的竹叶为食。"
   },
   {
     "id": 327,
@@ -3392,7 +4489,10 @@ window.ZK_WORDS = [
     "word": "terrific",
     "note": "",
     "phonetic": "/təˈrɪfɪk/",
-    "zh": "adj. 极好的，了不起的, 极大的，惊人的"
+    "phoneticUs": "/təˈrɪfɪk/",
+    "zh": "adj. 极好的, 了不起的, 惊人的",
+    "example": "You did a terrific job on the science project.",
+    "exampleZh": "你在这个科学项目上做得太棒了。"
   },
   {
     "id": 328,
@@ -3400,7 +4500,10 @@ window.ZK_WORDS = [
     "word": "let",
     "note": "let, let",
     "phonetic": "/let/",
-    "zh": "vt. 让"
+    "phoneticUs": "/let/",
+    "zh": "v. 让, 允许, 任由",
+    "example": "Please let me know if you need any help.",
+    "exampleZh": "如果你需要任何帮助，请告诉我。"
   },
   {
     "id": 329,
@@ -3408,7 +4511,10 @@ window.ZK_WORDS = [
     "word": "ant",
     "note": "",
     "phonetic": "/ænt/",
-    "zh": "n. 蚂蚁"
+    "phoneticUs": "/ænt/",
+    "zh": "n. 蚂蚁",
+    "example": "Look at the little ant carrying a big leaf.",
+    "exampleZh": "看那只搬着大树叶的小蚂蚁。"
   },
   {
     "id": 330,
@@ -3416,7 +4522,10 @@ window.ZK_WORDS = [
     "word": "biscuit",
     "note": "",
     "phonetic": "/ˈbɪskɪt/",
-    "zh": "n. 小点心, 饼干"
+    "phoneticUs": "/ˈbɪskɪt/",
+    "zh": "n. 饼干, 小点心",
+    "example": "Would you like a cup of milk and a biscuit?",
+    "exampleZh": "你想喝杯牛奶吃块饼干吗？"
   },
   {
     "id": 331,
@@ -3424,12 +4533,16 @@ window.ZK_WORDS = [
     "word": "electronic",
     "note": "",
     "phonetic": "/ɪˌlekˈtrɒnɪk/",
-    "zh": "adj. 电子的，电子学的",
+    "phoneticUs": "/ɪˌlekˈtrɑːnɪk/",
+    "zh": "adj. 电子的, 电子学的",
+    "example": "Many students use electronic dictionaries to look up words.",
+    "exampleZh": "许多学生用电子词典查单词。",
     "variants": [
       {
         "word": "electronics",
         "phonetic": "/ɪˌlekˈtrɒnɪks/",
-        "zh": "n. 电子学, 电子设备，电子器件"
+        "phoneticUs": "/ɪˌlekˈtrɑːnɪks/",
+        "zh": "n. 电子学, 电子设备"
       }
     ]
   },
@@ -3439,11 +4552,15 @@ window.ZK_WORDS = [
     "word": "build",
     "note": "built, built",
     "phonetic": "/bɪld/",
-    "zh": "v. 建筑, 造",
+    "phoneticUs": "/bɪld/",
+    "zh": "v. 建造, 修建, 建立; n. 体格, 构造",
+    "example": "Workers are going to build a new bridge here.",
+    "exampleZh": "工人们打算在这里建一座新桥。",
     "variants": [
       {
         "word": "building",
         "phonetic": "/ˈbɪldɪŋ/",
+        "phoneticUs": "/ˈbɪldɪŋ/",
         "zh": "n. 建筑物, 房屋, 大楼"
       }
     ]
@@ -3453,21 +4570,28 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "suit",
     "note": "",
-    "phonetic": "/suːt, sjuːt/",
-    "zh": "vt. 适合; n. 一套（衣服）"
+    "phonetic": "/suːt/",
+    "phoneticUs": "/sut/",
+    "zh": "v. 适合, 适宜; n. 一套衣服, 西装",
+    "example": "This blue jacket suits you very well.",
+    "exampleZh": "这件蓝色夹克很适合你。"
   },
   {
     "id": 334,
     "group": 7,
     "word": "hungry",
     "note": "",
-    "phonetic": "/ˈhʌŋɡrɪ/",
-    "zh": "adj. （饥）饿的",
+    "phonetic": "/ˈhʌŋɡri/",
+    "phoneticUs": "/ˈhʌŋɡri/",
+    "zh": "adj. 饥饿的, 渴望的",
+    "example": "I feel very hungry after playing basketball for two hours.",
+    "exampleZh": "打了两个小时篮球后，我觉得非常饿。",
     "variants": [
       {
         "word": "hunger",
         "phonetic": "/ˈhʌŋɡə(r)/",
-        "zh": "n. 饥饿"
+        "phoneticUs": "/ˈhʌŋɡər/",
+        "zh": "n. 饥饿, 渴望"
       }
     ]
   },
@@ -3476,8 +4600,11 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "festival",
     "note": "",
-    "phonetic": "/ˈfestɪvəl/",
-    "zh": "n. 节日"
+    "phonetic": "/ˈfestɪvl/",
+    "phoneticUs": "/ˈfestɪvl/",
+    "zh": "n. 节日, 节庆; adj. 节日的",
+    "example": "The Spring Festival is the most important holiday in China.",
+    "exampleZh": "春节是中国最重要的节日。"
   },
   {
     "id": 336,
@@ -3485,7 +4612,10 @@ window.ZK_WORDS = [
     "word": "picture",
     "note": "",
     "phonetic": "/ˈpɪktʃə(r)/",
-    "zh": "n. 图片, 画片, 照片"
+    "phoneticUs": "/ˈpɪktʃər/",
+    "zh": "n. 图片, 照片, 图画; v. 想象, 描绘",
+    "example": "She drew a colorful picture of her hometown.",
+    "exampleZh": "她画了一幅家乡的彩色图画。"
   },
   {
     "id": 337,
@@ -3493,15 +4623,21 @@ window.ZK_WORDS = [
     "word": "shoot",
     "note": "shot, shot",
     "phonetic": "/ʃuːt/",
-    "zh": "vt. 射击, 射中, 发射"
+    "phoneticUs": "/ʃuːt/",
+    "zh": "v. 射击, 发射, 拍摄; n. 嫩芽, 新枝",
+    "example": "Don't shoot at the birds in the park.",
+    "exampleZh": "不要朝公园里的鸟射击。"
   },
   {
     "id": 338,
     "group": 7,
     "word": "expose",
     "note": "",
-    "phonetic": "/ɪkˈspoʊz/",
-    "zh": "v. 暴露, 揭露"
+    "phonetic": "/ɪkˈspəʊz/",
+    "phoneticUs": "/ɪkˈspoʊz/",
+    "zh": "v. 暴露, 揭露, 使接触",
+    "example": "Do not expose your skin to strong sunlight for long.",
+    "exampleZh": "不要让皮肤长时间暴露在强烈阳光下。"
   },
   {
     "id": 339,
@@ -3509,12 +4645,16 @@ window.ZK_WORDS = [
     "word": "bore",
     "note": "",
     "phonetic": "/bɔː(r)/",
-    "zh": "v. 使厌烦，使讨厌, 钻（孔），挖（洞）, 盯着看; n. 令人讨厌的人, 使人厌烦的事, 内径，口径, 探孔，钻孔, 涌潮，激潮; 【名】 （Bore）（法）博尔，（塞、马里）博雷（人名）",
+    "phoneticUs": "/bɔːr/",
+    "zh": "v. 使厌烦, 使无聊, 钻孔; n. 令人厌烦的人, 讨厌的事",
+    "example": "The long speech began to bore all the students.",
+    "exampleZh": "这场冗长的演讲开始让所有学生感到厌烦。",
     "variants": [
       {
         "word": "bored",
         "phonetic": "/bɔːd/",
-        "zh": "adj. 无聊的， 无趣的,  厌烦的"
+        "phoneticUs": "/bɔːrd/",
+        "zh": "adj. 感到无聊的, 厌倦的"
       }
     ]
   },
@@ -3523,8 +4663,11 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "plant",
     "note": "",
-    "phonetic": "/plɑːnt; (US) ˈplænt/",
-    "zh": "vt. 种植, 播种; n. 植物"
+    "phonetic": "/plɑːnt/",
+    "phoneticUs": "/plænt/",
+    "zh": "n. 植物, 工厂; v. 种植, 栽种",
+    "example": "Students will plant young trees along the river tomorrow.",
+    "exampleZh": "学生们明天将在河边种小树。"
   },
   {
     "id": 341,
@@ -3532,12 +4675,16 @@ window.ZK_WORDS = [
     "word": "love",
     "note": "",
     "phonetic": "/lʌv/",
-    "zh": "n. / vt. 爱, 热爱, 很喜欢",
+    "phoneticUs": "/lʌv/",
+    "zh": "v. 爱, 热爱, 喜欢; n. 爱, 热爱, 喜爱",
+    "example": "I love reading interesting stories before going to bed.",
+    "exampleZh": "我喜欢在睡觉前读有趣的故事。",
     "variants": [
       {
         "word": "lovely",
-        "phonetic": "/ˈlʌvlɪ/",
-        "zh": "adj. 美好的, 可爱的"
+        "phonetic": "/ˈlʌvli/",
+        "phoneticUs": "/ˈlʌvli/",
+        "zh": "adj. 可爱的, 美好的, 令人愉快的"
       }
     ]
   },
@@ -3546,12 +4693,16 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "probable",
     "note": "",
-    "phonetic": "/ˈprɔbəb(ə)l/",
-    "zh": "adj. 很可能, 很有希望的",
+    "phonetic": "/ˈprɒbəb(ə)l/",
+    "phoneticUs": "/ˈprɑːbəb(ə)l/",
+    "zh": "adj. 很可能的, 大概的",
+    "example": "Rain is probable later this afternoon, so bring an umbrella.",
+    "exampleZh": "今天下午晚些时候很可能会下雨，带把伞吧。",
     "variants": [
       {
         "word": "probably",
-        "phonetic": "/ˈprɔbəb(ə)lɪ/",
+        "phonetic": "/ˈprɒbəbli/",
+        "phoneticUs": "/ˈprɑːbəbli/",
         "zh": "adv. 很可能, 大概"
       }
     ]
@@ -3561,24 +4712,33 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "cinema",
     "note": "",
-    "phonetic": "/ˈsɪnimə/",
-    "zh": "n. 电影院, 电影"
+    "phonetic": "/ˈsɪnəmə/",
+    "phoneticUs": "/ˈsɪnəmə/",
+    "zh": "n. 电影院, 电影",
+    "example": "Let's go to the cinema to watch a comedy tonight.",
+    "exampleZh": "我们今晚去电影院看喜剧片吧。"
   },
   {
     "id": 344,
     "group": 7,
     "word": "hero",
     "note": "",
-    "phonetic": "/ˈhɪərəʊ/",
-    "zh": "n. 英雄, 勇士, 男主角"
+    "phonetic": "/ˈhɪərəu/",
+    "phoneticUs": "/ˈhɪro/",
+    "zh": "n. 英雄, 勇士, 男主角",
+    "example": "The brave firefighter became a hero in our city.",
+    "exampleZh": "那位勇敢的消防员成了我们城市的英雄。"
   },
   {
     "id": 345,
     "group": 7,
     "word": "compare",
     "note": "",
-    "phonetic": "/kəmˈpeə/",
-    "zh": "n. 比较; v. 比拟, 喻为, 构成"
+    "phonetic": "/kəmˈpeə(r)/",
+    "phoneticUs": "/kəmˈper/",
+    "zh": "v. 比较, 对比, 把…比作; n. 比较",
+    "example": "If you compare the two shirts, this one is softer.",
+    "exampleZh": "如果你比较这两件衬衫，这件更柔软。"
   },
   {
     "id": 346,
@@ -3586,7 +4746,10 @@ window.ZK_WORDS = [
     "word": "start",
     "note": "",
     "phonetic": "/stɑːt/",
-    "zh": "v. 开始, 着手, 出发"
+    "phoneticUs": "/stɑːrt/",
+    "zh": "v. 开始, 着手, 出发; n. 开始, 起点",
+    "example": "Our English class will start at eight o'clock sharp.",
+    "exampleZh": "我们的英语课将在八点整开始。"
   },
   {
     "id": 347,
@@ -3594,12 +4757,16 @@ window.ZK_WORDS = [
     "word": "connect",
     "note": "",
     "phonetic": "/kəˈnekt/",
-    "zh": "v. 连接, 把…联系起来",
+    "phoneticUs": "/kəˈnekt/",
+    "zh": "v. 连接, 接通, 把…联系起来",
+    "example": "A new railway will connect the two cities next year.",
+    "exampleZh": "明年一条新铁路将把这两座城市连接起来。",
     "variants": [
       {
         "word": "connection",
         "phonetic": "/kəˈnekʃn/",
-        "zh": "n. 关系，联系, 连接，接通, 连接物，接头, 联运，转车，转机, 交通线, 人际关系，人脉, 亲戚，旁系亲属, <美，非正式>毒品贩子"
+        "phoneticUs": "/kəˈnekʃ(ə)n/",
+        "zh": "n. 联系, 关系, 连接"
       }
     ]
   },
@@ -3608,18 +4775,23 @@ window.ZK_WORDS = [
     "group": 7,
     "word": "usual",
     "note": "",
-    "phonetic": "/ˈjuːʒʊəl/",
-    "zh": "adj. 通常的, 平常的",
+    "phonetic": "/ˈjuːʒuəl/",
+    "phoneticUs": "/ˈjuːʒuəl/",
+    "zh": "adj. 通常的, 惯常的, 平常的",
+    "example": "He arrived at school earlier than usual this morning.",
+    "exampleZh": "今天早上他比平时更早到校。",
     "variants": [
       {
         "word": "usually",
-        "phonetic": "/ˈjuːʒʊəlɪ/",
+        "phonetic": "/ˈjuːʒuəli/",
+        "phoneticUs": "/ˈjuːʒuəli/",
         "zh": "adv. 通常, 经常"
       },
       {
         "word": "unusual",
         "phonetic": "/ʌnˈjuːʒuəl/",
-        "zh": "adj. 不平常的, 异常的"
+        "phoneticUs": "/ʌnˈjuːʒuəl/",
+        "zh": "adj. 不寻常的, 罕见的, 独特的"
       }
     ]
   },
@@ -3629,12 +4801,16 @@ window.ZK_WORDS = [
     "word": "found",
     "note": "",
     "phonetic": "/faʊnd/",
-    "zh": "vt. 成立, 建立",
+    "phoneticUs": "/faʊnd/",
+    "zh": "v. 创办, 成立, 建立",
+    "example": "They plan to found a reading club at school.",
+    "exampleZh": "他们计划在学校创办一个读书俱乐部。",
     "variants": [
       {
         "word": "foundation",
-        "phonetic": "/faʊnˈdeiʃən/",
-        "zh": "n. 基础, 基本原理, 根据, 基金会, 建立, 创办"
+        "phonetic": "/faʊnˈdeɪʃ(ə)n/",
+        "phoneticUs": "/faʊnˈdeɪʃ(ə)n/",
+        "zh": "n. 基础, 地基, 基金会, 创办"
       }
     ]
   },
@@ -3644,7 +4820,10 @@ window.ZK_WORDS = [
     "word": "smile",
     "note": "",
     "phonetic": "/smaɪl/",
-    "zh": "n. / v. 微笑"
+    "phoneticUs": "/smaɪl/",
+    "zh": "v. 微笑; n. 微笑, 笑容",
+    "example": "She always greets her neighbors with a warm smile.",
+    "exampleZh": "她总是带着温暖的微笑向邻居问好。"
   },
   {
     "id": 351,
@@ -3652,7 +4831,10 @@ window.ZK_WORDS = [
     "word": "community",
     "note": "",
     "phonetic": "/kəˈmjuːnəti/",
-    "zh": "n. 社区, 团体"
+    "phoneticUs": "/kəˈmjuːnəti/",
+    "zh": "n. 社区, 群体, 团体",
+    "example": "Volunteers help clean the park in our community every Sunday.",
+    "exampleZh": "志愿者们每周日帮忙打扫我们社区的公园。"
   },
   {
     "id": 352,
@@ -3660,7 +4842,10 @@ window.ZK_WORDS = [
     "word": "storm",
     "note": "",
     "phonetic": "/stɔːm/",
-    "zh": "n. 风暴, 暴（风）雨"
+    "phoneticUs": "/stɔːrm/",
+    "zh": "n. 暴风雨, 风暴; v. 猛攻, 怒气冲冲地走",
+    "example": "A heavy storm hit the coastal town last night.",
+    "exampleZh": "昨晚一场强暴风雨袭击了这个海滨小镇。"
   },
   {
     "id": 353,
@@ -3668,7 +4853,10 @@ window.ZK_WORDS = [
     "word": "first",
     "note": "",
     "phonetic": "/fɜːst/",
-    "zh": "num. 第一; adj. / adv. 第一, 首次, 最初; n. 开始, 开端"
+    "phoneticUs": "/fɜːrst/",
+    "zh": "num. 第一; adj. 第一的, 最初的; adv. 首先, 最初",
+    "example": "Monday is the first day of the school week.",
+    "exampleZh": "星期一是上学周的第一天。"
   },
   {
     "id": 354,
@@ -3676,7 +4864,10 @@ window.ZK_WORDS = [
     "word": "grind",
     "note": "ground, ground",
     "phonetic": "/ɡraɪnd/",
-    "zh": "v. 磨碎，碾碎, 使锋利, 用力挤压, 摩擦（发出刺耳声）, <非正式>（跳舞者）扭摆臀部, 摇动（碾磨机等机器的）手柄操作; n. 苦差事, 摩擦（声），碾磨（声）, <美，非正式>埋头苦读的学生, 磨制级别,  <爱尔兰>小型教学班, <非正式>（舞蹈中的）扭臀动作; 【名】 （Grind）（法、德）格林德（人名）"
+    "phoneticUs": "/ɡraɪnd/",
+    "zh": "v. 磨碎, 碾碎, 磨快; n. 苦差事, 摩擦声",
+    "example": "Farmers use a stone mill to grind wheat into flour.",
+    "exampleZh": "农民们用石磨把小麦磨成面粉。"
   },
   {
     "id": 355,
@@ -3684,15 +4875,21 @@ window.ZK_WORDS = [
     "word": "airport",
     "note": "",
     "phonetic": "/ˈeəpɔːt/",
-    "zh": "n. 航空站, 飞机场"
+    "phoneticUs": "/ˈerpɔːrt/",
+    "zh": "n. 机场, 航空站",
+    "example": "We need to reach the airport two hours before takeoff.",
+    "exampleZh": "我们需要在起飞前两小时到达机场。"
   },
   {
     "id": 356,
     "group": 8,
     "word": "crop",
     "note": "",
-    "phonetic": "/krɔp/",
-    "zh": "n. 庄稼, 收成"
+    "phonetic": "/krɒp/",
+    "phoneticUs": "/krɑːp/",
+    "zh": "n. 庄稼, 农作物, 收成; v. 种植, 剪短",
+    "example": "Rice is the main food crop in southern China.",
+    "exampleZh": "水稻是中国南方的主要粮食作物。"
   },
   {
     "id": 357,
@@ -3700,12 +4897,16 @@ window.ZK_WORDS = [
     "word": "wonder",
     "note": "",
     "phonetic": "/ˈwʌndə(r)/",
-    "zh": "v. 对…疑惑, 感到惊奇, 想知道; n. 惊讶, 惊叹, 奇迹",
+    "phoneticUs": "/ˈwʌndər/",
+    "zh": "v. 想知道, 感到惊讶, 疑惑; n. 奇迹, 惊讶",
+    "example": "I wonder if it will be sunny tomorrow morning.",
+    "exampleZh": "我想知道明天早上会不会是晴天。",
     "variants": [
       {
         "word": "wonderful",
-        "phonetic": "/ˈwʌndəfʊl/",
-        "zh": "adj. 美妙的, 精彩的, 了不起的, 太好了"
+        "phonetic": "/ˈwʌndəf(ə)l/",
+        "phoneticUs": "/ˈwʌndərf(ə)l/",
+        "zh": "adj. 极好的, 精彩的, 了不起的"
       }
     ]
   },
@@ -3714,16 +4915,22 @@ window.ZK_WORDS = [
     "group": 8,
     "word": "playground",
     "note": "",
-    "phonetic": "/ˈpleɪgraʊnd/",
-    "zh": "n. 操场, 运动场"
+    "phonetic": "/ˈpleɪɡraʊnd/",
+    "phoneticUs": "/ˈpleɪɡraʊnd/",
+    "zh": "n. 操场, 游乐场, 运动场",
+    "example": "The children are playing soccer happily on the playground.",
+    "exampleZh": "孩子们正在操场上开心地踢足球。"
   },
   {
     "id": 359,
     "group": 8,
     "word": "plenty",
     "note": "",
-    "phonetic": "/plenti/",
-    "zh": "n. 充足, 大量"
+    "phonetic": "/ˈplenti/",
+    "phoneticUs": "/ˈplenti/",
+    "zh": "n. 充足, 大量; pron. 许多, 大量; adv. 充分地",
+    "example": "Don't rush, we still have plenty of time.",
+    "exampleZh": "别着急，我们还有充足的时间。"
   },
   {
     "id": 360,
@@ -3731,7 +4938,10 @@ window.ZK_WORDS = [
     "word": "anymore",
     "note": "",
     "phonetic": "/ˌeniˈmɔː(r)/",
-    "zh": "adv. （常用于否定句）再也不, 不再"
+    "phoneticUs": "/ˌeniˈmɔːr/",
+    "zh": "adv. 再也, 不再",
+    "example": "She doesn't live in that old house anymore.",
+    "exampleZh": "她不再住在那座老房子里了。"
   },
   {
     "id": 361,
@@ -3739,7 +4949,10 @@ window.ZK_WORDS = [
     "word": "criminal",
     "note": "",
     "phonetic": "/ˈkrɪmɪn(ə)l/",
-    "zh": "n. 罪犯; adj. 犯法的，犯罪的, 刑事的, 应受责备的，可耻的, 罪犯的，犯人的, <非正式>（行为或情形）令人遗憾的，令人震惊的"
+    "phoneticUs": "/ˈkrɪmɪn(ə)l/",
+    "zh": "n. 罪犯; adj. 犯罪的, 犯法的, 刑事的",
+    "example": "The police caught the criminal after a long search.",
+    "exampleZh": "经过长时间搜寻，警方抓住了那名罪犯。"
   },
   {
     "id": 362,
@@ -3747,7 +4960,10 @@ window.ZK_WORDS = [
     "word": "fire",
     "note": "",
     "phonetic": "/ˈfaɪə(r)/",
-    "zh": "n. 火, 火炉, 火灾; vi. 开火, 射击, 解雇"
+    "phoneticUs": "/ˈfaɪər/",
+    "zh": "n. 火, 火灾, 炉火; v. 射击, 开火, 解雇",
+    "example": "Firefighters arrived quickly to put out the big fire.",
+    "exampleZh": "消防员迅速赶到扑灭了那场大火。"
   },
   {
     "id": 363,
@@ -3755,20 +4971,27 @@ window.ZK_WORDS = [
     "word": "November",
     "note": "",
     "phonetic": "/nəʊˈvembə(r)/",
-    "zh": "n. 11月"
+    "phoneticUs": "/noʊˈvembər/",
+    "zh": "n. 十一月",
+    "example": "Tree leaves turn yellow and fall in November here.",
+    "exampleZh": "这里的树叶在十一月变黄并飘落。"
   },
   {
     "id": 364,
     "group": 8,
     "word": "danger",
     "note": "",
-    "phonetic": "/ˈdeɪn(d)ʒə/",
-    "zh": "n. 危险, 危险物, 威胁",
+    "phonetic": "/ˈdeɪndʒə(r)/",
+    "phoneticUs": "/ˈdeɪndʒər/",
+    "zh": "n. 危险, 风险, 威胁",
+    "example": "Never swim in deep rivers because of the danger.",
+    "exampleZh": "因为有危险，千万不要在深河里游泳。",
     "variants": [
       {
         "word": "dangerous",
         "phonetic": "/ˈdeɪndʒərəs/",
-        "zh": "adj. 危险的"
+        "phoneticUs": "/ˈdeɪndʒərəs/",
+        "zh": "adj. 危险的, 有威胁的"
       }
     ]
   },
@@ -3778,7 +5001,10 @@ window.ZK_WORDS = [
     "word": "narrow",
     "note": "",
     "phonetic": "/ˈnærəʊ/",
-    "zh": "adj. 狭窄的"
+    "phoneticUs": "/ˈnæroʊ/",
+    "zh": "adj. 狭窄的, 狭隘的, 有限的; v. 变窄, 缩小",
+    "example": "Cars cannot pass through this narrow street easily.",
+    "exampleZh": "汽车很难通过这条狭窄的街道。"
   },
   {
     "id": 366,
@@ -3786,7 +5012,10 @@ window.ZK_WORDS = [
     "word": "meal",
     "note": "",
     "phonetic": "/miːl/",
-    "zh": "n. 一餐（饭）"
+    "phoneticUs": "/miːl/",
+    "zh": "n. 一餐, 一顿饭",
+    "example": "Our family usually has a big meal on Sunday.",
+    "exampleZh": "我们家通常在周日吃一顿丰盛的饭。"
   },
   {
     "id": 367,
@@ -3794,12 +5023,16 @@ window.ZK_WORDS = [
     "word": "pronounce",
     "note": "",
     "phonetic": "/prəˈnaʊns/",
-    "zh": "vt. 发音",
+    "phoneticUs": "/prəˈnaʊns/",
+    "zh": "v. 发音, 读音, 宣布",
+    "example": "Can you teach me how to pronounce this word?",
+    "exampleZh": "你能教我怎么读这个单词吗？",
     "variants": [
       {
         "word": "pronunciation",
-        "phonetic": "/prənʌnsɪˈeɪʃ(ə)n/",
-        "zh": "n. 发音"
+        "phonetic": "/prəˌnʌnsiˈeɪʃ(ə)n/",
+        "phoneticUs": "/prəˌnʌnsiˈeɪʃ(ə)n/",
+        "zh": "n. 发音, 读音"
       }
     ]
   },
@@ -3809,12 +5042,16 @@ window.ZK_WORDS = [
     "word": "relax",
     "note": "",
     "phonetic": "/rɪˈlæks/",
-    "zh": "v. （使）放松, 轻松",
+    "phoneticUs": "/rɪˈlæks/",
+    "zh": "v. 放松, 休息, 使松弛",
+    "example": "Listening to soft music helps me relax after school.",
+    "exampleZh": "放学后听轻音乐能帮我放松。",
     "variants": [
       {
         "word": "relaxing",
         "phonetic": "/rɪˈlæksɪŋ/",
-        "zh": "adj. 令人轻松的，愉快的; v. 放松，休息, 宽慰，（使）放心, 放宽（限制等）（relax 的现在分词）"
+        "phoneticUs": "/rɪˈlæksɪŋ/",
+        "zh": "adj. 令人轻松的, 愉快的"
       }
     ]
   },
@@ -3824,7 +5061,10 @@ window.ZK_WORDS = [
     "word": "hand",
     "note": "",
     "phonetic": "/hænd/",
-    "zh": "n. 手, 指针; v. 递, 给, 交付, 交上"
+    "phoneticUs": "/hænd/",
+    "zh": "n. 手, 指针, 帮助; v. 递, 交, 交付",
+    "example": "Please raise your hand if you know the answer.",
+    "exampleZh": "如果你知道答案，请举手。"
   },
   {
     "id": 370,
@@ -3832,22 +5072,28 @@ window.ZK_WORDS = [
     "word": "bad",
     "note": "worse, worst",
     "phonetic": "/bæd/",
-    "zh": "adj. 坏的, 有害的, 不利的, 严重的",
+    "phoneticUs": "/bæd/",
+    "zh": "adj. 坏的, 糟糕的, 有害的, 严重的",
+    "example": "Eating too much candy is bad for your teeth.",
+    "exampleZh": "吃太多糖果对你的牙齿有害。",
     "variants": [
       {
         "word": "worse",
         "phonetic": "/wɜːs/",
-        "zh": "adj. (bad的比较级)更坏的"
+        "phoneticUs": "/wɜːrs/",
+        "zh": "adj. 更坏的, 更糟的, 更差的; adv. 更坏, 更差"
       },
       {
         "word": "worst",
         "phonetic": "/wɜːst/",
-        "zh": "adj. (bad的最高级)最坏的"
+        "phoneticUs": "/wɝst/",
+        "zh": "adj. 最坏的, 最差的, 最糟的; adv. 最坏, 最差"
       },
       {
         "word": "badly",
-        "phonetic": "/ˈbædlɪ/",
-        "zh": "adv. 坏, 恶劣地"
+        "phonetic": "/ˈbædli/",
+        "phoneticUs": "/ˈbædli/",
+        "zh": "adv. 严重地, 坏, 拙劣地"
       }
     ]
   },
@@ -3857,15 +5103,21 @@ window.ZK_WORDS = [
     "word": "lend",
     "note": "lent, lent",
     "phonetic": "/lend/",
-    "zh": "vt. 借(出), 把…借给"
+    "phoneticUs": "/lend/",
+    "zh": "v. 借出, 把…借给",
+    "example": "Could you lend me your dictionary for a minute?",
+    "exampleZh": "你能把你的词典借给我用一会儿吗？"
   },
   {
     "id": 372,
     "group": 8,
     "word": "quarrel",
     "note": "",
-    "phonetic": "/ˈkwɔrəl; (US) ˈkwɔːrəl/",
-    "zh": "vi. 争吵, 吵架"
+    "phonetic": "/ˈkwɒrəl/",
+    "phoneticUs": "/ˈkwɑːrəl/",
+    "zh": "v. 争吵, 吵架; n. 争吵, 拌嘴",
+    "example": "Good friends shouldn't quarrel over such a small thing.",
+    "exampleZh": "好朋友不应该为了这么小的事情吵架。"
   },
   {
     "id": 373,
@@ -3873,7 +5125,10 @@ window.ZK_WORDS = [
     "word": "guy",
     "note": "",
     "phonetic": "/ɡaɪ/",
-    "zh": "n. <非正式>男人，家伙, <美，非正式>伙计们，兄弟（或姐妹）们, <英>盖伊模拟像, （帐篷或杆柱的）固定拉绳，牵索; v. 嘲笑，戏弄, 用支索稳定（加固）; 【名】 （Guy）（英）盖伊，（西）吉，（法）居伊（人名）"
+    "phoneticUs": "/ɡaɪ/",
+    "zh": "n. 家伙, 小伙子, 伙计们",
+    "example": "That tall guy in the blue shirt is my classmate.",
+    "exampleZh": "穿蓝衬衫的那个高个子男生是我同学。"
   },
   {
     "id": 374,
@@ -3881,7 +5136,10 @@ window.ZK_WORDS = [
     "word": "stone",
     "note": "",
     "phonetic": "/stəʊn/",
-    "zh": "n. 石头, 石料"
+    "phoneticUs": "/stoʊn/",
+    "zh": "n. 石头, 石料, 宝石; adj. 石制的",
+    "example": "There is an old stone bridge over the river.",
+    "exampleZh": "河上有一座古老的石桥。"
   },
   {
     "id": 375,
@@ -3889,7 +5147,10 @@ window.ZK_WORDS = [
     "word": "service",
     "note": "",
     "phonetic": "/ˈsɜːvɪs/",
-    "zh": "n. 服务, 服侍, 服役, 仪式; adj. 服务性的, 耐用的, 服现役的; v. 维修, 检修, 保养"
+    "phoneticUs": "/ˈsɝvɪs/",
+    "zh": "n. 服务, 公共事业, 维修; v. 维修, 保养",
+    "example": "The hotel provides great service for all its guests.",
+    "exampleZh": "这家旅馆为所有客人提供优质的服务。"
   },
   {
     "id": 376,
@@ -3897,15 +5158,21 @@ window.ZK_WORDS = [
     "word": "constant",
     "note": "",
     "phonetic": "/ˈkɒnstənt/",
-    "zh": "adj. 固定的, 不断的"
+    "phoneticUs": "/ˈkɑːnstənt/",
+    "zh": "adj. 持续不断的, 恒定的, 固定的; n. 常数",
+    "example": "With constant practice, your spoken English will improve soon.",
+    "exampleZh": "通过不断练习，你的英语口语很快会提高。"
   },
   {
     "id": 377,
     "group": 8,
     "word": "weekend",
     "note": "",
-    "phonetic": "/wiːkˈend, ˈwiːkend/",
-    "zh": "n. 周末"
+    "phonetic": "/ˌwiːkˈend/",
+    "phoneticUs": "/ˈwiːkend/",
+    "zh": "n. 周末; adj. 周末的",
+    "example": "We are going hiking in the mountains this weekend.",
+    "exampleZh": "这个周末我们打算去山里徒步旅行。"
   },
   {
     "id": 378,
@@ -3913,15 +5180,21 @@ window.ZK_WORDS = [
     "word": "official",
     "note": "",
     "phonetic": "/əˈfɪʃ(ə)l/",
-    "zh": "adj. 正式的，官方的，官方授权的, 公务的，公职的, 据官方的，公开宣称的（但可能并非事实）, 官方场合的，（常指）正式公开的, 被正式选用的; n. 官员，高级职员, （体育比赛中的）执法人，裁判员, <英>（大主教法庭，主教法庭或会吏总法庭的）主持法官"
+    "phoneticUs": "/əˈfɪʃ(ə)l/",
+    "zh": "adj. 官方的, 正式的, 公务的; n. 官员, 高级职员",
+    "example": "English is an official language in many countries.",
+    "exampleZh": "英语是许多国家的官方语言。"
   },
   {
     "id": 379,
     "group": 8,
     "word": "sign",
     "note": "",
-    "phonetic": "/sain/",
-    "zh": "n. 符号, 标记"
+    "phonetic": "/saɪn/",
+    "phoneticUs": "/saɪn/",
+    "zh": "n. 标志, 符号, 迹象; v. 签名, 签署, 打手势",
+    "example": "Look at the sign! It says no parking here.",
+    "exampleZh": "看那个标志！上面写着禁止在此停车。"
   },
   {
     "id": 380,
@@ -3929,7 +5202,10 @@ window.ZK_WORDS = [
     "word": "part-time",
     "note": "",
     "phonetic": "/ˌpɑːt ˈtaɪm/",
-    "zh": "adj. 兼职的, 非全日制的; adv. 兼职地"
+    "phoneticUs": "/ˌpɑːrt ˈtaɪm/",
+    "zh": "adj. 兼职的, 非全日制的; adv. 兼职地",
+    "example": "Tom got a part-time job at a local bookstore.",
+    "exampleZh": "汤姆在当地一家书店找到了一份兼职工作。"
   },
   {
     "id": 381,
@@ -3937,7 +5213,10 @@ window.ZK_WORDS = [
     "word": "line",
     "note": "",
     "phonetic": "/laɪn/",
-    "zh": "n. 绳索, 线, 排, 行, 线路; v. 画线于, （使）成行"
+    "phoneticUs": "/laɪn/",
+    "zh": "n. 线, 线条, 排, 线路; v. 排队, 沿…排列",
+    "example": "Please stand in a line and wait your turn.",
+    "exampleZh": "请排成一队，依次等候。"
   },
   {
     "id": 382,
@@ -3945,7 +5224,10 @@ window.ZK_WORDS = [
     "word": "thing",
     "note": "",
     "phonetic": "/θɪŋ/",
-    "zh": "n. 东西, (复)物品, 用品, 事情, 事件"
+    "phoneticUs": "/θɪŋ/",
+    "zh": "n. 东西, 事情, 物品",
+    "example": "I have an important thing to tell you today.",
+    "exampleZh": "我今天有一件重要的事情要告诉你。"
   },
   {
     "id": 383,
@@ -3953,7 +5235,10 @@ window.ZK_WORDS = [
     "word": "subject",
     "note": "",
     "phonetic": "/ˈsʌbdʒɪkt/",
-    "zh": "n. 题目, 主题, 学科, 主语, 主体"
+    "phoneticUs": "/ˈsʌbdʒekt/",
+    "zh": "n. 学科, 科目, 主题, 主语",
+    "example": "Math is my favorite subject at middle school.",
+    "exampleZh": "数学是我在中学最喜欢的科目。"
   },
   {
     "id": 384,
@@ -3961,7 +5246,10 @@ window.ZK_WORDS = [
     "word": "passage",
     "note": "",
     "phonetic": "/ˈpæsɪdʒ/",
-    "zh": "n. （文章等的）一节, 一段, 通道, 走廊"
+    "phoneticUs": "/ˈpæsɪdʒ/",
+    "zh": "n. 段落, 章节, 通道, 走廊",
+    "example": "Read the short passage carefully and answer three questions.",
+    "exampleZh": "仔细阅读这篇短文并回答三个问题。"
   },
   {
     "id": 385,
@@ -3969,16 +5257,21 @@ window.ZK_WORDS = [
     "word": "farm",
     "note": "",
     "phonetic": "/fɑːm/",
-    "zh": "n. 农场, 农庄",
+    "phoneticUs": "/fɑːrm/",
+    "zh": "n. 农场, 农庄; v. 耕种, 务农",
+    "example": "My grandparents grow fresh vegetables on their small farm.",
+    "exampleZh": "我的祖父母在他们的小农场上种植新鲜蔬菜。",
     "variants": [
       {
         "word": "farmer",
         "phonetic": "/ˈfɑːmə(r)/",
-        "zh": "n. 农民"
+        "phoneticUs": "/ˈfɑːrmər/",
+        "zh": "n. 农民, 农夫, 农场主"
       },
       {
         "word": "farming",
-        "phonetic": "/ˈfɑːmiŋ/",
+        "phonetic": "/ˈfɑːmɪŋ/",
+        "phoneticUs": "/ˈfɑːrmɪŋ/",
         "zh": "n. 农业, 务农"
       }
     ]
@@ -3988,8 +5281,11 @@ window.ZK_WORDS = [
     "group": 8,
     "word": "wrong",
     "note": "",
-    "phonetic": "/rɔŋ/",
-    "zh": "adj. 错误, 不正常, 有毛病的"
+    "phonetic": "/rɒŋ/",
+    "phoneticUs": "/rɔːŋ/",
+    "zh": "adj. 错误的, 不正常的, 有毛病的; adv. 错误地",
+    "example": "There is something wrong with my bike's front wheel.",
+    "exampleZh": "我自行车的前轮出了点毛病。"
   },
   {
     "id": 387,
@@ -3997,20 +5293,27 @@ window.ZK_WORDS = [
     "word": "push",
     "note": "",
     "phonetic": "/pʊʃ/",
-    "zh": "n. / v. 推"
+    "phoneticUs": "/pʊʃ/",
+    "zh": "v. 推, 按, 推动; n. 推, 努力",
+    "example": "Push the green button to turn on the machine.",
+    "exampleZh": "按那个绿色按钮就能启动机器。"
   },
   {
     "id": 388,
     "group": 8,
     "word": "Australia",
     "note": "",
-    "phonetic": "/ɔˈstreɪljə/",
-    "zh": "n. 澳洲, 澳大利亚",
+    "phonetic": "/ɒˈstreɪliə/",
+    "phoneticUs": "/ɔːˈstreɪliə/",
+    "zh": "n. 澳大利亚, 澳洲",
+    "example": "Kangaroos and koalas are famous animals from Australia.",
+    "exampleZh": "袋鼠和考拉是来自澳大利亚的著名动物。",
     "variants": [
       {
         "word": "Australian",
-        "phonetic": "/ɔˈstreɪlɪən/",
-        "zh": "adj. 澳洲的, 澳大利亚人的; n. 澳大利亚人"
+        "phonetic": "/ɒˈstreɪliən/",
+        "phoneticUs": "/ɔːˈstreɪliən/",
+        "zh": "adj. 澳大利亚的, 澳大利亚人的; n. 澳大利亚人"
       }
     ]
   },
@@ -4020,12 +5323,16 @@ window.ZK_WORDS = [
     "word": "sad",
     "note": "",
     "phonetic": "/sæd/",
-    "zh": "adj. （使人）悲伤的",
+    "phoneticUs": "/sæd/",
+    "zh": "adj. 悲伤的, 难过的, 令人伤心的",
+    "example": "She felt sad when her best friend moved away.",
+    "exampleZh": "当她最好的朋友搬走时，她感到很难过。",
     "variants": [
       {
         "word": "sadness",
         "phonetic": "/ˈsædnəs/",
-        "zh": "n. 悲伤，悲痛, 使人悲伤的事（或难过）的事"
+        "phoneticUs": "/ˈsædnəs/",
+        "zh": "n. 悲伤, 悲痛, 难过"
       }
     ]
   },
@@ -4035,7 +5342,10 @@ window.ZK_WORDS = [
     "word": "force",
     "note": "",
     "phonetic": "/fɔːs/",
-    "zh": "n. 力量, 武力, 军队, 魄力; v. 促使, 推动, 强迫, 强加"
+    "phoneticUs": "/fɔːrs/",
+    "zh": "n. 力量, 武力, 军队; v. 强迫, 迫使, 推动",
+    "example": "Never force others to accept your own ideas.",
+    "exampleZh": "千万不要强迫别人接受你自己的想法。"
   },
   {
     "id": 391,
@@ -4043,12 +5353,16 @@ window.ZK_WORDS = [
     "word": "beautiful",
     "note": "",
     "phonetic": "/ˈbjuːtɪf(ə)l/",
-    "zh": "adj. 美, 美丽, 美观的",
+    "phoneticUs": "/ˈbjuːtɪf(ə)l/",
+    "zh": "adj. 美丽的, 漂亮的, 美妙的",
+    "example": "The garden looks very beautiful in spring with flowers.",
+    "exampleZh": "春天鲜花盛开，花园看起来非常美丽。",
     "variants": [
       {
         "word": "beauty",
         "phonetic": "/ˈbjuːti/",
-        "zh": "n. 美， 美丽,  美人,  美的东西"
+        "phoneticUs": "/ˈbjuːti/",
+        "zh": "n. 美, 美丽, 美人, 美好的事物"
       }
     ]
   },
@@ -4058,20 +5372,27 @@ window.ZK_WORDS = [
     "word": "square",
     "note": "",
     "phonetic": "/skweə(r)/",
-    "zh": "n. 广场; adj. 平方的, 方形的, 宽而结实的（体格, 肩膀）"
+    "phoneticUs": "/skwer/",
+    "zh": "n. 广场, 正方形, 平方; adj. 正方形的, 平方的",
+    "example": "Many people dance in the town square every evening.",
+    "exampleZh": "每天晚上都有很多人在镇广场上跳舞。"
   },
   {
     "id": 393,
     "group": 8,
     "word": "happy",
     "note": "",
-    "phonetic": "/ˈhæpɪ/",
-    "zh": "adj. 幸福, 快乐的, 高兴的",
+    "phonetic": "/ˈhæpi/",
+    "phoneticUs": "/ˈhæpi/",
+    "zh": "adj. 快乐的, 高兴的, 幸福的",
+    "example": "The kids were very happy to visit the zoo.",
+    "exampleZh": "孩子们去动物园玩非常开心。",
     "variants": [
       {
         "word": "happily",
-        "phonetic": "/ˈhæpɪlɪ/",
-        "zh": "adv. 幸福地, 快乐地"
+        "phonetic": "/ˈhæpɪli/",
+        "phoneticUs": "/ˈhæpɪli/",
+        "zh": "adv. 快乐地, 幸福地, 高兴地"
       }
     ]
   },
@@ -4080,24 +5401,33 @@ window.ZK_WORDS = [
     "group": 8,
     "word": "factory",
     "note": "",
-    "phonetic": "/ˈfæktəri/",
-    "zh": "n. 工厂"
+    "phonetic": "/ˈfæktri/",
+    "phoneticUs": "/ˈfækt(ə)ri/",
+    "zh": "n. 工厂, 制造厂",
+    "example": "This factory produces thousands of electric bikes every month.",
+    "exampleZh": "这家工厂每个月生产数千辆电动自行车。"
   },
   {
     "id": 395,
     "group": 8,
     "word": "influence",
     "note": "",
-    "phonetic": "/ˈɪnflʊəns/",
-    "zh": "n. 影响, 势力, 感化, 有影响的人或事; v. 影响, 改变"
+    "phonetic": "/ˈɪnfluəns/",
+    "phoneticUs": "/ˈɪnfluəns/",
+    "zh": "n. 影响, 作用, 影响力; v. 影响, 改变",
+    "example": "Parents have a strong influence on their children's habits.",
+    "exampleZh": "父母对孩子的习惯有很大的影响。"
   },
   {
     "id": 396,
     "group": 8,
     "word": "generation",
     "note": "",
-    "phonetic": "/dʒenəˈreɪʃ(ə)n/",
-    "zh": "n. 代, 一代"
+    "phonetic": "/ˌdʒenəˈreɪʃ(ə)n/",
+    "phoneticUs": "/ˌdʒenəˈreɪʃ(ə)n/",
+    "zh": "n. 代, 一代, 一代人",
+    "example": "The younger generation enjoys reading news on smartphones.",
+    "exampleZh": "年轻一代喜欢在智能手机上看新闻。"
   },
   {
     "id": 397,
@@ -4105,12 +5435,16 @@ window.ZK_WORDS = [
     "word": "break",
     "note": "broke, broken",
     "phonetic": "/breɪk/",
-    "zh": "n. 间隙, 中断, 暂停; v. 打破（断, 碎）",
+    "phoneticUs": "/breɪk/",
+    "zh": "v. 打破, 折断, 打断, 违反; n. 休息, 课间休息, 暂停",
+    "example": "Be careful not to break that glass on the table.",
+    "exampleZh": "小心别打碎桌子上的那个玻璃杯。",
     "variants": [
       {
         "word": "broken",
         "phonetic": "/ˈbrəʊkən/",
-        "zh": "adj. 弄坏了的"
+        "phoneticUs": "/ˈbroʊkən/",
+        "zh": "adj. 破损的, 坏掉的, 破碎的"
       }
     ]
   },
@@ -4119,8 +5453,11 @@ window.ZK_WORDS = [
     "group": 8,
     "word": "sunglasses",
     "note": "",
-    "phonetic": "/ˈsʌnɡlɑːsɪs/",
-    "zh": "n. 太阳眼镜, 墨镜"
+    "phonetic": "/ˈsʌnɡlɑːsɪz/",
+    "phoneticUs": "/ˈsʌnɡlæsɪz/",
+    "zh": "n. 太阳镜, 墨镜",
+    "example": "She wears sunglasses to protect her eyes from bright sunlight.",
+    "exampleZh": "她戴着太阳镜保护眼睛免受强光照射。"
   },
   {
     "id": 399,
@@ -4128,7 +5465,10 @@ window.ZK_WORDS = [
     "word": "toothache",
     "note": "",
     "phonetic": "/ˈtuːθeɪk/",
-    "zh": "n. 牙痛"
+    "phoneticUs": "/ˈtuːθeɪk/",
+    "zh": "n. 牙痛, 牙疼",
+    "example": "Tom has a bad toothache because he eats too many sweets.",
+    "exampleZh": "汤姆牙痛得厉害，因为他吃了太多甜食。"
   },
   {
     "id": 400,
@@ -4136,23 +5476,32 @@ window.ZK_WORDS = [
     "word": "brown",
     "note": "",
     "phonetic": "/braʊn/",
-    "zh": "n. 褐色, 棕色; adj. 褐色的, 棕色的"
+    "phoneticUs": "/braʊn/",
+    "zh": "adj. 棕色的, 褐色的; n. 棕色, 褐色",
+    "example": "The little dog has soft brown fur and big eyes.",
+    "exampleZh": "这只小狗有着柔软的棕色毛发和大眼睛。"
   },
   {
     "id": 401,
     "group": 9,
     "word": "journey",
     "note": "",
-    "phonetic": "/ˈdʒɜːnɪ/",
-    "zh": "n. 旅行, 路程"
+    "phonetic": "/ˈdʒɜːni/",
+    "phoneticUs": "/ˈdʒɜːrni/",
+    "zh": "n. 旅行, 旅程, 路程",
+    "example": "We took a long train journey to visit our aunt.",
+    "exampleZh": "我们坐长途火车去拜访姑姑。"
   },
   {
     "id": 402,
     "group": 9,
     "word": "blouse",
     "note": "",
-    "phonetic": "/blaʊz; U.S. blaʊs/",
-    "zh": "n. 宽罩衫, （妇女、儿童穿的）短上衣"
+    "phonetic": "/blaʊz/",
+    "phoneticUs": "/blaʊs/",
+    "zh": "n. 女式衬衫, 短上衣",
+    "example": "My mother bought a white silk blouse for the party.",
+    "exampleZh": "我妈妈为聚会买了一件白色的丝质衬衫。"
   },
   {
     "id": 403,
@@ -4160,7 +5509,10 @@ window.ZK_WORDS = [
     "word": "even",
     "note": "",
     "phonetic": "/ˈiːv(ə)n/",
-    "zh": "adv. 甚至, 连（…都）, 更"
+    "phoneticUs": "/ˈiːv(ə)n/",
+    "zh": "adv. 甚至, 即使, 更加",
+    "example": "It is very cold today, and it may even snow.",
+    "exampleZh": "今天很冷，甚至可能会下雪。"
   },
   {
     "id": 404,
@@ -4168,11 +5520,15 @@ window.ZK_WORDS = [
     "word": "wind",
     "note": "wound, wound",
     "phonetic": "/wɪnd/",
-    "zh": "vt. 缠, 连带, 蜿蜒, 弯曲; n. 风",
+    "phoneticUs": "/wɪnd/",
+    "zh": "n. 风, 气流; v. 蜿蜒, 缠绕",
+    "example": "A strong wind blew the leaves off the tall trees.",
+    "exampleZh": "一阵大风把树叶从高高的树上吹落了。",
     "variants": [
       {
         "word": "windy",
-        "phonetic": "/ˈwɪndɪ/",
+        "phonetic": "/ˈwɪndi/",
+        "phoneticUs": "/ˈwɪndi/",
         "zh": "adj. 有风的, 多风的"
       }
     ]
@@ -4183,7 +5539,10 @@ window.ZK_WORDS = [
     "word": "soccer",
     "note": "",
     "phonetic": "/ˈsɒkə(r)/",
-    "zh": "n. 足球"
+    "phoneticUs": "/ˈsɑːkər/",
+    "zh": "n. 足球, 英式足球",
+    "example": "The boys play soccer on the school playground after class.",
+    "exampleZh": "男生们放学后在学校操场上踢足球。"
   },
   {
     "id": 406,
@@ -4191,15 +5550,21 @@ window.ZK_WORDS = [
     "word": "experiment",
     "note": "",
     "phonetic": "/ɪkˈsperɪmənt/",
-    "zh": "n. 实验"
+    "phoneticUs": "/ɪkˈsperɪmənt/",
+    "zh": "n. 实验, 试验; v. 做实验, 尝试",
+    "example": "We did an interesting science experiment in the lab today.",
+    "exampleZh": "我们今天在实验室做了一个有趣的科学实验。"
   },
   {
     "id": 407,
     "group": 9,
     "word": "answer",
     "note": "",
-    "phonetic": "/ˈɑːnsə(r); (US) ˈænsər/",
-    "zh": "n. 回答, 答复, 答案; v. 回答, 答复, （作出）答案"
+    "phonetic": "/ˈɑːnsə(r)/",
+    "phoneticUs": "/ˈænsər/",
+    "zh": "v. 回答, 答复, 接听; n. 回答, 答案, 答复",
+    "example": "Please raise your hand if you can answer this question.",
+    "exampleZh": "如果你能回答这个问题，请举手。"
   },
   {
     "id": 408,
@@ -4207,7 +5572,10 @@ window.ZK_WORDS = [
     "word": "tape",
     "note": "",
     "phonetic": "/teɪp/",
-    "zh": "n. 磁带, 录音带"
+    "phoneticUs": "/teɪp/",
+    "zh": "n. 磁带, 录音带, 胶带; v. 录音, 粘贴",
+    "example": "Let us listen to the English tape and repeat aloud.",
+    "exampleZh": "让我们听英语磁带并大声跟读。"
   },
   {
     "id": 409,
@@ -4215,7 +5583,10 @@ window.ZK_WORDS = [
     "word": "bone",
     "note": "",
     "phonetic": "/bəʊn/",
-    "zh": "n. 骨，骨头, 骨质, 基本结构，基本（bones）; v. 挑刺，剔骨头, 施骨肥于, （与某人）性交, （为应付考试）临时突击; adv. 非常，完全地"
+    "phoneticUs": "/boʊn/",
+    "zh": "n. 骨, 骨头",
+    "example": "Dogs love to chew on a big bone after dinner.",
+    "exampleZh": "狗狗喜欢在晚饭后啃大骨头。"
   },
   {
     "id": 410,
@@ -4223,7 +5594,10 @@ window.ZK_WORDS = [
     "word": "apart",
     "note": "",
     "phonetic": "/əˈpɑːt/",
-    "zh": "adv. （空间或时间）相隔，相距, 拆开，成碎片, 解体，崩溃, 分开，分离, 与众不同地，独特地, 除了……外, 远远地; adj. 意见不一致的，有分歧的, 分开的, 与众不同的"
+    "phoneticUs": "/əˈpɑːrt/",
+    "zh": "adv. 相隔, 分开, 拆开; adj. 分开的, 不同的",
+    "example": "The two houses stand about fifty meters apart from each other.",
+    "exampleZh": "这两栋房子彼此相距大约五十米。"
   },
   {
     "id": 411,
@@ -4231,12 +5605,16 @@ window.ZK_WORDS = [
     "word": "ride",
     "note": "rode, ridden",
     "phonetic": "/raɪd/",
-    "zh": "v. 骑（马、自行车）, 乘车; n. 乘车旅行",
+    "phoneticUs": "/raɪd/",
+    "zh": "v. 骑, 乘坐; n. 骑乘, 乘车旅行",
+    "example": "I usually ride my bike to school in the morning.",
+    "exampleZh": "我早上通常骑自行车去上学。",
     "variants": [
       {
         "word": "riding",
         "phonetic": "/ˈraɪdɪŋ/",
-        "zh": "n. 骑马（运动）, 英格兰约克郡原三个行政区之一（Riding）, （加拿大的）选区, （尤指林间的）马道; adj. 骑乘（用）的，骑术（用）的, <美>乘骑操作的; v. 骑（马、摩托车、自行车等）, 搭乘（公共汽车、火车或电梯等）, 乘坐（游乐园里的娱乐设施）（ride 的现在分词）"
+        "phoneticUs": "/ˈraɪdɪŋ/",
+        "zh": "n. 骑马, 骑行; adj. 骑乘用的"
       }
     ]
   },
@@ -4245,8 +5623,11 @@ window.ZK_WORDS = [
     "group": 9,
     "word": "cloth",
     "note": "",
-    "phonetic": "/klɔθ; (US) klɔθ/",
-    "zh": "n. 布"
+    "phonetic": "/klɒθ/",
+    "phoneticUs": "/klɔːθ/",
+    "zh": "n. 布, 布料, 抹布",
+    "example": "She wiped the kitchen table with a clean wet cloth.",
+    "exampleZh": "她用一块干净的湿抹布擦了厨房桌子。"
   },
   {
     "id": 413,
@@ -4254,15 +5635,21 @@ window.ZK_WORDS = [
     "word": "moral",
     "note": "",
     "phonetic": "/ˈmɒrəl/",
-    "zh": "adj. 有关道德的, 基于道德的，道义上的, 品行端正的，有道德的, 伦理的, 能辨别是非的; n. 道德准则（标准）, 寓意，道德上的教训; 【名】 （Moral）（德、法、西、葡、土）莫拉尔（人名）"
+    "phoneticUs": "/ˈmɔːrəl/",
+    "zh": "adj. 道德的, 道义上的, 品行端正的; n. 道德准则, 寓意",
+    "example": "The old story teaches children an important moral lesson.",
+    "exampleZh": "这个古老的故事教给孩子们一个重要的道德道理。"
   },
   {
     "id": 414,
     "group": 9,
     "word": "hot",
     "note": "",
-    "phonetic": "/hɔt,hʌt/",
-    "zh": "adj. 热的"
+    "phonetic": "/hɒt/",
+    "phoneticUs": "/hɑːt/",
+    "zh": "adj. 热的, 炎热的, 辣的, 热门的",
+    "example": "Drink some water because it is very hot outside today.",
+    "exampleZh": "喝点水吧，因为今天外面非常热。"
   },
   {
     "id": 415,
@@ -4270,7 +5657,10 @@ window.ZK_WORDS = [
     "word": "spoon",
     "note": "",
     "phonetic": "/spuːn/",
-    "zh": "n. 匙, 调羹"
+    "phoneticUs": "/spuːn/",
+    "zh": "n. 勺子, 调羹, 匙",
+    "example": "Please pass me a clean spoon for my hot soup.",
+    "exampleZh": "请递给我一把干净的勺子喝热汤。"
   },
   {
     "id": 416,
@@ -4278,7 +5668,10 @@ window.ZK_WORDS = [
     "word": "rich",
     "note": "",
     "phonetic": "/rɪtʃ/",
-    "zh": "adj. 富裕的, 有钱的"
+    "phoneticUs": "/rɪtʃ/",
+    "zh": "adj. 富裕的, 有钱的, 丰富的",
+    "example": "The rich businessman helped build a new library here.",
+    "exampleZh": "那位富有的商人帮助在这里建了一座新图书馆。"
   },
   {
     "id": 417,
@@ -4286,20 +5679,27 @@ window.ZK_WORDS = [
     "word": "edge",
     "note": "",
     "phonetic": "/edʒ/",
-    "zh": "n. 边缘"
+    "phoneticUs": "/edʒ/",
+    "zh": "n. 边, 边缘, 优势",
+    "example": "Do not put your cup near the edge of the desk.",
+    "exampleZh": "别把你的杯子放在书桌边缘附近。"
   },
   {
     "id": 418,
     "group": 9,
     "word": "centre",
     "note": "美式 center",
-    "phonetic": "/ˈsentə/",
+    "phonetic": "/ˈsentə(r)/",
+    "phoneticUs": "/ˈsentər/",
     "zh": "n. 中心, 中央",
+    "example": "There is a beautiful fountain in the centre of the park.",
+    "exampleZh": "公园中央有一个漂亮的喷泉。",
     "variants": [
       {
         "word": "center",
         "phonetic": "/ˈsentə(r)/",
-        "zh": "n. 中心, 中央 (美式拼写)"
+        "phoneticUs": "/ˈsentər/",
+        "zh": "n. 中心, 中央"
       }
     ]
   },
@@ -4309,7 +5709,10 @@ window.ZK_WORDS = [
     "word": "blind",
     "note": "",
     "phonetic": "/blaɪnd/",
-    "zh": "adj. 瞎的"
+    "phoneticUs": "/blaɪnd/",
+    "zh": "adj. 失明的, 盲的; v. 使失明",
+    "example": "A guide dog helps the blind man cross the street.",
+    "exampleZh": "一只导盲犬帮助那位盲人过马路。"
   },
   {
     "id": 420,
@@ -4317,20 +5720,27 @@ window.ZK_WORDS = [
     "word": "ear",
     "note": "",
     "phonetic": "/ɪə(r)/",
-    "zh": "n. 耳朵.耳状物, 听力, 听觉"
+    "phoneticUs": "/ɪr/",
+    "zh": "n. 耳朵, 听力, 听觉",
+    "example": "Rabbits have two long ears and can hear very well.",
+    "exampleZh": "兔子有两只长耳朵，听力很好。"
   },
   {
     "id": 421,
     "group": 9,
     "word": "tradition",
     "note": "",
-    "phonetic": "/trəˈdɪʃ (ə)n/",
-    "zh": "n. 传统, 风俗",
+    "phonetic": "/trəˈdɪʃ(ə)n/",
+    "phoneticUs": "/trəˈdɪʃ(ə)n/",
+    "zh": "n. 传统, 惯例, 风俗",
+    "example": "Eating dumplings on New Year is a Chinese family tradition.",
+    "exampleZh": "新年吃饺子是中国家庭的传统。",
     "variants": [
       {
         "word": "traditional",
-        "phonetic": "/trəˈdɪʃ(ə)n(ə)l/",
-        "zh": "adj. 传统的, 风俗的, 惯例的"
+        "phonetic": "/trəˈdɪʃən(ə)l/",
+        "phoneticUs": "/trəˈdɪʃən(ə)l/",
+        "zh": "adj. 传统的, 惯例的"
       }
     ]
   },
@@ -4340,15 +5750,21 @@ window.ZK_WORDS = [
     "word": "take",
     "note": "took, taken",
     "phonetic": "/teɪk/",
-    "zh": "vt. 拿, 拿走, 做, 服用, 乘坐, 花费"
+    "phoneticUs": "/teɪk/",
+    "zh": "v. 拿, 带走, 乘坐, 花费, 服用",
+    "example": "Please take your umbrella because it may rain later.",
+    "exampleZh": "请带上你的雨伞，因为待会儿可能会下雨。"
   },
   {
     "id": 423,
     "group": 9,
     "word": "everyday",
     "note": "",
-    "phonetic": "/ˈevrɪdeɪ/",
-    "zh": "adj. 每日的, 日常的"
+    "phonetic": "/ˈevrideɪ/",
+    "phoneticUs": "/ˈevrideɪ/",
+    "zh": "adj. 每天的, 日常的",
+    "example": "We practice speaking everyday English in our morning class.",
+    "exampleZh": "我们在早课上练习说日常英语。"
   },
   {
     "id": 424,
@@ -4356,7 +5772,10 @@ window.ZK_WORDS = [
     "word": "wildlife",
     "note": "",
     "phonetic": "/ˈwaɪldlaɪf/",
-    "zh": "n. 野生动植物; adj. 野生动植物的"
+    "phoneticUs": "/ˈwaɪldlaɪf/",
+    "zh": "n. 野生动植物; adj. 野生动植物的",
+    "example": "We should protect forests so that wildlife can live safely.",
+    "exampleZh": "我们应该保护森林，让野生动植物安全生活。"
   },
   {
     "id": 425,
@@ -4364,7 +5783,10 @@ window.ZK_WORDS = [
     "word": "Spanish",
     "note": "",
     "phonetic": "/ˈspænɪʃ/",
-    "zh": "adj. 西班牙人的, 西班牙的, 西班牙语的; n. 西班牙语"
+    "phoneticUs": "/ˈspænɪʃ/",
+    "zh": "adj. 西班牙的, 西班牙人的, 西班牙语的; n. 西班牙语, 西班牙人",
+    "example": "My cousin is learning to speak Spanish at high school.",
+    "exampleZh": "我表弟正在高中学习说西班牙语。"
   },
   {
     "id": 426,
@@ -4372,15 +5794,21 @@ window.ZK_WORDS = [
     "word": "pear",
     "note": "",
     "phonetic": "/peə(r)/",
-    "zh": "n. 梨子, 梨树"
+    "phoneticUs": "/per/",
+    "zh": "n. 梨, 梨树",
+    "example": "Would you like a sweet pear or an apple?",
+    "exampleZh": "你想要一个甜梨还是一个苹果？"
   },
   {
     "id": 427,
     "group": 9,
     "word": "disabled",
     "note": "",
-    "phonetic": "/dɪsˈeɪbld/",
-    "zh": "adj. 有残疾的"
+    "phonetic": "/dɪsˈeɪb(ə)ld/",
+    "phoneticUs": "/dɪsˈeɪbld/",
+    "zh": "adj. 残疾的, 丧失能力的",
+    "example": "We should offer seats to the elderly and disabled people.",
+    "exampleZh": "我们应该给老人和残疾人让座。"
   },
   {
     "id": 428,
@@ -4388,15 +5816,21 @@ window.ZK_WORDS = [
     "word": "hair",
     "note": "",
     "phonetic": "/heə(r)/",
-    "zh": "n. 头发"
+    "phoneticUs": "/her/",
+    "zh": "n. 头发, 毛发",
+    "example": "Lucy has long black hair and a warm smile.",
+    "exampleZh": "露西有着长长的黑发和温暖的笑容。"
   },
   {
     "id": 429,
     "group": 9,
     "word": "kangaroo",
     "note": "",
-    "phonetic": "/kæŋɡəˈruː/",
-    "zh": "n. 大袋鼠"
+    "phonetic": "/ˌkæŋɡəˈruː/",
+    "phoneticUs": "/ˌkæŋɡəˈruː/",
+    "zh": "n. 袋鼠",
+    "example": "The kangaroo is a famous animal that lives in Australia.",
+    "exampleZh": "袋鼠是生活在澳大利亚的著名动物。"
   },
   {
     "id": 430,
@@ -4404,12 +5838,16 @@ window.ZK_WORDS = [
     "word": "ill",
     "note": "",
     "phonetic": "/ɪl/",
-    "zh": "adj. 有病的, 不健康的",
+    "phoneticUs": "/ɪl/",
+    "zh": "adj. 生病的, 不健康的, 坏的",
+    "example": "Mary stayed at home yesterday because she felt ill.",
+    "exampleZh": "玛丽昨天待在家里，因为她觉得生病了。",
     "variants": [
       {
         "word": "illness",
-        "phonetic": "/ˈɪlnɪs/",
-        "zh": "n. 疾病"
+        "phonetic": "/ˈɪlnəs/",
+        "phoneticUs": "/ˈɪlnəs/",
+        "zh": "n. 疾病, 生病"
       }
     ]
   },
@@ -4419,7 +5857,10 @@ window.ZK_WORDS = [
     "word": "cartoon",
     "note": "",
     "phonetic": "/kɑːˈtuːn/",
-    "zh": "n. 漫画，讽刺画, 动画片，卡通片, 草图，底图,  v. 给……画漫画, 画漫画"
+    "phoneticUs": "/kɑːrˈtuːn/",
+    "zh": "n. 动画片, 卡通片, 漫画",
+    "example": "Children love watching funny cartoon movies on Saturday mornings.",
+    "exampleZh": "孩子们喜欢在周六早上看有趣的卡通电影。"
   },
   {
     "id": 432,
@@ -4427,7 +5868,10 @@ window.ZK_WORDS = [
     "word": "write",
     "note": "wrote, written",
     "phonetic": "/raɪt/",
-    "zh": "v. 写, 书写, 写作, 著述"
+    "phoneticUs": "/raɪt/",
+    "zh": "v. 写, 书写, 写作",
+    "example": "Please write your name clearly on the test paper.",
+    "exampleZh": "请把你的名字清楚地写在试卷上。"
   },
   {
     "id": 433,
@@ -4435,15 +5879,21 @@ window.ZK_WORDS = [
     "word": "calendar",
     "note": "",
     "phonetic": "/ˈkælɪndə(r)/",
-    "zh": "n. 日历， 月历,  日程表"
+    "phoneticUs": "/ˈkælɪndər/",
+    "zh": "n. 日历, 月历, 日程表",
+    "example": "I marked my best friend's birthday on the wall calendar.",
+    "exampleZh": "我在墙上的日历上标出了好朋友的生日。"
   },
   {
     "id": 434,
     "group": 9,
     "word": "pioneer",
     "note": "",
-    "phonetic": "/paɪəˈnɪə(r)/",
-    "zh": "n. 先锋, 开拓者"
+    "phonetic": "/ˌpaɪəˈnɪə(r)/",
+    "phoneticUs": "/ˌpaɪəˈnɪr/",
+    "zh": "n. 先锋, 开拓者, 先驱; v. 开拓, 倡导",
+    "example": "He is a pioneer in the study of space travel.",
+    "exampleZh": "他是太空旅行研究领域的先驱。"
   },
   {
     "id": 435,
@@ -4451,15 +5901,21 @@ window.ZK_WORDS = [
     "word": "food",
     "note": "",
     "phonetic": "/fuːd/",
-    "zh": "n. 食物, 食品"
+    "phoneticUs": "/fuːd/",
+    "zh": "n. 食物, 食品, 养料",
+    "example": "Healthy food helps students grow strong and stay active.",
+    "exampleZh": "健康的食物帮助学生长得强壮并保持活力。"
   },
   {
     "id": 436,
     "group": 9,
     "word": "poster",
     "note": "",
-    "phonetic": "/ˈpəustə(r)/",
-    "zh": "n. 招贴， 海报， 广告"
+    "phonetic": "/ˈpəʊstə(r)/",
+    "phoneticUs": "/ˈpoʊstər/",
+    "zh": "n. 海报, 招贴画",
+    "example": "We made a colorful poster for the school music festival.",
+    "exampleZh": "我们为学校音乐节制作了一张彩色海报。"
   },
   {
     "id": 437,
@@ -4467,23 +5923,32 @@ window.ZK_WORDS = [
     "word": "guest",
     "note": "",
     "phonetic": "/ɡest/",
-    "zh": "n. 客人, 宾客"
+    "phoneticUs": "/ɡest/",
+    "zh": "n. 客人, 宾客, 旅客",
+    "example": "Our family welcomed the dinner guest with warm tea.",
+    "exampleZh": "我们全家用热茶欢迎这位晚餐客人。"
   },
   {
     "id": 438,
     "group": 9,
     "word": "down",
     "note": "",
-    "phonetic": "/daʊn/",
-    "zh": "prep. 沿着, 沿…而下; adv. 向下"
+    "phonetic": "/daun/",
+    "phoneticUs": "/daʊn/",
+    "zh": "adv. 向下, 在下面; prep. 沿着, 顺着; adj. 沮丧的",
+    "example": "Please sit down and listen carefully to the teacher.",
+    "exampleZh": "请坐下并认真听老师讲课。"
   },
   {
     "id": 439,
     "group": 9,
     "word": "path",
     "note": "",
-    "phonetic": "/pɑːθ; (US) pæθ/",
-    "zh": "n. 小道, 小径"
+    "phonetic": "/pɑːθ/",
+    "phoneticUs": "/pæθ/",
+    "zh": "n. 小路, 小径, 路线",
+    "example": "We walked along a narrow path through the green woods.",
+    "exampleZh": "我们沿着一条窄窄的小路穿过翠绿的树林。"
   },
   {
     "id": 440,
@@ -4491,7 +5956,10 @@ window.ZK_WORDS = [
     "word": "carrot",
     "note": "",
     "phonetic": "/ˈkærət/",
-    "zh": "n. 胡萝卜"
+    "phoneticUs": "/ˈkærət/",
+    "zh": "n. 胡萝卜",
+    "example": "The little rabbit is happily eating a fresh orange carrot.",
+    "exampleZh": "小兔子正在开心地吃一根新鲜的橙色胡萝卜。"
   },
   {
     "id": 441,
@@ -4499,7 +5967,10 @@ window.ZK_WORDS = [
     "word": "fluent",
     "note": "",
     "phonetic": "/ˈfluːənt/",
-    "zh": "adj. （说话）流利的, （表达思想）熟练的，流畅的, （做事）娴熟的, 畅流的，能流动的"
+    "phoneticUs": "/ˈfluːənt/",
+    "zh": "adj. 流利的, 流畅的, 熟练的",
+    "example": "She can speak fluent English after practicing for three years.",
+    "exampleZh": "练习了三年之后，她能说一口流利的英语。"
   },
   {
     "id": 442,
@@ -4507,7 +5978,10 @@ window.ZK_WORDS = [
     "word": "short",
     "note": "",
     "phonetic": "/ʃɔːt/",
-    "zh": "adj. 短的, 矮的"
+    "phoneticUs": "/ʃɔːrt/",
+    "zh": "adj. 短的, 矮的, 短暂的, 短缺的",
+    "example": "Winter days are very short and nights are quite long.",
+    "exampleZh": "冬天的白天很短，夜晚相当长。"
   },
   {
     "id": 443,
@@ -4515,7 +5989,10 @@ window.ZK_WORDS = [
     "word": "kiss",
     "note": "",
     "phonetic": "/kɪs/",
-    "zh": "n. / vt. 吻, 亲吻"
+    "phoneticUs": "/kɪs/",
+    "zh": "v. 吻, 亲吻; n. 吻, 亲吻",
+    "example": "The mother gave her baby a gentle kiss before bedtime.",
+    "exampleZh": "妈妈在睡前轻轻吻了吻她的宝宝。"
   },
   {
     "id": 444,
@@ -4523,7 +6000,10 @@ window.ZK_WORDS = [
     "word": "burn",
     "note": "-ed, -ed / burnt, burnt",
     "phonetic": "/bɜːn/",
-    "zh": "v. 燃烧, 着火, 使烧焦, 使晒黑; n. 烧伤, 晒伤"
+    "phoneticUs": "/bɜːrn/",
+    "zh": "v. 燃烧, 着火, 烧伤, 烧焦; n. 烧伤, 烫伤",
+    "example": "Be careful with hot water so you don't burn yourself.",
+    "exampleZh": "小心热水，免得烫伤自己。"
   },
   {
     "id": 445,
@@ -4531,12 +6011,16 @@ window.ZK_WORDS = [
     "word": "judge",
     "note": "",
     "phonetic": "/dʒʌdʒ/",
-    "zh": "n. 裁判, 审判员, 法官; vt. 判断, 断定",
+    "phoneticUs": "/dʒʌdʒ/",
+    "zh": "n. 法官, 裁判员, 评委; v. 判断, 评判, 断定",
+    "example": "Do not judge a book only by its cover.",
+    "exampleZh": "不要仅凭封面来评判一本书。",
     "variants": [
       {
         "word": "judgment",
         "phonetic": "/ˈdʒʌdʒmənt/",
-        "zh": "n. 判断，看法, 判断力，识别力, 判决，裁决, 报应，天谴"
+        "phoneticUs": "/ˈdʒʌdʒmənt/",
+        "zh": "n. 判断, 看法, 判断力, 裁决"
       }
     ]
   },
@@ -4545,29 +6029,39 @@ window.ZK_WORDS = [
     "group": 9,
     "word": "new",
     "note": "",
-    "phonetic": "/njuː; (US) nuː/",
-    "zh": "adj. 新的, 新鲜的"
+    "phonetic": "/njuː/",
+    "phoneticUs": "/nuː/",
+    "zh": "adj. 新的, 新鲜的, 新近的",
+    "example": "My brother got a new bike for his twelfth birthday.",
+    "exampleZh": "我哥哥十二岁生日时得到了一辆新自行车。"
   },
   {
     "id": 447,
     "group": 9,
     "word": "silk",
     "note": "",
-    "phonetic": "/silk/",
-    "zh": "n. （蚕）丝, 丝织品"
+    "phonetic": "/sɪlk/",
+    "phoneticUs": "/sɪlk/",
+    "zh": "n. 丝, 丝绸, 丝织品; adj. 丝制的",
+    "example": "Hangzhou is famous for producing soft and beautiful silk.",
+    "exampleZh": "杭州以生产柔软美丽的丝绸而闻名。"
   },
   {
     "id": 448,
     "group": 9,
     "word": "busy",
     "note": "",
-    "phonetic": "/ˈbɪzɪ/",
-    "zh": "adj. 忙（碌）的",
+    "phonetic": "/ˈbɪzi/",
+    "phoneticUs": "/ˈbɪzɪ/",
+    "zh": "adj. 忙碌的, 繁忙的, 热闹的",
+    "example": "My father is very busy with his work every weekday.",
+    "exampleZh": "我爸爸每个工作日都忙于他的工作。",
     "variants": [
       {
         "word": "business",
-        "phonetic": "/ˈbɪznɪs/",
-        "zh": "n. （本分）工作, 职业, 职责, 生意, 交易, 事业"
+        "phonetic": "/ˈbɪznəs/",
+        "phoneticUs": "/ˈbɪznəs/",
+        "zh": "n. 生意, 商业, 事务, 职责"
       }
     ]
   },
@@ -4577,7 +6071,10 @@ window.ZK_WORDS = [
     "word": "mist",
     "note": "",
     "phonetic": "/mɪst/",
-    "zh": "n. 雾"
+    "phoneticUs": "/mɪst/",
+    "zh": "n. 薄雾, 水汽; v. 蒙上雾气",
+    "example": "Thin morning mist covered the quiet lake in the village.",
+    "exampleZh": "清晨的薄雾笼罩着村庄里宁静的湖面。"
   },
   {
     "id": 450,
@@ -4585,7 +6082,10 @@ window.ZK_WORDS = [
     "word": "almost",
     "note": "",
     "phonetic": "/ˈɔːlməʊst/",
-    "zh": "adv. 几乎, 差不多"
+    "phoneticUs": "/ˈɔːlmoʊst/",
+    "zh": "adv. 几乎, 差不多",
+    "example": "Hurry up, because the school bus is almost here now.",
+    "exampleZh": "快点，因为校车现在差不多就要到了。"
   },
   {
     "id": 451,
@@ -4593,7 +6093,10 @@ window.ZK_WORDS = [
     "word": "dry",
     "note": "",
     "phonetic": "/draɪ/",
-    "zh": "v. 使…干, 弄干, 擦干; adj. 干的, 干燥的"
+    "phoneticUs": "/draɪ/",
+    "zh": "adj. 干的, 干燥的, 干旱的; v. 弄干, 擦干, 变干",
+    "example": "Use this clean towel to dry your wet hands.",
+    "exampleZh": "用这条干净的毛巾擦干你的湿手。"
   },
   {
     "id": 452,
@@ -4601,12 +6104,16 @@ window.ZK_WORDS = [
     "word": "comfort",
     "note": "",
     "phonetic": "/ˈkʌmfət/",
-    "zh": "n. 安慰, 慰问",
+    "phoneticUs": "/ˈkʌmfərt/",
+    "zh": "n. 舒适, 安慰; v. 安慰, 抚慰",
+    "example": "Friends always bring us comfort when we feel sad.",
+    "exampleZh": "当我们难过时，朋友总是给我们带来安慰。",
     "variants": [
       {
         "word": "comfortable",
-        "phonetic": "/ˈkʌmfətəb(ə)l; (US) ˈkʌmfərtəbl/",
-        "zh": "adj. 舒服的, 安逸的, 舒服自在的"
+        "phonetic": "/ˈkʌmftəb(ə)l/",
+        "phoneticUs": "/ˈkʌmftəbl/",
+        "zh": "adj. 舒适的, 舒服的, 自在的"
       }
     ]
   },
@@ -4616,12 +6123,16 @@ window.ZK_WORDS = [
     "word": "TV",
     "note": "缩写 = television",
     "phonetic": "/tiːˈviː/",
-    "zh": "n. 电视机",
+    "phoneticUs": "/ˌtiːˈviː/",
+    "zh": "n. 电视, 电视机",
+    "example": "My grandparents enjoy watching evening news on TV together.",
+    "exampleZh": "我爷爷奶奶喜欢一起在电视上看晚间新闻。",
     "variants": [
       {
         "word": "television",
-        "phonetic": "/ˈtelɪviʒən/",
-        "zh": "n. 电视"
+        "phonetic": "/ˈtelɪvɪʒ(ə)n/",
+        "phoneticUs": "/ˈtelɪvɪʒ(ə)n/",
+        "zh": "n. 电视, 电视机, 电视节目"
       }
     ]
   },
@@ -4631,20 +6142,27 @@ window.ZK_WORDS = [
     "word": "punish",
     "note": "",
     "phonetic": "/ˈpʌnɪʃ/",
-    "zh": "v. 惩罚, 严厉对待, 贪婪地吃喝"
+    "phoneticUs": "/ˈpʌnɪʃ/",
+    "zh": "v. 惩罚, 处罚",
+    "example": "Parents should talk with kids instead of only punishing them.",
+    "exampleZh": "父母应该和孩子沟通，而不是只惩罚他们。"
   },
   {
     "id": 455,
     "group": 10,
     "word": "mathematics",
     "note": "= math / maths",
-    "phonetic": "/mæθəˈmætɪks/",
-    "zh": "n. （常作单数用）数学, (英美口语) 数学",
+    "phonetic": "/ˌmæθəˈmætɪks/",
+    "phoneticUs": "/ˌmæθəˈmætɪks/",
+    "zh": "n. 数学",
+    "example": "Mathematics helps us solve many problems in daily life.",
+    "exampleZh": "数学帮助我们解决日常生活中的许多问题。",
     "variants": [
       {
         "word": "math",
         "phonetic": "/mæθ/",
-        "zh": "n. 数学（等于mathematics）"
+        "phoneticUs": "/mæθ/",
+        "zh": "n. 数学"
       }
     ]
   },
@@ -4654,12 +6172,16 @@ window.ZK_WORDS = [
     "word": "drink",
     "note": "",
     "phonetic": "/drɪŋk/",
-    "zh": "n. 饮料, 喝酒",
+    "phoneticUs": "/drɪŋk/",
+    "zh": "v. 喝, 饮; n. 饮料, 酒",
+    "example": "Remember to drink plenty of water after doing sports.",
+    "exampleZh": "做完运动后记得多喝水。",
     "variants": [
       {
         "word": "drunk",
         "phonetic": "/drʌŋk/",
-        "zh": "adj. 醉的"
+        "phoneticUs": "/drʌŋk/",
+        "zh": "adj. 醉的, 喝醉的, 陶醉的"
       }
     ]
   },
@@ -4669,12 +6191,16 @@ window.ZK_WORDS = [
     "word": "main",
     "note": "",
     "phonetic": "/meɪn/",
-    "zh": "adj. 主要的",
+    "phoneticUs": "/meɪn/",
+    "zh": "adj. 主要的, 最重要的",
+    "example": "Please write down the main idea of this short passage.",
+    "exampleZh": "请写下这篇短文的主要大意。",
     "variants": [
       {
         "word": "mainly",
         "phonetic": "/ˈmeɪnli/",
-        "zh": "adv. 主要地，首要地, 大部分，大多"
+        "phoneticUs": "/ˈmeɪnli/",
+        "zh": "adv. 主要地, 大部分"
       }
     ]
   },
@@ -4683,12 +6209,16 @@ window.ZK_WORDS = [
     "group": 10,
     "word": "wool",
     "note": "",
-    "phonetic": "/wul/",
-    "zh": "n. 羊毛, 羊绒",
+    "phonetic": "/wʊl/",
+    "phoneticUs": "/wʊl/",
+    "zh": "n. 羊毛, 毛线, 毛料",
+    "example": "This warm winter sweater is made of soft sheep wool.",
+    "exampleZh": "这件暖和的冬衣是由柔软的绵羊毛制成的。",
     "variants": [
       {
         "word": "woolen",
-        "phonetic": "/ˈwulin/",
+        "phonetic": "/ˈwʊlən/",
+        "phoneticUs": "/ˈwʊlən/",
         "zh": "adj. 羊毛的, 羊毛制的"
       }
     ]
@@ -4698,8 +6228,11 @@ window.ZK_WORDS = [
     "group": 10,
     "word": "perfect",
     "note": "",
-    "phonetic": "/ˈpəːfɪkt; (for v.) pəˈfekt/",
-    "zh": "adj. 完美的, 最好的, 精通的; v. 使完美, 使熟练; n. 完成式"
+    "phonetic": "/ˈpɜːfɪkt/",
+    "phoneticUs": "/ˈpɜːrfɪkt/",
+    "zh": "adj. 完美的, 极好的, 理想的; v. 使完美, 完善",
+    "example": "Sunday morning is a perfect time for a family picnic.",
+    "exampleZh": "周日上午是全家野餐的绝佳时间。"
   },
   {
     "id": 460,
@@ -4707,7 +6240,10 @@ window.ZK_WORDS = [
     "word": "expand",
     "note": "",
     "phonetic": "/ɪkˈspænd/",
-    "zh": "v. 扩大, 扩展"
+    "phoneticUs": "/ɪkˈspænd/",
+    "zh": "v. 扩大, 扩展, 膨胀, 发展",
+    "example": "Reading good books can help expand your English vocabulary.",
+    "exampleZh": "读好书有助于扩大你的英语词汇量。"
   },
   {
     "id": 461,
@@ -4715,7 +6251,10 @@ window.ZK_WORDS = [
     "word": "trap",
     "note": "",
     "phonetic": "/træp/",
-    "zh": "n. 陷阱; vt. 使陷入困境"
+    "phoneticUs": "/træp/",
+    "zh": "n. 陷阱, 圈套; v. 诱捕, 使陷入困境",
+    "example": "Heavy snow trapped several cars on the mountain road yesterday.",
+    "exampleZh": "昨天大雪把几辆汽车困在了山路上。"
   },
   {
     "id": 462,
@@ -4723,15 +6262,21 @@ window.ZK_WORDS = [
     "word": "humor",
     "note": "",
     "phonetic": "/ˈhjuːmə(r)/",
-    "zh": "n. 幽默，诙谐，幽默感, 心情，情绪，心境, （医学）体液, （中世纪医学）认为决定体质与情绪的四种体液之一; vt. 迎合，迁就，顺应"
+    "phoneticUs": "/ˈhjuːmər/",
+    "zh": "n. 幽默, 幽默感, 诙谐",
+    "example": "Our English teacher has a great sense of humor.",
+    "exampleZh": "我们的英语老师很有幽默感。"
   },
   {
     "id": 463,
     "group": 10,
     "word": "download",
     "note": "",
-    "phonetic": "/ˈdaunləud/",
-    "zh": "n. / v. 下载"
+    "phonetic": "/ˌdaʊnˈləʊd/",
+    "phoneticUs": "/ˌdaʊnˈloʊd/",
+    "zh": "v. 下载; n. 下载, 下载的文件",
+    "example": "You can download the study app on your phone easily.",
+    "exampleZh": "你可以轻松地把这款学习软件下载到手机上。"
   },
   {
     "id": 464,
@@ -4739,7 +6284,10 @@ window.ZK_WORDS = [
     "word": "wait",
     "note": "",
     "phonetic": "/weɪt/",
-    "zh": "vi. 等, 等候"
+    "phoneticUs": "/weɪt/",
+    "zh": "v. 等, 等候, 期待; n. 等待",
+    "example": "Please wait for me at the school gate after class.",
+    "exampleZh": "下课后请在校门口等我。"
   },
   {
     "id": 465,
@@ -4747,7 +6295,10 @@ window.ZK_WORDS = [
     "word": "guitar",
     "note": "",
     "phonetic": "/ɡɪˈtɑː(r)/",
-    "zh": "n. 吉他, 六弦琴"
+    "phoneticUs": "/ɡɪˈtɑːr/",
+    "zh": "n. 吉他",
+    "example": "Jack likes to play the guitar for his friends.",
+    "exampleZh": "杰克喜欢为朋友们弹吉他。"
   },
   {
     "id": 466,
@@ -4755,7 +6306,10 @@ window.ZK_WORDS = [
     "word": "pillow",
     "note": "",
     "phonetic": "/ˈpɪləʊ/",
-    "zh": "n. 枕头, 蕾丝枕头（lace pillow的简称）, <美>坐垫，靠垫; v. 将（头）枕在……上，枕着（某物）, <文>为……当枕头; 【名】 （Pillow）（英）皮洛（人名）"
+    "phoneticUs": "/ˈpɪloʊ/",
+    "zh": "n. 枕头, 靠垫",
+    "example": "I put my head on the soft pillow and slept.",
+    "exampleZh": "我把头枕在柔软的枕头上睡着了。"
   },
   {
     "id": 467,
@@ -4763,23 +6317,32 @@ window.ZK_WORDS = [
     "word": "imperial",
     "note": "",
     "phonetic": "/ɪmˈpɪəriəl/",
-    "zh": "adj. 帝国的，皇帝的, 宏伟的，华丽的, 专横的，飞扬跋扈的, （度量衡）英制的, <史>（纸张尺寸）（英国）762×559毫米的; n. （在下唇下的）尖胡须, 纸张尺寸, 特等品; 【名】 （Imperial）（西）因佩里亚尔（人名）"
+    "phoneticUs": "/ɪmˈpɪriəl/",
+    "zh": "adj. 帝国的, 皇帝的, 宏伟的",
+    "example": "The Forbidden City was once the imperial palace in Beijing.",
+    "exampleZh": "故宫曾是北京的皇宫。"
   },
   {
     "id": 468,
     "group": 10,
     "word": "without",
     "note": "",
-    "phonetic": "/wɪðaʊt/",
-    "zh": "prep. 没有"
+    "phonetic": "/wɪˈðaʊt/",
+    "phoneticUs": "/wɪˈðaʊt/",
+    "zh": "prep. 没有, 缺乏, 不用",
+    "example": "Fish cannot live for long without clean water.",
+    "exampleZh": "没有干净的水，鱼儿活不了多久。"
   },
   {
     "id": 469,
     "group": 10,
     "word": "chicken",
     "note": "",
-    "phonetic": "/ˈtʃɪkən/",
-    "zh": "n. 鸡, 鸡肉"
+    "phonetic": "/ˈtʃɪkɪn/",
+    "phoneticUs": "/ˈtʃɪkɪn/",
+    "zh": "n. 鸡, 鸡肉",
+    "example": "My grandmother cooks delicious chicken soup for dinner tonight.",
+    "exampleZh": "我奶奶今晚晚餐做了美味的鸡汤。"
   },
   {
     "id": 470,
@@ -4787,7 +6350,10 @@ window.ZK_WORDS = [
     "word": "kickball",
     "note": "",
     "phonetic": "/ˈkɪkbɔːl/",
-    "zh": "n. 脚踢棒球（一种儿童团体球类游戏）"
+    "phoneticUs": "/ˈkɪkbɔːl/",
+    "zh": "n. 脚踢棒球",
+    "example": "Students played a fun game of kickball during gym class.",
+    "exampleZh": "学生们在体育课上玩了一场有趣的脚踢棒球游戏。"
   },
   {
     "id": 471,
@@ -4795,7 +6361,10 @@ window.ZK_WORDS = [
     "word": "large",
     "note": "",
     "phonetic": "/lɑːdʒ/",
-    "zh": "adj. 大的, 巨大的"
+    "phoneticUs": "/lɑːrdʒ/",
+    "zh": "adj. 大的, 巨大的, 大规模的",
+    "example": "There is a large library in the center of town.",
+    "exampleZh": "镇中心有一座很大的图书馆。"
   },
   {
     "id": 472,
@@ -4803,20 +6372,27 @@ window.ZK_WORDS = [
     "word": "harm",
     "note": "",
     "phonetic": "/hɑːm/",
-    "zh": "n. / v. 伤害, 损伤"
+    "phoneticUs": "/hɑːrm/",
+    "zh": "n. 伤害, 损害; v. 伤害, 危害, 损害",
+    "example": "Reading in dim light will do harm to your eyes.",
+    "exampleZh": "在昏暗的光线下看书会伤害你的眼睛。"
   },
   {
     "id": 473,
     "group": 10,
     "word": "sing",
     "note": "sang, sung",
-    "phonetic": "/siŋ/",
-    "zh": "v. 唱, 唱歌",
+    "phonetic": "/sɪŋ/",
+    "phoneticUs": "/sɪŋ/",
+    "zh": "v. 唱, 唱歌, 鸣叫",
+    "example": "Birds sing happily in the trees every spring morning.",
+    "exampleZh": "每年春天的早晨，鸟儿都在树上欢快地歌唱。",
     "variants": [
       {
         "word": "singer",
-        "phonetic": "/siŋə/",
-        "zh": "n. 歌唱家, 歌手"
+        "phonetic": "/ˈsɪŋə(r)/",
+        "phoneticUs": "/ˈsɪŋər/",
+        "zh": "n. 歌手, 歌唱家"
       }
     ]
   },
@@ -4826,20 +6402,27 @@ window.ZK_WORDS = [
     "word": "harvest",
     "note": "",
     "phonetic": "/ˈhɑːvɪst/",
-    "zh": "n. / vt. 收割, 收获（物）"
+    "phoneticUs": "/ˈhɑːrvɪst/",
+    "zh": "n. 收获, 收成; v. 收割, 收获",
+    "example": "Farmers are busy helping with the autumn rice harvest.",
+    "exampleZh": "农民们正忙着秋收水稻。"
   },
   {
     "id": 475,
     "group": 10,
     "word": "snow",
     "note": "",
-    "phonetic": "/snəʊ/",
-    "zh": "n. 雪; vi. 下雪",
+    "phonetic": "/snəu/",
+    "phoneticUs": "/sno/",
+    "zh": "n. 雪, 积雪; v. 下雪",
+    "example": "It often snows heavily in winter in the north.",
+    "exampleZh": "北方冬天经常下大雪。",
     "variants": [
       {
         "word": "snowy",
-        "phonetic": "/ˈsnəʊɪ/",
-        "zh": "adj. 下雪的, 多雪的, 被雪覆盖的, 洁白无瑕的"
+        "phonetic": "/ˈsnəʊi/",
+        "phoneticUs": "/ˈsnoʊi/",
+        "zh": "adj. 下雪的, 多雪的, 被雪覆盖的"
       }
     ]
   },
@@ -4848,16 +6431,22 @@ window.ZK_WORDS = [
     "group": 10,
     "word": "fear",
     "note": "",
-    "phonetic": "/fiə(r)/",
-    "zh": "n. 害怕, 恐惧, 担忧"
+    "phonetic": "/fɪə(r)/",
+    "phoneticUs": "/fɪr/",
+    "zh": "n. 害怕, 恐惧, 担忧; v. 害怕, 畏惧, 担心",
+    "example": "She overcame her fear of speaking in front of people.",
+    "exampleZh": "她克服了在众人面前讲话的恐惧。"
   },
   {
     "id": 477,
     "group": 10,
     "word": "physical",
     "note": "",
-    "phonetic": "/ˈfɪzɪkl/",
-    "zh": "adj. 物理的, 身体的"
+    "phonetic": "/ˈfɪzɪk(ə)l/",
+    "phoneticUs": "/ˈfɪzɪk(ə)l/",
+    "zh": "adj. 身体的, 物理的, 物质的; n. 体格检查",
+    "example": "Doing physical exercise every morning helps you stay healthy.",
+    "exampleZh": "每天早上做体育锻炼有助于你保持健康。"
   },
   {
     "id": 478,
@@ -4865,7 +6454,10 @@ window.ZK_WORDS = [
     "word": "eye",
     "note": "",
     "phonetic": "/aɪ/",
-    "zh": "n. 眼睛"
+    "phoneticUs": "/aɪ/",
+    "zh": "n. 眼睛, 目光; v. 注视, 打量",
+    "example": "Please look me in the eye when you talk to me.",
+    "exampleZh": "跟我说话时请看着我的眼睛。"
   },
   {
     "id": 479,
@@ -4873,7 +6465,10 @@ window.ZK_WORDS = [
     "word": "debt",
     "note": "",
     "phonetic": "/det/",
-    "zh": "n. 欠款，债务, 负债情况, 人情债"
+    "phoneticUs": "/det/",
+    "zh": "n. 欠款, 债务, 人情债",
+    "example": "He worked hard for years to pay off his debt.",
+    "exampleZh": "他努力工作了好几年才还清债务。"
   },
   {
     "id": 480,
@@ -4881,7 +6476,10 @@ window.ZK_WORDS = [
     "word": "Italian",
     "note": "",
     "phonetic": "/ɪˈtæliən/",
-    "zh": "n. 意大利人, 意大利语; adj. 意大利的, 意大利语的"
+    "phoneticUs": "/ɪˈtæliən/",
+    "zh": "n. 意大利人, 意大利语; adj. 意大利的, 意大利语的",
+    "example": "My aunt can speak both English and Italian very well.",
+    "exampleZh": "我姑姑英语和意大利语都说得很好。"
   },
   {
     "id": 481,
@@ -4889,33 +6487,44 @@ window.ZK_WORDS = [
     "word": "wear",
     "note": "wore, worn",
     "phonetic": "/weə(r)/",
-    "zh": "v. 穿, 戴"
+    "phoneticUs": "/wer/",
+    "zh": "v. 穿, 戴, 磨损; n. 服装, 穿戴",
+    "example": "You should wear a warm coat on cold winter days.",
+    "exampleZh": "在寒冷的冬天你应该穿件暖和的外套。"
   },
   {
     "id": 482,
     "group": 10,
     "word": "gallery",
     "note": "",
-    "phonetic": "/ˈgæləri/",
-    "zh": "n. 画廊， 美术馆,  楼座,  廊台， 走廊"
+    "phonetic": "/ˈɡæləri/",
+    "phoneticUs": "/ˈɡæləri/",
+    "zh": "n. 美术馆, 画廊, 走廊",
+    "example": "We visited a famous art gallery in the city center.",
+    "exampleZh": "我们参观了市中心一家著名的美术馆。"
   },
   {
     "id": 483,
     "group": 10,
     "word": "interest",
     "note": "",
-    "phonetic": "/ˈɪntrɪst/",
-    "zh": "n. 兴趣, 趣味, 利息",
+    "phonetic": "/ˈɪntrəst/",
+    "phoneticUs": "/ˈɪntrəst/",
+    "zh": "n. 兴趣, 爱好, 利息, 利益; v. 使感兴趣",
+    "example": "Tom showed a strong interest in science at an early age.",
+    "exampleZh": "汤姆很小的时候就对科学表现出浓厚的兴趣。",
     "variants": [
       {
         "word": "interesting",
-        "phonetic": "/ˈɪntrɪstɪŋ/",
-        "zh": "adj. 有趣的"
+        "phonetic": "/ˈɪntrəstɪŋ/",
+        "phoneticUs": "/ˈɪntrəstɪŋ/",
+        "zh": "adj. 有趣的, 有吸引力的"
       },
       {
         "word": "interested",
         "phonetic": "/ˈɪntrəstɪd/",
-        "zh": "adj. 感兴趣的，关心的, 利益相关的，当事的, 有私心的，有偏见的; v. 使感兴趣，引起……的关注, 劝说（某人）做（或参与）（interest 的过去式和过去分词形式）"
+        "phoneticUs": "/ˈɪntrəstɪd/",
+        "zh": "adj. 感兴趣的, 关心的"
       }
     ]
   },
@@ -4925,7 +6534,10 @@ window.ZK_WORDS = [
     "word": "keep",
     "note": "kept, kept",
     "phonetic": "/kiːp/",
-    "zh": "v. 保持, 保存, 继续不断; vt. 培育, 饲养"
+    "phoneticUs": "/kip/",
+    "zh": "v. 保持, 保存, 继续, 遵守, 饲养",
+    "example": "Please keep quiet while others are reading in the library.",
+    "exampleZh": "别人在图书馆看书时请保持安静。"
   },
   {
     "id": 485,
@@ -4933,7 +6545,10 @@ window.ZK_WORDS = [
     "word": "beat",
     "note": "beat, beaten",
     "phonetic": "/biːt/",
-    "zh": "v. 敲打, 跳动, 打赢; n. （音乐）节拍"
+    "phoneticUs": "/biːt/",
+    "zh": "v. 敲打, 跳动, 击败, 战胜; n. 敲打, 节拍",
+    "example": "Our school basketball team beat their team in the final.",
+    "exampleZh": "我们学校的篮球队在决赛中击败了他们的队伍。"
   },
   {
     "id": 486,
@@ -4941,7 +6556,10 @@ window.ZK_WORDS = [
     "word": "spell",
     "note": "",
     "phonetic": "/spel/",
-    "zh": "vt. 拼写"
+    "phoneticUs": "/spel/",
+    "zh": "v. 拼写, 拼作, 招致; n. 一段时间, 魅力, 咒语",
+    "example": "Could you tell me how to spell your last name?",
+    "exampleZh": "你能告诉我你的姓怎么拼写吗？"
   },
   {
     "id": 487,
@@ -4949,20 +6567,27 @@ window.ZK_WORDS = [
     "word": "opposite",
     "note": "",
     "phonetic": "/ˈɒpəzɪt/",
-    "zh": "adj. 对面的，对立的，相反的; n. 对立面,  对立物"
+    "phoneticUs": "/ˈɑːpəzɪt/",
+    "zh": "adj. 对面的, 相反的; prep. 在……对面; n. 对立面, 反义词",
+    "example": "There is a big bookstore right opposite our school gate.",
+    "exampleZh": "我们学校大门正对面有一家大书店。"
   },
   {
     "id": 488,
     "group": 10,
     "word": "real",
     "note": "",
-    "phonetic": "/riːl/",
-    "zh": "adj. 真实的, 确实的",
+    "phonetic": "/ˈriːəl/",
+    "phoneticUs": "/ˈriːəl/",
+    "zh": "adj. 真实的, 真正的, 确实的; adv. 很, 非常",
+    "example": "This story is based on a real event in history.",
+    "exampleZh": "这个故事是根据历史上的一个真实事件改编的。",
     "variants": [
       {
         "word": "really",
-        "phonetic": "/ˈrɪəlɪ/",
-        "zh": "adv. 真正地, 到底, 确实"
+        "phonetic": "/ˈriːəli/",
+        "phoneticUs": "/ˈriːəli/",
+        "zh": "adv. 真正地, 确实, 非常"
       }
     ]
   },
@@ -4972,7 +6597,10 @@ window.ZK_WORDS = [
     "word": "ball",
     "note": "",
     "phonetic": "/bɔːl/",
-    "zh": "n. 球; n. 舞会"
+    "phoneticUs": "/bɔːl/",
+    "zh": "n. 球, 球类运动, 舞会",
+    "example": "The children are playing with a red ball on the grass.",
+    "exampleZh": "孩子们正在草地上玩一个红色的球。"
   },
   {
     "id": 490,
@@ -4980,15 +6608,21 @@ window.ZK_WORDS = [
     "word": "cave",
     "note": "",
     "phonetic": "/keɪv/",
-    "zh": "n. 洞穴，山洞, 地窖; v. 洞穴探险, （在压力下）屈服，屈从, 挖洞, 塌落; int. <英，俚>当心！"
+    "phoneticUs": "/keɪv/",
+    "zh": "n. 洞穴, 山洞; v. 洞穴探险, 塌落",
+    "example": "They found a dark cave at the foot of the hill.",
+    "exampleZh": "他们在山脚下发现了一个黑漆漆的山洞。"
   },
   {
     "id": 491,
     "group": 10,
     "word": "politics",
     "note": "",
-    "phonetic": "/ˈpɔlɪtɪks/",
-    "zh": "n. 政治"
+    "phonetic": "/ˈpɒlətɪks/",
+    "phoneticUs": "/ˈpɑːlətɪks/",
+    "zh": "n. 政治, 政治学, 政治事务",
+    "example": "My brother is interested in history and world politics.",
+    "exampleZh": "我哥哥对历史和世界政治都很感兴趣。"
   },
   {
     "id": 492,
@@ -4996,7 +6630,10 @@ window.ZK_WORDS = [
     "word": "foot",
     "note": "复数 feet",
     "phonetic": "/fʊt/",
-    "zh": "n. 足, 脚, 英尺"
+    "phoneticUs": "/fʊt/",
+    "zh": "n. 脚, 足, 英尺, 底部",
+    "example": "I hurt my left foot when I was playing football.",
+    "exampleZh": "我踢足球时伤到了左脚。"
   },
   {
     "id": 493,
@@ -5004,7 +6641,10 @@ window.ZK_WORDS = [
     "word": "buddy",
     "note": "",
     "phonetic": "/ˈbʌdi/",
-    "zh": "n. <非正式>朋友, <美，非正式>老兄，兄弟, 伙伴，搭档; v. 与……成为朋友，与……结交; adj. 讲述友情的"
+    "phoneticUs": "/ˈbʌdi/",
+    "zh": "n. 朋友, 伙伴, 搭档; v. 结交朋友",
+    "example": "Jack has been my best buddy since primary school.",
+    "exampleZh": "杰克从小学起就是我最好的伙伴。"
   },
   {
     "id": 494,
@@ -5012,12 +6652,16 @@ window.ZK_WORDS = [
     "word": "clean",
     "note": "",
     "phonetic": "/kliːn/",
-    "zh": "vt. 弄干净, 擦干净; adj. 清洁的, 干净的",
+    "phoneticUs": "/kliːn/",
+    "zh": "adj. 干净的, 清洁的; v. 打扫, 弄干净, 清理",
+    "example": "We always clean our classroom together after school on Friday.",
+    "exampleZh": "我们总是在周五放学后一起打扫教室。",
     "variants": [
       {
         "word": "cleaner",
         "phonetic": "/ˈkliːnə(r)/",
-        "zh": "n. 清洁工人, 清洁剂，去污剂, 清洁器，清洁设备, 干洗店（the cleaner's/cleaners）; adj. 更清洁的，更干净的（clean 的比较级形式）"
+        "phoneticUs": "/ˈkliːnər/",
+        "zh": "n. 清洁工, 清洁剂, 吸尘器"
       }
     ]
   },
@@ -5026,12 +6670,16 @@ window.ZK_WORDS = [
     "group": 10,
     "word": "Germany",
     "note": "",
-    "phonetic": "/ˈdʒɜːmənɪ/",
+    "phonetic": "/ˈdʒɜːməni/",
+    "phoneticUs": "/ˈdʒɜːrməni/",
     "zh": "n. 德国",
+    "example": "Her family moved from China to Germany two years ago.",
+    "exampleZh": "她的家人两年前从中国搬到了德国。",
     "variants": [
       {
         "word": "German",
         "phonetic": "/ˈdʒɜːmən/",
+        "phoneticUs": "/ˈdʒɜːrmən/",
         "zh": "adj. 德国的, 德国人的, 德语的; n. 德国人, 德语"
       }
     ]
@@ -5042,7 +6690,10 @@ window.ZK_WORDS = [
     "word": "under",
     "note": "",
     "phonetic": "/ˈʌndə(r)/",
-    "zh": "adv. / prep. 在…下面, 向…下面"
+    "phoneticUs": "/ˈʌndɚ/",
+    "zh": "prep. 在……下面, 少于, 在……管辖下; adv. 在下面",
+    "example": "The cat likes sleeping under the warm sofa in winter.",
+    "exampleZh": "那只猫冬天喜欢睡在暖和的沙发下面。"
   },
   {
     "id": 497,
@@ -5050,7 +6701,10 @@ window.ZK_WORDS = [
     "word": "fork",
     "note": "",
     "phonetic": "/fɔːk/",
-    "zh": "n. 叉, 餐叉"
+    "phoneticUs": "/fɔːrk/",
+    "zh": "n. 餐叉, 叉子, 岔路; v. 分岔, 叉起",
+    "example": "People in Western countries usually eat with a knife and fork.",
+    "exampleZh": "西方国家的人们通常用刀叉吃饭。"
   },
   {
     "id": 498,
@@ -5058,12 +6712,16 @@ window.ZK_WORDS = [
     "word": "Russia",
     "note": "",
     "phonetic": "/ˈrʌʃə/",
+    "phoneticUs": "/ˈrʌʃə/",
     "zh": "n. 俄罗斯, 俄国",
+    "example": "Russia is the largest country in the world by area.",
+    "exampleZh": "俄罗斯是世界上面积最大的国家。",
     "variants": [
       {
         "word": "Russian",
         "phonetic": "/ˈrʌʃ(ə)n/",
-        "zh": "adj. 俄国人的, 俄语的; n. 俄国人, 俄语"
+        "phoneticUs": "/ˈrʌʃ(ə)n/",
+        "zh": "adj. 俄罗斯的, 俄国的, 俄语的; n. 俄罗斯人, 俄语"
       }
     ]
   },
@@ -5073,7 +6731,10 @@ window.ZK_WORDS = [
     "word": "extreme",
     "note": "",
     "phonetic": "/ɪkˈstriːm/",
-    "zh": "adj. 极大的，极度的, 极端的，严重的, 过分的，偏激的, 尽头的，末端的, 极限的，从事极限运动的; n. （观点或行为方式的）极端, （事物的）极度, 端顶，端词"
+    "phoneticUs": "/ɪkˈstriːm/",
+    "zh": "adj. 极度的, 极端的, 严重的; n. 极端, 极度",
+    "example": "Be careful when you go out in such extreme weather.",
+    "exampleZh": "在这样极端的天气里出门时要小心。"
   },
   {
     "id": 500,
@@ -5081,12 +6742,16 @@ window.ZK_WORDS = [
     "word": "enjoy",
     "note": "",
     "phonetic": "/ɪnˈdʒɔɪ/",
-    "zh": "vt. 欣赏, 享受乐趣, 喜欢",
+    "phoneticUs": "/ɪnˈdʒɔɪ/",
+    "zh": "v. 享受, 欣赏, 喜爱",
+    "example": "Did you enjoy yourself at the birthday party last night?",
+    "exampleZh": "你昨晚在生日聚会上玩得开心吗？",
     "variants": [
       {
         "word": "enjoyable",
         "phonetic": "/ɪnˈdʒɔɪəb(ə)l/",
-        "zh": "adj. 愉快的, 有趣的"
+        "phoneticUs": "/ɪnˈdʒɔɪəb(ə)l/",
+        "zh": "adj. 令人愉快的, 有乐趣的"
       }
     ]
   },
@@ -5095,13 +6760,17 @@ window.ZK_WORDS = [
     "group": 11,
     "word": "general",
     "note": "",
-    "phonetic": "/ˈdʒenər(ə)l/",
-    "zh": "adj. 大体, 笼统的, 总的",
+    "phonetic": "/ˈdʒen(ə)rəl/",
+    "phoneticUs": "/ˈdʒen(ə)rəl/",
+    "zh": "adj. 一般的, 总体的, 普遍的; n. 将军, 上将",
+    "example": "In general, the weather here is warm and pleasant.",
+    "exampleZh": "总的来说，这里的天气温暖宜人。",
     "variants": [
       {
         "word": "generally",
         "phonetic": "/ˈdʒen(ə)rəli/",
-        "zh": "adv. 笼统地，大概, 通常，普遍地"
+        "phoneticUs": "/ˈdʒen(ə)rəli/",
+        "zh": "adv. 通常, 普遍地, 大概"
       }
     ]
   },
@@ -5111,7 +6780,10 @@ window.ZK_WORDS = [
     "word": "lab",
     "note": "= laboratory",
     "phonetic": "/læb/",
-    "zh": "n. 实验室"
+    "phoneticUs": "/læb/",
+    "zh": "n. 实验室, 实验课",
+    "example": "Our chemistry teacher showed us an experiment in the lab.",
+    "exampleZh": "我们的化学老师在实验室里给我们演示了一个实验。"
   },
   {
     "id": 503,
@@ -5119,7 +6791,10 @@ window.ZK_WORDS = [
     "word": "navigation",
     "note": "",
     "phonetic": "/ˌnævɪˈɡeɪʃ(ə)n/",
-    "zh": "n. 导航, 航行，航海, 航运，水上运输, 浏览，访问, 领航术，航海术, 内河水道（尤指运河）"
+    "phoneticUs": "/ˌnævɪˈɡeɪʃən/",
+    "zh": "n. 导航, 航行, 航海",
+    "example": "Drivers often use a navigation app to find the best route.",
+    "exampleZh": "司机们经常使用导航软件来寻找最佳路线。"
   },
   {
     "id": 504,
@@ -5127,17 +6802,22 @@ window.ZK_WORDS = [
     "word": "nation",
     "note": "",
     "phonetic": "/ˈneɪʃ(ə)n/",
-    "zh": "n. 民族, 国家",
+    "phoneticUs": "/ˈneɪʃ(ə)n/",
+    "zh": "n. 国家, 民族, 国民",
+    "example": "The whole nation celebrated the victory of the sports team.",
+    "exampleZh": "全国人民都在庆祝这支运动队的胜利。",
     "variants": [
       {
         "word": "national",
-        "phonetic": "/ˈnæʃən(ə)l/",
+        "phonetic": "/ˈnæʃ(ə)nəl/",
+        "phoneticUs": "/ˈnæʃ(ə)nəl/",
         "zh": "adj. 国家的, 全国性的, 民族的"
       },
       {
         "word": "international",
-        "phonetic": "/ɪntəˈnæʃən(ə)l/",
-        "zh": "adj. 国际的"
+        "phonetic": "/ˌɪntəˈnæʃ(ə)nəl/",
+        "phoneticUs": "/ˌɪntərˈnæʃ(ə)nəl/",
+        "zh": "adj. 国际的, 国际上的"
       }
     ]
   },
@@ -5147,15 +6827,21 @@ window.ZK_WORDS = [
     "word": "engine",
     "note": "",
     "phonetic": "/ˈendʒɪn/",
-    "zh": "n. 发动机，引擎, 机车，火车头, 专用装备，器械, 工具，手段, 驱动力，推动力"
+    "phoneticUs": "/ˈendʒɪn/",
+    "zh": "n. 发动机, 引擎, 火车头",
+    "example": "Something is wrong with the car engine, so it won't start.",
+    "exampleZh": "汽车发动机出了点问题，所以发动不起来了。"
   },
   {
     "id": 506,
     "group": 11,
     "word": "prediction",
     "note": "",
-    "phonetic": "/prɪˈdɪkʃn/",
-    "zh": "n. 预言,  预料,  预报"
+    "phonetic": "/prɪˈdɪkʃ(ə)n/",
+    "phoneticUs": "/prɪˈdɪkʃn/",
+    "zh": "n. 预言, 预测, 预报",
+    "example": "His prediction about the basketball match came true at last.",
+    "exampleZh": "他对这场篮球赛的预测最终成真了。"
   },
   {
     "id": 507,
@@ -5163,17 +6849,22 @@ window.ZK_WORDS = [
     "word": "little",
     "note": "less, least",
     "phonetic": "/ˈlɪt(ə)l/",
-    "zh": "adj. 小的, 少的; adv. 很少地, 稍许; n. 没有多少",
+    "phoneticUs": "/ˈlɪt(ə)l/",
+    "zh": "adj. 小的, 少的, 年幼的; adv. 很少地, 几乎不; pron. 一点儿, 少许",
+    "example": "There is only a little milk left in the fridge.",
+    "exampleZh": "冰箱里只剩下一点儿牛奶了。",
     "variants": [
       {
         "word": "less",
         "phonetic": "/les/",
-        "zh": "adj. / adv. 少于, 小于"
+        "phoneticUs": "/les/",
+        "zh": "adj. 更少的, 较小的; adv. 更少地, 较少地; prep. 减去"
       },
       {
         "word": "least",
         "phonetic": "/liːst/",
-        "zh": "n. 最少, 最少量"
+        "phoneticUs": "/liːst/",
+        "zh": "adj. 最少的, 最小的; adv. 最少, 至少; pron. 最少量"
       }
     ]
   },
@@ -5183,7 +6874,10 @@ window.ZK_WORDS = [
     "word": "express",
     "note": "",
     "phonetic": "/ɪkˈspres/",
-    "zh": "vt. 表达, 表示, 表情; n. 快车, 特快专递"
+    "phoneticUs": "/ɪkˈspres/",
+    "zh": "v. 表达, 表示, 表现; n. 快车, 快递; adj. 特快的, 明确的",
+    "example": "Words cannot express how thankful I am for your help.",
+    "exampleZh": "言语无法表达我对你帮助的感激之情。"
   },
   {
     "id": 509,
@@ -5191,7 +6885,10 @@ window.ZK_WORDS = [
     "word": "per",
     "note": "",
     "phonetic": "/pə(r)/",
-    "zh": "prep. 每，每一, 按照，根据, <古>经, （纹章）依……的方向; adv. 每，每个; abbr. 人（person）, 时期（period）"
+    "phoneticUs": "/pər/",
+    "zh": "prep. 每, 每一, 按照, 根据",
+    "example": "The train runs at a speed of 200 kilometers per hour.",
+    "exampleZh": "这列火车以每小时两百公里的速度行驶。"
   },
   {
     "id": 510,
@@ -5199,7 +6896,10 @@ window.ZK_WORDS = [
     "word": "steal",
     "note": "stole, stolen",
     "phonetic": "/stiːl/",
-    "zh": "vt. 偷, 窃取"
+    "phoneticUs": "/stiːl/",
+    "zh": "v. 偷, 窃取, 剽窃",
+    "example": "Someone tried to steal my bike outside the supermarket yesterday.",
+    "exampleZh": "昨天有人试图在超市外面偷我的自行车。"
   },
   {
     "id": 511,
@@ -5207,15 +6907,21 @@ window.ZK_WORDS = [
     "word": "medium",
     "note": "",
     "phonetic": "/ˈmiːdiəm/",
-    "zh": "n. 媒介; adj. 中等的"
+    "phoneticUs": "/ˈmiːdiəm/",
+    "zh": "n. 媒介, 媒体, 方法; adj. 中等的, 适中的",
+    "example": "I would like a medium cup of orange juice, please.",
+    "exampleZh": "请给我一杯中杯的橙汁。"
   },
   {
     "id": 512,
     "group": 11,
     "word": "wallet",
     "note": "",
-    "phonetic": "/ˈwɔlɪt/",
-    "zh": "n. (放钱, 证件等的)皮夹"
+    "phonetic": "/ˈwɒlɪt/",
+    "phoneticUs": "/ˈwɑːlɪt/",
+    "zh": "n. 钱包, 皮夹",
+    "example": "He lost his wallet with all his ID cards inside.",
+    "exampleZh": "他弄丢了钱包，里面装着他所有的身份证件。"
   },
   {
     "id": 513,
@@ -5223,7 +6929,10 @@ window.ZK_WORDS = [
     "word": "boss",
     "note": "",
     "phonetic": "/bɒs/",
-    "zh": "n. 老板, 首领, 工头; v. 指挥, 调遣, 当…的领导"
+    "phoneticUs": "/bɔːs/",
+    "zh": "n. 老板, 上司, 领班; v. 指挥, 发号施令",
+    "example": "My dad's boss praised him for finishing the project early.",
+    "exampleZh": "我爸爸的老板表扬了他提前完成项目。"
   },
   {
     "id": 514,
@@ -5231,25 +6940,33 @@ window.ZK_WORDS = [
     "word": "evaluate",
     "note": "",
     "phonetic": "/ɪˈvæljueɪt/",
-    "zh": "v. 评价, 评估"
+    "phoneticUs": "/ɪˈvæljueɪt/",
+    "zh": "v. 评价, 评估, 估计",
+    "example": "Teachers use different tests to evaluate their students' learning progress.",
+    "exampleZh": "老师们用不同的测验来评估学生的学习进度。"
   },
   {
     "id": 515,
     "group": 11,
     "word": "France",
     "note": "",
-    "phonetic": "/fræns/",
+    "phonetic": "/frɑːns/",
+    "phoneticUs": "/fræns/",
     "zh": "n. 法国",
+    "example": "Paris is the capital city of France and very famous.",
+    "exampleZh": "巴黎是法国的首都，非常著名。",
     "variants": [
       {
         "word": "French",
         "phonetic": "/frentʃ/",
-        "zh": "n. 法语; adj. 法国的, 法国人的, 法语的"
+        "phoneticUs": "/frentʃ/",
+        "zh": "adj. 法国的, 法国人的, 法语的; n. 法语, 法国人"
       },
       {
         "word": "Frenchman",
         "phonetic": "/ˈfrentʃmən/",
-        "zh": "n. 法国人（男）"
+        "phoneticUs": "/ˈfrentʃmən/",
+        "zh": "n. 法国人, 法国男人"
       }
     ]
   },
@@ -5259,7 +6976,10 @@ window.ZK_WORDS = [
     "word": "purple",
     "note": "",
     "phonetic": "/ˈpɜːp(ə)l/",
-    "zh": "n. / adj. 紫色"
+    "phoneticUs": "/ˈpɜːrp(ə)l/",
+    "zh": "adj. 紫色的; n. 紫色",
+    "example": "She bought a pretty purple dress for the school party.",
+    "exampleZh": "她为学校派对买了一条漂亮的紫色连衣裙。"
   },
   {
     "id": 517,
@@ -5267,7 +6987,10 @@ window.ZK_WORDS = [
     "word": "ashamed",
     "note": "",
     "phonetic": "/əˈʃeɪmd/",
-    "zh": "adj. 感到羞愧，感到羞耻, 羞于（做某事）"
+    "phoneticUs": "/əˈʃeɪmd/",
+    "zh": "adj. 感到羞愧的, 羞耻的, 羞于……的",
+    "example": "He felt deeply ashamed of lying to his best friend.",
+    "exampleZh": "他对向自己最好的朋友撒谎感到十分羞愧。"
   },
   {
     "id": 518,
@@ -5275,12 +6998,16 @@ window.ZK_WORDS = [
     "word": "fun",
     "note": "",
     "phonetic": "/fʌn/",
-    "zh": "n. 有趣的事, 娱乐, 玩笑",
+    "phoneticUs": "/fʌn/",
+    "zh": "n. 乐趣, 娱乐, 玩笑; adj. 有趣的, 令人愉快的",
+    "example": "We had great fun playing games together on the beach.",
+    "exampleZh": "我们在海滩上一起玩游戏玩得非常开心。",
     "variants": [
       {
         "word": "funny",
-        "phonetic": "/ˈfʌnɪ/",
-        "zh": "adj. 有趣的, 滑稽可笑的"
+        "phonetic": "/ˈfʌni/",
+        "phoneticUs": "/ˈfʌni/",
+        "zh": "adj. 滑稽的, 有趣的, 古怪的"
       }
     ]
   },
@@ -5290,7 +7017,10 @@ window.ZK_WORDS = [
     "word": "reach",
     "note": "",
     "phonetic": "/riːtʃ/",
-    "zh": "v. 到达, 伸手(脚)够到"
+    "phoneticUs": "/riːtʃ/",
+    "zh": "v. 到达, 抵达, 达到, 伸手够到; n. 伸手可及的距离, 范围",
+    "example": "We finally reached the top of the mountain before noon.",
+    "exampleZh": "我们终于在中午前到达了山顶。"
   },
   {
     "id": 520,
@@ -5298,12 +7028,16 @@ window.ZK_WORDS = [
     "word": "day",
     "note": "",
     "phonetic": "/deɪ/",
-    "zh": "n. （一）天, （一）日, 白天",
+    "phoneticUs": "/deɪ/",
+    "zh": "n. 一天, 白天, 日子, 时代",
+    "example": "Have a nice day at school and see you tonight.",
+    "exampleZh": "祝你在学校度过愉快的一天，晚上见。",
     "variants": [
       {
         "word": "daily",
-        "phonetic": "/ˈdeɪlɪ/",
-        "zh": "adj. 每日的, 日常的; adv. 每天; n. 日报"
+        "phonetic": "/ˈdeɪli/",
+        "phoneticUs": "/ˈdeɪli/",
+        "zh": "adj. 每日的, 日常的; adv. 每天, 每日; n. 日报"
       }
     ]
   },
@@ -5313,7 +7047,10 @@ window.ZK_WORDS = [
     "word": "charge",
     "note": "",
     "phonetic": "/tʃɑːdʒ/",
-    "zh": "v. 充电, 使……承担责任，赋予……责任, 控告，指控, （公开）指责，责备, 进攻，冲锋, 把……记在账上, 要价，收费（金额）; n. 电量，电荷, 炸药量, 掌管，照管, 费用，价钱, 控告，指控, （书面或口头的）指责，批评, 需要照管的人, 命令，指示; 【名】 （Charge）（英）查奇，（法）沙尔热（人名）"
+    "phoneticUs": "/tʃɑːrdʒ/",
+    "zh": "v. 充电, 收费, 控告, 冲锋; n. 费用, 电荷, 掌管, 指控",
+    "example": "Don't forget to charge your phone before we leave home.",
+    "exampleZh": "我们出门前别忘了给你的手机充电。"
   },
   {
     "id": 522,
@@ -5321,7 +7058,10 @@ window.ZK_WORDS = [
     "word": "trip",
     "note": "",
     "phonetic": "/trɪp/",
-    "zh": "n. 旅行, 旅程"
+    "phoneticUs": "/trɪp/",
+    "zh": "n. 旅行, 旅程, 出行; v. 绊, 绊倒",
+    "example": "We are planning a family trip to Beijing next month.",
+    "exampleZh": "我们正计划下个月全家去北京旅行。"
   },
   {
     "id": 523,
@@ -5329,7 +7069,10 @@ window.ZK_WORDS = [
     "word": "remain",
     "note": "",
     "phonetic": "/rɪˈmeɪn/",
-    "zh": "vt. 余下, 留下; vi. 保持, 仍是"
+    "phoneticUs": "/rɪˈmeɪn/",
+    "zh": "v. 保持, 仍是, 留下, 剩余",
+    "example": "Please remain seated until the plane comes to a stop.",
+    "exampleZh": "在飞机停稳之前，请保持就座。"
   },
   {
     "id": 524,
@@ -5337,7 +7080,10 @@ window.ZK_WORDS = [
     "word": "occupy",
     "note": "",
     "phonetic": "/ˈɒkjupaɪ/",
-    "zh": "v. 占据, 占领"
+    "phoneticUs": "/ˈɑːkjupaɪ/",
+    "zh": "v. 占据, 占领, 使忙于, 居住",
+    "example": "Reading and sports occupy most of my free time now.",
+    "exampleZh": "现在阅读和运动占据了我大部分的空闲时间。"
   },
   {
     "id": 525,
@@ -5345,23 +7091,32 @@ window.ZK_WORDS = [
     "word": "group",
     "note": "",
     "phonetic": "/ɡruːp/",
-    "zh": "n. 组, 群"
+    "phoneticUs": "/ɡruːp/",
+    "zh": "n. 组, 群, 团体; v. 聚集, 分类",
+    "example": "The students worked in a group to finish the poster.",
+    "exampleZh": "学生们分组合作完成了这张海报。"
   },
   {
     "id": 526,
     "group": 11,
     "word": "bottle",
     "note": "",
-    "phonetic": "/ˈbɔt(ə)l/",
-    "zh": "n. 瓶子"
+    "phonetic": "/ˈbɒt(ə)l/",
+    "phoneticUs": "/ˈbɑːt(ə)l/",
+    "zh": "n. 瓶子, 一瓶的量; v. 装瓶",
+    "example": "Remember to bring a bottle of water for the hike.",
+    "exampleZh": "记得带一瓶水去徒步。"
   },
   {
     "id": 527,
     "group": 11,
     "word": "pity",
     "note": "",
-    "phonetic": "/ˈpɪtɪ/",
-    "zh": "n. 怜悯, 同情"
+    "phonetic": "/ˈpɪti/",
+    "phoneticUs": "/ˈpɪti/",
+    "zh": "n. 怜悯, 同情, 遗憾的事; v. 同情, 怜悯",
+    "example": "It is a great pity that you missed the concert.",
+    "exampleZh": "真遗憾你错过了那场音乐会。"
   },
   {
     "id": 528,
@@ -5369,7 +7124,10 @@ window.ZK_WORDS = [
     "word": "effectively",
     "note": "",
     "phonetic": "/ɪˈfektɪvli/",
-    "zh": "adv. 有效地, 实际上"
+    "phoneticUs": "/ɪˈfektɪvli/",
+    "zh": "adv. 有效地, 实际上",
+    "example": "Taking notes in class helps you review more effectively later.",
+    "exampleZh": "在课堂上做笔记有助于你之后更有效地复习。"
   },
   {
     "id": 529,
@@ -5377,12 +7135,16 @@ window.ZK_WORDS = [
     "word": "begin",
     "note": "began, begun",
     "phonetic": "/bɪˈɡɪn/",
-    "zh": "v. 开始, 着手",
+    "phoneticUs": "/bɪˈɡɪn/",
+    "zh": "v. 开始, 着手, 起始",
+    "example": "Our English class will begin at eight o'clock tomorrow morning.",
+    "exampleZh": "我们的英语课明天早上八点开始。",
     "variants": [
       {
         "word": "beginning",
         "phonetic": "/bɪˈɡɪnɪŋ/",
-        "zh": "n. 开始, 开端"
+        "phoneticUs": "/bɪˈɡɪnɪŋ/",
+        "zh": "n. 开始, 开端, 初期"
       }
     ]
   },
@@ -5391,8 +7153,11 @@ window.ZK_WORDS = [
     "group": 11,
     "word": "side",
     "note": "",
-    "phonetic": "/said/",
-    "zh": "n. 边, 旁边, 面, 侧面"
+    "phonetic": "/saɪd/",
+    "phoneticUs": "/saɪd/",
+    "zh": "n. 边, 旁边, 侧面, 方面",
+    "example": "There are tall green trees on both sides of the road.",
+    "exampleZh": "马路两边种着高大的绿树。"
   },
   {
     "id": 531,
@@ -5400,15 +7165,21 @@ window.ZK_WORDS = [
     "word": "gain",
     "note": "",
     "phonetic": "/ɡeɪn/",
-    "zh": "v. 获得，赢得, 受益, 增加，增长, （经过努力）到达, （钟表）走快, 持球前进，推进（一段距离）,  n..."
+    "phoneticUs": "/ɡeɪn/",
+    "zh": "v. 获得, 赢得, 增加, 受益; n. 获得, 增长, 好处",
+    "example": "You will gain a lot of useful experience from volunteering.",
+    "exampleZh": "参加志愿活动会让你获得很多有用的经验。"
   },
   {
     "id": 532,
     "group": 11,
     "word": "virtual",
     "note": "",
-    "phonetic": "/ˈvɜːrtʃuəl/",
-    "zh": "adj. 虚拟的, 事实上的"
+    "phonetic": "/ˈvɜːtʃuəl/",
+    "phoneticUs": "/ˈvɜːrtʃuəl/",
+    "zh": "adj. 虚拟的, 模拟的, 实质上的",
+    "example": "Students can visit the museum online through a virtual tour.",
+    "exampleZh": "学生们可以通过虚拟游览在网上参观博物馆。"
   },
   {
     "id": 533,
@@ -5416,31 +7187,43 @@ window.ZK_WORDS = [
     "word": "nothing",
     "note": "",
     "phonetic": "/ˈnʌθɪŋ/",
-    "zh": "n. 没有东西, 没有什么"
+    "phoneticUs": "/ˈnʌθɪŋ/",
+    "zh": "pron. 没有什么, 没有东西; adv. 毫不, 并不",
+    "example": "I checked the box carefully, but there was nothing inside.",
+    "exampleZh": "我仔细检查了盒子，但里面什么也没有。"
   },
   {
     "id": 534,
     "group": 11,
     "word": "video",
     "note": "",
-    "phonetic": "/ˈvɪdɪəʊ/",
-    "zh": "n. 录像, 视频"
+    "phonetic": "/ˈvɪdiəʊ/",
+    "phoneticUs": "/ˈvɪdioʊ/",
+    "zh": "n. 视频, 录像, 录像带; v. 拍摄, 录下",
+    "example": "She made a short video to record her school life.",
+    "exampleZh": "她拍了一段短视频来记录自己的校园生活。"
   },
   {
     "id": 535,
     "group": 11,
     "word": "silly",
     "note": "",
-    "phonetic": "/ˈsili/",
-    "zh": "adj. 傻的, 愚蠢的"
+    "phonetic": "/ˈsɪlɪ/",
+    "phoneticUs": "/ˈsɪli/",
+    "zh": "adj. 傻的, 愚蠢的, 糊涂的",
+    "example": "Don't feel bad about making such a silly mistake today.",
+    "exampleZh": "别因为今天犯了这么个愚蠢的错误而难过。"
   },
   {
     "id": 536,
     "group": 11,
     "word": "condition",
     "note": "",
-    "phonetic": "/kənˈdɪʃ(ə)n/",
-    "zh": "n. 条件, 情况, 环境, 身份; v. 决定, 使适应, 使健康, 以…为条件"
+    "phonetic": "/kənˈdɪʃn/",
+    "phoneticUs": "/kənˈdɪʃ(ə)n/",
+    "zh": "n. 条件, 状况, 环境, 疾病; v. 训练, 控制, 使适应",
+    "example": "The old bike is still in very good condition now.",
+    "exampleZh": "这辆旧自行车现在状况仍然很好。"
   },
   {
     "id": 537,
@@ -5448,12 +7231,16 @@ window.ZK_WORDS = [
     "word": "grow",
     "note": "grew, grown",
     "phonetic": "/ɡrəʊ/",
-    "zh": "v. 生长, 发育, 种植, 变成",
+    "phoneticUs": "/ɡroʊ/",
+    "zh": "v. 生长, 长大, 种植, 逐渐变得",
+    "example": "My grandparents grow fresh tomatoes and carrots in their garden.",
+    "exampleZh": "我爷爷奶奶在他们的菜园里种新鲜的西红柿和胡萝卜。",
     "variants": [
       {
         "word": "growth",
         "phonetic": "/ɡrəʊθ/",
-        "zh": "n. 生长, 增长"
+        "phoneticUs": "/ɡroʊθ/",
+        "zh": "n. 生长, 成长, 增长"
       }
     ]
   },
@@ -5462,8 +7249,11 @@ window.ZK_WORDS = [
     "group": 11,
     "word": "drop",
     "note": "",
-    "phonetic": "/drɔp/",
-    "zh": "n. 滴; v. 掉下, 落下, 投递, 放弃"
+    "phonetic": "/drɒp/",
+    "phoneticUs": "/drɑːp/",
+    "zh": "v. 落下, 掉下, 放弃, 下降; n. 滴, 下降, 少量",
+    "example": "Be careful not to drop that glass on the floor.",
+    "exampleZh": "小心别把那个玻璃杯掉在地上。"
   },
   {
     "id": 539,
@@ -5471,7 +7261,10 @@ window.ZK_WORDS = [
     "word": "check",
     "note": "",
     "phonetic": "/tʃek/",
-    "zh": "n. 检查, 批改; vt. 校对, 核对, 检查, 批改"
+    "phoneticUs": "/tʃek/",
+    "zh": "v. 检查, 核对, 查看, 托运; n. 检查, 账单, 支票",
+    "example": "Always check your answers carefully before handing in the paper.",
+    "exampleZh": "交卷前一定要仔细检查你的答案。"
   },
   {
     "id": 540,
@@ -5479,7 +7272,10 @@ window.ZK_WORDS = [
     "word": "hour",
     "note": "",
     "phonetic": "/ˈaʊə(r)/",
-    "zh": "n. 小时"
+    "phoneticUs": "/ˈaʊər/",
+    "zh": "n. 小时, 钟头, 固定时间",
+    "example": "It takes me half an hour to walk to school.",
+    "exampleZh": "我步行去学校需要半个小时。"
   },
   {
     "id": 541,
@@ -5487,7 +7283,10 @@ window.ZK_WORDS = [
     "word": "fill",
     "note": "",
     "phonetic": "/fɪl/",
-    "zh": "vt. 填空, 装满"
+    "phoneticUs": "/fɪl/",
+    "zh": "v. 装满, 充满, 填满, 填补",
+    "example": "Please fill this empty bottle with some clean drinking water.",
+    "exampleZh": "请把这个空瓶子装满干净的饮用水。"
   },
   {
     "id": 542,
@@ -5495,20 +7294,27 @@ window.ZK_WORDS = [
     "word": "glue",
     "note": "",
     "phonetic": "/ɡluː/",
-    "zh": "n. 胶水, 凝聚力; v. 胶合，粘贴, <非正式>专注于"
+    "phoneticUs": "/ɡluː/",
+    "zh": "n. 胶水, 凝聚力; v. 胶合, 粘贴",
+    "example": "Use a little glue to stick the broken pieces together.",
+    "exampleZh": "用一点胶水把碎掉的几块粘在一起。"
   },
   {
     "id": 543,
     "group": 11,
     "word": "important",
     "note": "",
-    "phonetic": "/ɪmˈpɔːtənt/",
-    "zh": "adj. 重要的",
+    "phonetic": "/ɪmˈpɔːt(ə)nt/",
+    "phoneticUs": "/ɪmˈpɔːrt(ə)nt/",
+    "zh": "adj. 重要的, 重大的",
+    "example": "Getting enough sleep every night is very important for teenagers.",
+    "exampleZh": "每晚保持充足睡眠对青少年非常重要。",
     "variants": [
       {
         "word": "importance",
         "phonetic": "/ɪmˈpɔːtns/",
-        "zh": "n. 重要"
+        "phoneticUs": "/ɪmˈpɔrtns/",
+        "zh": "n. 重要, 重要性"
       }
     ]
   },
@@ -5518,7 +7324,10 @@ window.ZK_WORDS = [
     "word": "leaf",
     "note": "复数 leaves",
     "phonetic": "/liːf/",
-    "zh": "n. （树, 菜）叶"
+    "phoneticUs": "/liːf/",
+    "zh": "n. 叶子, 树叶, 书页",
+    "example": "Every autumn, each yellow leaf slowly falls to the ground.",
+    "exampleZh": "每年秋天，片片黄叶都会缓缓飘落到地上。"
   },
   {
     "id": 545,
@@ -5526,15 +7335,21 @@ window.ZK_WORDS = [
     "word": "pie",
     "note": "",
     "phonetic": "/paɪ/",
-    "zh": "n. 甜馅饼"
+    "phoneticUs": "/paɪ/",
+    "zh": "n. 馅饼, 派",
+    "example": "Mom baked a delicious apple pie for our family dinner.",
+    "exampleZh": "妈妈为我们家的晚餐烤了一个美味的苹果派。"
   },
   {
     "id": 546,
     "group": 11,
     "word": "downstairs",
     "note": "",
-    "phonetic": "/ˈdaʊnsteəz/",
-    "zh": "adv. 在楼下, 到楼下"
+    "phonetic": "/ˌdaʊnˈsteəz/",
+    "phoneticUs": "/ˌdaʊnˈsterz/",
+    "zh": "adv. 在楼下, 到楼下; adj. 楼下的; n. 楼下",
+    "example": "Please go downstairs and open the front door for Grandma.",
+    "exampleZh": "请下楼去给奶奶开一下前门。"
   },
   {
     "id": 547,
@@ -5542,7 +7357,10 @@ window.ZK_WORDS = [
     "word": "responsible",
     "note": "",
     "phonetic": "/rɪˈspɒnsəb(ə)l/",
-    "zh": "adj. （对某人、某事）负责的, （对事故、错误、罪行等）负有责任的，应承担责任的, （工作或职位）重要的，责任重大的, 可靠的，负责任的"
+    "phoneticUs": "/rɪˈspɑːnsəb(ə)l/",
+    "zh": "adj. 负责的, 承担责任的, 可靠的",
+    "example": "Everyone should be responsible for protecting our natural environment.",
+    "exampleZh": "每个人都应该为保护自然环境承担责任。"
   },
   {
     "id": 548,
@@ -5550,7 +7368,10 @@ window.ZK_WORDS = [
     "word": "classroom",
     "note": "",
     "phonetic": "/ˈklɑːsruːm/",
-    "zh": "n. 教室"
+    "phoneticUs": "/ˈklæsruːm/",
+    "zh": "n. 教室, 课堂",
+    "example": "Our classroom is bright, clean, and full of green plants.",
+    "exampleZh": "我们的教室明亮整洁，摆满了绿色植物。"
   },
   {
     "id": 549,
@@ -5558,15 +7379,21 @@ window.ZK_WORDS = [
     "word": "wolf",
     "note": "复数 wolves",
     "phonetic": "/wʊlf/",
-    "zh": "n. 狼"
+    "phoneticUs": "/wʊlf/",
+    "zh": "n. 狼; v. 狼吞虎咽地吃",
+    "example": "We heard a hungry wolf howling in the forest far away.",
+    "exampleZh": "我们听到远处森林里有一只饥饿的狼在嚎叫。"
   },
   {
     "id": 550,
     "group": 11,
     "word": "university",
     "note": "",
-    "phonetic": "/juːnɪˈvɜːsɪtɪ/",
-    "zh": "n. 大学"
+    "phonetic": "/ˌjuːnɪˈvɜːsəti/",
+    "phoneticUs": "/ˌjuːnɪˈvɜːrsəti/",
+    "zh": "n. 大学, 综合性大学",
+    "example": "My sister hopes to study medicine at a top university.",
+    "exampleZh": "我姐姐希望在一所顶尖大学学习医学。"
   },
   {
     "id": 551,
@@ -5574,7 +7401,10 @@ window.ZK_WORDS = [
     "word": "escape",
     "note": "",
     "phonetic": "/ɪˈskeɪp/",
-    "zh": "n. / vi. 逃跑, 逃脱"
+    "phoneticUs": "/ɪˈskeɪp/",
+    "zh": "v. 逃跑, 逃脱, 避开; n. 逃跑, 逃脱, 退出键",
+    "example": "The little bird managed to escape from the open cage.",
+    "exampleZh": "那只小鸟设法从敞开的笼子里逃了出来。"
   },
   {
     "id": 552,
@@ -5582,7 +7412,10 @@ window.ZK_WORDS = [
     "word": "month",
     "note": "",
     "phonetic": "/mʌnθ/",
-    "zh": "n. 月, 月份"
+    "phoneticUs": "/mʌnθ/",
+    "zh": "n. 月, 月份",
+    "example": "July is usually the hottest month of the whole year.",
+    "exampleZh": "七月通常是一整年中最热的月份。"
   },
   {
     "id": 553,
@@ -5590,15 +7423,21 @@ window.ZK_WORDS = [
     "word": "bright",
     "note": "",
     "phonetic": "/braɪt/",
-    "zh": "adj. 明亮的, 聪明的"
+    "phoneticUs": "/braɪt/",
+    "zh": "adj. 明亮的, 鲜艳的, 聪明的, 光明的; adv. 明亮地",
+    "example": "The sun is shining bright in the clear blue sky.",
+    "exampleZh": "太阳在晴朗的蓝天上明亮地照耀着。"
   },
   {
     "id": 554,
     "group": 12,
     "word": "magazine",
     "note": "",
-    "phonetic": "/mæɡəˈziːn/",
-    "zh": "n. 杂志"
+    "phonetic": "/ˌmæɡəˈziːn/",
+    "phoneticUs": "/ˈmæɡəziːn/",
+    "zh": "n. 杂志, 期刊",
+    "example": "I enjoy reading an interesting science magazine after finishing my homework.",
+    "exampleZh": "我喜欢在做完作业后读一本有趣的科学杂志。"
   },
   {
     "id": 555,
@@ -5606,7 +7445,10 @@ window.ZK_WORDS = [
     "word": "opinion",
     "note": "",
     "phonetic": "/əˈpɪnjən/",
-    "zh": "n. 看法, 见解"
+    "phoneticUs": "/əˈpɪnjən/",
+    "zh": "n. 意见, 看法, 观点",
+    "example": "In my opinion, eating fresh fruit every day is good for us.",
+    "exampleZh": "在我看来，每天吃新鲜水果对我们有好处。"
   },
   {
     "id": 556,
@@ -5614,7 +7456,10 @@ window.ZK_WORDS = [
     "word": "wave",
     "note": "",
     "phonetic": "/weɪv/",
-    "zh": "n. （热、光、声等的）波, 波浪; v. 挥手, 挥动, 波动"
+    "phoneticUs": "/weɪv/",
+    "zh": "n. 波浪, 海浪, 挥手; v. 挥手, 挥动, 飘扬",
+    "example": "She smiled and waved goodbye to her classmates at the school gate.",
+    "exampleZh": "她微笑着在校门口向同学们挥手告别。"
   },
   {
     "id": 557,
@@ -5622,7 +7467,10 @@ window.ZK_WORDS = [
     "word": "pencil",
     "note": "",
     "phonetic": "/ˈpens(ə)l/",
-    "zh": "n. 铅笔"
+    "phoneticUs": "/ˈpens(ə)l/",
+    "zh": "n. 铅笔",
+    "example": "Please lend me a pencil because mine is broken.",
+    "exampleZh": "请借给我一支铅笔，因为我的断了。"
   },
   {
     "id": 558,
@@ -5630,7 +7478,10 @@ window.ZK_WORDS = [
     "word": "thin",
     "note": "",
     "phonetic": "/θɪn/",
-    "zh": "adj. 薄的, 瘦的, 稀的"
+    "phoneticUs": "/θɪn/",
+    "zh": "adj. 薄的, 瘦的, 稀的",
+    "example": "The ice on the river is too thin to skate on.",
+    "exampleZh": "河面上的冰太薄了，不能在上面滑冰。"
   },
   {
     "id": 559,
@@ -5638,7 +7489,10 @@ window.ZK_WORDS = [
     "word": "proverb",
     "note": "",
     "phonetic": "/ˈprɒvɜːb/",
-    "zh": "n. 谚语，格言, 典型，模范; vt. 用谚语表达"
+    "phoneticUs": "/ˈprɑːvɜːrb/",
+    "zh": "n. 谚语, 格言",
+    "example": "Practice makes perfect is a famous English proverb that encourages students.",
+    "exampleZh": "“熟能生巧”是一句激励学生的著名英语谚语。"
   },
   {
     "id": 560,
@@ -5646,7 +7500,10 @@ window.ZK_WORDS = [
     "word": "UK",
     "note": "",
     "phonetic": "/ˌjuː ˈkeɪ/",
-    "zh": "abbr. 英国, 联合王国"
+    "phoneticUs": "/ˌjuː ˈkeɪ/",
+    "zh": "abbr. 英国, 联合王国",
+    "example": "My cousin plans to study at a university in the UK next year.",
+    "exampleZh": "我表哥计划明年去英国的一所大学学习。"
   },
   {
     "id": 561,
@@ -5654,12 +7511,16 @@ window.ZK_WORDS = [
     "word": "safe",
     "note": "",
     "phonetic": "/seɪf/",
-    "zh": "adj. 安全的; n. 保险柜",
+    "phoneticUs": "/seɪf/",
+    "zh": "adj. 安全的, 平安的; n. 保险柜",
+    "example": "Remember to wear a helmet to keep yourself safe while riding a bike.",
+    "exampleZh": "骑自行车时记得戴头盔，确保自身安全。",
     "variants": [
       {
         "word": "safety",
-        "phonetic": "/ˈseɪftɪ/",
-        "zh": "n. 安全, 保险"
+        "phonetic": "/ˈseɪfti/",
+        "phoneticUs": "/ˈseɪfti/",
+        "zh": "n. 安全, 安全性"
       }
     ]
   },
@@ -5669,12 +7530,16 @@ window.ZK_WORDS = [
     "word": "photo",
     "note": "= photograph",
     "phonetic": "/ˈfəʊtəʊ/",
-    "zh": "n. 照片",
+    "phoneticUs": "/ˈfoʊtoʊ/",
+    "zh": "n. 照片, 相片",
+    "example": "Let us take a group photo in front of the teaching building.",
+    "exampleZh": "让我们在教学楼前拍一张合照吧。",
     "variants": [
       {
         "word": "photograph",
-        "phonetic": "/ˈfəʊtəʊɡrɑːf; (US) -ɡræf/",
-        "zh": "n. 照片"
+        "phonetic": "/ˈfəʊtəɡrɑːf/",
+        "phoneticUs": "/ˈfoʊtəɡræf/",
+        "zh": "n. 照片, 相片; v. 拍照, 照相"
       }
     ]
   },
@@ -5684,7 +7549,10 @@ window.ZK_WORDS = [
     "word": "reliable",
     "note": "",
     "phonetic": "/rɪˈlaɪəb(ə)l/",
-    "zh": "adj. 可靠的，可信赖的, 真实可信的，确凿的, （汽车、设备、系统等）耐用的，性能稳定的; n. 可靠的人（或物）"
+    "phoneticUs": "/rɪˈlaɪəb(ə)l/",
+    "zh": "adj. 可靠的, 可信赖的, 性能稳定的",
+    "example": "Tom is a reliable friend who always keeps his promises.",
+    "exampleZh": "汤姆是个可靠的朋友，总是信守诺言。"
   },
   {
     "id": 564,
@@ -5692,7 +7560,10 @@ window.ZK_WORDS = [
     "word": "sport",
     "note": "",
     "phonetic": "/spɔːt/",
-    "zh": "n. 体育运动, 锻炼, (复, 英)运动会"
+    "phoneticUs": "/spɔrt/",
+    "zh": "n. 体育运动, 运动会",
+    "example": "Swimming is my favorite sport in summer because it keeps me cool.",
+    "exampleZh": "游泳是我夏天最喜欢的运动，因为它能让我保持凉爽。"
   },
   {
     "id": 565,
@@ -5700,12 +7571,16 @@ window.ZK_WORDS = [
     "word": "America",
     "note": "",
     "phonetic": "/əˈmerɪkə/",
+    "phoneticUs": "/əˈmerɪkə/",
     "zh": "n. 美国, 美洲",
+    "example": "Her uncle has lived and worked in America for ten years.",
+    "exampleZh": "她叔叔已经在美国生活和工作十年了。",
     "variants": [
       {
         "word": "American",
         "phonetic": "/əˈmerɪkən/",
-        "zh": "adj. 美国的, 美国人的; n. 美国人"
+        "phoneticUs": "/əˈmerɪkən/",
+        "zh": "adj. 美国的, 美洲的, 美国人的; n. 美国人"
       }
     ]
   },
@@ -5715,20 +7590,27 @@ window.ZK_WORDS = [
     "word": "island",
     "note": "",
     "phonetic": "/ˈaɪlənd/",
-    "zh": "n. 岛"
+    "phoneticUs": "/ˈaɪlənd/",
+    "zh": "n. 岛, 岛屿",
+    "example": "We took a boat to visit a quiet island last weekend.",
+    "exampleZh": "上周末我们乘船去游览了一座安静的小岛。"
   },
   {
     "id": 567,
     "group": 12,
     "word": "Asia",
     "note": "",
-    "phonetic": "/ˈeɪʃə/",
+    "phonetic": "/ˈeɪʒə/",
+    "phoneticUs": "/ˈeɪʒə/",
     "zh": "n. 亚洲",
+    "example": "China is one of the largest countries in eastern Asia.",
+    "exampleZh": "中国是亚洲东部最大的国家之一。",
     "variants": [
       {
         "word": "Asian",
-        "phonetic": "/ˈeɪʃ(ə)n, ˈeɪʒ(ə)n/",
-        "zh": "adj. 亚洲（人）的; n. 亚洲人"
+        "phonetic": "/ˈeɪʒ(ə)n/",
+        "phoneticUs": "/ˈeɪʒ(ə)n/",
+        "zh": "adj. 亚洲的, 亚洲人的; n. 亚洲人"
       }
     ]
   },
@@ -5738,7 +7620,10 @@ window.ZK_WORDS = [
     "word": "test",
     "note": "",
     "phonetic": "/test/",
-    "zh": "vt. / n. 测试, 考查, 试验"
+    "phoneticUs": "/test/",
+    "zh": "n. 测试, 测验, 检验; v. 测试, 考查, 检验",
+    "example": "We will have an important English test this Friday morning.",
+    "exampleZh": "本周五上午我们将有一场重要的英语测验。"
   },
   {
     "id": 569,
@@ -5746,7 +7631,10 @@ window.ZK_WORDS = [
     "word": "sweep",
     "note": "swept, swept",
     "phonetic": "/swiːp/",
-    "zh": "v. 扫除, 扫"
+    "phoneticUs": "/swiːp/",
+    "zh": "v. 打扫, 扫除, 清扫",
+    "example": "It is my turn to sweep the classroom floor after school today.",
+    "exampleZh": "今天放学后轮到我打扫教室地板了。"
   },
   {
     "id": 570,
@@ -5754,15 +7642,21 @@ window.ZK_WORDS = [
     "word": "learn",
     "note": "learnt, learnt; -ed -ed",
     "phonetic": "/lɜːn/",
-    "zh": "vt. 学, 学习, 学会"
+    "phoneticUs": "/lɜːrn/",
+    "zh": "v. 学习, 学会, 得知",
+    "example": "You can learn many useful skills by practicing every single day.",
+    "exampleZh": "通过每天练习，你可以学到很多有用的技能。"
   },
   {
     "id": 571,
     "group": 12,
     "word": "somewhere",
     "note": "",
-    "phonetic": "/ˈsʌmweə/",
-    "zh": "adv. 在某处"
+    "phonetic": "/ˈsʌmweə(r)/",
+    "phoneticUs": "/ˈsʌmwer/",
+    "zh": "adv. 在某处, 到某处",
+    "example": "I left my keys somewhere in the living room this morning.",
+    "exampleZh": "今天早上我把钥匙落在客厅的某个地方了。"
   },
   {
     "id": 572,
@@ -5770,7 +7664,10 @@ window.ZK_WORDS = [
     "word": "computer",
     "note": "",
     "phonetic": "/kəmˈpjuːtə(r)/",
-    "zh": "n. 电子计算机"
+    "phoneticUs": "/kəmˈpjuːtər/",
+    "zh": "n. 电脑, 电子计算机",
+    "example": "My father uses his computer to write reports and check emails.",
+    "exampleZh": "我爸爸用电脑写报告和查收电子邮件。"
   },
   {
     "id": 573,
@@ -5778,7 +7675,10 @@ window.ZK_WORDS = [
     "word": "drown",
     "note": "",
     "phonetic": "/draʊn/",
-    "zh": "v. （声音）压过，盖过, 沉浸于，淹没于, （使）淹死; 【名】 （Drown）（英）德朗（人名）"
+    "phoneticUs": "/draʊn/",
+    "zh": "v. 淹死, 溺水, 淹没",
+    "example": "Never swim in a deep river alone, or you might drown.",
+    "exampleZh": "千万不要独自在深河里游泳，否则可能会溺水。"
   },
   {
     "id": 574,
@@ -5786,7 +7686,10 @@ window.ZK_WORDS = [
     "word": "ago",
     "note": "",
     "phonetic": "/əˈɡəʊ/",
-    "zh": "adv. 以前"
+    "phoneticUs": "/əˈɡoʊ/",
+    "zh": "adv. 以前, 从前",
+    "example": "Our family moved to this city about five years ago.",
+    "exampleZh": "我们家大约五年前搬到了这座城市。"
   },
   {
     "id": 575,
@@ -5794,7 +7697,10 @@ window.ZK_WORDS = [
     "word": "pride",
     "note": "",
     "phonetic": "/praɪd/",
-    "zh": "n. 自豪, 骄傲"
+    "phoneticUs": "/praɪd/",
+    "zh": "n. 自豪, 骄傲, 自尊",
+    "example": "Her parents watched her win the race with great pride.",
+    "exampleZh": "她的父母满怀自豪地看着她赢得了比赛。"
   },
   {
     "id": 576,
@@ -5802,7 +7708,10 @@ window.ZK_WORDS = [
     "word": "serve",
     "note": "",
     "phonetic": "/sɜːv/",
-    "zh": "vt. 招待（顾客等）, 服务"
+    "phoneticUs": "/sɜːrv/",
+    "zh": "v. 服务, 招待, 端上",
+    "example": "The waiters in this restaurant always serve customers with warm smiles.",
+    "exampleZh": "这家餐厅的服务员总是面带热情的微笑招待顾客。"
   },
   {
     "id": 577,
@@ -5810,7 +7719,10 @@ window.ZK_WORDS = [
     "word": "cause",
     "note": "",
     "phonetic": "/kɔːz/",
-    "zh": "n. 原因, 起因; vt. 促使, 引起, 使发生"
+    "phoneticUs": "/kɔːz/",
+    "zh": "n. 原因, 起因, 事业; v. 引起, 造成, 使发生",
+    "example": "Careless driving can easily cause serious accidents on rainy days.",
+    "exampleZh": "雨天粗心驾驶很容易引发严重的交通事故。"
   },
   {
     "id": 578,
@@ -5818,7 +7730,10 @@ window.ZK_WORDS = [
     "word": "generous",
     "note": "",
     "phonetic": "/ˈdʒenərəs/",
-    "zh": "adj. 慷慨大方的"
+    "phoneticUs": "/ˈdʒenərəs/",
+    "zh": "adj. 慷慨的, 大方的, 宽宏大量的",
+    "example": "It was very generous of him to share his lunch with me.",
+    "exampleZh": "他把午饭分给我吃，真是太慷慨了。"
   },
   {
     "id": 579,
@@ -5826,15 +7741,21 @@ window.ZK_WORDS = [
     "word": "must",
     "note": "",
     "phonetic": "/mʌst/",
-    "zh": "v. 必须, 应当, 必定是"
+    "phoneticUs": "/mʌst/",
+    "zh": "v. 必须, 应当, 一定",
+    "example": "All students must arrive at the school library before eight o'clock.",
+    "exampleZh": "所有学生必须在八点前到达学校图书馆。"
   },
   {
     "id": 580,
     "group": 12,
     "word": "industry",
     "note": "",
-    "phonetic": "/ˈɪndəstrɪ/",
-    "zh": "n. 产业, 工业, 勤勉"
+    "phonetic": "/ˈɪndəstri/",
+    "phoneticUs": "/ˈɪndəstri/",
+    "zh": "n. 工业, 产业, 行业",
+    "example": "The local tourism industry has developed rapidly over the past decade.",
+    "exampleZh": "当地的旅游业在过去十年里发展迅速。"
   },
   {
     "id": 581,
@@ -5842,7 +7763,10 @@ window.ZK_WORDS = [
     "word": "print",
     "note": "",
     "phonetic": "/prɪnt/",
-    "zh": "vt. 印刷"
+    "phoneticUs": "/prɪnt/",
+    "zh": "v. 印刷, 打印, 出版; n. 印刷品, 印记",
+    "example": "Could you help me print out this application form right now?",
+    "exampleZh": "你现在能帮我把这份申请表打印出来吗？"
   },
   {
     "id": 582,
@@ -5850,7 +7774,10 @@ window.ZK_WORDS = [
     "word": "stomachache",
     "note": "",
     "phonetic": "/ˈstʌməkeɪk/",
-    "zh": "n. 胃疼"
+    "phoneticUs": "/ˈstʌməkˌeɪk/",
+    "zh": "n. 胃痛, 肚子痛",
+    "example": "He ate too much ice cream and got a terrible stomachache.",
+    "exampleZh": "他吃了太多冰淇淋，结果胃痛得厉害。"
   },
   {
     "id": 583,
@@ -5858,7 +7785,10 @@ window.ZK_WORDS = [
     "word": "end",
     "note": "",
     "phonetic": "/end/",
-    "zh": "n. 末尾, 终点, 结束; v. 结束, 终止"
+    "phoneticUs": "/end/",
+    "zh": "n. 末尾, 终点, 结束; v. 结束, 终止",
+    "example": "The exciting football match came to an end at five o'clock.",
+    "exampleZh": "这场激动人心的足球比赛在五点钟结束了。"
   },
   {
     "id": 584,
@@ -5866,12 +7796,16 @@ window.ZK_WORDS = [
     "word": "win",
     "note": "won, won",
     "phonetic": "/wɪn/",
-    "zh": "n. 获胜, 赢得",
+    "phoneticUs": "/wɪn/",
+    "zh": "v. 赢, 获胜, 赢得; n. 胜利, 获胜",
+    "example": "Our school basketball team worked hard to win the final game.",
+    "exampleZh": "我们校篮球队努力拼搏，赢得了决赛。",
     "variants": [
       {
         "word": "winner",
         "phonetic": "/ˈwɪnə(r)/",
-        "zh": "n. 获胜者"
+        "phoneticUs": "/ˈwɪnər/",
+        "zh": "n. 获胜者, 优胜者"
       }
     ]
   },
@@ -5881,15 +7815,21 @@ window.ZK_WORDS = [
     "word": "fry",
     "note": "",
     "phonetic": "/fraɪ/",
-    "zh": "vt. 用油煎, 用油炸"
+    "phoneticUs": "/fraɪ/",
+    "zh": "v. 油煎, 油炸",
+    "example": "My mother knows how to fry eggs quickly for breakfast.",
+    "exampleZh": "我妈妈知道怎么快速煎鸡蛋当早餐。"
   },
   {
     "id": 586,
     "group": 12,
     "word": "bottom",
     "note": "",
-    "phonetic": "/ˈbɔtəm/",
-    "zh": "n. 底部, 底"
+    "phonetic": "/ˈbɒtəm/",
+    "phoneticUs": "/ˈbɑːtəm/",
+    "zh": "n. 底部, 底, 尽头; adj. 底部的, 最下面的",
+    "example": "Please write down your full name at the bottom of the page.",
+    "exampleZh": "请把你的全名写在这一页的底部。"
   },
   {
     "id": 587,
@@ -5897,7 +7837,10 @@ window.ZK_WORDS = [
     "word": "weekday",
     "note": "",
     "phonetic": "/ˈwiːkdeɪ/",
-    "zh": "n. 平日, 工作日"
+    "phoneticUs": "/ˈwiːkdeɪ/",
+    "zh": "n. 工作日, 平日",
+    "example": "I usually get up at six thirty on every weekday morning.",
+    "exampleZh": "在每个工作日的早上，我通常六点半起床。"
   },
   {
     "id": 588,
@@ -5905,15 +7848,21 @@ window.ZK_WORDS = [
     "word": "material",
     "note": "",
     "phonetic": "/məˈtɪəriəl/",
-    "zh": "adj. 物质的， 实际的,  客观存在的,  重要的; n. 材料，原料, 素材, 布料"
+    "phoneticUs": "/məˈtɪriəl/",
+    "zh": "n. 材料, 原料, 布料; adj. 物质的, 重要的",
+    "example": "This warm coat is made of soft natural material.",
+    "exampleZh": "这件暖和的外套是由柔软的天然材料制成的。"
   },
   {
     "id": 589,
     "group": 12,
     "word": "diary",
     "note": "",
-    "phonetic": "/ˈdaɪərɪ/",
-    "zh": "n. 日记, 日记簿"
+    "phonetic": "/ˈdaɪəri/",
+    "phoneticUs": "/ˈdaɪəri/",
+    "zh": "n. 日记, 日记簿",
+    "example": "Writing a short diary in English helps improve my writing skills.",
+    "exampleZh": "用英语写简短的日记有助于提高我的写作能力。"
   },
   {
     "id": 590,
@@ -5921,7 +7870,10 @@ window.ZK_WORDS = [
     "word": "adventure",
     "note": "",
     "phonetic": "/ədˈventʃə(r)/",
-    "zh": "n. 冒险（经历），奇遇, 冒险的刺激，冒险欲, <古>生意; v. 冒险, 大胆说出, 去（某地）探险"
+    "phoneticUs": "/ədˈventʃər/",
+    "zh": "n. 冒险, 奇遇, 冒险经历; v. 冒险, 探险",
+    "example": "The young boy read a story about a wonderful island adventure.",
+    "exampleZh": "这个小男孩读了一个关于奇妙海岛冒险的故事。"
   },
   {
     "id": 591,
@@ -5929,7 +7881,10 @@ window.ZK_WORDS = [
     "word": "wall",
     "note": "",
     "phonetic": "/wɔːl/",
-    "zh": "n. 墙壁, 围墙, 似墙之物; v. 用墙围住, 围以墙; adj. 墙壁的"
+    "phoneticUs": "/wɔːl/",
+    "zh": "n. 墙, 墙壁, 围墙",
+    "example": "We hung a colorful world map on the classroom wall.",
+    "exampleZh": "我们在教室的墙上挂了一幅彩色的世界地图。"
   },
   {
     "id": 592,
@@ -5937,15 +7892,21 @@ window.ZK_WORDS = [
     "word": "bread",
     "note": "",
     "phonetic": "/bred/",
-    "zh": "n. 面包"
+    "phoneticUs": "/bred/",
+    "zh": "n. 面包",
+    "example": "I had two slices of bread and a glass of milk.",
+    "exampleZh": "我吃了两片面包，喝了一杯牛奶。"
   },
   {
     "id": 593,
     "group": 12,
     "word": "candy",
     "note": "",
-    "phonetic": "/ˈkændɪ/",
-    "zh": "n. 糖果"
+    "phonetic": "/ˈkændi/",
+    "phoneticUs": "/ˈkændi/",
+    "zh": "n. 糖果",
+    "example": "Eating too much sweet candy is bad for your teeth.",
+    "exampleZh": "吃太多甜糖果对你的牙齿不好。"
   },
   {
     "id": 594,
@@ -5953,7 +7914,10 @@ window.ZK_WORDS = [
     "word": "hold",
     "note": "held, held",
     "phonetic": "/həʊld/",
-    "zh": "vt. 拿, 抱, 握住, 举行, 进行"
+    "phoneticUs": "/hoʊld/",
+    "zh": "v. 拿, 握住, 举办, 容纳",
+    "example": "Our school will hold an autumn sports meeting next Tuesday.",
+    "exampleZh": "我们学校下周二将举办一场秋季运动会。"
   },
   {
     "id": 595,
@@ -5961,7 +7925,10 @@ window.ZK_WORDS = [
     "word": "bear",
     "note": "",
     "phonetic": "/beə(r)/",
-    "zh": "v. 承受, 负担, 承担, 忍受, 容忍; n. 熊"
+    "phoneticUs": "/ber/",
+    "zh": "v. 忍受, 承受, 承担; n. 熊",
+    "example": "We saw a big brown bear walking slowly in the zoo.",
+    "exampleZh": "我们在动物园里看到一只大棕熊正慢慢地走着。"
   },
   {
     "id": 596,
@@ -5969,7 +7936,10 @@ window.ZK_WORDS = [
     "word": "swing",
     "note": "",
     "phonetic": "/swɪŋ/",
-    "zh": "vt. 挥舞, 摆动; n. 秋千"
+    "phoneticUs": "/swɪŋ/",
+    "zh": "v. 摆动, 摇荡, 挥舞; n. 秋千, 摇摆",
+    "example": "Little children love playing on the swing in the park.",
+    "exampleZh": "小孩子们喜欢在公园里荡秋千。"
   },
   {
     "id": 597,
@@ -5977,15 +7947,21 @@ window.ZK_WORDS = [
     "word": "basketball",
     "note": "",
     "phonetic": "/ˈbɑːskɪtbɔːl/",
-    "zh": "n. 篮球"
+    "phoneticUs": "/ˈbæskɪtbɔːl/",
+    "zh": "n. 篮球, 篮球运动",
+    "example": "The boys often play basketball together on the playground after class.",
+    "exampleZh": "男孩子们下课后经常一起在操场上打篮球。"
   },
   {
     "id": 598,
     "group": 12,
     "word": "grass",
     "note": "",
-    "phonetic": "/ɡrɑːs; (US) ɡræs/",
-    "zh": "n. 草, 草场, 牧草"
+    "phonetic": "/ɡrɑːs/",
+    "phoneticUs": "/ɡræs/",
+    "zh": "n. 草, 草地, 草坪",
+    "example": "Please do not walk on the green grass in the garden.",
+    "exampleZh": "请不要踩踏花园里的绿草地。"
   },
   {
     "id": 599,
@@ -5993,7 +7969,10 @@ window.ZK_WORDS = [
     "word": "pancake",
     "note": "",
     "phonetic": "/ˈpænkeɪk/",
-    "zh": "n. 薄烤饼, 粉饼, 平降（全称pancake landing）; vi. 平坠着陆, 平展; vt. 使平坠著陆, 使平展"
+    "phoneticUs": "/ˈpænkeɪk/",
+    "zh": "n. 薄煎饼, 烙饼, 薄烤饼",
+    "example": "My grandmother made a plate of delicious pancakes for breakfast.",
+    "exampleZh": "我奶奶做了一盘美味的烙饼当早餐。"
   },
   {
     "id": 600,
@@ -6001,7 +7980,10 @@ window.ZK_WORDS = [
     "word": "collapse",
     "note": "",
     "phonetic": "/kəˈlæps/",
-    "zh": "v. / n. 倒塌, 崩溃"
+    "phoneticUs": "/kəˈlæps/",
+    "zh": "v. 倒塌, 崩溃, 昏倒; n. 倒塌, 崩溃",
+    "example": "The old empty house collapsed suddenly after the heavy rain.",
+    "exampleZh": "那座空置的老房子在大雨过后突然倒塌了。"
   },
   {
     "id": 601,
@@ -6009,7 +7991,10 @@ window.ZK_WORDS = [
     "word": "arrive",
     "note": "",
     "phonetic": "/əˈraɪv/",
-    "zh": "vi. 到达, 达到"
+    "phoneticUs": "/əˈraɪv/",
+    "zh": "v. 到达, 抵达",
+    "example": "What time does the high-speed train arrive at Beijing Station?",
+    "exampleZh": "高铁什么时候到达北京站？"
   },
   {
     "id": 602,
@@ -6017,12 +8002,16 @@ window.ZK_WORDS = [
     "word": "fail",
     "note": "",
     "phonetic": "/feɪl/",
-    "zh": "v. 失败, 不及格, 衰退",
+    "phoneticUs": "/feɪl/",
+    "zh": "v. 失败, 不及格, 未能做到",
+    "example": "If you work hard every day, you will not fail the exam.",
+    "exampleZh": "如果你每天努力学习，就不会考不及格。",
     "variants": [
       {
         "word": "failure",
         "phonetic": "/ˈfeɪljə(r)/",
-        "zh": "n. 失败, 失败的人（或企业、事物）, 未做到, 缺乏，不足, 故障，衰退, 公司倒闭, 歉收, 突然失去"
+        "phoneticUs": "/ˈfeɪljər/",
+        "zh": "n. 失败, 失败的人, 故障"
       }
     ]
   },
@@ -6032,7 +8021,10 @@ window.ZK_WORDS = [
     "word": "police",
     "note": "",
     "phonetic": "/pəˈliːs/",
-    "zh": "n. 警察, 警务人员"
+    "phoneticUs": "/pəˈliːs/",
+    "zh": "n. 警察, 警方, 警务人员",
+    "example": "The local police helped the lost boy find his parents quickly.",
+    "exampleZh": "当地警察很快帮那个迷路的男孩找到了父母。"
   },
   {
     "id": 604,
@@ -6040,7 +8032,10 @@ window.ZK_WORDS = [
     "word": "regard",
     "note": "",
     "phonetic": "/rɪˈɡɑːd/",
-    "zh": "v. 把…看作"
+    "phoneticUs": "/rɪˈɡɑːrd/",
+    "zh": "v. 把……看作, 认为, 注视; n. 尊重, 关注, 问候",
+    "example": "Most students regard Miss Wang as both a teacher and a friend.",
+    "exampleZh": "大多数学生把王老师既看作老师，又看作朋友。"
   },
   {
     "id": 605,
@@ -6048,7 +8043,10 @@ window.ZK_WORDS = [
     "word": "sound",
     "note": "",
     "phonetic": "/saʊnd/",
-    "zh": "vi. 听起来, 发出声音; n. 声音"
+    "phoneticUs": "/saʊnd/",
+    "zh": "v. 听起来, 发声; n. 声音, 声响; adj. 健康的, 合理的",
+    "example": "Your idea of having a picnic this Sunday sounds really great.",
+    "exampleZh": "你这周日去野餐的主意听起来真不错。"
   },
   {
     "id": 606,
@@ -6056,7 +8054,10 @@ window.ZK_WORDS = [
     "word": "worth",
     "note": "",
     "phonetic": "/wɜːθ/",
-    "zh": "adj. 有…的价值, 值得…的"
+    "phoneticUs": "/wɜːrθ/",
+    "zh": "adj. 值得……的, 有……价值的; n. 价值",
+    "example": "This interesting history book is well worth reading a second time.",
+    "exampleZh": "这本有趣的历史书非常值得再读一遍。"
   },
   {
     "id": 607,
@@ -6064,15 +8065,21 @@ window.ZK_WORDS = [
     "word": "drama",
     "note": "",
     "phonetic": "/ˈdrɑːmə/",
-    "zh": "n. 戏剧, 戏剧性事件"
+    "phoneticUs": "/ˈdrɑːmə/",
+    "zh": "n. 戏剧, 剧本, 戏剧性事件",
+    "example": "Lucy joined the school drama club because she loves acting.",
+    "exampleZh": "露西加入了学校戏剧社，因为她热爱表演。"
   },
   {
     "id": 608,
     "group": 13,
     "word": "intention",
     "note": "",
-    "phonetic": "/ɪnˈtenʃ(ə)n/",
-    "zh": "n. 意图, 目的, 意向, 愈合"
+    "phonetic": "/ɪnˈtenʃn/",
+    "phoneticUs": "/ɪnˈtenʃn/",
+    "zh": "n. 意图, 目的, 打算",
+    "example": "I have no intention of changing my plan.",
+    "exampleZh": "我不打算改变自己的计划。"
   },
   {
     "id": 609,
@@ -6080,7 +8087,10 @@ window.ZK_WORDS = [
     "word": "hug",
     "note": "",
     "phonetic": "/hʌɡ/",
-    "zh": "v. 拥抱"
+    "phoneticUs": "/hʌɡ/",
+    "zh": "v. 拥抱, 紧抱; n. 拥抱",
+    "example": "The little girl gave her mother a big hug before leaving.",
+    "exampleZh": "小女孩在离开前给了妈妈一个大大的拥抱。"
   },
   {
     "id": 610,
@@ -6088,12 +8098,16 @@ window.ZK_WORDS = [
     "word": "gold",
     "note": "",
     "phonetic": "/ɡəʊld/",
-    "zh": "n. 黄金 a 金的, 黄金的",
+    "phoneticUs": "/ɡoʊld/",
+    "zh": "n. 黄金, 金子, 金牌; adj. 金色的, 金制的",
+    "example": "The athlete won a shiny gold medal in the swimming race.",
+    "exampleZh": "那位运动员在游泳比赛中赢得了一枚闪亮的金牌。",
     "variants": [
       {
         "word": "golden",
-        "phonetic": "/ˈgəʊld(ə)n/",
-        "zh": "adj. 金色的, 黄金般的, 珍贵的, 金制的"
+        "phonetic": "/ˈɡəʊldən/",
+        "phoneticUs": "/ˈɡoʊldən/",
+        "zh": "adj. 金色的, 金制的, 珍贵的"
       }
     ]
   },
@@ -6103,15 +8117,21 @@ window.ZK_WORDS = [
     "word": "rabbit",
     "note": "",
     "phonetic": "/ˈræbɪt/",
-    "zh": "n. 兔, 家兔"
+    "phoneticUs": "/ˈræbɪt/",
+    "zh": "n. 兔, 家兔",
+    "example": "The cute white rabbit enjoys eating fresh carrots in the yard.",
+    "exampleZh": "这只可爱的白兔喜欢在院子里吃新鲜胡萝卜。"
   },
   {
     "id": 612,
     "group": 13,
     "word": "Korean",
     "note": "",
-    "phonetic": "/kərɪən/",
-    "zh": "n. 朝鲜的, 韩国的, 韩国的人"
+    "phonetic": "/kəˈriːən/",
+    "phoneticUs": "/kəˈriːən/",
+    "zh": "adj. 韩国的, 朝鲜的, 韩国人的; n. 韩国人, 朝鲜人, 韩语",
+    "example": "My sister wants to learn how to cook delicious Korean food.",
+    "exampleZh": "我妹妹想学做美味的韩国料理。"
   },
   {
     "id": 613,
@@ -6119,7 +8139,10 @@ window.ZK_WORDS = [
     "word": "human",
     "note": "",
     "phonetic": "/ˈhjuːmən/",
-    "zh": "adj. 人的, 人类的"
+    "phoneticUs": "/ˈhjumən/",
+    "zh": "adj. 人的, 人类的, 有人情味的; n. 人, 人类",
+    "example": "Every human needs clean water and fresh air to stay alive.",
+    "exampleZh": "每个人都需要干净的水和新鲜的空气来维持生命。"
   },
   {
     "id": 614,
@@ -6127,7 +8150,10 @@ window.ZK_WORDS = [
     "word": "warm",
     "note": "",
     "phonetic": "/wɔːm/",
-    "zh": "adj. 暖和的, 温暖的, 热情的"
+    "phoneticUs": "/wɔːrm/",
+    "zh": "adj. 暖和的, 温暖的, 热情的; v. 使温暖, 变暖和",
+    "example": "Drink a cup of warm milk before going to bed tonight.",
+    "exampleZh": "今晚睡觉前喝一杯温牛奶吧。"
   },
   {
     "id": 615,
@@ -6135,7 +8161,10 @@ window.ZK_WORDS = [
     "word": "fee",
     "note": "",
     "phonetic": "/fiː/",
-    "zh": "n. 费, 费用"
+    "phoneticUs": "/fiː/",
+    "zh": "n. 费用, 酬金, 入场费",
+    "example": "Students do not need to pay an entrance fee at this museum.",
+    "exampleZh": "学生参观这座博物馆不需要支付门票费。"
   },
   {
     "id": 616,
@@ -6143,7 +8172,10 @@ window.ZK_WORDS = [
     "word": "costume",
     "note": "",
     "phonetic": "/ˈkɒstjuːm/",
-    "zh": "n. 戏装,  成套服装"
+    "phoneticUs": "/ˈkɑsˌtum/",
+    "zh": "n. 戏装, 服装, 演出服",
+    "example": "She wore a traditional Chinese costume for the school art festival.",
+    "exampleZh": "她在学校艺术节上穿了一套传统的中国服装。"
   },
   {
     "id": 617,
@@ -6151,15 +8183,21 @@ window.ZK_WORDS = [
     "word": "August",
     "note": "",
     "phonetic": "/ˈɔːɡəst/",
-    "zh": "n. 8月"
+    "phoneticUs": "/ˈɔːɡəst/",
+    "zh": "n. 八月",
+    "example": "Our summer holiday usually lasts through July and August every year.",
+    "exampleZh": "我们的暑假每年通常会持续整个七月和八月。"
   },
   {
     "id": 618,
     "group": 13,
     "word": "single",
     "note": "",
-    "phonetic": "/ˈsiŋɡ(ə)l/",
-    "zh": "adj. 单一的, 单个的"
+    "phonetic": "/ˈsɪŋɡ(ə)l/",
+    "phoneticUs": "/ˈsɪŋɡ(ə)l/",
+    "zh": "adj. 单一的, 单个的, 单身的; n. 单曲, 单程票",
+    "example": "There is not a single cloud in the bright blue sky.",
+    "exampleZh": "湛蓝的天空中连一朵云都没有。"
   },
   {
     "id": 619,
@@ -6167,7 +8205,10 @@ window.ZK_WORDS = [
     "word": "joke",
     "note": "",
     "phonetic": "/dʒəʊk/",
-    "zh": "n. 笑话"
+    "phoneticUs": "/dʒoʊk/",
+    "zh": "n. 笑话, 玩笑; v. 说笑话, 开玩笑",
+    "example": "Mr. Li often tells a funny joke to make his class laugh.",
+    "exampleZh": "李老师经常讲一个有趣的笑话逗全班同学笑。"
   },
   {
     "id": 620,
@@ -6175,7 +8216,10 @@ window.ZK_WORDS = [
     "word": "divide",
     "note": "",
     "phonetic": "/dɪˈvaɪd/",
-    "zh": "vt. 分, 划分"
+    "phoneticUs": "/dɪˈvaɪd/",
+    "zh": "v. 分开, 划分, 分配",
+    "example": "Let us divide the birthday cake into six equal pieces now.",
+    "exampleZh": "我们现在把生日蛋糕分成六等份吧。"
   },
   {
     "id": 621,
@@ -6183,7 +8227,10 @@ window.ZK_WORDS = [
     "word": "place",
     "note": "",
     "phonetic": "/pleɪs/",
-    "zh": "n. 地方, 处所; v. 放置, 安置, 安排"
+    "phoneticUs": "/ples/",
+    "zh": "n. 地方, 地点, 位置; v. 放置, 安置",
+    "example": "Beijing is a wonderful place with many famous historical sites.",
+    "exampleZh": "北京是一个拥有许多著名历史古迹的好地方。"
   },
   {
     "id": 622,
@@ -6191,23 +8238,32 @@ window.ZK_WORDS = [
     "word": "regret",
     "note": "",
     "phonetic": "/rɪˈɡret/",
-    "zh": "n. / vt. 可惜, 遗憾, 痛惜, 哀悼"
+    "phoneticUs": "/rɪˈɡret/",
+    "zh": "v. 后悔, 遗憾, 惋惜; n. 遗憾, 懊悔",
+    "example": "I deeply regret missing the chance to visit the science museum.",
+    "exampleZh": "我非常遗憾错过了参观科学博物馆的机会。"
   },
   {
     "id": 623,
     "group": 13,
     "word": "population",
     "note": "",
-    "phonetic": "/pɔpjʊˈleɪʃ(ə)n/",
-    "zh": "n. 人口, 人数"
+    "phonetic": "/ˌpɒpjuˈleɪʃ(ə)n/",
+    "phoneticUs": "/ˌpɑːpjuˈleɪʃ(ə)n/",
+    "zh": "n. 人口, 人口数量",
+    "example": "The population of this coastal city is growing steadily every year.",
+    "exampleZh": "这座海滨城市的人口每年都在稳步增长。"
   },
   {
     "id": 624,
     "group": 13,
     "word": "donate",
     "note": "",
-    "phonetic": "/dəuˈneɪt/",
-    "zh": "v. 捐赠， 赠送"
+    "phonetic": "/dəʊˈneɪt/",
+    "phoneticUs": "/ˈdoʊneɪt/",
+    "zh": "v. 捐赠, 赠送, 献出",
+    "example": "Many students decided to donate their old books to village schools.",
+    "exampleZh": "许多学生决定把他们的旧书捐赠给乡村学校。"
   },
   {
     "id": 625,
@@ -6215,44 +8271,60 @@ window.ZK_WORDS = [
     "word": "over",
     "note": "",
     "phonetic": "/ˈəʊvə(r)/",
-    "zh": "prep. 在…上方, 越过, 遍及; adv. 翻倒, 遍布, 越过, 结束"
+    "phoneticUs": "/ˈoʊvər/",
+    "zh": "prep. 在……上方, 越过, 遍及; adv. 结束, 翻转, 超过",
+    "example": "There is a stone bridge over the clear river near our village.",
+    "exampleZh": "我们村附近那条清澈的河上有一座石桥。"
   },
   {
     "id": 626,
     "group": 13,
     "word": "grandson",
     "note": "",
-    "phonetic": "/ˈɡrændsʌn/",
-    "zh": "n. （外）孙子"
+    "phonetic": "/ˈɡrænsʌn/",
+    "phoneticUs": "/ˈɡrænsʌn/",
+    "zh": "n. 孙子, 外孙",
+    "example": "Grandpa likes telling old stories to his little grandson after dinner.",
+    "exampleZh": "爷爷喜欢在晚饭后给他的小孙子讲老故事。"
   },
   {
     "id": 627,
     "group": 13,
     "word": "separate",
     "note": "",
-    "phonetic": "/ˈsepərət/",
-    "zh": "v. 使分开, 使分离; adj. 单独的, 分开的"
+    "phonetic": "/ˈseprət/",
+    "phoneticUs": "/ˈseprət/",
+    "zh": "v. 使分开, 使分离, 隔开; adj. 单独的, 分开的, 不同的",
+    "example": "We should separate recyclable waste from other rubbish every day.",
+    "exampleZh": "我们每天都应该把可回收垃圾和其他垃圾分开。"
   },
   {
     "id": 628,
     "group": 13,
     "word": "lock",
     "note": "",
-    "phonetic": "/lɔk/",
-    "zh": "n. 锁; vt. 锁, 锁上"
+    "phonetic": "/lɒk/",
+    "phoneticUs": "/lɑːk/",
+    "zh": "n. 锁; v. 锁上, 锁住",
+    "example": "Remember to lock the front door before you leave the house.",
+    "exampleZh": "离开家前记得把前门锁好。"
   },
   {
     "id": 629,
     "group": 13,
     "word": "realise",
     "note": "美式 realize",
-    "phonetic": "/ˈrɪəlaɪz/",
-    "zh": "vt. 认识到, 实现",
+    "phonetic": "/ˈriːəlaɪz/",
+    "phoneticUs": "/ˈriːəlaɪz/",
+    "zh": "v. 认识到, 意识到, 实现",
+    "example": "We soon realised that teamwork was the key to our success.",
+    "exampleZh": "我们很快意识到团队合作是我们成功的关键。",
     "variants": [
       {
         "word": "realize",
         "phonetic": "/ˈriːəlaɪz/",
-        "zh": "vt. 认识到, 实现 (美式拼写)"
+        "phoneticUs": "/ˈriːəlaɪz/",
+        "zh": "v. 认识到, 意识到, 实现"
       }
     ]
   },
@@ -6262,7 +8334,10 @@ window.ZK_WORDS = [
     "word": "stick",
     "note": "stuck, stuck",
     "phonetic": "/stɪk/",
-    "zh": "vi. 粘住, 钉住, 坚持; n. 木棒（棍）, 枝条"
+    "phoneticUs": "/stɪk/",
+    "zh": "v. 粘住, 粘贴, 坚持; n. 木棒, 棍, 枝条",
+    "example": "If you stick to your dream, you will succeed one day.",
+    "exampleZh": "如果你坚持自己的梦想，总有一天会成功。"
   },
   {
     "id": 631,
@@ -6270,7 +8345,10 @@ window.ZK_WORDS = [
     "word": "veggie",
     "note": "",
     "phonetic": "/ˈvedʒi/",
-    "zh": "n. （非正式）素食者，素食主义者, （美国英语，非正式，常用复数）蔬菜; adj. （非正式，常作定语）素食的，素菜的"
+    "phoneticUs": "/ˈvedʒi/",
+    "zh": "n. 蔬菜, 素食者; adj. 素食的, 素菜的",
+    "example": "I ordered a fresh veggie salad for lunch at the cafe.",
+    "exampleZh": "我在咖啡馆点了一份新鲜的蔬菜沙拉当午餐。"
   },
   {
     "id": 632,
@@ -6278,7 +8356,10 @@ window.ZK_WORDS = [
     "word": "second",
     "note": "",
     "phonetic": "/ˈsekənd/",
-    "zh": "n. 秒; num. 第二; adj. 第二的"
+    "phoneticUs": "/ˈsekənd/",
+    "zh": "num. 第二; n. 秒, 片刻; adj. 第二的, 另一的",
+    "example": "Our class won second prize in the school singing competition.",
+    "exampleZh": "我们班在学校歌唱比赛中获得了二等奖。"
   },
   {
     "id": 633,
@@ -6286,7 +8367,10 @@ window.ZK_WORDS = [
     "word": "butter",
     "note": "",
     "phonetic": "/ˈbʌtə(r)/",
-    "zh": "n. 黄油, 奶油"
+    "phoneticUs": "/ˈbʌtər/",
+    "zh": "n. 黄油, 奶油; v. 涂黄油于",
+    "example": "Would you like some bread with butter for breakfast?",
+    "exampleZh": "早餐你想吃点涂黄油的面包吗？"
   },
   {
     "id": 634,
@@ -6294,12 +8378,16 @@ window.ZK_WORDS = [
     "word": "travel",
     "note": "",
     "phonetic": "/ˈtræv(ə)l/",
-    "zh": "n. / vi. 旅行",
+    "phoneticUs": "/ˈtræv(ə)l/",
+    "zh": "v. 旅行, 行进; n. 旅行, 旅游",
+    "example": "My parents plan to travel to Beijing during the summer holiday.",
+    "exampleZh": "我父母计划暑假去北京旅行。",
     "variants": [
       {
         "word": "traveler",
-        "phonetic": "/ˈtrævələ(r)/",
-        "zh": "n. 旅行者"
+        "phonetic": "/ˈtrævələ/",
+        "phoneticUs": "/ˈtrævələr/",
+        "zh": "n. 旅行者, 游客"
       }
     ]
   },
@@ -6309,7 +8397,10 @@ window.ZK_WORDS = [
     "word": "copyright",
     "note": "",
     "phonetic": "/ˈkɒpiraɪt/",
-    "zh": "n. 版权，著作权; adj. 版权的，受版权保护的; v. 获得……的版权, 保护……的版权"
+    "phoneticUs": "/ˈkɑːpiraɪt/",
+    "zh": "n. 版权, 著作权; adj. 版权的, 受版权保护的; v. 获得……的版权",
+    "example": "Every book has a copyright page at the very beginning.",
+    "exampleZh": "每本书的开头都有一页版权页。"
   },
   {
     "id": 636,
@@ -6317,17 +8408,22 @@ window.ZK_WORDS = [
     "word": "mean",
     "note": "meant, meant",
     "phonetic": "/miːn/",
-    "zh": "vt. 意思, 意指",
+    "phoneticUs": "/miːn/",
+    "zh": "v. 意思是, 意味着, 打算; adj. 吝啬的, 刻薄的",
+    "example": "What does this new English word mean in Chinese?",
+    "exampleZh": "这个新的英语单词在中文里是什么意思？",
     "variants": [
       {
         "word": "meaning",
         "phonetic": "/ˈmiːnɪŋ/",
-        "zh": "n. 意思, 含意"
+        "phoneticUs": "/ˈminɪŋ/",
+        "zh": "n. 意思, 含义, 意义"
       },
       {
         "word": "meaningful",
         "phonetic": "/ˈmiːnɪŋf(ə)l/",
-        "zh": "adj. 有意义的，重要的, （指眼神、姿势）意味深长的，意在言外的, 浅显易懂的"
+        "phoneticUs": "/ˈmiːnɪŋfəl/",
+        "zh": "adj. 有意义的, 重要的, 意味深长的"
       }
     ]
   },
@@ -6337,7 +8433,10 @@ window.ZK_WORDS = [
     "word": "bedside",
     "note": "",
     "phonetic": "/ˈbedsaɪd/",
-    "zh": "n. 床边，床旁（尤指病床边）; adj. 床旁的，枕边的, （医学）床旁的，临床床边的, bedside manner 指医生对待病人的态度"
+    "phoneticUs": "/ˈbedsaɪd/",
+    "zh": "n. 床边, 床头; adj. 床边的, 枕边的",
+    "example": "She put a glass of water on the bedside table.",
+    "exampleZh": "她在床头桌上放了一杯水。"
   },
   {
     "id": 638,
@@ -6345,7 +8444,10 @@ window.ZK_WORDS = [
     "word": "view",
     "note": "",
     "phonetic": "/vjuː/",
-    "zh": "v. 考虑， 认为,  观察， 看; n. 看法，观点, 视野，眼界, 景色，风景"
+    "phoneticUs": "/vjuː/",
+    "zh": "n. 观点, 看法, 风景, 视野; v. 看待, 观看, 观察",
+    "example": "We can enjoy a wonderful view of the lake from here.",
+    "exampleZh": "我们从这里可以欣赏到湖泊的美景。"
   },
   {
     "id": 639,
@@ -6353,7 +8455,10 @@ window.ZK_WORDS = [
     "word": "marathon",
     "note": "",
     "phonetic": "/ˈmærəθən/",
-    "zh": "n. 马拉松长跑,  持久比赛,  〈喻〉拖时长久令人"
+    "phoneticUs": "/ˈmærəθɑːn/",
+    "zh": "n. 马拉松赛跑, 持久比赛; adj. 马拉松式的, 漫长而累人的",
+    "example": "My uncle is training hard to run a marathon next month.",
+    "exampleZh": "我叔叔正在刻苦训练，准备下个月跑马拉松。"
   },
   {
     "id": 640,
@@ -6361,7 +8466,10 @@ window.ZK_WORDS = [
     "word": "point",
     "note": "",
     "phonetic": "/pɔɪnt/",
-    "zh": "v. 指, 指向; n. 点, 分数"
+    "phoneticUs": "/pɔɪnt/",
+    "zh": "v. 指, 指向, 瞄准; n. 点, 要点, 观点, 分数",
+    "example": "It is impolite to point at other people with your finger.",
+    "exampleZh": "用手指指着别人是不礼貌的。"
   },
   {
     "id": 641,
@@ -6369,12 +8477,16 @@ window.ZK_WORDS = [
     "word": "ice",
     "note": "",
     "phonetic": "/aɪs/",
-    "zh": "n. 冰",
+    "phoneticUs": "/aɪs/",
+    "zh": "n. 冰, 冰块; v. 结冰, 冰镇",
+    "example": "Don't skate on the thin ice over the river.",
+    "exampleZh": "不要在河面上的薄冰上滑冰。",
     "variants": [
       {
         "word": "icy",
         "phonetic": "/ˈaɪsi/",
-        "zh": "adj. 冰冷的, 结冰的, 不友好的，冷漠的"
+        "phoneticUs": "/ˈaɪsi/",
+        "zh": "adj. 冰冷的, 结冰的, 冷漠的"
       }
     ]
   },
@@ -6384,7 +8496,10 @@ window.ZK_WORDS = [
     "word": "aim",
     "note": "",
     "phonetic": "/eɪm/",
-    "zh": "v. 瞄准， 对准,  目的是， 旨在,  针对,  力争做到; n. 目的，目标, 瞄准"
+    "phoneticUs": "/eɪm/",
+    "zh": "v. 瞄准, 旨在, 力争; n. 目的, 目标, 瞄准",
+    "example": "This reading club aims to help students love books more.",
+    "exampleZh": "这个阅读俱乐部旨在帮助学生更热爱读书。"
   },
   {
     "id": 643,
@@ -6392,7 +8507,10 @@ window.ZK_WORDS = [
     "word": "sweet",
     "note": "",
     "phonetic": "/swiːt/",
-    "zh": "n. 甜食, 蜜饯, 甜点, 糖果, 芳香; adj. 甜的, 可爱的, 亲切的"
+    "phoneticUs": "/swiːt/",
+    "zh": "adj. 甜的, 悦耳的, 可爱的, 亲切的; n. 糖果, 甜食, 甜点",
+    "example": "Eating too much sweet food is bad for your teeth.",
+    "exampleZh": "吃太多甜食对你的牙齿不好。"
   },
   {
     "id": 644,
@@ -6400,7 +8518,10 @@ window.ZK_WORDS = [
     "word": "royal",
     "note": "",
     "phonetic": "/ˈrɔɪəl/",
-    "zh": "adj. 国王的，女王的，王室的, （用于机构或组织名称）皇家的 , 盛大的，隆重的, <非正式>（用于强调某人或某物极度糟糕）极其的，极度的; n. <非正式>王室成员, （鸣钟术）敲奉十口钟的变换响"
+    "phoneticUs": "/ˈrɔɪəl/",
+    "zh": "adj. 王室的, 皇家的, 盛大的; n. 王室成员",
+    "example": "We visited the royal palace during our trip to London.",
+    "exampleZh": "我们在伦敦旅行期间参观了皇家宫殿。"
   },
   {
     "id": 645,
@@ -6408,12 +8529,16 @@ window.ZK_WORDS = [
     "word": "decide",
     "note": "",
     "phonetic": "/dɪˈsaɪd/",
-    "zh": "v. 决定, 下决心",
+    "phoneticUs": "/dɪˈsaɪd/",
+    "zh": "v. 决定, 选定, 下决心",
+    "example": "I can't decide which dress to wear to the party.",
+    "exampleZh": "我决定不了穿哪条连衣裙去参加聚会。",
     "variants": [
       {
         "word": "decision",
         "phonetic": "/dɪˈsɪʒ(ə)n/",
-        "zh": "n. 决定, 决心"
+        "phoneticUs": "/dɪˈsɪʒ(ə)n/",
+        "zh": "n. 决定, 抉择, 决心"
       }
     ]
   },
@@ -6423,20 +8548,27 @@ window.ZK_WORDS = [
     "word": "sight",
     "note": "",
     "phonetic": "/saɪt/",
-    "zh": "n. 视力, 景象, 眼界, 见解; v. 看见, 瞄准; adj. 见票即付的, 即席的"
+    "phoneticUs": "/saɪt/",
+    "zh": "n. 视力, 景象, 视野, 名胜; v. 看见, 发现",
+    "example": "Reading in dim light is bad for your sight.",
+    "exampleZh": "在昏暗的光线下看书对你的视力不好。"
   },
   {
     "id": 647,
     "group": 13,
     "word": "grandpa",
     "note": "= grandfather",
-    "phonetic": "/ˈɡrænpɑː, ˈɡrændfɑːðə(r)/",
+    "phonetic": "/ˈɡrænpɑː/",
+    "phoneticUs": "/ˈɡrænpɑː/",
     "zh": "n. 爷爷, 外公",
+    "example": "My grandpa likes watering his flowers in the morning.",
+    "exampleZh": "我爷爷喜欢在早上浇花。",
     "variants": [
       {
         "word": "grandfather",
         "phonetic": "/ˈɡrænfɑːðə(r)/",
-        "zh": "n. 祖父，外祖父, 始祖，鼻祖; vt. （法律、政策）使（现有人员、企业、安排等）不受新规定限制，对…予以豁免"
+        "phoneticUs": "/ˈɡrænfɑːðər/",
+        "zh": "n. 祖父, 外祖父"
       }
     ]
   },
@@ -6446,15 +8578,21 @@ window.ZK_WORDS = [
     "word": "professor",
     "note": "",
     "phonetic": "/prəˈfesə(r)/",
-    "zh": "n. 教授"
+    "phoneticUs": "/prəˈfesər/",
+    "zh": "n. 教授",
+    "example": "Our science professor will give a talk on space tomorrow.",
+    "exampleZh": "我们的科学教授明天将作一场关于太空的报告。"
   },
   {
     "id": 649,
     "group": 13,
     "word": "kilogram",
     "note": "",
-    "phonetic": "/ˈkɪləuɡræm/",
-    "zh": "n. 千克"
+    "phonetic": "/ˈkɪləɡræm/",
+    "phoneticUs": "/ˈkɪləɡræm/",
+    "zh": "n. 千克, 公斤",
+    "example": "This bag of apples weighs about two kilograms.",
+    "exampleZh": "这袋苹果大约重两公斤。"
   },
   {
     "id": 650,
@@ -6462,7 +8600,10 @@ window.ZK_WORDS = [
     "word": "asleep",
     "note": "",
     "phonetic": "/əˈsliːp/",
-    "zh": "adj. 睡着的, 熟睡"
+    "phoneticUs": "/əˈsliːp/",
+    "zh": "adj. 睡着的, 熟睡的; adv. 进入睡眠状态地",
+    "example": "The baby fell asleep soon after listening to the soft music.",
+    "exampleZh": "宝宝听完轻柔的音乐后很快就睡着了。"
   },
   {
     "id": 651,
@@ -6470,7 +8611,10 @@ window.ZK_WORDS = [
     "word": "waltz",
     "note": "",
     "phonetic": "/wɔːlts/",
-    "zh": "n. 华尔兹舞, 华尔兹舞曲，圆舞曲; v. 跳华尔兹舞, 大摇大摆地走, 轻易完成, 与……跳华尔兹舞，领着……跳华尔兹, 轻快地走动, 硬拖; adj. 圆舞曲的, 华尔兹舞的, 关于华尔兹的"
+    "phoneticUs": "/wɔːlts/",
+    "zh": "n. 华尔兹舞, 圆舞曲; v. 跳华尔兹舞",
+    "example": "They learned to dance the waltz at the school party.",
+    "exampleZh": "他们在学校聚会上学跳了华尔兹舞。"
   },
   {
     "id": 652,
@@ -6478,7 +8622,10 @@ window.ZK_WORDS = [
     "word": "once",
     "note": "",
     "phonetic": "/wʌns/",
-    "zh": "n. / adv. 一次, 一度, 从前; conj. 一旦"
+    "phoneticUs": "/wʌns/",
+    "zh": "adv. 一次, 曾经, 一度; conj. 一旦, 一……就; n. 一次",
+    "example": "We clean our classroom together at least once a week.",
+    "exampleZh": "我们每周至少一起打扫一次教室。"
   },
   {
     "id": 653,
@@ -6486,20 +8633,27 @@ window.ZK_WORDS = [
     "word": "pale",
     "note": "",
     "phonetic": "/peɪl/",
-    "zh": "adj. 苍白的, 灰白的"
+    "phoneticUs": "/peɪl/",
+    "zh": "adj. 苍白的, 浅色的, 暗淡的; v. 变苍白, 变淡",
+    "example": "You look very pale today; are you feeling sick?",
+    "exampleZh": "你今天脸色很苍白，是不是不舒服？"
   },
   {
     "id": 654,
     "group": 14,
     "word": "visit",
     "note": "",
-    "phonetic": "/ˈvizit/",
-    "zh": "n. / vt. 参观, 访问, 拜访",
+    "phonetic": "/ˈvɪzɪt/",
+    "phoneticUs": "/ˈvɪzɪt/",
+    "zh": "v. 参观, 拜访, 游览; n. 参观, 拜访, 访问",
+    "example": "We are going to visit the science museum this Sunday.",
+    "exampleZh": "我们这周日要去参观科学博物馆。",
     "variants": [
       {
         "word": "visitor",
-        "phonetic": "/ˈvɪzɪtə(r)/",
-        "zh": "n. 访问者, 参观者"
+        "phonetic": "/ˈvɪzɪtə/",
+        "phoneticUs": "/ˈvɪzɪtɚ/",
+        "zh": "n. 访问者, 参观者, 游客"
       }
     ]
   },
@@ -6509,7 +8663,10 @@ window.ZK_WORDS = [
     "word": "perhaps",
     "note": "",
     "phonetic": "/pəˈhæps/",
-    "zh": "adv. 可能, 或"
+    "phoneticUs": "/pərˈhæps/",
+    "zh": "adv. 可能, 也许, 大概",
+    "example": "Perhaps it will rain later, so take an umbrella.",
+    "exampleZh": "待会儿可能会下雨，所以带把伞吧。"
   },
   {
     "id": 656,
@@ -6517,15 +8674,21 @@ window.ZK_WORDS = [
     "word": "instead",
     "note": "",
     "phonetic": "/ɪnˈsted/",
-    "zh": "adv. 代替, 反而, 相反"
+    "phoneticUs": "/ɪnˈsted/",
+    "zh": "adv. 代替, 反而, 却",
+    "example": "I didn't watch TV; I read a storybook instead.",
+    "exampleZh": "我没有看电视，而是读了一本故事书。"
   },
   {
     "id": 657,
     "group": 14,
     "word": "because",
     "note": "",
-    "phonetic": "/bɪˈkɔz; (US) bɪˈkɔːz/",
-    "zh": "conj. 因为"
+    "phonetic": "/bɪˈkəz/",
+    "phoneticUs": "/bɪˈkəz, bɪˈkɔːz/",
+    "zh": "conj. 因为, 由于",
+    "example": "Tom stayed at home because he had a bad cold.",
+    "exampleZh": "汤姆待在家里，因为他得了重感冒。"
   },
   {
     "id": 658,
@@ -6533,12 +8696,16 @@ window.ZK_WORDS = [
     "word": "high",
     "note": "",
     "phonetic": "/haɪ/",
-    "zh": "adj. 高的, 高度的; adv. 高地",
+    "phoneticUs": "/haɪ/",
+    "zh": "adj. 高的, 高度的, 高级的; adv. 高地, 在高处",
+    "example": "There is a high mountain behind our small village.",
+    "exampleZh": "我们的小村庄后面有一座高山。",
     "variants": [
       {
         "word": "height",
         "phonetic": "/haɪt/",
-        "zh": "n. 高地, 高度, 身高, 顶点"
+        "phoneticUs": "/haɪt/",
+        "zh": "n. 身高, 高度, 高处"
       }
     ]
   },
@@ -6547,13 +8714,17 @@ window.ZK_WORDS = [
     "group": 14,
     "word": "society",
     "note": "",
-    "phonetic": "/səˈsaɪətɪ/",
-    "zh": "n. 社会",
+    "phonetic": "/səˈsaɪəti/",
+    "phoneticUs": "/səˈsaɪəti/",
+    "zh": "n. 社会, 社团, 协会",
+    "example": "Everyone should do something to help build a better society.",
+    "exampleZh": "每个人都应该做点事来帮助建设更美好的社会。",
     "variants": [
       {
         "word": "social",
         "phonetic": "/ˈsəʊʃ(ə)l/",
-        "zh": "adj. 社会的, 社交的, 群居的; n. 联谊会, 联欢会"
+        "phoneticUs": "/ˈsoʊʃ(ə)l/",
+        "zh": "adj. 社会的, 社交的, 群居的; n. 联欢会, 社交聚会"
       }
     ]
   },
@@ -6563,23 +8734,32 @@ window.ZK_WORDS = [
     "word": "brush",
     "note": "",
     "phonetic": "/brʌʃ/",
-    "zh": "v. 刷, 擦; n. 刷子"
+    "phoneticUs": "/brʌʃ/",
+    "zh": "v. 刷, 拂拭, 轻擦; n. 刷子, 画笔",
+    "example": "Remember to brush your teeth twice a day.",
+    "exampleZh": "记住每天刷两次牙。"
   },
   {
     "id": 661,
     "group": 15,
     "word": "conference",
     "note": "",
-    "phonetic": "/ˈkɒnf(ə)r(ə)ns/",
-    "zh": "n. 会议, 讨论, 协商, 联盟; vi. 举行或参加（系列）会议"
+    "phonetic": "/ˈkɒnfərəns/",
+    "phoneticUs": "/ˈkɑːnfərəns/",
+    "zh": "n. 会议, 研讨会, 讨论会",
+    "example": "Our headteacher went to Beijing for an education conference.",
+    "exampleZh": "我们班主任去北京参加一个教育会议了。"
   },
   {
     "id": 662,
     "group": 15,
     "word": "what",
     "note": "",
-    "phonetic": "/wɔt; (US) hwɑt/",
-    "zh": "pron. 什么, 怎么样; adj. 多么, 何等, 什么"
+    "phonetic": "/wɒt/",
+    "phoneticUs": "/wʌt/",
+    "zh": "pron. 什么, ……的事物; adj. 什么, 多么",
+    "example": "What do you usually do after school on Fridays?",
+    "exampleZh": "你星期五放学后通常做什么？"
   },
   {
     "id": 663,
@@ -6587,12 +8767,16 @@ window.ZK_WORDS = [
     "word": "silent",
     "note": "",
     "phonetic": "/ˈsaɪlənt/",
-    "zh": "adj. 无声的, 无对话的",
+    "phoneticUs": "/ˈsaɪlənt/",
+    "zh": "adj. 安静的, 沉默的, 无声的",
+    "example": "Please keep silent when you are in the school library.",
+    "exampleZh": "在学校图书馆里请保持安静。",
     "variants": [
       {
         "word": "silence",
-        "phonetic": "/ˈsailəns/",
-        "zh": "n. 安静, 沉默"
+        "phonetic": "/ˈsaɪləns/",
+        "phoneticUs": "/ˈsaɪləns/",
+        "zh": "n. 安静, 沉默, 寂静; v. 使安静, 使沉默"
       }
     ]
   },
@@ -6602,15 +8786,21 @@ window.ZK_WORDS = [
     "word": "lamp",
     "note": "",
     "phonetic": "/læmp/",
-    "zh": "n. 灯, 油灯, 光源"
+    "phoneticUs": "/læmp/",
+    "zh": "n. 灯, 台灯, 光源",
+    "example": "She turned on the desk lamp to do her homework.",
+    "exampleZh": "她打开台灯做作业。"
   },
   {
     "id": 665,
     "group": 15,
     "word": "apology",
     "note": "",
-    "phonetic": "/əˈpɔlədʒɪ/",
-    "zh": "n. 道歉, 歉意"
+    "phonetic": "/əˈpɒlədʒi/",
+    "phoneticUs": "/əˈpɑːlədʒi/",
+    "zh": "n. 道歉, 歉意, 道歉信",
+    "example": "He wrote a letter of apology to his best friend.",
+    "exampleZh": "他给他最好的朋友写了一封道歉信。"
   },
   {
     "id": 666,
@@ -6618,7 +8808,10 @@ window.ZK_WORDS = [
     "word": "rough",
     "note": "",
     "phonetic": "/rʌf/",
-    "zh": "adj. 粗糙的, 粗略的"
+    "phoneticUs": "/rʌf/",
+    "zh": "adj. 粗糙的, 粗略的, 粗暴的, 汹涌的",
+    "example": "The old farmer has rough hands from years of hard work.",
+    "exampleZh": "这位老农民常年辛勤劳作，双手很粗糙。"
   },
   {
     "id": 667,
@@ -6626,23 +8819,32 @@ window.ZK_WORDS = [
     "word": "coast",
     "note": "",
     "phonetic": "/kəʊst/",
-    "zh": "v. 滑行, 沿岸航行; n. 海岸, 滑坡"
+    "phoneticUs": "/koʊst/",
+    "zh": "n. 海岸, 海滨; v. 滑行, 沿海航行",
+    "example": "Many people like walking along the coast at sunset.",
+    "exampleZh": "很多人喜欢在日落时沿着海岸散步。"
   },
   {
     "id": 668,
     "group": 15,
     "word": "as",
     "note": "",
-    "phonetic": "/əz, æz/",
-    "zh": "adv. / conj. 像…一样, 当…时, 如同, 因为; prep. 作为, 当做"
+    "phonetic": "/æz/",
+    "phoneticUs": "/æz/",
+    "zh": "prep. 作为, 像, 当作; conj. 当……时候, 因为, 像……一样; adv. 同样, 一样",
+    "example": "As a middle school student, you should study hard.",
+    "exampleZh": "作为一名中学生，你应该努力学习。"
   },
   {
     "id": 669,
     "group": 15,
     "word": "wheat",
     "note": "",
-    "phonetic": "/wiːt; (US) hwiːt/",
-    "zh": "n. 小麦"
+    "phonetic": "/wiːt/",
+    "phoneticUs": "/wiːt/",
+    "zh": "n. 小麦",
+    "example": "Farmers grow a lot of wheat in northern China.",
+    "exampleZh": "农民在中国北方种植很多小麦。"
   },
   {
     "id": 670,
@@ -6650,7 +8852,10 @@ window.ZK_WORDS = [
     "word": "scarf",
     "note": "",
     "phonetic": "/skɑːf/",
-    "zh": "n. 围巾, 嵌接, 嵌接处, 头巾领巾; v. 披嵌接, 用围巾围"
+    "phoneticUs": "/skɑːrf/",
+    "zh": "n. 围巾, 披巾, 头巾",
+    "example": "She wore a warm red scarf in winter.",
+    "exampleZh": "冬天她戴了一条暖和的红围巾。"
   },
   {
     "id": 671,
@@ -6658,7 +8863,10 @@ window.ZK_WORDS = [
     "word": "motor",
     "note": "",
     "phonetic": "/ˈməʊtə(r)/",
-    "zh": "n. 发动机, 马达"
+    "phoneticUs": "/ˈmoʊtər/",
+    "zh": "n. 发动机, 马达; adj. 机动的, 汽车的",
+    "example": "This electric bike is powered by a small motor.",
+    "exampleZh": "这辆电动自行车由一个小马达驱动。"
   },
   {
     "id": 672,
@@ -6666,7 +8874,10 @@ window.ZK_WORDS = [
     "word": "steam",
     "note": "",
     "phonetic": "/stiːm/",
-    "zh": "v. 蒸, 散发, 用蒸汽处理; n. 蒸汽, 精力; adj. 蒸汽的"
+    "phoneticUs": "/stim/",
+    "zh": "n. 蒸汽, 水蒸气; v. 蒸, 散发蒸汽; adj. 蒸汽的",
+    "example": "Hot steam came out of the kettle when it boiled.",
+    "exampleZh": "水烧开时，热蒸汽从水壶里冒了出来。"
   },
   {
     "id": 673,
@@ -6674,12 +8885,16 @@ window.ZK_WORDS = [
     "word": "ten",
     "note": "",
     "phonetic": "/ten/",
-    "zh": "num. 十",
+    "phoneticUs": "/ten/",
+    "zh": "num. 十, 十个; n. 十",
+    "example": "There are ten boys and twelve girls in our group.",
+    "exampleZh": "我们小组有十个男生和十二个女生。",
     "variants": [
       {
         "word": "tenth",
         "phonetic": "/tenθ/",
-        "zh": "num. 第十, 十分之一; adj. 十分之一的, 第十个的"
+        "phoneticUs": "/tenθ/",
+        "zh": "num. 第十, 十分之一; adj. 第十的, 十分之一的"
       }
     ]
   },
@@ -6688,24 +8903,33 @@ window.ZK_WORDS = [
     "group": 15,
     "word": "exhibition",
     "note": "",
-    "phonetic": "/eksɪˈbɪʃ(ə)n/",
-    "zh": "n. 展览, 展览会"
+    "phonetic": "/ˌeksɪˈbɪʃ(ə)n/",
+    "phoneticUs": "/ˌeksɪˈbɪʃ(ə)n/",
+    "zh": "n. 展览, 展览会, 展出",
+    "example": "We saw many wonderful paintings at the art exhibition.",
+    "exampleZh": "我们在艺术展览会上看到了许多精彩的画作。"
   },
   {
     "id": 675,
     "group": 15,
     "word": "sour",
     "note": "",
-    "phonetic": "/ˈsauə(r)/",
-    "zh": "adj. 酸的, 馊的"
+    "phonetic": "/ˈsaʊə(r)/",
+    "phoneticUs": "/ˈsaʊər/",
+    "zh": "adj. 酸的, 馊的, 脾气坏的; v. 变酸, 变糟",
+    "example": "These green lemons taste too sour to eat directly.",
+    "exampleZh": "这些青柠檬尝起来太酸了，没法直接吃。"
   },
   {
     "id": 676,
     "group": 15,
     "word": "period",
     "note": "",
-    "phonetic": "/ˈpɪərɪəd/",
-    "zh": "n. 周期, 期间, 时期, 月经; adj. 某一时代的"
+    "phonetic": "/ˈpɪəriəd/",
+    "phoneticUs": "/ˈpɪriəd/",
+    "zh": "n. 一段时间, 时期, 阶段, 课时",
+    "example": "The Qing Dynasty was an important period in Chinese history.",
+    "exampleZh": "清朝是中国历史上的一个重要时期。"
   },
   {
     "id": 677,
@@ -6713,7 +8937,10 @@ window.ZK_WORDS = [
     "word": "method",
     "note": "",
     "phonetic": "/ˈmeθəd/",
-    "zh": "n. 方法, 条理, 类函数; adj. 使用体验派表演方法的"
+    "phoneticUs": "/ˈmeθəd/",
+    "zh": "n. 方法, 办法, 条理",
+    "example": "This is a good method to remember new words.",
+    "exampleZh": "这是记忆生词的好方法。"
   },
   {
     "id": 678,
@@ -6721,7 +8948,10 @@ window.ZK_WORDS = [
     "word": "door",
     "note": "",
     "phonetic": "/dɔː(r)/",
-    "zh": "n. 门"
+    "phoneticUs": "/dɔːr/",
+    "zh": "n. 门, 门口",
+    "example": "Please close the door quietly when you leave the room.",
+    "exampleZh": "离开房间时请轻轻关上门。"
   },
   {
     "id": 679,
@@ -6729,23 +8959,32 @@ window.ZK_WORDS = [
     "word": "December",
     "note": "",
     "phonetic": "/dɪˈsembə(r)/",
-    "zh": "n. 12月"
+    "phoneticUs": "/dɪˈsembər/",
+    "zh": "n. 十二月",
+    "example": "Winter usually gets very cold here in December.",
+    "exampleZh": "这里十二月的冬天通常会变得很冷。"
   },
   {
     "id": 680,
     "group": 15,
     "word": "again",
     "note": "",
-    "phonetic": "/əˈɡeɪn/",
-    "zh": "adv. 再一次, 再, 又"
+    "phonetic": "/əˈɡen/",
+    "phoneticUs": "/əˈɡen/",
+    "zh": "adv. 再一次, 又, 再",
+    "example": "Could you say that sentence again more slowly?",
+    "exampleZh": "你能把那句话再慢一点说一遍吗？"
   },
   {
     "id": 681,
     "group": 15,
     "word": "regulation",
     "note": "",
-    "phonetic": "/reɡjʊˈleɪʃ(ə)n/",
-    "zh": "n. 规则, 规章"
+    "phonetic": "/ˌreɡjuˈleɪʃ(ə)n/",
+    "phoneticUs": "/ˌreɡjuˈleɪʃn/",
+    "zh": "n. 规则, 规章, 制度",
+    "example": "Every student must follow the safety regulations in the lab.",
+    "exampleZh": "每个学生都必须遵守实验室的安全规章。"
   },
   {
     "id": 682,
@@ -6753,7 +8992,10 @@ window.ZK_WORDS = [
     "word": "woman",
     "note": "复数 women",
     "phonetic": "/ˈwʊmən/",
-    "zh": "n. 妇女, 女人"
+    "phoneticUs": "/ˈwʊmən/",
+    "zh": "n. 成年女子, 妇女, 女人",
+    "example": "The kind woman helped the lost child find his mother.",
+    "exampleZh": "那位善良的女士帮助迷路的孩子找到了妈妈。"
   },
   {
     "id": 683,
@@ -6761,7 +9003,10 @@ window.ZK_WORDS = [
     "word": "freeze",
     "note": "froze, frozen",
     "phonetic": "/friːz/",
-    "zh": "vi. 结冰"
+    "phoneticUs": "/friːz/",
+    "zh": "v. 结冰, 冷冻, 冻结; n. 冰冻期, 冻结",
+    "example": "Water will freeze when the temperature drops below zero.",
+    "exampleZh": "当温度降到零度以下时，水就会结冰。"
   },
   {
     "id": 684,
@@ -6769,7 +9014,10 @@ window.ZK_WORDS = [
     "word": "ticket",
     "note": "",
     "phonetic": "/ˈtɪkɪt/",
-    "zh": "n. 票, 卷"
+    "phoneticUs": "/ˈtɪkɪt/",
+    "zh": "n. 票, 车票, 入场券, 门票",
+    "example": "Please show your ticket at the entrance.",
+    "exampleZh": "请在入口处出示您的门票。"
   },
   {
     "id": 685,
@@ -6777,7 +9025,10 @@ window.ZK_WORDS = [
     "word": "pile",
     "note": "",
     "phonetic": "/paɪl/",
-    "zh": "n. / v. 堆"
+    "phoneticUs": "/paɪl/",
+    "zh": "n. 堆, 一叠, 大量; v. 堆放, 堆满, 聚集",
+    "example": "There is a tall pile of books on his desk.",
+    "exampleZh": "他的书桌上有一高摞书。"
   },
   {
     "id": 686,
@@ -6785,7 +9036,10 @@ window.ZK_WORDS = [
     "word": "provide",
     "note": "",
     "phonetic": "/prəˈvaɪd/",
-    "zh": "vt. 提供"
+    "phoneticUs": "/prəˈvaɪd/",
+    "zh": "v. 提供, 供给, 规定",
+    "example": "The hotel provides free breakfast for all its guests.",
+    "exampleZh": "这家酒店为所有客人提供免费早餐。"
   },
   {
     "id": 687,
@@ -6793,7 +9047,10 @@ window.ZK_WORDS = [
     "word": "litter",
     "note": "",
     "phonetic": "/ˈlɪtə(r)/",
-    "zh": "v. 乱丢杂物"
+    "phoneticUs": "/ˈlɪtər/",
+    "zh": "n. 垃圾, 废弃物; v. 乱丢垃圾, 弄乱",
+    "example": "Do not drop litter in the park.",
+    "exampleZh": "不要在公园里乱扔垃圾。"
   },
   {
     "id": 688,
@@ -6801,7 +9058,10 @@ window.ZK_WORDS = [
     "word": "brain",
     "note": "",
     "phonetic": "/breɪn/",
-    "zh": "n. 脑（子）"
+    "phoneticUs": "/breɪn/",
+    "zh": "n. 脑, 头脑, 智力",
+    "example": "Getting enough sleep helps your brain work better.",
+    "exampleZh": "充足的睡眠有助于你的大脑更好地工作。"
   },
   {
     "id": 689,
@@ -6809,7 +9069,10 @@ window.ZK_WORDS = [
     "word": "thread",
     "note": "",
     "phonetic": "/θred/",
-    "zh": "n. 线, 螺纹, 思路, 衣服; v. 穿过, 穿线于, 使交织"
+    "phoneticUs": "/θred/",
+    "zh": "n. 线, 细线, 思路; v. 穿线, 穿过",
+    "example": "My grandmother needs a needle and some blue thread.",
+    "exampleZh": "我奶奶需要一根针和一些蓝线。"
   },
   {
     "id": 690,
@@ -6817,15 +9080,21 @@ window.ZK_WORDS = [
     "word": "envelope",
     "note": "",
     "phonetic": "/ˈenvələʊp/",
-    "zh": "n. 信封"
+    "phoneticUs": "/ˈenvəloʊp/",
+    "zh": "n. 信封, 封皮",
+    "example": "Write the address clearly on the front of the envelope.",
+    "exampleZh": "把地址清楚地写在信封的正面。"
   },
   {
     "id": 691,
     "group": 15,
     "word": "the",
     "note": "",
-    "phonetic": "/ðə, ðɪ, ðiː/",
-    "zh": "art. 这（那）个, 这（那）些"
+    "phonetic": "/ðə/",
+    "phoneticUs": "/ðə/",
+    "zh": "art. （定冠词）这, 那, 这些, 那些",
+    "example": "The sun rises in the east every morning.",
+    "exampleZh": "太阳每天早上从东方升起。"
   },
   {
     "id": 692,
@@ -6833,15 +9102,21 @@ window.ZK_WORDS = [
     "word": "weak",
     "note": "",
     "phonetic": "/wiːk/",
-    "zh": "adj. 差的, 弱的, 淡的"
+    "phoneticUs": "/wiːk/",
+    "zh": "adj. 虚弱的, 无力的, 差的, 淡的",
+    "example": "She felt too weak to stand up after the illness.",
+    "exampleZh": "生病之后，她虚弱得站不起来。"
   },
   {
     "id": 693,
     "group": 15,
     "word": "while",
     "note": "",
-    "phonetic": "/waɪl; (US) hwaɪl/",
-    "zh": "conj. 在…的时候, 和…同时; n. 一会儿, 一段时间"
+    "phonetic": "/waɪl/",
+    "phoneticUs": "/waɪl/",
+    "zh": "conj. 当……的时候, 与……同时, 然而; n. 一会儿, 一段时间",
+    "example": "My mother was cooking dinner while I was doing homework.",
+    "exampleZh": "我做作业的时候，妈妈正在做晚饭。"
   },
   {
     "id": 694,
@@ -6849,15 +9124,21 @@ window.ZK_WORDS = [
     "word": "attack",
     "note": "",
     "phonetic": "/əˈtæk/",
-    "zh": "vt. / n. 攻击, 袭击"
+    "phoneticUs": "/əˈtæk/",
+    "zh": "v. 攻击, 袭击, 抨击; n. 攻击, 袭击, 发作",
+    "example": "The dog won't attack you if you stay calm.",
+    "exampleZh": "如果你保持冷静，这只狗不会攻击你。"
   },
   {
     "id": 695,
     "group": 15,
     "word": "hurry",
     "note": "",
-    "phonetic": "/ˈhʌrɪ/",
-    "zh": "vi. 赶快, 急忙"
+    "phonetic": "/ˈhʌri/",
+    "phoneticUs": "/ˈhɜːri/",
+    "zh": "v. 赶快, 急忙, 催促; n. 急忙, 匆忙",
+    "example": "We need to hurry up, or we will miss the bus.",
+    "exampleZh": "我们得快点了，不然就要错过公交车了。"
   },
   {
     "id": 696,
@@ -6865,7 +9146,10 @@ window.ZK_WORDS = [
     "word": "jeep",
     "note": "",
     "phonetic": "/dʒiːp/",
-    "zh": "n. 吉普车"
+    "phoneticUs": "/dʒiːp/",
+    "zh": "n. 吉普车",
+    "example": "They drove a jeep across the desert during their trip.",
+    "exampleZh": "他们在旅行中开着一辆吉普车穿越了沙漠。"
   },
   {
     "id": 697,
@@ -6873,23 +9157,32 @@ window.ZK_WORDS = [
     "word": "yard",
     "note": "",
     "phonetic": "/jɑːd/",
-    "zh": "n. 码, 院子, 场地"
+    "phoneticUs": "/jɑːrd/",
+    "zh": "n. 院子, 场地, 码（长度单位）",
+    "example": "Our dog loves running around in the back yard.",
+    "exampleZh": "我们的狗喜欢在后院里跑来跑去。"
   },
   {
     "id": 698,
     "group": 15,
     "word": "Thursday",
     "note": "",
-    "phonetic": "/ˈθəːzdeɪ/",
-    "zh": "n. 星期四"
+    "phonetic": "/ˈθɜːzdeɪ/",
+    "phoneticUs": "/ˈθɜːrzdeɪ/",
+    "zh": "n. 星期四",
+    "example": "We have a PE class every Thursday afternoon.",
+    "exampleZh": "我们每周四下午都有一节体育课。"
   },
   {
     "id": 699,
     "group": 15,
     "word": "size",
     "note": "",
-    "phonetic": "/saiz/",
-    "zh": "n. 尺寸, 大小"
+    "phonetic": "/saɪz/",
+    "phoneticUs": "/saɪz/",
+    "zh": "n. 大小, 尺寸, 尺码",
+    "example": "This T-shirt is too small; do you have a larger size?",
+    "exampleZh": "这件T恤太小了，你们有大一点的尺码吗？"
   },
   {
     "id": 700,
@@ -6897,23 +9190,32 @@ window.ZK_WORDS = [
     "word": "Eve",
     "note": "",
     "phonetic": "/iːv/",
-    "zh": "n. 前夕"
+    "phoneticUs": "/iːv/",
+    "zh": "n. 前夕, 前夜",
+    "example": "Families always have a big dinner on New Year's Eve.",
+    "exampleZh": "家人们总会在除夕夜吃一顿丰盛的晚餐。"
   },
   {
     "id": 701,
     "group": 15,
     "word": "century",
     "note": "",
-    "phonetic": "/ˈsentʃurɪ/",
-    "zh": "n. 世纪, 百年"
+    "phonetic": "/ˈsentʃəri/",
+    "phoneticUs": "/ˈsentʃəri/",
+    "zh": "n. 世纪, 百年",
+    "example": "Science and technology developed rapidly in the twentieth century.",
+    "exampleZh": "科学技术在二十世纪发展得非常迅速。"
   },
   {
     "id": 702,
     "group": 15,
     "word": "necklace",
     "note": "",
-    "phonetic": "/ˈneklɪs/",
-    "zh": "n. 项链"
+    "phonetic": "/ˈnekləs/",
+    "phoneticUs": "/ˈnekləs/",
+    "zh": "n. 项链",
+    "example": "Mom got a beautiful pearl necklace for her birthday.",
+    "exampleZh": "妈妈在生日那天收到了一条漂亮的珍珠项链。"
   },
   {
     "id": 703,
@@ -6921,7 +9223,10 @@ window.ZK_WORDS = [
     "word": "P.C.",
     "note": "缩写 = personal computer",
     "phonetic": "/ˌpiː ˈsiː/",
-    "zh": "n. 个人电脑"
+    "phoneticUs": "/ˌpiː ˈsiː/",
+    "zh": "n. 个人电脑",
+    "example": "Many students use a P.C. to search for study materials.",
+    "exampleZh": "许多学生用个人电脑查找学习资料。"
   },
   {
     "id": 704,
@@ -6929,28 +9234,38 @@ window.ZK_WORDS = [
     "word": "buy",
     "note": "bought, bought",
     "phonetic": "/baɪ/",
-    "zh": "vt. 买"
+    "phoneticUs": "/baɪ/",
+    "zh": "v. 买, 购买; n. 购买, 合算的东西",
+    "example": "I want to buy a new notebook at the store.",
+    "exampleZh": "我想去商店买一个新笔记本。"
   },
   {
     "id": 705,
     "group": 15,
     "word": "ninety",
     "note": "",
-    "phonetic": "/ˈnaɪntɪ/",
-    "zh": "num. 九十"
+    "phonetic": "/ˈnaɪnti/",
+    "phoneticUs": "/ˈnaɪnti/",
+    "zh": "num. 九十; n. 九十",
+    "example": "My great-grandmother is ninety years old and still healthy.",
+    "exampleZh": "我的曾祖母九十岁了，身体依然很健康。"
   },
   {
     "id": 706,
     "group": 15,
     "word": "discuss",
     "note": "",
-    "phonetic": "/dɪsˈkʌs/",
-    "zh": "vt. 讨论, 议论",
+    "phonetic": "/dɪˈskʌs/",
+    "phoneticUs": "/dɪˈskʌs/",
+    "zh": "v. 讨论, 议论, 谈论",
+    "example": "Let's discuss this math problem together after class.",
+    "exampleZh": "我们下课后一起讨论这道数学题吧。",
     "variants": [
       {
         "word": "discussion",
-        "phonetic": "/dɪsˈkʌʃ(ə)n/",
-        "zh": "n. 讨论, 辩论"
+        "phonetic": "/dɪˈskʌʃ(ə)n/",
+        "phoneticUs": "/dɪˈskʌʃ(ə)n/",
+        "zh": "n. 讨论, 辩论, 谈论"
       }
     ]
   },
@@ -6959,8 +9274,11 @@ window.ZK_WORDS = [
     "group": 15,
     "word": "background",
     "note": "",
-    "phonetic": "/ˈbækgraʊnd/",
-    "zh": "n. 背景, 隐蔽的位置; v. 作…的背景; adj. 背景的, 发布背景材料的"
+    "phonetic": "/ˈbækɡraʊnd/",
+    "phoneticUs": "/ˈbækɡraʊnd/",
+    "zh": "n. 背景, 经历, 底色; adj. 背景的",
+    "example": "Soft background music makes the cafe feel very relaxing.",
+    "exampleZh": "轻柔的背景音乐让这家咖啡馆显得非常惬意。"
   },
   {
     "id": 708,
@@ -6968,7 +9286,10 @@ window.ZK_WORDS = [
     "word": "clone",
     "note": "",
     "phonetic": "/kləʊn/",
-    "zh": "n. 克隆, 无性系, 无性繁殖, 靠营养生殖而由母体分离繁殖的植物; v. 无性繁殖, 复制"
+    "phoneticUs": "/kloʊn/",
+    "zh": "n. 克隆, 无性繁殖, 复制品; v. 克隆, 复制",
+    "example": "Scientists first learned how to clone a sheep in 1996.",
+    "exampleZh": "科学家们在1996年首次学会了如何克隆一只羊。"
   },
   {
     "id": 709,
@@ -6976,7 +9297,10 @@ window.ZK_WORDS = [
     "word": "hometown",
     "note": "",
     "phonetic": "/ˈhəʊmtaʊn/",
-    "zh": "n. 故乡"
+    "phoneticUs": "/ˈhoʊmtaʊn/",
+    "zh": "n. 家乡, 故乡",
+    "example": "I miss the delicious food in my hometown very much.",
+    "exampleZh": "我非常想念我家乡的美味食物。"
   },
   {
     "id": 710,
@@ -6984,7 +9308,10 @@ window.ZK_WORDS = [
     "word": "wine",
     "note": "",
     "phonetic": "/waɪn/",
-    "zh": "n. 酒"
+    "phoneticUs": "/waɪn/",
+    "zh": "n. 葡萄酒, 酒",
+    "example": "My father only drinks a small glass of red wine.",
+    "exampleZh": "我爸爸只喝一小杯红葡萄酒。"
   },
   {
     "id": 711,
@@ -6992,7 +9319,10 @@ window.ZK_WORDS = [
     "word": "near",
     "note": "",
     "phonetic": "/nɪə(r)/",
-    "zh": "adj. 近的; adv. 附近, 邻近; prep. 在…附近, 靠近"
+    "phoneticUs": "/nɪr/",
+    "zh": "adj. 近的, 接近的; adv. 在附近, 几乎; prep. 在……附近, 靠近",
+    "example": "There is a new bookstore near our middle school.",
+    "exampleZh": "我们中学附近有一家新书店。"
   },
   {
     "id": 712,
@@ -7000,7 +9330,10 @@ window.ZK_WORDS = [
     "word": "egg",
     "note": "",
     "phonetic": "/eɡ/",
-    "zh": "n. 蛋, 卵"
+    "phoneticUs": "/eɡ/",
+    "zh": "n. 蛋, 鸡蛋, 卵",
+    "example": "I usually have an egg and some milk for breakfast.",
+    "exampleZh": "我早饭通常吃一个鸡蛋和喝一些牛奶。"
   },
   {
     "id": 713,
@@ -7008,23 +9341,32 @@ window.ZK_WORDS = [
     "word": "pen",
     "note": "",
     "phonetic": "/pen/",
-    "zh": "n. 钢笔, 笔"
+    "phoneticUs": "/pen/",
+    "zh": "n. 钢笔, 笔",
+    "example": "Could you lend me your blue pen for a moment?",
+    "exampleZh": "你能把你的蓝钢笔借我用一会儿吗？"
   },
   {
     "id": 714,
     "group": 16,
     "word": "sandwich",
     "note": "",
-    "phonetic": "/ˈsænwɪdʒ/",
-    "zh": "n. 三明治（夹心面包片）"
+    "phonetic": "/ˈsænwɪtʃ/",
+    "phoneticUs": "/ˈsænwɪtʃ/",
+    "zh": "n. 三明治, 夹心面包片",
+    "example": "My mother made a delicious chicken sandwich for my lunch.",
+    "exampleZh": "我妈妈给我做了一个美味的鸡肉三明治当午饭。"
   },
   {
     "id": 715,
     "group": 16,
     "word": "zebra",
     "note": "",
-    "phonetic": "/ˈzebrə; ˈziːbrə/",
-    "zh": "n. 斑马; adj. 有斑纹的"
+    "phonetic": "/ˈzebrə/",
+    "phoneticUs": "/ˈziːbrə/",
+    "zh": "n. 斑马",
+    "example": "We saw a lovely zebra running across the grass at the zoo.",
+    "exampleZh": "我们在动物园看到一匹可爱的斑马正跑过草地。"
   },
   {
     "id": 716,
@@ -7032,7 +9374,10 @@ window.ZK_WORDS = [
     "word": "include",
     "note": "",
     "phonetic": "/ɪnˈkluːd/",
-    "zh": "vt. 包含, 包括"
+    "phoneticUs": "/ɪnˈkluːd/",
+    "zh": "v. 包含, 包括",
+    "example": "The tour price includes both the train ticket and the hotel.",
+    "exampleZh": "这次旅行的价格包含火车票和酒店费用。"
   },
   {
     "id": 717,
@@ -7040,27 +9385,37 @@ window.ZK_WORDS = [
     "word": "fax",
     "note": "",
     "phonetic": "/fæks/",
-    "zh": "n. 传真"
+    "phoneticUs": "/fæks/",
+    "zh": "n. 传真, 传真机; v. 发传真",
+    "example": "Please send this important letter to our office by fax today.",
+    "exampleZh": "请今天把这封重要信件通过传真发到我们办公室。"
   },
   {
     "id": 718,
     "group": 16,
     "word": "news",
     "note": "",
-    "phonetic": "/njuːz; (US) nuːz/",
-    "zh": "n. 新闻, 消息"
+    "phonetic": "/njuːz/",
+    "phoneticUs": "/nuz/",
+    "zh": "n. 新闻, 消息",
+    "example": "My grandfather likes watching the evening news on TV every day.",
+    "exampleZh": "我爷爷喜欢每天在电视上看晚间新闻。"
   },
   {
     "id": 719,
     "group": 16,
     "word": "twenty",
     "note": "",
-    "phonetic": "/ˈtwentɪ/",
+    "phonetic": "/ˈtwenti/",
+    "phoneticUs": "/ˈtwenti/",
     "zh": "num. 二十",
+    "example": "There are twenty boys and eighteen girls in our class.",
+    "exampleZh": "我们班有二十名男生和十八名女生。",
     "variants": [
       {
         "word": "twentieth",
-        "phonetic": "/ˈtwentɪɪθ/",
+        "phonetic": "/ˈtwentiəθ/",
+        "phoneticUs": "/ˈtwentiəθ/",
         "zh": "num. 第二十"
       }
     ]
@@ -7071,7 +9426,10 @@ window.ZK_WORDS = [
     "word": "result",
     "note": "",
     "phonetic": "/rɪˈzʌlt/",
-    "zh": "n. 结果, 效果"
+    "phoneticUs": "/rɪˈzʌlt/",
+    "zh": "n. 结果, 成绩, 后果; v. 导致, 产生",
+    "example": "He studied very hard and got a good result in math.",
+    "exampleZh": "他学习非常努力，数学取得了好成绩。"
   },
   {
     "id": 721,
@@ -7079,7 +9437,10 @@ window.ZK_WORDS = [
     "word": "eat",
     "note": "ate, eaten",
     "phonetic": "/iːt/",
-    "zh": "v. 吃"
+    "phoneticUs": "/iːt/",
+    "zh": "v. 吃, 吃饭",
+    "example": "We should eat more fresh vegetables and fruit to stay healthy.",
+    "exampleZh": "我们应该多吃新鲜蔬菜和水果以保持健康。"
   },
   {
     "id": 722,
@@ -7087,23 +9448,32 @@ window.ZK_WORDS = [
     "word": "tale",
     "note": "",
     "phonetic": "/teɪl/",
-    "zh": "n. 故事, 传说"
+    "phoneticUs": "/teɪl/",
+    "zh": "n. 故事, 传说",
+    "example": "Grandma often tells us an interesting folk tale before bedtime.",
+    "exampleZh": "奶奶经常在睡前给我们讲一个有趣的民间故事。"
   },
   {
     "id": 723,
     "group": 16,
     "word": "holiday",
     "note": "",
-    "phonetic": "/ˈhɔlədi/",
-    "zh": "n. 假日, 假期"
+    "phonetic": "/ˈhɒlədeɪ/",
+    "phoneticUs": "/ˈhɑːlədeɪ/",
+    "zh": "n. 假日, 假期, 节日",
+    "example": "Where are you going to spend your coming summer holiday?",
+    "exampleZh": "你打算去哪里度过即将到来的暑假？"
   },
   {
     "id": 724,
     "group": 16,
     "word": "policy",
     "note": "",
-    "phonetic": "/ˈpɒləsɪ/",
-    "zh": "n. 政策, 方针, 保险单"
+    "phonetic": "/ˈpɒləsi/",
+    "phoneticUs": "/ˈpɑːləsi/",
+    "zh": "n. 政策, 方针, 原则",
+    "example": "The school made a new policy to protect the environment.",
+    "exampleZh": "学校制定了一项保护环境的新政策。"
   },
   {
     "id": 725,
@@ -7111,7 +9481,10 @@ window.ZK_WORDS = [
     "word": "position",
     "note": "",
     "phonetic": "/pəˈzɪʃ(ə)n/",
-    "zh": "n. 位置, 方位, 职位, 工作; v. 安置, 把……放在适当位置"
+    "phoneticUs": "/pəˈzɪʃ(ə)n/",
+    "zh": "n. 位置, 方位, 职位, 立场; v. 安置, 定位",
+    "example": "Can you show me our exact position on this city map?",
+    "exampleZh": "你能在这张城市地图上指给我看我们的确切位置吗？"
   },
   {
     "id": 726,
@@ -7119,7 +9492,10 @@ window.ZK_WORDS = [
     "word": "diagram",
     "note": "",
     "phonetic": "/ˈdaɪəɡræm/",
-    "zh": "n. 图表, 图样"
+    "phoneticUs": "/ˈdaɪəɡræm/",
+    "zh": "n. 图表, 图解, 示意图",
+    "example": "This clear diagram helps students understand how the machine works.",
+    "exampleZh": "这张清晰的示意图帮助学生理解这台机器是如何工作的。"
   },
   {
     "id": 727,
@@ -7127,15 +9503,21 @@ window.ZK_WORDS = [
     "word": "those",
     "note": "",
     "phonetic": "/ðəʊz/",
-    "zh": "adj. / pron. 那些"
+    "phoneticUs": "/ðoʊz/",
+    "zh": "pron. 那些; adj. 那些",
+    "example": "Please pass me those red apples on the kitchen table.",
+    "exampleZh": "请把厨房桌子上的那些红苹果递给我。"
   },
   {
     "id": 728,
     "group": 16,
     "word": "apologize",
     "note": "",
-    "phonetic": "/əˈpɔlədʒaɪz/",
-    "zh": "vi. 道歉, 谢罪"
+    "phonetic": "/əˈpɒlədʒaɪz/",
+    "phoneticUs": "/əˈpɑːlədʒaɪz/",
+    "zh": "v. 道歉, 认错",
+    "example": "You should apologize to your classmate for breaking his ruler.",
+    "exampleZh": "你应该为弄断同学的尺子而向他道歉。"
   },
   {
     "id": 729,
@@ -7143,7 +9525,10 @@ window.ZK_WORDS = [
     "word": "billion",
     "note": "",
     "phonetic": "/ˈbɪljən/",
-    "zh": "num. 十亿"
+    "phoneticUs": "/ˈbɪljən/",
+    "zh": "num. 十亿",
+    "example": "There are more than eight billion people living on the earth.",
+    "exampleZh": "地球上生活着超过八十亿人口。"
   },
   {
     "id": 730,
@@ -7151,7 +9536,10 @@ window.ZK_WORDS = [
     "word": "praise",
     "note": "",
     "phonetic": "/preɪz/",
-    "zh": "n. / vt. 赞扬, 表扬"
+    "phoneticUs": "/preɪz/",
+    "zh": "v. 赞扬, 表扬, 赞美; n. 赞扬, 表扬",
+    "example": "The teacher praised Linda for helping the old man cross the street.",
+    "exampleZh": "老师表扬了琳达帮助老人过马路。"
   },
   {
     "id": 731,
@@ -7159,15 +9547,21 @@ window.ZK_WORDS = [
     "word": "soil",
     "note": "",
     "phonetic": "/sɔɪl/",
-    "zh": "n. 土壤, 土地"
+    "phoneticUs": "/sɔɪl/",
+    "zh": "n. 土壤, 泥土, 土地",
+    "example": "These young trees need rich soil and plenty of sunlight.",
+    "exampleZh": "这些小树需要肥沃的土壤和充足的阳光。"
   },
   {
     "id": 732,
     "group": 16,
     "word": "bird",
     "note": "",
-    "phonetic": "/bəːd/",
-    "zh": "n. 鸟"
+    "phonetic": "/bɜːd/",
+    "phoneticUs": "/bɝd/",
+    "zh": "n. 鸟, 禽",
+    "example": "A little bird is singing happily in the tall tree.",
+    "exampleZh": "一只小鸟正在高高的树上欢快地歌唱。"
   },
   {
     "id": 733,
@@ -7175,7 +9569,10 @@ window.ZK_WORDS = [
     "word": "detective",
     "note": "",
     "phonetic": "/dɪˈtektɪv/",
-    "zh": "n. 侦探"
+    "phoneticUs": "/dɪˈtektɪv/",
+    "zh": "n. 侦探, 警探; adj. 侦探的",
+    "example": "My brother enjoys reading exciting detective stories in his free time.",
+    "exampleZh": "我哥哥喜欢在空闲时间读精彩的侦探小说。"
   },
   {
     "id": 734,
@@ -7183,7 +9580,10 @@ window.ZK_WORDS = [
     "word": "cat",
     "note": "",
     "phonetic": "/kæt/",
-    "zh": "n. 猫"
+    "phoneticUs": "/kæt/",
+    "zh": "n. 猫",
+    "example": "Her white cat loves sleeping in the warm sunshine.",
+    "exampleZh": "她的白猫喜欢在温暖的阳光下睡觉。"
   },
   {
     "id": 735,
@@ -7191,7 +9591,10 @@ window.ZK_WORDS = [
     "word": "ship",
     "note": "",
     "phonetic": "/ʃɪp/",
-    "zh": "n. 船, 轮船; vi. 用船装运"
+    "phoneticUs": "/ʃɪp/",
+    "zh": "n. 船, 轮船, 舰; v. 运送, 运输",
+    "example": "We traveled to the beautiful island by ship last summer.",
+    "exampleZh": "去年夏天我们乘船去了那个美丽的岛屿。"
   },
   {
     "id": 736,
@@ -7199,7 +9602,10 @@ window.ZK_WORDS = [
     "word": "heaven",
     "note": "",
     "phonetic": "/ˈhev(ə)n/",
-    "zh": "n. 天, 天空"
+    "phoneticUs": "/ˈhev(ə)n/",
+    "zh": "n. 天堂, 天空",
+    "example": "This peaceful village with green mountains looks like a heaven.",
+    "exampleZh": "这个青山环绕的宁静村庄宛如天堂。"
   },
   {
     "id": 737,
@@ -7207,7 +9613,10 @@ window.ZK_WORDS = [
     "word": "band",
     "note": "",
     "phonetic": "/bænd/",
-    "zh": "n. 乐队, 波段, 一伙, 一帮, 带(状物)"
+    "phoneticUs": "/bænd/",
+    "zh": "n. 乐队, 带子, 一群",
+    "example": "Tom plays the guitar in our school rock band.",
+    "exampleZh": "汤姆在我们学校的摇滚乐队里弹吉他。"
   },
   {
     "id": 738,
@@ -7215,7 +9624,10 @@ window.ZK_WORDS = [
     "word": "Ms.",
     "note": "",
     "phonetic": "/mɪz/",
-    "zh": "n. 女士(用在婚姻状况不明的女子姓名前)"
+    "phoneticUs": "/mɪz/",
+    "zh": "n. 女士",
+    "example": "Ms. Wang teaches us English and always helps us patiently.",
+    "exampleZh": "王女士教我们英语，并且总是耐心地帮助我们。"
   },
   {
     "id": 739,
@@ -7223,7 +9635,10 @@ window.ZK_WORDS = [
     "word": "dusk",
     "note": "",
     "phonetic": "/dʌsk/",
-    "zh": "n. 黄昏"
+    "phoneticUs": "/dʌsk/",
+    "zh": "n. 黄昏, 傍晚",
+    "example": "The street lights usually turn on at dusk in winter.",
+    "exampleZh": "冬天路灯通常在黄昏时分亮起。"
   },
   {
     "id": 740,
@@ -7231,7 +9646,10 @@ window.ZK_WORDS = [
     "word": "pond",
     "note": "",
     "phonetic": "/pɒnd/",
-    "zh": "vt. 筑成池塘; vi. 筑成池塘; n. 池塘"
+    "phoneticUs": "/pɑːnd/",
+    "zh": "n. 池塘, 小池",
+    "example": "Some colorful fish are swimming slowly in the small pond.",
+    "exampleZh": "一些五颜六色的鱼正在小池塘里缓缓游动。"
   },
   {
     "id": 741,
@@ -7239,7 +9657,10 @@ window.ZK_WORDS = [
     "word": "sell",
     "note": "sold, sold",
     "phonetic": "/sel/",
-    "zh": "v. 卖, 售"
+    "phoneticUs": "/sɛl/",
+    "zh": "v. 卖, 出售, 销售",
+    "example": "They sell fresh fruit and vegetables at the morning market.",
+    "exampleZh": "他们在早市上卖新鲜水果和蔬菜。"
   },
   {
     "id": 742,
@@ -7247,7 +9668,10 @@ window.ZK_WORDS = [
     "word": "blue",
     "note": "",
     "phonetic": "/bluː/",
-    "zh": "n. 蓝色; adj. 蓝色的; adj. 悲伤的, 沮丧的"
+    "phoneticUs": "/bluː/",
+    "zh": "adj. 蓝色的, 忧郁的, 沮丧的; n. 蓝色",
+    "example": "The sky looks bright blue after the heavy summer rain.",
+    "exampleZh": "夏日大雨过后，天空看起来蔚蓝明亮。"
   },
   {
     "id": 743,
@@ -7255,7 +9679,10 @@ window.ZK_WORDS = [
     "word": "week",
     "note": "",
     "phonetic": "/wiːk/",
-    "zh": "n. 星期, 周"
+    "phoneticUs": "/wiːk/",
+    "zh": "n. 星期, 周",
+    "example": "We have five English classes every week at school.",
+    "exampleZh": "我们在学校每周有五节英语课。"
   },
   {
     "id": 744,
@@ -7263,7 +9690,10 @@ window.ZK_WORDS = [
     "word": "homework",
     "note": "",
     "phonetic": "/ˈhəʊmwɜːk/",
-    "zh": "n. 家庭作业"
+    "phoneticUs": "/ˈhoʊmwɜːrk/",
+    "zh": "n. 家庭作业",
+    "example": "I always finish my homework before having dinner with my family.",
+    "exampleZh": "我总是在和家人吃晚饭前完成家庭作业。"
   },
   {
     "id": 745,
@@ -7271,15 +9701,21 @@ window.ZK_WORDS = [
     "word": "notebook",
     "note": "",
     "phonetic": "/ˈnəʊtbʊk/",
-    "zh": "n. 笔记簿"
+    "phoneticUs": "/ˈnoʊtbʊk/",
+    "zh": "n. 笔记本, 笔记簿",
+    "example": "She wrote down all the new words in her notebook.",
+    "exampleZh": "她把所有生词都写在了她的笔记本里。"
   },
   {
     "id": 746,
     "group": 16,
     "word": "temperature",
     "note": "",
-    "phonetic": "/ˈtemprɪtʃə(r)/",
-    "zh": "n. 温度"
+    "phonetic": "/ˈtemprətʃə(r)/",
+    "phoneticUs": "/ˈtemprətʃər/",
+    "zh": "n. 温度, 气温, 体温",
+    "example": "The temperature will drop below zero tomorrow morning.",
+    "exampleZh": "明天早晨气温将降到零度以下。"
   },
   {
     "id": 747,
@@ -7287,7 +9723,10 @@ window.ZK_WORDS = [
     "word": "nose",
     "note": "",
     "phonetic": "/nəʊz/",
-    "zh": "n. 鼻子"
+    "phoneticUs": "/noʊz/",
+    "zh": "n. 鼻子, 嗅觉",
+    "example": "The cute snowman has a long carrot for its nose.",
+    "exampleZh": "这个可爱的雪人有一根长胡萝卜做鼻子。"
   },
   {
     "id": 748,
@@ -7295,7 +9734,10 @@ window.ZK_WORDS = [
     "word": "elephant",
     "note": "",
     "phonetic": "/ˈelɪfənt/",
-    "zh": "n. 象"
+    "phoneticUs": "/ˈelɪfənt/",
+    "zh": "n. 象, 大象",
+    "example": "An elephant uses its long trunk to drink water.",
+    "exampleZh": "大象用它长长的鼻子喝水。"
   },
   {
     "id": 749,
@@ -7303,7 +9745,10 @@ window.ZK_WORDS = [
     "word": "splendid",
     "note": "",
     "phonetic": "/ˈsplendɪd/",
-    "zh": "adj. 灿烂的, 辉煌的, （口语）极好的"
+    "phoneticUs": "/ˈsplendɪd/",
+    "zh": "adj. 极好的, 灿烂的, 辉煌的",
+    "example": "We had a splendid time visiting the science museum yesterday.",
+    "exampleZh": "昨天我们参观科学博物馆度过了一段极好的时光。"
   },
   {
     "id": 750,
@@ -7311,7 +9756,10 @@ window.ZK_WORDS = [
     "word": "research",
     "note": "",
     "phonetic": "/rɪˈsɜːtʃ/",
-    "zh": "n. 研究, 调查"
+    "phoneticUs": "/ˈriːsɜːrtʃ/",
+    "zh": "n. 研究, 调查; v. 研究, 调查",
+    "example": "The scientist spent five years doing research on wild animals.",
+    "exampleZh": "这位科学家花了五年时间研究野生动物。"
   },
   {
     "id": 751,
@@ -7319,15 +9767,21 @@ window.ZK_WORDS = [
     "word": "whichever",
     "note": "",
     "phonetic": "/wɪtʃˈevə(r)/",
-    "zh": "pron. 无论哪个, 无论哪些"
+    "phoneticUs": "/wɪtʃˈevər/",
+    "zh": "pron. 无论哪个, 无论哪些; adj. 无论哪个的",
+    "example": "You can choose whichever book you like from this shelf.",
+    "exampleZh": "你可以从这个书架上挑选无论哪本你喜欢的书。"
   },
   {
     "id": 752,
     "group": 16,
     "word": "teamwork",
     "note": "",
-    "phonetic": "/ˈtiːmwəːk/",
-    "zh": "n. 合作, 协同工作"
+    "phonetic": "/ˈtiːmwɜːk/",
+    "phoneticUs": "/ˈtiːmwɜːrk/",
+    "zh": "n. 团队合作, 协同工作",
+    "example": "Good teamwork helped our basketball team win the final match.",
+    "exampleZh": "良好的团队合作帮助我们篮球队赢得了决赛。"
   },
   {
     "id": 753,
@@ -7335,23 +9789,32 @@ window.ZK_WORDS = [
     "word": "satellite",
     "note": "",
     "phonetic": "/ˈsætəlaɪt/",
-    "zh": "n. 卫星"
+    "phoneticUs": "/ˈsætəlaɪt/",
+    "zh": "n. 卫星, 人造卫星",
+    "example": "China has sent many weather satellites into space successfully.",
+    "exampleZh": "中国已经成功将多颗气象卫星送入太空。"
   },
   {
     "id": 754,
     "group": 16,
     "word": "technology",
     "note": "",
-    "phonetic": "/tekˈnɔlədʒɪ/",
-    "zh": "n. 技术"
+    "phonetic": "/tekˈnɒlədʒi/",
+    "phoneticUs": "/tekˈnɑːlədʒi/",
+    "zh": "n. 科技, 技术",
+    "example": "Modern technology makes our daily life much easier than before.",
+    "exampleZh": "现代科技让我们的日常生活比以前方便多了。"
   },
   {
     "id": 755,
     "group": 16,
     "word": "murder",
     "note": "",
-    "phonetic": "/ˈmɜːdə(r)/",
-    "zh": "vt. 谋杀"
+    "phonetic": "/ˈmɜːdə/",
+    "phoneticUs": "/ˈmɝdɚ/",
+    "zh": "v. 谋杀, 凶杀; n. 谋杀, 凶杀",
+    "example": "The police worked hard to solve the murder case quickly.",
+    "exampleZh": "警方努力工作，迅速破获了这起谋杀案。"
   },
   {
     "id": 756,
@@ -7359,7 +9822,10 @@ window.ZK_WORDS = [
     "word": "role",
     "note": "",
     "phonetic": "/rəʊl/",
-    "zh": "n. 角色, 任务"
+    "phoneticUs": "/roʊl/",
+    "zh": "n. 角色, 作用, 职责",
+    "example": "Parents play an important role in their children's growth.",
+    "exampleZh": "父母在孩子的成长过程中起着重要作用。"
   },
   {
     "id": 757,
@@ -7367,7 +9833,10 @@ window.ZK_WORDS = [
     "word": "beside",
     "note": "",
     "phonetic": "/bɪˈsaɪd/",
-    "zh": "prep. 在…旁边, 靠近"
+    "phoneticUs": "/bɪˈsaɪd/",
+    "zh": "prep. 在……旁边, 靠近",
+    "example": "My best friend Lucy always sits beside me in class.",
+    "exampleZh": "我最好的朋友露西上课时总是坐在我旁边。"
   },
   {
     "id": 758,
@@ -7375,7 +9844,10 @@ window.ZK_WORDS = [
     "word": "expensive",
     "note": "",
     "phonetic": "/ɪkˈspensɪv/",
-    "zh": "adj. 昂贵的"
+    "phoneticUs": "/ɪkˈspensɪv/",
+    "zh": "adj. 昂贵的, 花钱多的",
+    "example": "This new computer is too expensive for me to buy.",
+    "exampleZh": "这台新电脑太贵了，我买不起。"
   },
   {
     "id": 759,
@@ -7383,7 +9855,10 @@ window.ZK_WORDS = [
     "word": "melon",
     "note": "",
     "phonetic": "/ˈmelən/",
-    "zh": "n. （甜）瓜, 瓜状物"
+    "phoneticUs": "/ˈmelən/",
+    "zh": "n. 瓜, 甜瓜",
+    "example": "Sweet melons are very popular fruit during the hot summer.",
+    "exampleZh": "甜瓜在炎热的夏天是非常受欢迎的水果。"
   },
   {
     "id": 760,
@@ -7391,7 +9866,10 @@ window.ZK_WORDS = [
     "word": "trouble",
     "note": "",
     "phonetic": "/ˈtrʌb(ə)l/",
-    "zh": "vt. 使苦恼, 使忧虑, 使麻烦; n. 问题, 疾病, 烦恼, 麻烦"
+    "phoneticUs": "/ˈtrʌb(ə)l/",
+    "zh": "n. 麻烦, 困难, 烦恼; v. 使苦恼, 麻烦",
+    "example": "Please call me right away if you are in trouble.",
+    "exampleZh": "如果你遇到麻烦，请马上给我打电话。"
   },
   {
     "id": 761,
@@ -7399,15 +9877,21 @@ window.ZK_WORDS = [
     "word": "bedroom",
     "note": "",
     "phonetic": "/ˈbedruːm/",
-    "zh": "n. 寝室, 卧室"
+    "phoneticUs": "/ˈbedruːm/",
+    "zh": "n. 卧室, 寝室",
+    "example": "Please keep your bedroom clean and tidy every morning.",
+    "exampleZh": "请每天早上保持你的卧室干净整洁。"
   },
   {
     "id": 762,
     "group": 17,
     "word": "ping-pong",
     "note": "",
-    "phonetic": "/pɪŋ-pɔɡ/",
-    "zh": "n. 乒乓球"
+    "phonetic": "/ˈpɪŋ pɒŋ/",
+    "phoneticUs": "/ˈpɪŋ pɑːŋ/",
+    "zh": "n. 乒乓球",
+    "example": "Playing ping-pong after school is my favorite sport.",
+    "exampleZh": "放学后打乒乓球是我最喜欢的运动。"
   },
   {
     "id": 763,
@@ -7415,7 +9899,10 @@ window.ZK_WORDS = [
     "word": "curtain",
     "note": "",
     "phonetic": "/ˈkɜːt(ə)n/",
-    "zh": "n. 窗帘"
+    "phoneticUs": "/ˈkɜːrt(ə)n/",
+    "zh": "n. 窗帘, 门帘, 幕布",
+    "example": "Could you open the curtain to let some sunlight in?",
+    "exampleZh": "你能拉开窗帘让一些阳光照进来吗？"
   },
   {
     "id": 764,
@@ -7423,7 +9910,10 @@ window.ZK_WORDS = [
     "word": "breakfast",
     "note": "",
     "phonetic": "/ˈbrekfəst/",
-    "zh": "n. 早餐"
+    "phoneticUs": "/ˈbrekfəst/",
+    "zh": "n. 早餐, 早饭",
+    "example": "Eating a healthy breakfast gives you energy for the morning.",
+    "exampleZh": "吃一顿健康的早餐能让你整个上午精力充沛。"
   },
   {
     "id": 765,
@@ -7431,7 +9921,10 @@ window.ZK_WORDS = [
     "word": "shut",
     "note": "shut, shut",
     "phonetic": "/ʃʌt/",
-    "zh": "v. / n. 关上, 封闭, 禁闭"
+    "phoneticUs": "/ʃʌt/",
+    "zh": "v. 关上, 关闭, 闭上",
+    "example": "Remember to shut all the windows before you leave home.",
+    "exampleZh": "离开家前记得关好所有的窗户。"
   },
   {
     "id": 766,
@@ -7439,15 +9932,21 @@ window.ZK_WORDS = [
     "word": "summer",
     "note": "",
     "phonetic": "/ˈsʌmə(r)/",
-    "zh": "n. 夏天, 夏季"
+    "phoneticUs": "/ˈsʌmɚ/",
+    "zh": "n. 夏天, 夏季",
+    "example": "We often go swimming in the pool during the summer.",
+    "exampleZh": "夏天我们经常去游泳池游泳。"
   },
   {
     "id": 767,
     "group": 17,
     "word": "the Pacific Ocean",
     "note": "",
-    "phonetic": "/ðə pəˈsɪfɪkˈəʊʃ (ə)n/",
-    "zh": "n. 太平洋"
+    "phonetic": "/ðə pəˈsɪfɪk ˈəʊʃ(ə)n/",
+    "phoneticUs": "/ðə pəˈsɪfɪk ˈoʊʃ(ə)n/",
+    "zh": "n. 太平洋",
+    "example": "The Pacific Ocean is the largest ocean in the world.",
+    "exampleZh": "太平洋是世界上最大的海洋。"
   },
   {
     "id": 768,
@@ -7455,15 +9954,21 @@ window.ZK_WORDS = [
     "word": "wake",
     "note": "woke, woken",
     "phonetic": "/weɪk/",
-    "zh": "v. 醒来, 叫醒"
+    "phoneticUs": "/weɪk/",
+    "zh": "v. 醒来, 叫醒, 唤醒",
+    "example": "My alarm clock wakes me up at six thirty every day.",
+    "exampleZh": "我的闹钟每天六点半叫醒我。"
   },
   {
     "id": 769,
     "group": 17,
     "word": "avoid",
     "note": "",
-    "phonetic": "/əˈvɒɪd/",
-    "zh": "v. 避免, 避开, 躲避, 消除"
+    "phonetic": "/əˈvɔɪd/",
+    "phoneticUs": "/əˈvɔɪd/",
+    "zh": "v. 避免, 避开, 躲避",
+    "example": "We should walk carefully to avoid falling on the icy road.",
+    "exampleZh": "我们应该小心走路，以免在结冰的路上摔倒。"
   },
   {
     "id": 770,
@@ -7471,7 +9976,10 @@ window.ZK_WORDS = [
     "word": "correct",
     "note": "",
     "phonetic": "/kəˈrekt/",
-    "zh": "v. 改正, 纠正; adj. 正确的, 对的, 恰当的"
+    "phoneticUs": "/kəˈrekt/",
+    "zh": "adj. 正确的, 对的, 恰当的; v. 改正, 纠正, 批改",
+    "example": "Please check your answers carefully to make sure they are correct.",
+    "exampleZh": "请仔细检查你的答案，确保它们是正确的。"
   },
   {
     "id": 771,
@@ -7479,7 +9987,10 @@ window.ZK_WORDS = [
     "word": "drag",
     "note": "",
     "phonetic": "/dræɡ/",
-    "zh": "v. 拖, 拽"
+    "phoneticUs": "/dræɡ/",
+    "zh": "v. 拖, 拽, 拉",
+    "example": "The boy had to drag his heavy box upstairs slowly.",
+    "exampleZh": "那个男孩不得不把沉重的箱子慢慢拖上楼。"
   },
   {
     "id": 772,
@@ -7487,15 +9998,21 @@ window.ZK_WORDS = [
     "word": "relation",
     "note": "",
     "phonetic": "/rɪˈleɪʃ(ə)n/",
-    "zh": "n. 关系, 叙述, 故事, 亲属关系"
+    "phoneticUs": "/rɪˈleɪʃn/",
+    "zh": "n. 关系, 联系, 亲属",
+    "example": "There is a close relation between healthy habits and long life.",
+    "exampleZh": "健康习惯与长寿之间有着密切的联系。"
   },
   {
     "id": 773,
     "group": 17,
     "word": "confident",
     "note": "",
-    "phonetic": "/ˈkɔnfɪdənt/",
-    "zh": "adj. 自信的"
+    "phonetic": "/ˈkɒnfɪdənt/",
+    "phoneticUs": "/ˈkɑːnfɪdənt/",
+    "zh": "adj. 自信的, 确信的",
+    "example": "She feels confident about winning the English speech competition.",
+    "exampleZh": "她对赢得英语演讲比赛充满信心。"
   },
   {
     "id": 774,
@@ -7503,7 +10020,10 @@ window.ZK_WORDS = [
     "word": "eleven",
     "note": "",
     "phonetic": "/ɪˈlev(ə)n/",
-    "zh": "num. 十一"
+    "phoneticUs": "/ɪˈlev(ə)n/",
+    "zh": "num. 十一",
+    "example": "My younger sister is eleven years old this year.",
+    "exampleZh": "我妹妹今年十一岁了。"
   },
   {
     "id": 775,
@@ -7511,7 +10031,10 @@ window.ZK_WORDS = [
     "word": "meat",
     "note": "",
     "phonetic": "/miːt/",
-    "zh": "n. （猪、牛、羊等的）肉"
+    "phoneticUs": "/miːt/",
+    "zh": "n. 肉, 肉类",
+    "example": "Lions eat meat while sheep usually feed on green grass.",
+    "exampleZh": "狮子吃肉，而绵羊通常吃青草。"
   },
   {
     "id": 776,
@@ -7519,15 +10042,21 @@ window.ZK_WORDS = [
     "word": "value",
     "note": "",
     "phonetic": "/ˈvæljuː/",
-    "zh": "n. 值, 价值, 价格, 重要性; v. 评价, 重视, 估价"
+    "phoneticUs": "/ˈvæljuː/",
+    "zh": "n. 价值, 重要性, 价值观; v. 重视, 珍视, 估价",
+    "example": "This old photo is of great value to our family.",
+    "exampleZh": "这张老照片对我们家来说很有价值。"
   },
   {
     "id": 777,
     "group": 17,
     "word": "shot",
     "note": "",
-    "phonetic": "/ʃɔt/",
-    "zh": "n. 射击, 开枪, 开炮, 射击声, 子弹"
+    "phonetic": "/ʃɒt/",
+    "phoneticUs": "/ʃɑːt/",
+    "zh": "n. 射击, 开枪, 尝试, 射门",
+    "example": "The player made a wonderful shot and scored for his team.",
+    "exampleZh": "那名球员精彩射门，为他的球队得分了。"
   },
   {
     "id": 778,
@@ -7535,7 +10064,10 @@ window.ZK_WORDS = [
     "word": "quick",
     "note": "",
     "phonetic": "/kwɪk/",
-    "zh": "adj. 快, 敏捷的, 急剧的"
+    "phoneticUs": "/kwɪk/",
+    "zh": "adj. 快的, 迅速的, 敏捷的; adv. 迅速地, 快",
+    "example": "Be quick, or we will miss the early school bus.",
+    "exampleZh": "快点，否则我们会错过早班校车的。"
   },
   {
     "id": 779,
@@ -7543,7 +10075,10 @@ window.ZK_WORDS = [
     "word": "who",
     "note": "",
     "phonetic": "/huː/",
-    "zh": "pron. 谁"
+    "phoneticUs": "/huː/",
+    "zh": "pron. 谁, ……的人",
+    "example": "Who is the tall girl standing under the big tree?",
+    "exampleZh": "站在大树下的那个高个子女孩是谁？"
   },
   {
     "id": 780,
@@ -7551,7 +10086,10 @@ window.ZK_WORDS = [
     "word": "oneself",
     "note": "",
     "phonetic": "/wʌnˈself/",
-    "zh": "pron. 自己, 自身"
+    "phoneticUs": "/wʌnˈself/",
+    "zh": "pron. 自己, 自身, 亲自",
+    "example": "It is important to learn how to protect oneself safely.",
+    "exampleZh": "学会如何安全地保护自己很重要。"
   },
   {
     "id": 781,
@@ -7559,7 +10097,10 @@ window.ZK_WORDS = [
     "word": "enough",
     "note": "",
     "phonetic": "/ɪˈnʌf/",
-    "zh": "n. 足够, 充足; adj. 足够, 充分的; adv. 足够地, 充分地"
+    "phoneticUs": "/ɪˈnʌf/",
+    "zh": "adj. 足够的, 充分的; adv. 足够地, 相当; pron. 足够, 充分",
+    "example": "We have enough time to finish this science project today.",
+    "exampleZh": "我们今天有足够的时间完成这个科学项目。"
   },
   {
     "id": 782,
@@ -7567,7 +10108,10 @@ window.ZK_WORDS = [
     "word": "save",
     "note": "",
     "phonetic": "/seɪv/",
-    "zh": "vt. 救, 挽救, 节省"
+    "phoneticUs": "/seɪv/",
+    "zh": "v. 救, 挽救, 节省, 储蓄",
+    "example": "Everyone should try their best to save water every day.",
+    "exampleZh": "每个人都应该尽力在日常生活中节约用水。"
   },
   {
     "id": 783,
@@ -7575,23 +10119,32 @@ window.ZK_WORDS = [
     "word": "duck",
     "note": "",
     "phonetic": "/dʌk/",
-    "zh": "n. 鸭子"
+    "phoneticUs": "/dʌk/",
+    "zh": "n. 鸭, 鸭肉",
+    "example": "Several white ducks are swimming happily on the quiet lake.",
+    "exampleZh": "几只白鸭正在平静的湖面上欢快地游泳。"
   },
   {
     "id": 784,
     "group": 17,
     "word": "sow",
     "note": "sowed, sown 或 -ed",
-    "phonetic": "/səu/",
-    "zh": "vt. 播种"
+    "phonetic": "/səʊ/",
+    "phoneticUs": "/soʊ/",
+    "zh": "v. 播种, 散布",
+    "example": "Farmers begin to sow corn seeds in spring every year.",
+    "exampleZh": "农民每年春天开始播种玉米种子。"
   },
   {
     "id": 785,
     "group": 17,
     "word": "hobby",
     "note": "",
-    "phonetic": "/ˈhɔbi/",
-    "zh": "n. 业余爱好, 嗜好"
+    "phonetic": "/ˈhɒbi/",
+    "phoneticUs": "/ˈhɑbi/",
+    "zh": "n. 业余爱好, 兴趣",
+    "example": "Collecting old stamps is my father's favorite hobby.",
+    "exampleZh": "集邮是我爸爸最喜欢的业余爱好。"
   },
   {
     "id": 786,
@@ -7599,15 +10152,21 @@ window.ZK_WORDS = [
     "word": "government",
     "note": "",
     "phonetic": "/ˈɡʌvənmənt/",
-    "zh": "n. 政府"
+    "phoneticUs": "/ˈɡʌvərnmənt/",
+    "zh": "n. 政府, 内阁",
+    "example": "The local government built a new library for the city.",
+    "exampleZh": "当地政府为这座城市建了一座新图书馆。"
   },
   {
     "id": 787,
     "group": 17,
     "word": "T-shirt",
     "note": "",
-    "phonetic": "/tiː-ʃɜːt/",
-    "zh": "n. T恤衫"
+    "phonetic": "/ˈtiː ʃɜːt/",
+    "phoneticUs": "/ˈtiː ʃɜːrt/",
+    "zh": "n. T恤衫",
+    "example": "He wore a clean white T-shirt and blue jeans yesterday.",
+    "exampleZh": "他昨天穿了一件干净的白T恤和蓝色牛仔裤。"
   },
   {
     "id": 788,
@@ -7615,7 +10174,10 @@ window.ZK_WORDS = [
     "word": "autumn",
     "note": "",
     "phonetic": "/ˈɔːtəm/",
-    "zh": "n. 秋天, 秋季"
+    "phoneticUs": "/ˈɔːtəm/",
+    "zh": "n. 秋天, 秋季",
+    "example": "The leaves on the trees turn yellow and red in autumn.",
+    "exampleZh": "秋天树上的叶子会变成黄色和红色。"
   },
   {
     "id": 789,
@@ -7623,15 +10185,21 @@ window.ZK_WORDS = [
     "word": "dream",
     "note": "dreamt, dreamt 或 -ed, -ed",
     "phonetic": "/driːm/",
-    "zh": "n. / vt. 梦, 梦想"
+    "phoneticUs": "/driːm/",
+    "zh": "n. 梦, 梦想; v. 做梦, 梦想",
+    "example": "My dream is to become a doctor and help patients.",
+    "exampleZh": "我的梦想是成为一名医生去帮助病人。"
   },
   {
     "id": 790,
     "group": 17,
     "word": "ready",
     "note": "",
-    "phonetic": "/ˈredɪ/",
-    "zh": "adj. 准备好的"
+    "phonetic": "/ˈredi/",
+    "phoneticUs": "/ˈredi/",
+    "zh": "adj. 准备好的, 乐意的",
+    "example": "Are you ready for the coming English listening test tomorrow?",
+    "exampleZh": "你准备好迎接明天的英语听力测试了吗？"
   },
   {
     "id": 791,
@@ -7639,7 +10207,10 @@ window.ZK_WORDS = [
     "word": "close",
     "note": "",
     "phonetic": "/kləʊz/",
-    "zh": "adj. 亲密的, 近, 靠近; adv. 近, 靠近; vt. 关, 关闭"
+    "phoneticUs": "/kloʊz/",
+    "zh": "v. 关闭, 合上, 结束; adj. 亲密的, 接近的; adv. 接近地, 靠近地",
+    "example": "Please close the window because it is getting cold outside.",
+    "exampleZh": "请关上窗户，因为外面变冷了。"
   },
   {
     "id": 792,
@@ -7647,23 +10218,32 @@ window.ZK_WORDS = [
     "word": "Sunday",
     "note": "",
     "phonetic": "/ˈsʌndeɪ/",
-    "zh": "n. 星期日"
+    "phoneticUs": "/ˈsʌnde/",
+    "zh": "n. 星期日",
+    "example": "We often visit our grandparents in the countryside on Sunday.",
+    "exampleZh": "我们经常在星期日去看望乡下的祖父母。"
   },
   {
     "id": 793,
     "group": 17,
     "word": "washroom",
     "note": "",
-    "phonetic": "/ˈwɔʃrʊm/",
-    "zh": "n. 盥洗室"
+    "phonetic": "/ˈwɒʃrʊm/",
+    "phoneticUs": "/ˈwɑːʃruːm/",
+    "zh": "n. 盥洗室, 洗手间",
+    "example": "Excuse me, could you tell me where the washroom is?",
+    "exampleZh": "打扰一下，请问洗手间在哪里？"
   },
   {
     "id": 794,
     "group": 17,
     "word": "vegetable",
     "note": "",
-    "phonetic": "/ˈvedʒɪtəb(ə)l/",
-    "zh": "n. 蔬菜"
+    "phonetic": "/ˈvedʒtəb(ə)l/",
+    "phoneticUs": "/ˈvedʒtəb(ə)l/",
+    "zh": "n. 蔬菜",
+    "example": "Eating fresh vegetables every day is good for your health.",
+    "exampleZh": "每天吃新鲜蔬菜对你的健康有好处。"
   },
   {
     "id": 795,
@@ -7671,31 +10251,43 @@ window.ZK_WORDS = [
     "word": "machine",
     "note": "",
     "phonetic": "/məˈʃiːn/",
-    "zh": "n. 机器"
+    "phoneticUs": "/məˈʃiːn/",
+    "zh": "n. 机器, 机械",
+    "example": "This new washing machine makes our housework much easier.",
+    "exampleZh": "这台新洗衣机让我们的家务轻松多了。"
   },
   {
     "id": 796,
     "group": 17,
     "word": "flight",
     "note": "",
-    "phonetic": "/flait/",
-    "zh": "n. 航班, 飞行"
+    "phonetic": "/flaɪt/",
+    "phoneticUs": "/flaɪt/",
+    "zh": "n. 航班, 飞行",
+    "example": "Our flight to Beijing will take off in twenty minutes.",
+    "exampleZh": "我们飞往北京的航班将在二十分钟后起飞。"
   },
   {
     "id": 797,
     "group": 17,
     "word": "cannon",
     "note": "",
-    "phonetic": "/kænən/",
-    "zh": "n. 大炮"
+    "phonetic": "/ˈkænən/",
+    "phoneticUs": "/ˈkænən/",
+    "zh": "n. 大炮, 加农炮",
+    "example": "We saw an old iron cannon in the history museum.",
+    "exampleZh": "我们在历史博物馆里看到了一门古老的铁大炮。"
   },
   {
     "id": 798,
     "group": 17,
     "word": "copy",
     "note": "",
-    "phonetic": "/ˈkɔpɪ/",
-    "zh": "n. 抄本, 副本, 一本（份, 册…）; v. 抄写, 复印, 拷贝"
+    "phonetic": "/ˈkɒpi/",
+    "phoneticUs": "/ˈkɑpi/",
+    "zh": "v. 抄写, 复印, 模仿; n. 副本, 一本, 一份",
+    "example": "Please copy these new English words into your notebook.",
+    "exampleZh": "请把这些新英语单词抄写到你的笔记本上。"
   },
   {
     "id": 799,
@@ -7703,7 +10295,10 @@ window.ZK_WORDS = [
     "word": "get",
     "note": "got, got",
     "phonetic": "/ɡet/",
-    "zh": "vt. 成为, 得到, 具有, 到达"
+    "phoneticUs": "/ɡet/",
+    "zh": "v. 得到, 收到, 变得, 到达",
+    "example": "Did you get my birthday card in the mail yesterday?",
+    "exampleZh": "你昨天在邮箱里收到我的生日贺卡了吗？"
   },
   {
     "id": 800,
@@ -7711,15 +10306,21 @@ window.ZK_WORDS = [
     "word": "both",
     "note": "",
     "phonetic": "/bəʊθ/",
-    "zh": "adj. 两, 双; pron. 两者, 双方"
+    "phoneticUs": "/boʊθ/",
+    "zh": "pron. 两者, 双方; adj. 两, 双; conj. ……和……都",
+    "example": "Both of my parents like drinking green tea after dinner.",
+    "exampleZh": "我父母两个人都喜欢晚饭后喝绿茶。"
   },
   {
     "id": 801,
     "group": 17,
     "word": "war",
     "note": "",
-    "phonetic": "/wɔː(r)/",
-    "zh": "n. 战争"
+    "phonetic": "/wɔː/",
+    "phoneticUs": "/wɔr/",
+    "zh": "n. 战争, 斗争",
+    "example": "People all over the world hope to live without war.",
+    "exampleZh": "全世界人民都希望过上没有战争的生活。"
   },
   {
     "id": 802,
@@ -7727,20 +10328,27 @@ window.ZK_WORDS = [
     "word": "culture",
     "note": "",
     "phonetic": "/ˈkʌltʃə(r)/",
-    "zh": "n. 文化"
+    "phoneticUs": "/ˈkʌltʃər/",
+    "zh": "n. 文化, 文明",
+    "example": "I want to learn more about traditional Chinese culture.",
+    "exampleZh": "我想了解更多关于中国传统文化的内容。"
   },
   {
     "id": 803,
     "group": 17,
     "word": "fast",
     "note": "",
-    "phonetic": "/ˈfɑːst/",
-    "zh": "adj. 快的, 迅速的, 紧密的; adv. 快地, 迅速地, 紧密地",
+    "phonetic": "/fɑːst/",
+    "phoneticUs": "/fæst/",
+    "zh": "adj. 快的, 迅速的; adv. 快地, 迅速地",
+    "example": "The high-speed train runs very fast between the two cities.",
+    "exampleZh": "高铁在这两座城市之间跑得非常快。",
     "variants": [
       {
         "word": "fasten",
-        "phonetic": "/ˈfɑːs(ə)n; (US) fæsn/",
-        "zh": "vt. 扎牢, 扣住"
+        "phonetic": "/ˈfɑːs(ə)n/",
+        "phoneticUs": "/ˈfæsn/",
+        "zh": "v. 系牢, 扣紧, 固定"
       }
     ]
   },
@@ -7749,23 +10357,29 @@ window.ZK_WORDS = [
     "group": 17,
     "word": "he",
     "note": "",
-    "phonetic": "/heɪ/",
+    "phonetic": "/hiː/",
+    "phoneticUs": "/hiː/",
     "zh": "pron. 他",
+    "example": "He plays basketball with his friends every Friday afternoon.",
+    "exampleZh": "他每周五下午都和朋友们一起打篮球。",
     "variants": [
       {
         "word": "him",
         "phonetic": "/hɪm/",
+        "phoneticUs": "/hɪm/",
         "zh": "pron. 他（宾格）"
       },
       {
         "word": "his",
         "phonetic": "/hɪz/",
+        "phoneticUs": "/hɪz/",
         "zh": "pron. 他的"
       },
       {
         "word": "himself",
         "phonetic": "/hɪmˈself/",
-        "zh": "pron. 他自己"
+        "phoneticUs": "/hɪmˈself/",
+        "zh": "pron. 他自己, 他亲自"
       }
     ]
   },
@@ -7775,7 +10389,10 @@ window.ZK_WORDS = [
     "word": "find",
     "note": "found, found",
     "phonetic": "/faɪnd/",
-    "zh": "vt. 找到, 发现, 感到"
+    "phoneticUs": "/faɪnd/",
+    "zh": "v. 找到, 发现, 认为",
+    "example": "I cannot find my English dictionary anywhere in the room.",
+    "exampleZh": "我在房间里到处都找不到我的英语词典。"
   },
   {
     "id": 806,
@@ -7783,7 +10400,10 @@ window.ZK_WORDS = [
     "word": "quiz",
     "note": "",
     "phonetic": "/kwɪz/",
-    "zh": "n. 测验, 小型考试"
+    "phoneticUs": "/kwɪz/",
+    "zh": "n. 测验, 小型考试",
+    "example": "We will have a short math quiz tomorrow morning.",
+    "exampleZh": "明天早上我们将有一次简短的数学小测验。"
   },
   {
     "id": 807,
@@ -7791,7 +10411,10 @@ window.ZK_WORDS = [
     "word": "VCD",
     "note": "= versatile compact disk",
     "phonetic": "/ˌviː siː ˈdiː/",
-    "zh": "n. 影碟光盘"
+    "phoneticUs": "/ˌviː siː ˈdiː/",
+    "zh": "n. 影碟光盘",
+    "example": "My father bought a music VCD from the shop yesterday.",
+    "exampleZh": "我爸爸昨天从商店买了一张音乐影碟。"
   },
   {
     "id": 808,
@@ -7799,7 +10422,10 @@ window.ZK_WORDS = [
     "word": "prepare",
     "note": "",
     "phonetic": "/prɪˈpeə(r)/",
-    "zh": "vt. 准备, 预备, 调制, 配制"
+    "phoneticUs": "/prɪˈper/",
+    "zh": "v. 准备, 预备",
+    "example": "We need to prepare carefully for the coming English exam.",
+    "exampleZh": "我们需要为即将到来的英语考试认真做准备。"
   },
   {
     "id": 809,
@@ -7807,20 +10433,27 @@ window.ZK_WORDS = [
     "word": "level",
     "note": "",
     "phonetic": "/ˈlev(ə)l/",
-    "zh": "n. 水平, 标准, 水平面; adj. 水平的, 平坦的, 同高的; v. 瞄准, 拉平, 变得平坦"
+    "phoneticUs": "/ˈlev(ə)l/",
+    "zh": "n. 水平, 标准, 级别; adj. 水平的, 平坦的",
+    "example": "Her English level has improved a lot this school year.",
+    "exampleZh": "这学年她的英语水平提高了很多。"
   },
   {
     "id": 810,
     "group": 17,
     "word": "library",
     "note": "",
-    "phonetic": "/ˈlaibrəri; (US) ˈlaibreri/",
+    "phonetic": "/ˈlaɪbrəri/",
+    "phoneticUs": "/ˈlaɪbreri/",
     "zh": "n. 图书馆, 图书室",
+    "example": "Students often borrow interesting storybooks from the school library.",
+    "exampleZh": "学生们经常从学校图书馆借有趣的故事书。",
     "variants": [
       {
         "word": "librarian",
-        "phonetic": "/laiˈbreəriən/",
-        "zh": "n. 图书管理员, （西方的）图书馆馆长"
+        "phonetic": "/laɪˈbreəriən/",
+        "phoneticUs": "/laɪˈbreriən/",
+        "zh": "n. 图书管理员"
       }
     ]
   },
@@ -7830,23 +10463,32 @@ window.ZK_WORDS = [
     "word": "fruit",
     "note": "",
     "phonetic": "/fruːt/",
-    "zh": "n. 水果, 果实"
+    "phoneticUs": "/fruːt/",
+    "zh": "n. 水果, 果实, 成果",
+    "example": "Apples and bananas are my favorite kinds of fruit.",
+    "exampleZh": "苹果和香蕉是我最喜欢的水果。"
   },
   {
     "id": 812,
     "group": 18,
     "word": "cookie",
     "note": "",
-    "phonetic": "/ˈkʊkɪ/",
-    "zh": "n. 小甜饼"
+    "phonetic": "/ˈkuki/",
+    "phoneticUs": "/ˈkʊki/",
+    "zh": "n. 饼干, 小甜饼",
+    "example": "Mom baked a plate of chocolate cookies for us.",
+    "exampleZh": "妈妈为我们烤了一盘巧克力饼干。"
   },
   {
     "id": 813,
     "group": 18,
     "word": "but",
     "note": "",
-    "phonetic": "/bət, bʌt/",
-    "zh": "conj. 但是, 可是; prep. 除了, 除……外"
+    "phonetic": "/bʌt/",
+    "phoneticUs": "/bʌt/",
+    "zh": "conj. 但是, 可是; prep. 除……之外",
+    "example": "The watch looks very nice, but it is too expensive.",
+    "exampleZh": "这块手表看起来很漂亮，但是太贵了。"
   },
   {
     "id": 814,
@@ -7854,7 +10496,10 @@ window.ZK_WORDS = [
     "word": "free",
     "note": "",
     "phonetic": "/friː/",
-    "zh": "adj. 自由, 空闲的, 免费的"
+    "phoneticUs": "/friː/",
+    "zh": "adj. 自由的, 空闲的, 免费的; v. 释放, 使自由",
+    "example": "Are you free to go swimming with me this afternoon?",
+    "exampleZh": "你今天下午有空和我一起去游泳吗？"
   },
   {
     "id": 815,
@@ -7862,7 +10507,10 @@ window.ZK_WORDS = [
     "word": "fridge",
     "note": "= refrigerator",
     "phonetic": "/frɪdʒ/",
-    "zh": "n. 冰箱"
+    "phoneticUs": "/frɪdʒ/",
+    "zh": "n. 冰箱",
+    "example": "There is some cold milk and fruit in the fridge.",
+    "exampleZh": "冰箱里有一些冰牛奶和水果。"
   },
   {
     "id": 816,
@@ -7870,15 +10518,21 @@ window.ZK_WORDS = [
     "word": "disease",
     "note": "",
     "phonetic": "/dɪˈziːz/",
-    "zh": "n. 病, 疾病"
+    "phoneticUs": "/dɪˈziːz/",
+    "zh": "n. 疾病, 病痛",
+    "example": "Washing hands often helps prevent many common diseases.",
+    "exampleZh": "勤洗手有助于预防许多常见疾病。"
   },
   {
     "id": 817,
     "group": 18,
     "word": "fifty",
     "note": "",
-    "phonetic": "/ˈfɪftɪ/",
-    "zh": "num. 五十"
+    "phonetic": "/ˈfɪfti/",
+    "phoneticUs": "/ˈfɪfti/",
+    "zh": "num. 五十",
+    "example": "There are about fifty students in our new classroom.",
+    "exampleZh": "我们的新教室里大约有五十名学生。"
   },
   {
     "id": 818,
@@ -7886,7 +10540,10 @@ window.ZK_WORDS = [
     "word": "Mr.",
     "note": "mister",
     "phonetic": "/ˈmɪstə(r)/",
-    "zh": "n. 先生（用于姓名前）"
+    "phoneticUs": "/ˈmɪstər/",
+    "zh": "n. 先生",
+    "example": "Mr. Brown teaches us geography and tells great stories.",
+    "exampleZh": "布朗先生教我们地理，还讲很棒的故事。"
   },
   {
     "id": 819,
@@ -7894,7 +10551,10 @@ window.ZK_WORDS = [
     "word": "thief",
     "note": "复数 thieves",
     "phonetic": "/θiːf/",
-    "zh": "n. 窃贼, 小偷"
+    "phoneticUs": "/θiːf/",
+    "zh": "n. 小偷, 窃贼",
+    "example": "The police caught the thief at the train station.",
+    "exampleZh": "警察在火车站抓住了那个小偷。"
   },
   {
     "id": 820,
@@ -7902,7 +10562,10 @@ window.ZK_WORDS = [
     "word": "bitter",
     "note": "",
     "phonetic": "/ˈbɪtə/",
-    "zh": "adj. 苦的, 痛苦的, 尖刻的, 充满仇恨的; n. 苦味, 苦啤酒; adv. 激烈地, 严寒刺骨地; v. 使变苦"
+    "phoneticUs": "/ˈbɪtɚ/",
+    "zh": "adj. 苦的, 痛苦的, 严寒的",
+    "example": "This cup of black coffee tastes a little bitter.",
+    "exampleZh": "这杯黑咖啡尝起来有点苦。"
   },
   {
     "id": 821,
@@ -7910,7 +10573,10 @@ window.ZK_WORDS = [
     "word": "code",
     "note": "",
     "phonetic": "/kəʊd/",
-    "zh": "n. 密码, 符号, 准则"
+    "phoneticUs": "/koʊd/",
+    "zh": "n. 密码, 代码, 准则",
+    "example": "Remember to keep your bank card code safe.",
+    "exampleZh": "记得保管好你的银行卡密码。"
   },
   {
     "id": 822,
@@ -7918,15 +10584,21 @@ window.ZK_WORDS = [
     "word": "deserve",
     "note": "",
     "phonetic": "/dɪˈzɜːv/",
-    "zh": "v. （不用于进行时态）应得, 应受"
+    "phoneticUs": "/dɪˈzɜːrv/",
+    "zh": "v. 应得, 值得, 应受",
+    "example": "You worked so hard that you deserve a good rest.",
+    "exampleZh": "你学习这么努力，理应好好休息一下。"
   },
   {
     "id": 823,
     "group": 18,
     "word": "during",
     "note": "",
-    "phonetic": "/ˈdjuərɪŋ; (US) ˈdɪərɪŋ/",
-    "zh": "prep. 在…期间, 在…过程中"
+    "phonetic": "/ˈdjʊərɪŋ/",
+    "phoneticUs": "/ˈdʊrɪŋ/",
+    "zh": "prep. 在……期间, 在……过程中",
+    "example": "We visited several famous museums during the summer holiday.",
+    "exampleZh": "我们在暑假期间参观了几座著名的博物馆。"
   },
   {
     "id": 824,
@@ -7934,7 +10606,10 @@ window.ZK_WORDS = [
     "word": "minus",
     "note": "",
     "phonetic": "/ˈmaɪnəs/",
-    "zh": "prep. / adj. 负的, 减去的"
+    "phoneticUs": "/ˈmaɪnəs/",
+    "zh": "prep. 减去; adj. 负的, 零下的",
+    "example": "Ten minus three equals seven in this simple math problem.",
+    "exampleZh": "在这道简单的数学题里，十减三等于七。"
   },
   {
     "id": 825,
@@ -7942,7 +10617,10 @@ window.ZK_WORDS = [
     "word": "book",
     "note": "",
     "phonetic": "/bʊk/",
-    "zh": "n. 书, 本子; v. 预定, 定（房间、车票等）"
+    "phoneticUs": "/bʊk/",
+    "zh": "n. 书, 本子; v. 预订, 预约",
+    "example": "I want to read an interesting book before going to sleep.",
+    "exampleZh": "我想在睡觉前读一本有趣的书。"
   },
   {
     "id": 826,
@@ -7950,7 +10628,10 @@ window.ZK_WORDS = [
     "word": "socks",
     "note": "",
     "phonetic": "/sɒks/",
-    "zh": "n. 袜子（sock的复数）"
+    "phoneticUs": "/sɑːks/",
+    "zh": "n. 短袜, 袜子",
+    "example": "She bought three pairs of warm cotton socks today.",
+    "exampleZh": "她今天买了三双暖和的棉袜。"
   },
   {
     "id": 827,
@@ -7958,7 +10639,10 @@ window.ZK_WORDS = [
     "word": "bill",
     "note": "",
     "phonetic": "/bɪl/",
-    "zh": "n. 账单, 法案, 议案, （美）钞票, 纸币"
+    "phoneticUs": "/bɪl/",
+    "zh": "n. 账单, 钞票, 法案",
+    "example": "After dinner, my father asked the waiter for the bill.",
+    "exampleZh": "晚饭后，我爸爸向服务员要了账单。"
   },
   {
     "id": 828,
@@ -7966,7 +10650,10 @@ window.ZK_WORDS = [
     "word": "scissors",
     "note": "",
     "phonetic": "/ˈsɪzəz/",
-    "zh": "n. 剪刀, 剪子"
+    "phoneticUs": "/ˈsɪzərz/",
+    "zh": "n. 剪刀",
+    "example": "Be careful when you cut paper with a pair of scissors.",
+    "exampleZh": "用剪刀剪纸的时候要小心。"
   },
   {
     "id": 829,
@@ -7974,7 +10661,10 @@ window.ZK_WORDS = [
     "word": "music",
     "note": "",
     "phonetic": "/ˈmjuːzɪk/",
-    "zh": "n. 音乐, 乐曲"
+    "phoneticUs": "/ˈmjuzɪk/",
+    "zh": "n. 音乐, 乐曲",
+    "example": "Listening to soft music helps me relax after school.",
+    "exampleZh": "放学后听轻柔的音乐能帮我放松。"
   },
   {
     "id": 830,
@@ -7982,15 +10672,21 @@ window.ZK_WORDS = [
     "word": "tool",
     "note": "",
     "phonetic": "/tuːl/",
-    "zh": "n. 工具, 器具"
+    "phoneticUs": "/tuːl/",
+    "zh": "n. 工具, 器具, 手段",
+    "example": "A dictionary is a very useful tool for learning English.",
+    "exampleZh": "词典是学习英语非常有用的工具。"
   },
   {
     "id": 831,
     "group": 18,
     "word": "already",
     "note": "",
-    "phonetic": "/ɔːlˈredɪ/",
-    "zh": "adv. 已经"
+    "phonetic": "/ɔːlˈredi/",
+    "phoneticUs": "/ɔlˈrɛdi/",
+    "zh": "adv. 已经, 早已",
+    "example": "It is already nine o'clock, so we must hurry up.",
+    "exampleZh": "已经九点了，所以我们必须快点。"
   },
   {
     "id": 832,
@@ -7998,12 +10694,16 @@ window.ZK_WORDS = [
     "word": "five",
     "note": "",
     "phonetic": "/faɪv/",
+    "phoneticUs": "/faɪv/",
     "zh": "num. 五",
+    "example": "There are five people in my happy family.",
+    "exampleZh": "我幸福的家里有五口人。",
     "variants": [
       {
         "word": "fifth",
         "phonetic": "/fɪfθ/",
-        "zh": "num. 第五"
+        "phoneticUs": "/fɪfθ/",
+        "zh": "num. 第五; n. 五分之一"
       }
     ]
   },
@@ -8012,8 +10712,11 @@ window.ZK_WORDS = [
     "group": 18,
     "word": "favourite",
     "note": "美式 favorite",
-    "phonetic": "/ˈfeivərit/",
-    "zh": "adj. 喜爱的; n. 特别喜爱的人（或物）"
+    "phonetic": "/ˈfeɪvərɪt/",
+    "phoneticUs": "/ˈfeɪvərɪt/",
+    "zh": "adj. 最喜爱的; n. 特别喜爱的人或物",
+    "example": "Summer is my favourite season because I love swimming.",
+    "exampleZh": "夏天是我最喜欢的季节，因为我喜欢游泳。"
   },
   {
     "id": 834,
@@ -8021,39 +10724,54 @@ window.ZK_WORDS = [
     "word": "yet",
     "note": "",
     "phonetic": "/jet/",
-    "zh": "adv. 尚, 还, 仍然"
+    "phoneticUs": "/jɛt/",
+    "zh": "adv. 还, 尚, 仍然; conj. 然而, 但是",
+    "example": "Have you finished your science homework yet?",
+    "exampleZh": "你的科学作业写完了吗？"
   },
   {
     "id": 835,
     "group": 18,
     "word": "sentence",
     "note": "",
-    "phonetic": "/ˈsent(ə)ns/",
-    "zh": "n. 句子"
+    "phonetic": "/ˈsentəns/",
+    "phoneticUs": "/ˈsentəns/",
+    "zh": "n. 句子; v. 判决, 宣判",
+    "example": "Please make a complete sentence using this new phrase.",
+    "exampleZh": "请用这个新短语造一个完整的句子。"
   },
   {
     "id": 836,
     "group": 18,
     "word": "rob",
     "note": "",
-    "phonetic": "/rɔb/",
-    "zh": "v. 抢夺, 抢劫"
+    "phonetic": "/rɒb/",
+    "phoneticUs": "/rɑːb/",
+    "zh": "v. 抢劫, 抢夺, 剥夺",
+    "example": "Two bad men tried to rob the small bank last night.",
+    "exampleZh": "昨晚两个坏人企图抢劫那家小银行。"
   },
   {
     "id": 837,
     "group": 18,
     "word": "monitor",
     "note": "",
-    "phonetic": "/ˈmɔnɪtə(r)/",
-    "zh": "n. （班级内的）班长, 纠察生, 监视器"
+    "phonetic": "/ˈmɒnɪtə(r)/",
+    "phoneticUs": "/ˈmɑːnɪtər/",
+    "zh": "n. 班长, 显示器, 监视器; v. 监视, 监控",
+    "example": "Our class monitor always helps teachers collect homework.",
+    "exampleZh": "我们班长总是帮老师收作业。"
   },
   {
     "id": 838,
     "group": 18,
     "word": "across",
     "note": "",
-    "phonetic": "/əˈkrɔs/",
-    "zh": "prep. / adv. 横过, 穿过, 另一边, 在对面"
+    "phonetic": "/əˈkrɒs/",
+    "phoneticUs": "/əˈkrɔːs/",
+    "zh": "prep. 横过, 穿过, 在……对面; adv. 横过, 在对面",
+    "example": "Look both ways carefully before you walk across the street.",
+    "exampleZh": "过马路前要仔细看看两边。"
   },
   {
     "id": 839,
@@ -8061,7 +10779,10 @@ window.ZK_WORDS = [
     "word": "ski",
     "note": "",
     "phonetic": "/skiː/",
-    "zh": "n. / vi. 滑雪板, 滑雪"
+    "phoneticUs": "/skiː/",
+    "zh": "v. 滑雪; n. 滑雪板",
+    "example": "Many people like to ski in the mountains in winter.",
+    "exampleZh": "冬天很多人喜欢去山里滑雪。"
   },
   {
     "id": 840,
@@ -8069,15 +10790,21 @@ window.ZK_WORDS = [
     "word": "enter",
     "note": "",
     "phonetic": "/ˈentə(r)/",
-    "zh": "vt. 进入"
+    "phoneticUs": "/ˈentər/",
+    "zh": "v. 进入, 参加, 输入",
+    "example": "Please knock at the door before you enter the office.",
+    "exampleZh": "进办公室前请先敲门。"
   },
   {
     "id": 841,
     "group": 18,
     "word": "tidy",
     "note": "",
-    "phonetic": "/ˈtaidi/",
-    "zh": "adj. 整洁的, 干净的; vt. 弄整洁, 弄干净"
+    "phonetic": "/ˈtaɪdi/",
+    "phoneticUs": "/ˈtaɪdi/",
+    "zh": "adj. 整洁的, 干净的; v. 整理, 收拾",
+    "example": "You should keep your bedroom clean and tidy every day.",
+    "exampleZh": "你应该每天保持卧室干净整洁。"
   },
   {
     "id": 842,
@@ -8085,7 +10812,10 @@ window.ZK_WORDS = [
     "word": "purse",
     "note": "",
     "phonetic": "/pɜːs/",
-    "zh": "n. 钱包"
+    "phoneticUs": "/pɜːrs/",
+    "zh": "n. 钱包, 钱袋",
+    "example": "She put some coins and keys into her small purse.",
+    "exampleZh": "她把一些硬币和钥匙放进了她的小钱包里。"
   },
   {
     "id": 843,
@@ -8093,7 +10823,10 @@ window.ZK_WORDS = [
     "word": "truck",
     "note": "",
     "phonetic": "/trʌk/",
-    "zh": "n. 卡车, 运货车, 车皮"
+    "phoneticUs": "/trʌk/",
+    "zh": "n. 卡车, 货车",
+    "example": "A big truck is carrying fresh vegetables to the market.",
+    "exampleZh": "一辆大卡车正把新鲜蔬菜运往市场。"
   },
   {
     "id": 844,
@@ -8101,7 +10834,10 @@ window.ZK_WORDS = [
     "word": "USA",
     "note": "= the United States of America",
     "phonetic": "/ˌjuː es ˈeɪ/",
-    "zh": "n. 美国（美利坚合众国）"
+    "phoneticUs": "/ˌjuː es ˈeɪ/",
+    "zh": "n. 美国, 美利坚合众国",
+    "example": "My uncle went to the USA for work last year.",
+    "exampleZh": "我叔叔去年去美国工作了。"
   },
   {
     "id": 845,
@@ -8109,11 +10845,15 @@ window.ZK_WORDS = [
     "word": "draw",
     "note": "drew, drawn",
     "phonetic": "/drɔː/",
-    "zh": "v. 绘画, 绘制, 拉, 拖, 提取（金钱）",
+    "phoneticUs": "/drɔː/",
+    "zh": "v. 绘画, 拉, 拖, 提取",
+    "example": "My little sister likes to draw animals with colored pencils.",
+    "exampleZh": "我妹妹喜欢用彩色铅笔画动物。",
     "variants": [
       {
         "word": "drawing",
         "phonetic": "/ˈdrɔːɪŋ/",
+        "phoneticUs": "/ˈdrɔːɪŋ/",
         "zh": "n. 图画, 素描, 绘画"
       }
     ]
@@ -8124,7 +10864,10 @@ window.ZK_WORDS = [
     "word": "advantage",
     "note": "",
     "phonetic": "/ədˈvɑːntɪdʒ/",
-    "zh": "n. 优点, 好处, 有利条件"
+    "phoneticUs": "/ədˈvæntɪdʒ/",
+    "zh": "n. 优点, 优势, 好处",
+    "example": "Speaking English well gives you a big advantage at work.",
+    "exampleZh": "英语说得好会让你在工作中拥有很大优势。"
   },
   {
     "id": 847,
@@ -8132,7 +10875,10 @@ window.ZK_WORDS = [
     "word": "if",
     "note": "",
     "phonetic": "/ɪf/",
-    "zh": "conj. 如果, 假使, 是否, 是不是"
+    "phoneticUs": "/ɪf/",
+    "zh": "conj. 如果, 假如, 是否",
+    "example": "If it rains tomorrow, we will stay at home.",
+    "exampleZh": "如果明天下雨，我们就待在家里。"
   },
   {
     "id": 848,
@@ -8140,11 +10886,15 @@ window.ZK_WORDS = [
     "word": "wound",
     "note": "",
     "phonetic": "/wʊːnd/",
-    "zh": "vt. 伤, 伤害; n. 创伤, 伤口",
+    "phoneticUs": "/wund/",
+    "zh": "n. 伤口, 创伤; v. 使受伤, 伤害",
+    "example": "The nurse cleaned the wound on his arm very carefully.",
+    "exampleZh": "护士非常仔细地清理了他手臂上的伤口。",
     "variants": [
       {
         "word": "wounded",
-        "phonetic": "/wuːndɪd/",
+        "phonetic": "/ˈwuːndɪd/",
+        "phoneticUs": "/ˈwuːndɪd/",
         "zh": "adj. 受伤的"
       }
     ]
@@ -8154,16 +10904,22 @@ window.ZK_WORDS = [
     "group": 18,
     "word": "which",
     "note": "",
-    "phonetic": "/wɪtʃ; (US) hwɪtʃ/",
-    "zh": "pron. 哪一个, 哪些"
+    "phonetic": "/wɪtʃ/",
+    "phoneticUs": "/wɪtʃ/",
+    "zh": "pron. 哪一个, 哪些; adj. 哪一个, 哪一些",
+    "example": "Which season do you like best, spring, summer, or autumn?",
+    "exampleZh": "你最喜欢哪个季节，春天、夏天还是秋天？"
   },
   {
     "id": 850,
     "group": 18,
     "word": "soft",
     "note": "",
-    "phonetic": "/sɔft; (US) sɔːft/",
-    "zh": "adj. 软的, 柔和的"
+    "phonetic": "/sɒft/",
+    "phoneticUs": "/sɔːft/",
+    "zh": "adj. 软的, 柔软的, 柔和的",
+    "example": "This new pillow feels very soft and comfortable.",
+    "exampleZh": "这个新枕头摸起来非常柔软舒适。"
   },
   {
     "id": 851,
@@ -8171,23 +10927,32 @@ window.ZK_WORDS = [
     "word": "another",
     "note": "",
     "phonetic": "/əˈnʌðə(r)/",
-    "zh": "adj. 再一, 另一, 别的; pron. 另一个"
+    "phoneticUs": "/əˈnʌðər/",
+    "zh": "adj. 另一, 又一, 别的; pron. 另一个",
+    "example": "This shirt is too small, so show me another one.",
+    "exampleZh": "这件衬衫太小了，请再给我看另一件吧。"
   },
   {
     "id": 852,
     "group": 18,
     "word": "old",
     "note": "",
-    "phonetic": "/əʊld/",
-    "zh": "adj. 老的, 旧的"
+    "phonetic": "/əuld/",
+    "phoneticUs": "/old/",
+    "zh": "adj. 老的, 旧的, ……岁的",
+    "example": "We should always respect and help the old people.",
+    "exampleZh": "我们应该始终尊重并帮助老人。"
   },
   {
     "id": 853,
     "group": 18,
     "word": "prefer",
     "note": "",
-    "phonetic": "/prɪˈfəː (r)/",
-    "zh": "vt. 宁愿（选择）, 更喜欢"
+    "phonetic": "/prɪˈfɜː(r)/",
+    "phoneticUs": "/prɪˈfɜːr/",
+    "zh": "v. 更喜欢, 宁愿",
+    "example": "I prefer reading quiet books to watching noisy TV shows.",
+    "exampleZh": "比起看吵闹的电视节目，我更喜欢安静地看书。"
   },
   {
     "id": 854,
@@ -8195,15 +10960,21 @@ window.ZK_WORDS = [
     "word": "tailor",
     "note": "",
     "phonetic": "/ˈteɪlə(r)/",
-    "zh": "n. 裁缝"
+    "phoneticUs": "/ˈteɪlər/",
+    "zh": "n. 裁缝; v. 定做, 使适应",
+    "example": "My grandfather asked a tailor to make a warm coat.",
+    "exampleZh": "我爷爷请裁缝做了一件暖和的外套。"
   },
   {
     "id": 855,
     "group": 18,
     "word": "Tokyo",
     "note": "",
-    "phonetic": "/ˈtəʊkjəʊ/",
-    "zh": "n. 东京"
+    "phonetic": "/ˈtəʊkiəʊ/",
+    "phoneticUs": "/ˈtoʊkioʊ/",
+    "zh": "n. 东京",
+    "example": "Tokyo is the capital city of Japan with many tall buildings.",
+    "exampleZh": "东京是日本的首都，有很多高楼大厦。"
   },
   {
     "id": 856,
@@ -8211,7 +10982,10 @@ window.ZK_WORDS = [
     "word": "hit",
     "note": "hit, hit",
     "phonetic": "/hɪt/",
-    "zh": "n. / vt. 打, 撞, 击中"
+    "phoneticUs": "/hɪt/",
+    "zh": "v. 打, 击中, 撞击; n. 打击, 热门事物",
+    "example": "A falling apple hit the boy gently on the head.",
+    "exampleZh": "一个落下的苹果轻轻砸到了男孩的头上。"
   },
   {
     "id": 857,
@@ -8219,7 +10993,10 @@ window.ZK_WORDS = [
     "word": "housework",
     "note": "",
     "phonetic": "/ˈhaʊswɜːk/",
-    "zh": "n. 家务劳动"
+    "phoneticUs": "/ˈhaʊswɜːrk/",
+    "zh": "n. 家务劳动, 家务事",
+    "example": "Children should share some simple housework with their parents.",
+    "exampleZh": "孩子们应该和父母分担一些简单的家务。"
   },
   {
     "id": 858,
@@ -8227,44 +11004,60 @@ window.ZK_WORDS = [
     "word": "jungle",
     "note": "",
     "phonetic": "/ˈdʒʌŋɡ(ə)l/",
-    "zh": "n. 丛林, 密林"
+    "phoneticUs": "/ˈdʒʌŋɡ(ə)l/",
+    "zh": "n. 丛林, 密林",
+    "example": "Many wild animals live deep inside the tropical jungle.",
+    "exampleZh": "许多野生动物生活在热带丛林深处。"
   },
   {
     "id": 859,
     "group": 18,
     "word": "primary",
     "note": "",
-    "phonetic": "/ˈpraɪm(ə)rɪ/",
-    "zh": "adj. 主要的, 初级的, 基本的; n. 原色, 最主要者"
+    "phonetic": "/ˈpraɪməri/",
+    "phoneticUs": "/ˈpraɪmeri/",
+    "zh": "adj. 主要的, 初级的, 小学的",
+    "example": "We learned basic math and reading in primary school.",
+    "exampleZh": "我们在小学学过基础数学和阅读。"
   },
   {
     "id": 860,
     "group": 18,
     "word": "homeland",
     "note": "",
-    "phonetic": "/ˈhəʊmlænd/",
-    "zh": "n. 祖国"
+    "phonetic": "/ˈhəumlænd/",
+    "phoneticUs": "/ˈhomlænd/",
+    "zh": "n. 祖国, 家乡",
+    "example": "Everyone loves their homeland and wishes it a bright future.",
+    "exampleZh": "每个人都热爱自己的祖国，祝愿它拥有光明的未来。"
   },
   {
     "id": 861,
     "group": 19,
     "word": "mouth",
     "note": "",
-    "phonetic": "/maʊθ/",
-    "zh": "n. 嘴, 口"
+    "phonetic": "/mauθ/",
+    "phoneticUs": "/maʊθ/",
+    "zh": "n. 嘴, 口",
+    "example": "Do not speak with your mouth full of food.",
+    "exampleZh": "嘴里塞满食物时不要说话。"
   },
   {
     "id": 862,
     "group": 19,
     "word": "appear",
     "note": "",
-    "phonetic": "/əˈpɪə/",
-    "zh": "v. 出现, 显得, 似乎, 出庭",
+    "phonetic": "/əˈpɪə(r)/",
+    "phoneticUs": "/əˈpɪr/",
+    "zh": "v. 出现, 似乎, 显得",
+    "example": "Bright stars begin to appear in the night sky.",
+    "exampleZh": "明亮的星星开始出现在夜空中。",
     "variants": [
       {
         "word": "disappear",
-        "phonetic": "/dɪsəˈpɪə(r)/",
-        "zh": "vi. 消失"
+        "phonetic": "/ˌdɪsəˈpɪə(r)/",
+        "phoneticUs": "/ˌdɪsəˈpɪr/",
+        "zh": "v. 消失, 不见"
       }
     ]
   },
@@ -8273,16 +11066,22 @@ window.ZK_WORDS = [
     "group": 19,
     "word": "forty",
     "note": "",
-    "phonetic": "/ˈfɔːtɪ/",
-    "zh": "num. 四十"
+    "phonetic": "/ˈfɔːti/",
+    "phoneticUs": "/ˈfɔːrti/",
+    "zh": "num. 四十",
+    "example": "It takes forty minutes to walk from home to school.",
+    "exampleZh": "从家走到学校需要四十分钟。"
   },
   {
     "id": 864,
     "group": 19,
     "word": "sunrise",
     "note": "",
-    "phonetic": "/ˈsʌnraɪs/",
-    "zh": "n. 黎明, 拂晓"
+    "phonetic": "/ˈsʌnraɪz/",
+    "phoneticUs": "/ˈsʌnraɪz/",
+    "zh": "n. 日出, 黎明, 拂晓",
+    "example": "We got up early to watch the beautiful sunrise.",
+    "exampleZh": "我们早起去看了美丽的日出。"
   },
   {
     "id": 865,
@@ -8290,12 +11089,16 @@ window.ZK_WORDS = [
     "word": "instruct",
     "note": "",
     "phonetic": "/ɪnˈstrʌkt/",
-    "zh": "vt. 通知, 指示, 教",
+    "phoneticUs": "/ɪnˈstrʌkt/",
+    "zh": "v. 指示, 指导, 通知",
+    "example": "The coach will instruct us on how to swim safely.",
+    "exampleZh": "教练会指导我们如何安全游泳。",
     "variants": [
       {
         "word": "instruction",
         "phonetic": "/ɪnˈstrʌkʃ(ə)n/",
-        "zh": "n. 说明, 须知, 教导"
+        "phoneticUs": "/ɪnˈstrʌkʃ(ə)n/",
+        "zh": "n. 说明, 指示, 教导"
       }
     ]
   },
@@ -8304,16 +11107,22 @@ window.ZK_WORDS = [
     "group": 19,
     "word": "dog",
     "note": "",
-    "phonetic": "/dɔɡ; (US) dɔːɡ/",
-    "zh": "n. 狗"
+    "phonetic": "/dɒɡ/",
+    "phoneticUs": "/dɔːɡ/",
+    "zh": "n. 狗, 犬",
+    "example": "My neighbor walks his friendly dog in the park every evening.",
+    "exampleZh": "我邻居每天晚上都在公园里遛他那只友好的狗。"
   },
   {
     "id": 867,
     "group": 19,
     "word": "outside",
     "note": "",
-    "phonetic": "/aʊtˈsaɪd/",
-    "zh": "n. 外面; adv. 在外面, 向外面; prep. 在…外面"
+    "phonetic": "/ˌaʊtˈsaɪd/",
+    "phoneticUs": "/ˌaʊtˈsaɪd/",
+    "zh": "prep. 在……外面; adv. 在外面, 向外面; n. 外面, 外部",
+    "example": "The children are playing happy games outside the house.",
+    "exampleZh": "孩子们正在房子外面玩开心的游戏。"
   },
   {
     "id": 868,
@@ -8321,23 +11130,32 @@ window.ZK_WORDS = [
     "word": "ever",
     "note": "",
     "phonetic": "/ˈevə(r)/",
-    "zh": "adv. 曾经, 无论何时"
+    "phoneticUs": "/ˈevər/",
+    "zh": "adv. 曾经, 无论何时, 总是",
+    "example": "Have you ever visited the Great Wall in Beijing?",
+    "exampleZh": "你曾经去过北京的长城吗？"
   },
   {
     "id": 869,
     "group": 19,
     "word": "doctor",
     "note": "",
-    "phonetic": "/ˈdɔktə(r)/",
-    "zh": "n. 医生, 大夫, 博士"
+    "phonetic": "/ˈdɒktə(r)/",
+    "phoneticUs": "/ˈdɑktɚ/",
+    "zh": "n. 医生, 大夫, 博士",
+    "example": "If you have a high fever, you should see a doctor.",
+    "exampleZh": "如果你发高烧，就应该去看医生。"
   },
   {
     "id": 870,
     "group": 19,
     "word": "sock",
     "note": "",
-    "phonetic": "/sɔk/",
-    "zh": "n. 短袜"
+    "phonetic": "/sɒk/",
+    "phoneticUs": "/sɑk/",
+    "zh": "n. 短袜",
+    "example": "I need to buy a new pair of white socks.",
+    "exampleZh": "我需要买一双新的白袜子。"
   },
   {
     "id": 871,
@@ -8345,15 +11163,21 @@ window.ZK_WORDS = [
     "word": "zoo",
     "note": "",
     "phonetic": "/zuː/",
-    "zh": "n. 动物园"
+    "phoneticUs": "/zu/",
+    "zh": "n. 动物园",
+    "example": "We saw many cute pandas at the zoo yesterday.",
+    "exampleZh": "我们昨天在动物园里看到了许多可爱的熊猫。"
   },
   {
     "id": 872,
     "group": 19,
     "word": "grandparents",
     "note": "",
-    "phonetic": "/ˈɡrændpeərənts/",
-    "zh": "n. 祖父母, 外祖父母"
+    "phonetic": "/ˈɡrænpeərənts/",
+    "phoneticUs": "/ˈɡrænperənts/",
+    "zh": "n. 祖父母, 外祖父母",
+    "example": "I often visit my grandparents in the countryside on weekends.",
+    "exampleZh": "我周末经常去乡下看望我的祖父母。"
   },
   {
     "id": 873,
@@ -8361,7 +11185,10 @@ window.ZK_WORDS = [
     "word": "big",
     "note": "",
     "phonetic": "/bɪɡ/",
-    "zh": "adj. 大的"
+    "phoneticUs": "/bɪɡ/",
+    "zh": "adj. 大的, 重大的",
+    "example": "There is a big apple tree behind our house.",
+    "exampleZh": "我们家房子后面有一棵大苹果树。"
   },
   {
     "id": 874,
@@ -8369,7 +11196,10 @@ window.ZK_WORDS = [
     "word": "yesterday",
     "note": "",
     "phonetic": "/ˈjestədeɪ/",
-    "zh": "n. / adv. 昨天"
+    "phoneticUs": "/ˈjɛstɚdɪ/",
+    "zh": "adv. 昨天; n. 昨天",
+    "example": "Did you finish your English homework yesterday evening?",
+    "exampleZh": "你昨天晚上完成英语作业了吗？"
   },
   {
     "id": 875,
@@ -8377,7 +11207,10 @@ window.ZK_WORDS = [
     "word": "tongue",
     "note": "",
     "phonetic": "/tʌŋ/",
-    "zh": "n. 舌, 舌头"
+    "phoneticUs": "/tʌŋ/",
+    "zh": "n. 舌, 舌头, 语言",
+    "example": "Chinese is my mother tongue, and I also speak English.",
+    "exampleZh": "汉语是我的母语，我也会说英语。"
   },
   {
     "id": 876,
@@ -8385,7 +11218,10 @@ window.ZK_WORDS = [
     "word": "port",
     "note": "",
     "phonetic": "/pɔːt/",
-    "zh": "n. 港口, 码头"
+    "phoneticUs": "/pɔːrt/",
+    "zh": "n. 港口, 码头",
+    "example": "The large ship arrived at the port early this morning.",
+    "exampleZh": "那艘大船今天一大早就到达了港口。"
   },
   {
     "id": 877,
@@ -8393,15 +11229,21 @@ window.ZK_WORDS = [
     "word": "part",
     "note": "",
     "phonetic": "/pɑːt/",
-    "zh": "n. 部分, 角色, 部件, 零件; adj. 局部的, 部分的"
+    "phoneticUs": "/pɑːrt/",
+    "zh": "n. 部分, 角色, 部件; v. 分开, 分别",
+    "example": "Reading books is an important part of my daily life.",
+    "exampleZh": "读书是我日常生活中的一个重要部分。"
   },
   {
     "id": 878,
     "group": 19,
     "word": "competition",
     "note": "",
-    "phonetic": "/kɔmpəˈtɪʃ(ə)n/",
-    "zh": "n. 比赛, 竞赛"
+    "phonetic": "/ˌkɒmpəˈtɪʃn/",
+    "phoneticUs": "/,kɑmpəˈtɪʃən/",
+    "zh": "n. 比赛, 竞赛, 竞争",
+    "example": "She won first prize in the school singing competition.",
+    "exampleZh": "她在学校歌唱比赛中获得了一等奖。"
   },
   {
     "id": 879,
@@ -8409,7 +11251,10 @@ window.ZK_WORDS = [
     "word": "cheese",
     "note": "",
     "phonetic": "/tʃiːz/",
-    "zh": "n. 奶酪"
+    "phoneticUs": "/tʃiz/",
+    "zh": "n. 奶酪, 干酪",
+    "example": "My little brother likes eating bread with butter and cheese.",
+    "exampleZh": "我弟弟喜欢吃涂有黄油和奶酪的面包。"
   },
   {
     "id": 880,
@@ -8417,20 +11262,27 @@ window.ZK_WORDS = [
     "word": "smooth",
     "note": "",
     "phonetic": "/smuːð/",
-    "zh": "adj. 顺利的, 光滑的, 平稳的; v. 使光滑, 消除（障碍等）, 使优雅, 缓和; n. 平滑部分, 一块平地; adv. 光滑地, 平稳地, 流畅地"
+    "phoneticUs": "/smʊð/",
+    "zh": "adj. 光滑的, 平稳的, 顺利的; v. 使光滑, 抚平",
+    "example": "The lake looks very smooth and calm in the morning.",
+    "exampleZh": "早晨的湖面看起来非常平静光滑。"
   },
   {
     "id": 881,
     "group": 19,
     "word": "shall",
     "note": "should",
-    "phonetic": "/ʃæl, ʃ(ə)l/",
-    "zh": "v. / aux. （表示将来）将要, 会, …好吗",
+    "phonetic": "/ʃæl/",
+    "phoneticUs": "/ʃæl/",
+    "zh": "aux. 将要, 会, ……好吗",
+    "example": "Shall we go to the park for a picnic tomorrow?",
+    "exampleZh": "我们明天去公园野餐好吗？",
     "variants": [
       {
         "word": "should",
-        "phonetic": "/ʃud/",
-        "zh": "v. mod. 应当, 应该, 会; v. / aux. 会, 应该（shall的过去时态）"
+        "phonetic": "/ʃəd/",
+        "phoneticUs": "/ʃəd/",
+        "zh": "aux. 应当, 应该, 会"
       }
     ]
   },
@@ -8439,24 +11291,33 @@ window.ZK_WORDS = [
     "group": 19,
     "word": "eighteen",
     "note": "",
-    "phonetic": "/ˈeɪˈtiːn/",
-    "zh": "num. 十八"
+    "phonetic": "/ˌeɪˈtiːn/",
+    "phoneticUs": "/,eˈtin/",
+    "zh": "num. 十八",
+    "example": "My cousin will be eighteen years old next month.",
+    "exampleZh": "我表哥下个月就十八岁了。"
   },
   {
     "id": 883,
     "group": 19,
     "word": "birthday",
     "note": "",
-    "phonetic": "/ˈbəːθdeɪ/",
-    "zh": "n. 生日"
+    "phonetic": "/ˈbɜːθdeɪ/",
+    "phoneticUs": "/ˈbɝθde/",
+    "zh": "n. 生日",
+    "example": "My parents bought a big cake for my birthday.",
+    "exampleZh": "我父母为我的生日买了一个大蛋糕。"
   },
   {
     "id": 884,
     "group": 19,
     "word": "farmland",
     "note": "",
-    "phonetic": "/fɑːmlænd/",
-    "zh": "n. 农田"
+    "phonetic": "/ˈfɑːmlænd/",
+    "phoneticUs": "/ˈfɑːrmlænd/",
+    "zh": "n. 农田, 耕地",
+    "example": "Farmers grow rice and vegetables on the rich farmland.",
+    "exampleZh": "农民们在肥沃的农田里种植水稻和蔬菜。"
   },
   {
     "id": 885,
@@ -8464,7 +11325,10 @@ window.ZK_WORDS = [
     "word": "hall",
     "note": "",
     "phonetic": "/hɔːl/",
-    "zh": "n. 大厅, 会堂, 礼堂, 过道"
+    "phoneticUs": "/hɔːl/",
+    "zh": "n. 大厅, 礼堂, 走廊",
+    "example": "All the students gathered in the school hall.",
+    "exampleZh": "所有学生都在学校礼堂集合了。"
   },
   {
     "id": 886,
@@ -8472,12 +11336,16 @@ window.ZK_WORDS = [
     "word": "dirt",
     "note": "",
     "phonetic": "/dɜːt/",
-    "zh": "n. 污物, 脏物",
+    "phoneticUs": "/dɜːrt/",
+    "zh": "n. 污物, 泥土, 灰尘",
+    "example": "Please wash the dirt off your hands before dinner.",
+    "exampleZh": "晚饭前请把手上的泥土洗掉。",
     "variants": [
       {
         "word": "dirty",
-        "phonetic": "/ˈdɜːtɪ/",
-        "zh": "adj. 脏的"
+        "phonetic": "/ˈdɜːti/",
+        "phoneticUs": "/ˈdɜːrti/",
+        "zh": "adj. 脏的, 肮脏的; v. 弄脏"
       }
     ]
   },
@@ -8486,16 +11354,22 @@ window.ZK_WORDS = [
     "group": 19,
     "word": "handsome",
     "note": "",
-    "phonetic": "/ˈhæns(ə)m/",
-    "zh": "adj. （男子）英俊的, 可观的, 大方的, 慷慨的"
+    "phonetic": "/ˈhænsəm/",
+    "phoneticUs": "/ˈhænsəm/",
+    "zh": "adj. 英俊的, 帅气的, 慷慨的",
+    "example": "The young actor in that movie is tall and handsome.",
+    "exampleZh": "那部电影里的年轻男演员又高大又帅气。"
   },
   {
     "id": 888,
     "group": 19,
     "word": "lift",
     "note": "",
-    "phonetic": "/lift/",
-    "zh": "v. 举起, 抬起, （云、烟等）消散; n. （英）电梯"
+    "phonetic": "/lɪft/",
+    "phoneticUs": "/lɪft/",
+    "zh": "v. 举起, 抬起, 消散; n. 电梯, 搭便车",
+    "example": "This box is too heavy for me to lift alone.",
+    "exampleZh": "这个箱子太重了，我一个人搬不起来。"
   },
   {
     "id": 889,
@@ -8503,7 +11377,10 @@ window.ZK_WORDS = [
     "word": "excellent",
     "note": "",
     "phonetic": "/ˈeksələnt/",
-    "zh": "adj. 极好的, 优秀的"
+    "phoneticUs": "/ˈeksələnt/",
+    "zh": "adj. 极好的, 优秀的, 卓越的",
+    "example": "Tom is an excellent student who always helps his classmates.",
+    "exampleZh": "汤姆是一名总是乐于助人的优秀学生。"
   },
   {
     "id": 890,
@@ -8511,7 +11388,10 @@ window.ZK_WORDS = [
     "word": "courage",
     "note": "",
     "phonetic": "/ˈkʌrɪdʒ/",
-    "zh": "n. 勇气, 胆量"
+    "phoneticUs": "/ˈkɝrɪdʒ/",
+    "zh": "n. 勇气, 胆量",
+    "example": "It takes great courage to speak in front of everyone.",
+    "exampleZh": "在大家面前讲话需要很大的勇气。"
   },
   {
     "id": 891,
@@ -8519,7 +11399,10 @@ window.ZK_WORDS = [
     "word": "means",
     "note": "",
     "phonetic": "/miːnz/",
-    "zh": "n. 方法, 手段, 财产"
+    "phoneticUs": "/miːnz/",
+    "zh": "n. 方法, 手段, 方式",
+    "example": "The subway is a fast means of public transport.",
+    "exampleZh": "地铁是一种快捷的公共交通方式。"
   },
   {
     "id": 892,
@@ -8527,7 +11410,10 @@ window.ZK_WORDS = [
     "word": "stamp",
     "note": "",
     "phonetic": "/stæmp/",
-    "zh": "n. 邮票"
+    "phoneticUs": "/stæmp/",
+    "zh": "n. 邮票, 印章; v. 跺脚, 盖章",
+    "example": "I put a stamp on the letter and mailed it.",
+    "exampleZh": "我在信上贴了一张邮票，然后把它寄了出去。"
   },
   {
     "id": 893,
@@ -8535,23 +11421,32 @@ window.ZK_WORDS = [
     "word": "lately",
     "note": "",
     "phonetic": "/ˈleɪtlɪ/",
-    "zh": "adv. 最近, 不久前"
+    "phoneticUs": "/ˈleɪtli/",
+    "zh": "adv. 最近, 近来, 不久前",
+    "example": "Have you seen any good movies at the cinema lately?",
+    "exampleZh": "你最近在电影院看过什么好电影吗？"
   },
   {
     "id": 894,
     "group": 19,
     "word": "volunteer",
     "note": "",
-    "phonetic": "/valən’tɪə/",
-    "zh": "n. 志愿者; v. 自愿做某事"
+    "phonetic": "/ˌvɒlənˈtɪə(r)/",
+    "phoneticUs": "/,vɑlənˈtɪr/",
+    "zh": "n. 志愿者; v. 自愿做, 义务做",
+    "example": "Many students work as volunteers at the local hospital.",
+    "exampleZh": "许多学生在当地医院做志愿者。"
   },
   {
     "id": 895,
     "group": 19,
     "word": "sorry",
     "note": "",
-    "phonetic": "/ˈsɔrɪ/",
-    "zh": "adj. 对不起, 抱歉, 难过的"
+    "phonetic": "/ˈsɒri/",
+    "phoneticUs": "/ˈsɔri/",
+    "zh": "adj. 抱歉的, 难过的, 遗憾的",
+    "example": "I am sorry for being late for class this morning.",
+    "exampleZh": "很抱歉我今天早上上课迟到了。"
   },
   {
     "id": 896,
@@ -8559,15 +11454,21 @@ window.ZK_WORDS = [
     "word": "ruler",
     "note": "",
     "phonetic": "/ˈruːlə(r)/",
-    "zh": "n. 统治者, 直尺"
+    "phoneticUs": "/ˈrulɚ/",
+    "zh": "n. 直尺, 尺子, 统治者",
+    "example": "Can I borrow your ruler to draw a straight line?",
+    "exampleZh": "我能借你的尺子画一条直线吗？"
   },
   {
     "id": 897,
     "group": 19,
     "word": "man-made",
     "note": "",
-    "phonetic": "/mæn- meɪd/",
-    "zh": "adj. 人造的, 人工的"
+    "phonetic": "/ˌmæn ˈmeɪd/",
+    "phoneticUs": "/ˌmæn ˈmeɪd/",
+    "zh": "adj. 人造的, 人工的",
+    "example": "The Great Wall is one of the greatest man-made wonders.",
+    "exampleZh": "长城是最伟大的人造奇观之一。"
   },
   {
     "id": 898,
@@ -8575,7 +11476,10 @@ window.ZK_WORDS = [
     "word": "haircut",
     "note": "",
     "phonetic": "/ˈheəkʌt/",
-    "zh": "n. （男子）理发"
+    "phoneticUs": "/ˈherkʌt/",
+    "zh": "n. 理发, 发型",
+    "example": "My hair is too long, so I need a haircut.",
+    "exampleZh": "我的头发太长了，所以我需要理发了。"
   },
   {
     "id": 899,
@@ -8583,7 +11487,10 @@ window.ZK_WORDS = [
     "word": "dear",
     "note": "",
     "phonetic": "/dɪə(r)/",
-    "zh": "int. （表示惊愕）哎呀！唷！a. 亲爱的, 贵的"
+    "phoneticUs": "/dɪr/",
+    "zh": "adj. 亲爱的, 昂贵的; int. 哎呀",
+    "example": "Dear Grandma, thank you for the warm sweater you made.",
+    "exampleZh": "亲爱的奶奶，谢谢您为我织的暖和毛衣。"
   },
   {
     "id": 900,
@@ -8591,7 +11498,10 @@ window.ZK_WORDS = [
     "word": "crash",
     "note": "",
     "phonetic": "/kræʃ/",
-    "zh": "v. / n. 碰撞, 撞击"
+    "phoneticUs": "/kræʃ/",
+    "zh": "v. 碰撞, 撞击, 坠毁; n. 撞车, 碰撞声",
+    "example": "Luckily, nobody was hurt in the car crash yesterday.",
+    "exampleZh": "幸运的是，昨天的车祸中没有人受伤。"
   },
   {
     "id": 901,
@@ -8599,7 +11509,10 @@ window.ZK_WORDS = [
     "word": "digital",
     "note": "",
     "phonetic": "/ˈdɪdʒɪt(ə)l/",
-    "zh": "adj. .数字的, 数码的"
+    "phoneticUs": "/ˈdɪdʒɪtl/",
+    "zh": "adj. 数字的, 数码的",
+    "example": "My father bought a new digital camera for our trip.",
+    "exampleZh": "爸爸为我们的旅行买了一台新数码相机。"
   },
   {
     "id": 902,
@@ -8607,7 +11520,10 @@ window.ZK_WORDS = [
     "word": "club",
     "note": "",
     "phonetic": "/klʌb/",
-    "zh": "n. 俱乐部, 纸牌中的梅花"
+    "phoneticUs": "/klʌb/",
+    "zh": "n. 俱乐部, 社团",
+    "example": "I want to join the school music club this term.",
+    "exampleZh": "这学期我想加入学校的音乐俱乐部。"
   },
   {
     "id": 903,
@@ -8615,15 +11531,21 @@ window.ZK_WORDS = [
     "word": "rule",
     "note": "",
     "phonetic": "/ruːl/",
-    "zh": "n. 规则, 规定; vt. 统治, 支配"
+    "phoneticUs": "/ruːl/",
+    "zh": "n. 规则, 规定, 习惯; v. 统治, 支配",
+    "example": "Every student must follow the traffic rules on the road.",
+    "exampleZh": "每个学生在马路上都必须遵守交通规则。"
   },
   {
     "id": 904,
     "group": 19,
     "word": "sure",
     "note": "",
-    "phonetic": "/ʃʊə(r), ʃɔː(r)/",
-    "zh": "adj. 确信, 肯定; adv. (口语)的确, 一定, 当然"
+    "phonetic": "/ʃʊə(r)/",
+    "phoneticUs": "/ʃʊr/",
+    "zh": "adj. 确信的, 肯定的; adv. 当然, 的确",
+    "example": "Make sure you turn off all the lights before leaving.",
+    "exampleZh": "离开前一定要确保关掉所有的灯。"
   },
   {
     "id": 905,
@@ -8631,7 +11553,10 @@ window.ZK_WORDS = [
     "word": "schoolbag",
     "note": "",
     "phonetic": "/ˈskuːlbæg/",
-    "zh": "n. 书包"
+    "phoneticUs": "/ˈskulˌbæɡ/",
+    "zh": "n. 书包",
+    "example": "Don't forget to put your textbook into your schoolbag.",
+    "exampleZh": "别忘了把你的课本放进书包里。"
   },
   {
     "id": 906,
@@ -8639,7 +11564,10 @@ window.ZK_WORDS = [
     "word": "lamb",
     "note": "",
     "phonetic": "/læm/",
-    "zh": "n. 羔羊, 小羊, 羔羊肉; v. 生小羊, 产羔羊"
+    "phoneticUs": "/læm/",
+    "zh": "n. 小羊, 羔羊, 羔羊肉",
+    "example": "A cute white lamb is eating grass on the hill.",
+    "exampleZh": "一只可爱的白小羊正在山坡上吃草。"
   },
   {
     "id": 907,
@@ -8647,7 +11575,10 @@ window.ZK_WORDS = [
     "word": "March",
     "note": "",
     "phonetic": "/mɑːtʃ/",
-    "zh": "n. 3月"
+    "phoneticUs": "/mɑːrtʃ/",
+    "zh": "n. 三月",
+    "example": "Tree Planting Day falls on the twelfth of March.",
+    "exampleZh": "植树节在三月十二日。"
   },
   {
     "id": 908,
@@ -8655,7 +11586,10 @@ window.ZK_WORDS = [
     "word": "eraser",
     "note": "",
     "phonetic": "/ɪˈreɪzə(r)/",
-    "zh": "n. 橡皮擦, 黑板擦"
+    "phoneticUs": "/ɪˈreɪsər/",
+    "zh": "n. 橡皮擦, 黑板擦",
+    "example": "Please pass me the eraser so I can fix this.",
+    "exampleZh": "请把橡皮递给我，这样我就能改一下这个。"
   },
   {
     "id": 909,
@@ -8663,7 +11597,10 @@ window.ZK_WORDS = [
     "word": "with",
     "note": "",
     "phonetic": "/wɪð/",
-    "zh": "prep. 关于, 带有, 以, 和, 用, 有"
+    "phoneticUs": "/wɪð/",
+    "zh": "prep. 和……一起, 带有, 用, 关于",
+    "example": "I like to play basketball with my friends after school.",
+    "exampleZh": "我喜欢放学后和朋友们一起打篮球。"
   },
   {
     "id": 910,
@@ -8671,20 +11608,27 @@ window.ZK_WORDS = [
     "word": "dust",
     "note": "",
     "phonetic": "/dʌst/",
-    "zh": "n. 灰尘, 尘土"
+    "phoneticUs": "/dʌst/",
+    "zh": "n. 灰尘, 尘土; v. 擦去灰尘",
+    "example": "There is a lot of dust on the old bookshelf.",
+    "exampleZh": "那个旧书架上有很多灰尘。"
   },
   {
     "id": 911,
     "group": 20,
     "word": "teach",
     "note": "taught, taught",
-    "phonetic": "/tiː tʃ/",
-    "zh": "v. 教书, 教",
+    "phonetic": "/tiːtʃ/",
+    "phoneticUs": "/titʃ/",
+    "zh": "v. 教, 讲授, 教导",
+    "example": "Miss Li teaches us English and tells us funny stories.",
+    "exampleZh": "李老师教我们英语，还会给我们讲有趣的故事。",
     "variants": [
       {
         "word": "teacher",
         "phonetic": "/ˈtiːtʃə(r)/",
-        "zh": "n. 教师, 教员"
+        "phoneticUs": "/ˈtiːtʃər/",
+        "zh": "n. 教师, 老师, 教员"
       }
     ]
   },
@@ -8694,7 +11638,10 @@ window.ZK_WORDS = [
     "word": "fight",
     "note": "fought, fought",
     "phonetic": "/faɪt/",
-    "zh": "n. 打仗（架）, 争论; n. / v. 打仗（架）, 与…打仗（架）"
+    "phoneticUs": "/faɪt/",
+    "zh": "v. 打架, 战斗, 斗争; n. 打架, 战斗, 争论",
+    "example": "Good friends should help each other instead of fighting.",
+    "exampleZh": "好朋友应该互相帮助，而不是打架。"
   },
   {
     "id": 913,
@@ -8702,12 +11649,16 @@ window.ZK_WORDS = [
     "word": "four",
     "note": "",
     "phonetic": "/fɔː(r)/",
+    "phoneticUs": "/fɔːr/",
     "zh": "num. 四",
+    "example": "There are four seasons in a year in my hometown.",
+    "exampleZh": "我的家乡一年有四个季节。",
     "variants": [
       {
         "word": "fourth",
-        "phonetic": "/ˈfɔːθ/",
-        "zh": "num. 第四"
+        "phonetic": "/fɔːθ/",
+        "phoneticUs": "/fɔːrθ/",
+        "zh": "num. 第四; adj. 第四的"
       }
     ]
   },
@@ -8716,16 +11667,22 @@ window.ZK_WORDS = [
     "group": 20,
     "word": "October",
     "note": "",
-    "phonetic": "/ɔkˈtəʊbə(r)/",
-    "zh": "n. 10月"
+    "phonetic": "/ɒkˈtəʊbə(r)/",
+    "phoneticUs": "/ɑːkˈtoʊbər/",
+    "zh": "n. 十月",
+    "example": "Our school sports meeting will be held in October.",
+    "exampleZh": "我们学校的运动会将在十月举行。"
   },
   {
     "id": 915,
     "group": 20,
     "word": "bathroom",
     "note": "",
-    "phonetic": "/ˈbɑːθruːm; -rʊm/",
-    "zh": "n. 浴室, 厕所, 盥洗室"
+    "phonetic": "/ˈbɑːθruːm/",
+    "phoneticUs": "/ˈbæθruːm/",
+    "zh": "n. 浴室, 卫生间, 盥洗室",
+    "example": "Remember to turn off the tap in the bathroom.",
+    "exampleZh": "记得关掉浴室里的水龙头。"
   },
   {
     "id": 916,
@@ -8733,7 +11690,10 @@ window.ZK_WORDS = [
     "word": "flu",
     "note": "",
     "phonetic": "/fluː/",
-    "zh": "n. 流感"
+    "phoneticUs": "/flu/",
+    "zh": "n. 流感, 流行性感冒",
+    "example": "Stay at home and rest if you have the flu.",
+    "exampleZh": "如果你得了流感，就待在家里休息。"
   },
   {
     "id": 917,
@@ -8741,7 +11701,10 @@ window.ZK_WORDS = [
     "word": "coke",
     "note": "",
     "phonetic": "/kəʊk/",
-    "zh": "n. 可口可乐"
+    "phoneticUs": "/kok/",
+    "zh": "n. 可乐, 可口可乐",
+    "example": "Drinking too much coke is bad for your teeth.",
+    "exampleZh": "喝太多可乐对你的牙齿不好。"
   },
   {
     "id": 918,
@@ -8749,23 +11712,32 @@ window.ZK_WORDS = [
     "word": "say",
     "note": "said, said",
     "phonetic": "/seɪ/",
-    "zh": "vt. 说, 讲"
+    "phoneticUs": "/seɪ/",
+    "zh": "v. 说, 讲, 说明",
+    "example": "What did the teacher say about our weekend homework?",
+    "exampleZh": "老师关于我们周末作业说了什么？"
   },
   {
     "id": 919,
     "group": 20,
     "word": "newspaper",
     "note": "",
-    "phonetic": "/njuːzˈpeɪpə(r); (US) nuːzˈpeɪpə(r)/",
-    "zh": "n. 报纸"
+    "phonetic": "/ˈnjuːzpeɪpə(r)/",
+    "phoneticUs": "/ˈnuːzpeɪpər/",
+    "zh": "n. 报纸",
+    "example": "My grandfather reads the morning newspaper after breakfast every day.",
+    "exampleZh": "我爷爷每天早饭后都会看早报。"
   },
   {
     "id": 920,
     "group": 20,
     "word": "camera",
     "note": "",
-    "phonetic": "/ˈkæmərə/",
-    "zh": "n. 照相机, 摄像机"
+    "phonetic": "/ˈkæm(ə)rə/",
+    "phoneticUs": "/ˈkæm(ə)rə/",
+    "zh": "n. 照相机, 摄像机",
+    "example": "Don't forget to bring your camera to take some photos.",
+    "exampleZh": "别忘了带上你的相机拍些照片。"
   },
   {
     "id": 921,
@@ -8773,7 +11745,10 @@ window.ZK_WORDS = [
     "word": "worm",
     "note": "",
     "phonetic": "/wəːm/",
-    "zh": "n. 软体虫, 蠕虫(尤指蚯蚓)"
+    "phoneticUs": "/wɜːrm/",
+    "zh": "n. 虫, 蠕虫, 蚯蚓",
+    "example": "The early bird always catches the worm in the morning.",
+    "exampleZh": "早起的鸟儿总能在早晨捉到虫子。"
   },
   {
     "id": 922,
@@ -8781,23 +11756,32 @@ window.ZK_WORDS = [
     "word": "fix",
     "note": "",
     "phonetic": "/fɪks/",
-    "zh": "vt. 修理, 安装, 确定, 决定"
+    "phoneticUs": "/fɪks/",
+    "zh": "v. 修理, 安装, 解决, 确定",
+    "example": "My dad helped me fix my broken bike yesterday.",
+    "exampleZh": "爸爸昨天帮我修好了坏掉的自行车。"
   },
   {
     "id": 923,
     "group": 20,
     "word": "graduate",
     "note": "",
-    "phonetic": "/ˈɡrædjʊeit ˈɡrædʒueit/",
-    "zh": "v. 毕业"
+    "phonetic": "/ˈɡrædʒueɪt/",
+    "phoneticUs": "/ˈɡrædʒueɪt/",
+    "zh": "v. 毕业; n. 毕业生",
+    "example": "My sister will graduate from high school next summer.",
+    "exampleZh": "我姐姐明年夏天就要从高中毕业了。"
   },
   {
     "id": 924,
     "group": 20,
     "word": "ground",
     "note": "",
-    "phonetic": "/graʊnd/",
-    "zh": "n. 地面, 土地, 范围, 战场; v. 使接触地面, 打基础, 使搁浅; adj. 土地的, 地面上的, 磨碎的, 磨过的"
+    "phonetic": "/ɡraʊnd/",
+    "phoneticUs": "/ɡraʊnd/",
+    "zh": "n. 地面, 土地, 场地",
+    "example": "Autumn leaves are falling gently onto the wet ground.",
+    "exampleZh": "秋叶正轻轻地落在潮湿的地面上。"
   },
   {
     "id": 925,
@@ -8805,23 +11789,32 @@ window.ZK_WORDS = [
     "word": "quilt",
     "note": "",
     "phonetic": "/kwɪlt/",
-    "zh": "n. 被子, 被状物"
+    "phoneticUs": "/kwɪlt/",
+    "zh": "n. 被子, 被褥",
+    "example": "Put on a thick quilt because it is cold tonight.",
+    "exampleZh": "今晚很冷，盖上一床厚被子吧。"
   },
   {
     "id": 926,
     "group": 20,
     "word": "kilometre",
     "note": "",
-    "phonetic": "/ˈkiləumiːtə(r)/",
-    "zh": "n. 千米（公里）"
+    "phonetic": "/kɪˈlɒmɪtə(r)/",
+    "phoneticUs": "/kɪˈlɑːmɪtər/",
+    "zh": "n. 千米, 公里",
+    "example": "It is about two kilometres from my home to school.",
+    "exampleZh": "从我家到学校大约有两公里。"
   },
   {
     "id": 927,
     "group": 20,
     "word": "unknown",
     "note": "",
-    "phonetic": "/ʌnnəun/",
-    "zh": "adj. 不知道的"
+    "phonetic": "/ˌʌnˈnəʊn/",
+    "phoneticUs": "/ˌʌnˈnoʊn/",
+    "zh": "adj. 未知的, 不知道的, 不出名的",
+    "example": "The name of the writer is still unknown to us.",
+    "exampleZh": "那位作者的名字对我们来说仍然是未知的。"
   },
   {
     "id": 928,
@@ -8829,7 +11822,10 @@ window.ZK_WORDS = [
     "word": "light",
     "note": "",
     "phonetic": "/laɪt/",
-    "zh": "n. 光, 光亮, 灯, 灯光; vt. 点（火）, 点燃; adj. 明亮的, 轻的, 浅色的"
+    "phoneticUs": "/laɪt/",
+    "zh": "n. 光, 光线, 灯; v. 点燃, 照亮; adj. 轻的, 明亮的, 浅色的",
+    "example": "Please turn on the light because it is getting dark.",
+    "exampleZh": "天快黑了，请把灯打开。"
   },
   {
     "id": 929,
@@ -8837,7 +11833,10 @@ window.ZK_WORDS = [
     "word": "planet",
     "note": "",
     "phonetic": "/ˈplænɪt/",
-    "zh": "n. 行星"
+    "phoneticUs": "/ˈplænɪt/",
+    "zh": "n. 行星",
+    "example": "Earth is the only planet we know that has life.",
+    "exampleZh": "地球是我们已知的唯一有生命的行星。"
   },
   {
     "id": 930,
@@ -8845,15 +11844,21 @@ window.ZK_WORDS = [
     "word": "pilot",
     "note": "",
     "phonetic": "/ˈpaɪlət/",
-    "zh": "n. 飞行员"
+    "phoneticUs": "/ˈpaɪlət/",
+    "zh": "n. 飞行员, 领航员; v. 驾驶",
+    "example": "My dream is to become a pilot and fly planes.",
+    "exampleZh": "我的梦想是成为一名飞行员，驾驶飞机。"
   },
   {
     "id": 931,
     "group": 20,
     "word": "task",
     "note": "",
-    "phonetic": "/tɑːsk; (US) tæsk/",
-    "zh": "n. 任务, 工作"
+    "phonetic": "/tɑːsk/",
+    "phoneticUs": "/tæsk/",
+    "zh": "n. 任务, 工作, 作业",
+    "example": "Finishing this project on time is not an easy task.",
+    "exampleZh": "按时完成这个项目并不是一项容易的任务。"
   },
   {
     "id": 932,
@@ -8861,7 +11866,10 @@ window.ZK_WORDS = [
     "word": "twenty-first",
     "note": "",
     "phonetic": "/ˈtwentɪ-fɜːst/",
-    "zh": "num. 第二十一"
+    "phoneticUs": "/ˌtwenti ˈfɜːrst/",
+    "zh": "num. 第二十一; adj. 第二十一的",
+    "example": "We are living in the twenty-first century full of technology.",
+    "exampleZh": "我们正生活在充满科技的二十一世纪。"
   },
   {
     "id": 933,
@@ -8869,7 +11877,10 @@ window.ZK_WORDS = [
     "word": "broom",
     "note": "",
     "phonetic": "/bruːm/",
-    "zh": "n. 扫帚"
+    "phoneticUs": "/bruːm/",
+    "zh": "n. 扫帚",
+    "example": "She took a broom and swept the fallen leaves away.",
+    "exampleZh": "她拿了一把扫帚，把落叶扫走了。"
   },
   {
     "id": 934,
@@ -8877,23 +11888,32 @@ window.ZK_WORDS = [
     "word": "postcode",
     "note": "",
     "phonetic": "/ˈpəʊstkəʊd/",
-    "zh": "n. （英）邮政编码"
+    "phoneticUs": "/ˈpoʊstkoʊd/",
+    "zh": "n. 邮政编码",
+    "example": "Don't forget to write the postcode on the envelope.",
+    "exampleZh": "别忘了在信封上写上邮政编码。"
   },
   {
     "id": 935,
     "group": 20,
     "word": "lemonade",
     "note": "",
-    "phonetic": "/leməˈneɪd/",
-    "zh": "n. 柠檬水"
+    "phonetic": "/ˌleməˈneɪd/",
+    "phoneticUs": "/ˌleməˈneɪd/",
+    "zh": "n. 柠檬水, 柠檬汽水",
+    "example": "A glass of cold lemonade tastes great on hot days.",
+    "exampleZh": "大热天喝一杯冰柠檬水味道棒极了。"
   },
   {
     "id": 936,
     "group": 20,
     "word": "fourteen",
     "note": "",
-    "phonetic": "/ˈfɔːˈtiːn/",
-    "zh": "num. 十四"
+    "phonetic": "/ˌfɔːˈtiːn/",
+    "phoneticUs": "/ˌfɔːrˈtiːn/",
+    "zh": "num. 十四",
+    "example": "My younger sister is fourteen years old this year.",
+    "exampleZh": "我妹妹今年十四岁了。"
   },
   {
     "id": 937,
@@ -8901,15 +11921,21 @@ window.ZK_WORDS = [
     "word": "multiply",
     "note": "",
     "phonetic": "/ˈmʌltɪplaɪ/",
-    "zh": "vt. 乘, 使相乘"
+    "phoneticUs": "/ˈmʌltɪplaɪ/",
+    "zh": "v. 乘, 相乘, 成倍增加",
+    "example": "If you multiply three by four, you will get twelve.",
+    "exampleZh": "三乘以四等于十二。"
   },
   {
     "id": 938,
     "group": 20,
     "word": "grateful",
     "note": "",
-    "phonetic": "/ˈɡreɪtfʊl/",
-    "zh": "adj. 感激的, 感谢的"
+    "phonetic": "/ˈɡreɪtf(ə)l/",
+    "phoneticUs": "/ˈɡreɪtf(ə)l/",
+    "zh": "adj. 感激的, 感谢的",
+    "example": "I am very grateful to my teachers for their help.",
+    "exampleZh": "我非常感谢老师们对我的帮助。"
   },
   {
     "id": 939,
@@ -8917,7 +11943,10 @@ window.ZK_WORDS = [
     "word": "pea",
     "note": "",
     "phonetic": "/piː/",
-    "zh": "n. 豌豆"
+    "phoneticUs": "/piː/",
+    "zh": "n. 豌豆",
+    "example": "Would you like some carrots and green peas for dinner?",
+    "exampleZh": "你晚餐想吃点胡萝卜和青豌豆吗？"
   },
   {
     "id": 940,
@@ -8925,7 +11954,10 @@ window.ZK_WORDS = [
     "word": "evening",
     "note": "",
     "phonetic": "/ˈiːvnɪŋ/",
-    "zh": "n. 傍晚, 晚上"
+    "phoneticUs": "/ˈiːvnɪŋ/",
+    "zh": "n. 晚上, 傍晚",
+    "example": "My family usually takes a walk in the evening.",
+    "exampleZh": "我们家通常在傍晚去散步。"
   },
   {
     "id": 941,
@@ -8933,7 +11965,10 @@ window.ZK_WORDS = [
     "word": "cent",
     "note": "",
     "phonetic": "/sent/",
-    "zh": "n. 美分（100 cents = 1 dollar）"
+    "phoneticUs": "/sent/",
+    "zh": "n. 美分, 分",
+    "example": "One hundred cents make one US dollar in total.",
+    "exampleZh": "一百美分合起来等于一美元。"
   },
   {
     "id": 942,
@@ -8941,7 +11976,10 @@ window.ZK_WORDS = [
     "word": "make",
     "note": "made, made",
     "phonetic": "/meɪk/",
-    "zh": "vt. 制造, 做, 使得"
+    "phoneticUs": "/meɪk/",
+    "zh": "v. 制造, 做, 使得, 整理",
+    "example": "My mother can make delicious dumplings for the Spring Festival.",
+    "exampleZh": "我妈妈能为春节包美味的饺子。"
   },
   {
     "id": 943,
@@ -8949,23 +11987,32 @@ window.ZK_WORDS = [
     "word": "supper",
     "note": "",
     "phonetic": "/ˈsʌpə(r)/",
-    "zh": "n. 晚餐, 晚饭"
+    "phoneticUs": "/ˈsʌpər/",
+    "zh": "n. 晚餐, 晚饭",
+    "example": "We usually have supper together at seven o'clock.",
+    "exampleZh": "我们通常七点钟一起吃晚饭。"
   },
   {
     "id": 944,
     "group": 20,
     "word": "orange",
     "note": "",
-    "phonetic": "/ˈɔrɪndʒ; (US) ˈɔːr-/",
-    "zh": "n. 橘子, 橙子, 橘汁; adj. 橘色的, 橙色的"
+    "phonetic": "/ˈɒrɪndʒ/",
+    "phoneticUs": "/ˈɔːrɪndʒ/",
+    "zh": "n. 橙子, 橘子, 橙汁; adj. 橙色的, 橘黄色的",
+    "example": "Would you like some fresh orange juice or an apple?",
+    "exampleZh": "你想喝点鲜橙汁还是吃个苹果？"
   },
   {
     "id": 945,
     "group": 20,
     "word": "rubbish",
     "note": "",
-    "phonetic": "/ˈrʌbiːʃ/",
-    "zh": "n. 垃圾, 废物"
+    "phonetic": "/ˈrʌbɪʃ/",
+    "phoneticUs": "/ˈrʌbɪʃ/",
+    "zh": "n. 垃圾, 废物, 废话",
+    "example": "Please throw the rubbish into the bin over there.",
+    "exampleZh": "请把垃圾扔进那边的垃圾桶里。"
   },
   {
     "id": 946,
@@ -8973,15 +12020,21 @@ window.ZK_WORDS = [
     "word": "need",
     "note": "",
     "phonetic": "/niːd/",
-    "zh": "n. 需要, 需求; aux. / v. 需要, 必须"
+    "phoneticUs": "/niːd/",
+    "zh": "v. 需要, 必须; n. 需要, 需求; aux. 必要, 需要",
+    "example": "You don't need to worry about the math test.",
+    "exampleZh": "你不必担心这次数学考试。"
   },
   {
     "id": 947,
     "group": 20,
     "word": "pass",
     "note": "",
-    "phonetic": "/pɑːs; (US) pæs/",
-    "zh": "vt. 传, 递, 经过, 通过"
+    "phonetic": "/pɑːs/",
+    "phoneticUs": "/pæs/",
+    "zh": "v. 传递, 经过, 通过, 度过; n. 通行证, 及格",
+    "example": "Work hard and you will pass the final exam.",
+    "exampleZh": "努力学习，你就会通过期末考试。"
   },
   {
     "id": 948,
@@ -8989,27 +12042,37 @@ window.ZK_WORDS = [
     "word": "share",
     "note": "",
     "phonetic": "/ʃeə(r)/",
-    "zh": "vt. 分享, 共同使用"
+    "phoneticUs": "/ʃer/",
+    "zh": "v. 分享, 共用, 分担; n. 份额, 股份",
+    "example": "Children should learn to share their toys with others.",
+    "exampleZh": "孩子们应该学会和别人分享自己的玩具。"
   },
   {
     "id": 949,
     "group": 20,
     "word": "anyone",
     "note": "",
-    "phonetic": "/ˈenɪwʌn/",
-    "zh": "pron. 任何人, 无论谁"
+    "phonetic": "/ˈeniwʌn/",
+    "phoneticUs": "/ˈɛnɪˈwʌn/",
+    "zh": "pron. 任何人, 无论谁",
+    "example": "Is there anyone in the classroom right now?",
+    "exampleZh": "现在教室里有人吗？"
   },
   {
     "id": 950,
     "group": 20,
     "word": "follow",
     "note": "",
-    "phonetic": "/ˈfɔləʊ/",
-    "zh": "vt. 跟随, 仿效, 跟得上",
+    "phonetic": "/ˈfɒləʊ/",
+    "phoneticUs": "/ˈfɑːloʊ/",
+    "zh": "v. 跟随, 遵循, 仿效",
+    "example": "Please follow me to the school library.",
+    "exampleZh": "请跟我去学校图书馆。",
     "variants": [
       {
         "word": "following",
         "phonetic": "/ˈfɔləʊɪŋ/",
+        "phoneticUs": "/ˈfɑːloʊɪŋ/",
         "zh": "adj. 接着的, 以下的"
       }
     ]
@@ -9019,16 +12082,22 @@ window.ZK_WORDS = [
     "group": 20,
     "word": "glove",
     "note": "",
-    "phonetic": "/ɡlʌv/",
-    "zh": "n. 手套"
+    "phonetic": "/glʌv/",
+    "phoneticUs": "/ɡlʌv/",
+    "zh": "n. 手套",
+    "example": "I lost my left glove on the bus.",
+    "exampleZh": "我在公交车上丢了左手套。"
   },
   {
     "id": 952,
     "group": 20,
     "word": "cost",
     "note": "cost, cost",
-    "phonetic": "/kɔst; (US) kɔːst/",
-    "zh": "v. 值（钱）, 花费; n. 价格"
+    "phonetic": "/kɒst/",
+    "phoneticUs": "/kɔst/",
+    "zh": "v. 花费, 值（钱）; n. 费用, 成本",
+    "example": "This new dictionary cost me fifty yuan.",
+    "exampleZh": "这本新词典花了我五十元。"
   },
   {
     "id": 953,
@@ -9036,7 +12105,10 @@ window.ZK_WORDS = [
     "word": "grape",
     "note": "",
     "phonetic": "/ɡreɪp/",
-    "zh": "n. 葡萄"
+    "phoneticUs": "/ɡreɪp/",
+    "zh": "n. 葡萄",
+    "example": "She bought a bunch of sweet green grapes.",
+    "exampleZh": "她买了一串甜青葡萄。"
   },
   {
     "id": 954,
@@ -9044,7 +12116,10 @@ window.ZK_WORDS = [
     "word": "noon",
     "note": "",
     "phonetic": "/nuːn/",
-    "zh": "n. 中午, 正午"
+    "phoneticUs": "/nun/",
+    "zh": "n. 中午, 正午",
+    "example": "We usually have lunch together at noon.",
+    "exampleZh": "我们通常中午一起吃午饭。"
   },
   {
     "id": 955,
@@ -9052,7 +12127,10 @@ window.ZK_WORDS = [
     "word": "traffic",
     "note": "",
     "phonetic": "/ˈtræfɪk/",
-    "zh": "n. 交通, 来往车辆"
+    "phoneticUs": "/ˈtræfɪk/",
+    "zh": "n. 交通, 来往车辆",
+    "example": "There is heavy traffic on this road every morning.",
+    "exampleZh": "每天早上这条路上交通都很拥挤。"
   },
   {
     "id": 956,
@@ -9060,15 +12138,21 @@ window.ZK_WORDS = [
     "word": "baseball",
     "note": "",
     "phonetic": "/ˈbeɪsbɔːl/",
-    "zh": "n. 棒球"
+    "phoneticUs": "/ˈbeɪsbɔːl/",
+    "zh": "n. 棒球, 棒球运动",
+    "example": "The boys play baseball after school on Fridays.",
+    "exampleZh": "男孩子们周五放学后打棒球。"
   },
   {
     "id": 957,
     "group": 20,
     "word": "raincoat",
     "note": "",
-    "phonetic": "/ˈreɪnkəʊt/",
-    "zh": "n. 雨衣"
+    "phonetic": "/ˈreɪnkəut/",
+    "phoneticUs": "/ˈreɪnkoʊt/",
+    "zh": "n. 雨衣",
+    "example": "Put on your raincoat before going out in the rain.",
+    "exampleZh": "雨天出门前请穿上雨衣。"
   },
   {
     "id": 958,
@@ -9076,7 +12160,10 @@ window.ZK_WORDS = [
     "word": "screen",
     "note": "",
     "phonetic": "/skriːn/",
-    "zh": "n. 幕, 荧光屏"
+    "phoneticUs": "/skriːn/",
+    "zh": "n. 屏幕, 荧光屏, 银幕",
+    "example": "Don't look at the phone screen for too long.",
+    "exampleZh": "不要看手机屏幕太长时间。"
   },
   {
     "id": 959,
@@ -9084,15 +12171,21 @@ window.ZK_WORDS = [
     "word": "always",
     "note": "",
     "phonetic": "/ˈɔːlweɪz/",
-    "zh": "adv. 总是, 一直, 永远"
+    "phoneticUs": "/ˈɔlwez/",
+    "zh": "adv. 总是, 一直, 永远",
+    "example": "My mother always gets up early to make breakfast.",
+    "exampleZh": "我妈妈总是早起做早饭。"
   },
   {
     "id": 960,
     "group": 20,
     "word": "downtown",
     "note": "",
-    "phonetic": "/ˈdaʊntaʊn/",
-    "zh": "n. 城市的商业区, 中心区, 闹市区; adj. 商业区的, 闹市区的"
+    "phonetic": "/ˌdaʊnˈtaʊn/",
+    "phoneticUs": "/ˌdaʊnˈtaʊn/",
+    "zh": "adv. 在市中心, 往市中心; adj. 市中心的, 商业区的; n. 市中心, 闹市区",
+    "example": "Let's take the subway to go downtown this Saturday.",
+    "exampleZh": "这周六我们坐地铁去市中心吧。"
   },
   {
     "id": 961,
@@ -9100,19 +12193,26 @@ window.ZK_WORDS = [
     "word": "deal",
     "note": "",
     "phonetic": "/diːl/",
-    "zh": "n. 量, 数额, 交易"
+    "phoneticUs": "/dil/",
+    "zh": "v. 处理, 对付; n. 交易, 协议, 大量",
+    "example": "We should learn how to deal with stress wisely.",
+    "exampleZh": "我们应该学会如何明智地应对压力。"
   },
   {
     "id": 962,
     "group": 21,
     "word": "agree",
     "note": "",
-    "phonetic": "/əˈɡriː/",
-    "zh": "v. 同意",
+    "phonetic": "/əˈgriː/",
+    "phoneticUs": "/əˈɡri/",
+    "zh": "v. 同意, 赞成, 一致",
+    "example": "I completely agree with your idea about the trip.",
+    "exampleZh": "我完全同意你关于这次旅行的想法。",
     "variants": [
       {
         "word": "agreement",
-        "phonetic": "/əˈgriːm(ə)nt/",
+        "phonetic": "/əˈɡriːmənt/",
+        "phoneticUs": "/əˈɡriːmənt/",
         "zh": "n. 协议, 同意, 一致"
       }
     ]
@@ -9123,7 +12223,10 @@ window.ZK_WORDS = [
     "word": "chimney",
     "note": "",
     "phonetic": "/ˈtʃɪmnɪ/",
-    "zh": "n. 烟囱, 烟筒"
+    "phoneticUs": "/ˈtʃɪmni/",
+    "zh": "n. 烟囱, 烟筒",
+    "example": "White smoke was rising from the old chimney.",
+    "exampleZh": "白烟正从那座旧烟囱里升起。"
   },
   {
     "id": 964,
@@ -9131,15 +12234,21 @@ window.ZK_WORDS = [
     "word": "fantastic",
     "note": "",
     "phonetic": "/fænˈtæstɪk/",
-    "zh": "adj. 奇异的, 空想的, 异想天开的, 古怪的; n. 古怪的人"
+    "phoneticUs": "/fænˈtæstɪk/",
+    "zh": "adj. 极好的, 非常棒的, 奇异的",
+    "example": "We had a fantastic time at the beach yesterday.",
+    "exampleZh": "我们昨天在海滩玩得非常开心。"
   },
   {
     "id": 965,
     "group": 21,
     "word": "dig",
     "note": "dug, dug",
-    "phonetic": "/dɪɡ/",
-    "zh": "v. 挖（洞沟）, 掘"
+    "phonetic": "/dɪg/",
+    "phoneticUs": "/dɪɡ/",
+    "zh": "v. 挖, 掘",
+    "example": "They will dig a deep hole to plant trees.",
+    "exampleZh": "他们将挖一个深坑来种树。"
   },
   {
     "id": 966,
@@ -9147,7 +12256,10 @@ window.ZK_WORDS = [
     "word": "exist",
     "note": "",
     "phonetic": "/ɪgˈzɪst/",
-    "zh": "vi. 存在"
+    "phoneticUs": "/ɪɡˈzɪst/",
+    "zh": "v. 存在, 生存",
+    "example": "Do you think aliens really exist in space?",
+    "exampleZh": "你认为太空中真的存在外星人吗？"
   },
   {
     "id": 967,
@@ -9155,15 +12267,21 @@ window.ZK_WORDS = [
     "word": "like",
     "note": "",
     "phonetic": "/laɪk/",
-    "zh": "prep. 像, 跟…一样; vt. 喜欢, 喜爱"
+    "phoneticUs": "/laɪk/",
+    "zh": "v. 喜欢, 喜爱; prep. 像, 如同",
+    "example": "I like reading English stories before going to bed.",
+    "exampleZh": "我喜欢在睡前读英语故事。"
   },
   {
     "id": 968,
     "group": 21,
     "word": "hotel",
     "note": "",
-    "phonetic": "/həʊˈtel/",
-    "zh": "n. 旅馆, 饭店, 宾馆"
+    "phonetic": "/həuˈtel/",
+    "phoneticUs": "/hoˈtɛl/",
+    "zh": "n. 旅馆, 宾馆, 饭店",
+    "example": "We stayed in a comfortable hotel near the station.",
+    "exampleZh": "我们住在车站附近一家舒适的旅馆里。"
   },
   {
     "id": 969,
@@ -9171,7 +12289,10 @@ window.ZK_WORDS = [
     "word": "unit",
     "note": "",
     "phonetic": "/ˈjuːnɪt/",
-    "zh": "n. 单元, 单位"
+    "phoneticUs": "/ˈjuːnɪt/",
+    "zh": "n. 单元, 单位",
+    "example": "Today we are going to study the first unit.",
+    "exampleZh": "今天我们要学习第一单元。"
   },
   {
     "id": 970,
@@ -9179,15 +12300,21 @@ window.ZK_WORDS = [
     "word": "wish",
     "note": "",
     "phonetic": "/wɪʃ/",
-    "zh": "n. 愿望, 祝愿; vt. 希望, 想要, 祝愿"
+    "phoneticUs": "/wɪʃ/",
+    "zh": "v. 希望, 祝愿; n. 愿望, 祝愿",
+    "example": "I wish you good luck in the final exam.",
+    "exampleZh": "祝你在期末考试中好运。"
   },
   {
     "id": 971,
     "group": 21,
     "word": "everywhere",
     "note": "",
-    "phonetic": "/ˈevrɪweə(r)/",
-    "zh": "adv. 到处"
+    "phonetic": "/ˈevriweə(r)/",
+    "phoneticUs": "/ˈɛvrɪwɛr/",
+    "zh": "adv. 到处, 处处",
+    "example": "In spring, green grass and flowers are everywhere.",
+    "exampleZh": "春天里，到处都是绿草和鲜花。"
   },
   {
     "id": 972,
@@ -9195,7 +12322,10 @@ window.ZK_WORDS = [
     "word": "map",
     "note": "",
     "phonetic": "/mæp/",
-    "zh": "n. 地图"
+    "phoneticUs": "/mæp/",
+    "zh": "n. 地图",
+    "example": "Look at the map to find the nearest hospital.",
+    "exampleZh": "看看地图，找一下最近的医院。"
   },
   {
     "id": 973,
@@ -9203,7 +12333,10 @@ window.ZK_WORDS = [
     "word": "minute",
     "note": "",
     "phonetic": "/ˈmɪnɪt/",
-    "zh": "n. 分钟, 一会儿, 瞬间"
+    "phoneticUs": "/ˈmɪnɪt/",
+    "zh": "n. 分钟, 一会儿",
+    "example": "Wait a minute, I am coming right now.",
+    "exampleZh": "等一下，我马上就来。"
   },
   {
     "id": 974,
@@ -9211,7 +12344,10 @@ window.ZK_WORDS = [
     "word": "night",
     "note": "",
     "phonetic": "/naɪt/",
-    "zh": "n. 夜, 夜间"
+    "phoneticUs": "/naɪt/",
+    "zh": "n. 夜, 夜晚",
+    "example": "It rained heavily during the night.",
+    "exampleZh": "夜里下了大雨。"
   },
   {
     "id": 975,
@@ -9219,31 +12355,43 @@ window.ZK_WORDS = [
     "word": "oh",
     "note": "",
     "phonetic": "/əʊ/",
-    "zh": "int. 哦！啊！"
+    "phoneticUs": "/oʊ/",
+    "zh": "int. 哦, 啊",
+    "example": "Oh, I forgot to bring my math homework today!",
+    "exampleZh": "哦，我今天忘带数学作业了！"
   },
   {
     "id": 976,
     "group": 21,
     "word": "not",
     "note": "",
-    "phonetic": "/nɔt/",
-    "zh": "adv. 不, 没"
+    "phonetic": "/nɒt/",
+    "phoneticUs": "/nɑt/",
+    "zh": "adv. 不, 没有",
+    "example": "She is not afraid of speaking in public.",
+    "exampleZh": "她不害怕在公共场合发言。"
   },
   {
     "id": 977,
     "group": 21,
     "word": "assistant",
     "note": "",
-    "phonetic": "/əˈsɪst(ə)nt/",
-    "zh": "n. 助手, 助理"
+    "phonetic": "/əˈsɪstənt/",
+    "phoneticUs": "/əˈsɪstənt/",
+    "zh": "n. 助手, 助理, 售货员; adj. 助理的, 辅助的",
+    "example": "The shop assistant helped me choose a nice jacket.",
+    "exampleZh": "店员帮我挑了一件漂亮的夹克。"
   },
   {
     "id": 978,
     "group": 21,
     "word": "everyone",
     "note": "",
-    "phonetic": "/ˈevrɪwʌn/",
-    "zh": "pron. 每人, 人人"
+    "phonetic": "/ˈevriwʌn/",
+    "phoneticUs": "/ˈevriwʌn/",
+    "zh": "pron. 每人, 人人, 大家",
+    "example": "Everyone in our class likes playing basketball.",
+    "exampleZh": "我们班每个人都喜欢打篮球。"
   },
   {
     "id": 979,
@@ -9251,23 +12399,32 @@ window.ZK_WORDS = [
     "word": "each",
     "note": "",
     "phonetic": "/iːtʃ/",
-    "zh": "adj. / pron. 每人, 每个, 每件"
+    "phoneticUs": "/itʃ/",
+    "zh": "adj. 每个的, 各自的; pron. 每个, 各自",
+    "example": "Each student in our school has a library card.",
+    "exampleZh": "我们学校的每个学生都有一张借书证。"
   },
   {
     "id": 980,
     "group": 21,
     "word": "cheer",
     "note": "",
-    "phonetic": "/tʃɪə/",
-    "zh": "v. 欢呼, 使高兴, 为…加油; n. 欢呼, 愉快, 心情, 令人愉快的事"
+    "phonetic": "/tʃɪə(r)/",
+    "phoneticUs": "/tʃɪr/",
+    "zh": "v. 欢呼, 喝彩, 使振奋; n. 欢呼声, 喝彩",
+    "example": "All the students began to cheer for their team.",
+    "exampleZh": "所有学生都开始为他们的队伍加油欢呼。"
   },
   {
     "id": 981,
     "group": 21,
     "word": "everybody",
     "note": "",
-    "phonetic": "/ˈevrɪbɔdɪ/",
-    "zh": "pron. 每人, 人人"
+    "phonetic": "/ˈevribɒdi/",
+    "phoneticUs": "/ˈɛvrɪbɑdi/",
+    "zh": "pron. 每人, 人人, 大家",
+    "example": "Everybody laughed when he told that funny joke.",
+    "exampleZh": "当他讲那个有趣的笑话时，大家都笑了。"
   },
   {
     "id": 982,
@@ -9275,15 +12432,21 @@ window.ZK_WORDS = [
     "word": "next",
     "note": "",
     "phonetic": "/nekst/",
-    "zh": "adj. 下一个的, 紧挨着的, 隔壁的; adv. 随后, 然后, 下一步"
+    "phoneticUs": "/nekst/",
+    "zh": "adj. 下一个的, 紧邻的; adv. 随后, 然后, 下一步",
+    "example": "What are you going to do next Sunday?",
+    "exampleZh": "下周日你打算做什么？"
   },
   {
     "id": 983,
     "group": 21,
     "word": "everything",
     "note": "",
-    "phonetic": "/ˈevrɪθɪŋ/",
-    "zh": "pron. 每件事, 事事"
+    "phonetic": "/ˈevriθɪŋ/",
+    "phoneticUs": "/ˈɛvrɪˈθɪŋ/",
+    "zh": "pron. 每件事, 一切",
+    "example": "Everything is ready for the school sports meeting.",
+    "exampleZh": "学校运动会的一切都准备好了。"
   },
   {
     "id": 984,
@@ -9291,15 +12454,21 @@ window.ZK_WORDS = [
     "word": "businessman",
     "note": "复数 businessmen",
     "phonetic": "/ˈbɪznɪsmæn/",
-    "zh": "n. 商人（男）, 男企业家"
+    "phoneticUs": "/ˈbɪznəsmæn/",
+    "zh": "n. 商人, 企业家",
+    "example": "Her uncle is a successful businessman in Shanghai.",
+    "exampleZh": "她的叔叔是上海一位成功的商人。"
   },
   {
     "id": 985,
     "group": 21,
     "word": "often",
     "note": "",
-    "phonetic": "/ˈɔf(ə)n; (US) ˈɔːfn/",
-    "zh": "adv. 经常, 常常"
+    "phonetic": "/ˈɒfn/",
+    "phoneticUs": "/ˈɔːfn/",
+    "zh": "adv. 经常, 常常",
+    "example": "How often do you visit your grandparents?",
+    "exampleZh": "你多久去看望一次爷爷奶奶？"
   },
   {
     "id": 986,
@@ -9307,7 +12476,10 @@ window.ZK_WORDS = [
     "word": "except",
     "note": "",
     "phonetic": "/ɪkˈsept/",
-    "zh": "prep. 除…之外"
+    "phoneticUs": "/ɪkˈsɛpt/",
+    "zh": "prep. 除…之外",
+    "example": "The museum is open every day except Monday.",
+    "exampleZh": "这家博物馆除了周一外每天都开放。"
   },
   {
     "id": 987,
@@ -9315,23 +12487,32 @@ window.ZK_WORDS = [
     "word": "strawberry",
     "note": "",
     "phonetic": "/ˈstrɔːb(ə)rɪ/",
-    "zh": "n. 草莓, 草莓色"
+    "phoneticUs": "/ˈstrɔbɛri/",
+    "zh": "n. 草莓",
+    "example": "Would you like some fresh strawberries and cream?",
+    "exampleZh": "你想吃点新鲜草莓和奶油吗？"
   },
   {
     "id": 988,
     "group": 21,
     "word": "language",
     "note": "",
-    "phonetic": "/ˈlæŋɡwɪdʒ/",
-    "zh": "n. 语言"
+    "phonetic": "/ˈlæŋgwɪdʒ/",
+    "phoneticUs": "/ˈlæŋɡwɪdʒ/",
+    "zh": "n. 语言",
+    "example": "English is a very useful international language.",
+    "exampleZh": "英语是一门非常有用的国际语言。"
   },
   {
     "id": 989,
     "group": 21,
     "word": "goat",
     "note": "",
-    "phonetic": "/ɡəʊt/",
-    "zh": "n. 山羊"
+    "phonetic": "/gəʊt/",
+    "phoneticUs": "/ɡot/",
+    "zh": "n. 山羊",
+    "example": "The farmer keeps ten sheep and five goats.",
+    "exampleZh": "这位农民养了十只绵羊和五只山羊。"
   },
   {
     "id": 990,
@@ -9339,22 +12520,28 @@ window.ZK_WORDS = [
     "word": "far",
     "note": "farther, farthest 或 further, furthest",
     "phonetic": "/fɑː(r)/",
-    "zh": "adj. / adv. 远的, 远地",
+    "phoneticUs": "/fɑr/",
+    "zh": "adj. 远的, 遥远的; adv. 远, 很, 遥远地",
+    "example": "Is your home far from the train station?",
+    "exampleZh": "你家离火车站远吗？",
     "variants": [
       {
         "word": "farther",
         "phonetic": "/ˈfɑːðə/",
-        "zh": "adj. / adv. (far的比较级形式之一)较远, 更远"
+        "phoneticUs": "/ˈfɑːrðər/",
+        "zh": "adj. 更远的, 较远的; adv. 更远地, 较远地"
       },
       {
         "word": "farthest",
-        "phonetic": "/ˈfɑːðist/",
-        "zh": "adj. / adv. (far的最高级形式之一)最远"
+        "phonetic": "/ˈfɑːðɪst/",
+        "phoneticUs": "/ˈfɑːrðɪst/",
+        "zh": "adj. 最远的; adv. 最远地"
       },
       {
         "word": "further",
-        "phonetic": "/ˈfəðə/",
-        "zh": "adj. / adv. (far的比较级形式之一)较远, 更远"
+        "phonetic": "/ˈfɜːðə(r)/",
+        "phoneticUs": "/ˈfɜːrðər/",
+        "zh": "adj. 更远的, 进一步的; adv. 更远地, 进一步地"
       }
     ]
   },
@@ -9364,7 +12551,10 @@ window.ZK_WORDS = [
     "word": "neat",
     "note": "",
     "phonetic": "/niːt/",
-    "zh": "adj. 整洁的, 灵巧的"
+    "phoneticUs": "/niːt/",
+    "zh": "adj. 整洁的, 整齐的, 灵巧的",
+    "example": "Her handwriting is always very neat and clear.",
+    "exampleZh": "她的字迹总是非常工整清晰。"
   },
   {
     "id": 992,
@@ -9372,23 +12562,32 @@ window.ZK_WORDS = [
     "word": "dictation",
     "note": "",
     "phonetic": "/dɪkˈteɪʃ(ə)n/",
-    "zh": "n. 听写"
+    "phoneticUs": "/dɪkˈteɪʃ(ə)n/",
+    "zh": "n. 听写, 口述",
+    "example": "We have an English dictation every Tuesday morning.",
+    "exampleZh": "我们每周二早上都有英语听写。"
   },
   {
     "id": 993,
     "group": 21,
     "word": "hole",
     "note": "",
-    "phonetic": "/həʊl/",
-    "zh": "n. 洞, 坑"
+    "phonetic": "/həul/",
+    "phoneticUs": "/hol/",
+    "zh": "n. 洞, 孔, 坑",
+    "example": "The dog dug a small hole in the garden.",
+    "exampleZh": "那只狗在花园里挖了一个小洞。"
   },
   {
     "id": 994,
     "group": 21,
     "word": "room",
     "note": "",
-    "phonetic": "/rum/",
-    "zh": "n. 房间, 室, 空间, 地方"
+    "phonetic": "/ruːm/",
+    "phoneticUs": "/ruːm/",
+    "zh": "n. 房间, 空间, 余地",
+    "example": "Please keep your room clean and tidy every day.",
+    "exampleZh": "请每天保持你的房间干净整洁。"
   },
   {
     "id": 995,
@@ -9396,12 +12595,16 @@ window.ZK_WORDS = [
     "word": "luck",
     "note": "",
     "phonetic": "/lʌk/",
+    "phoneticUs": "/lʌk/",
     "zh": "n. 运气, 好运",
+    "example": "Good luck with your speech competition tomorrow!",
+    "exampleZh": "祝你明天的演讲比赛好运！",
     "variants": [
       {
         "word": "lucky",
         "phonetic": "/ˈlʌkɪ/",
-        "zh": "adj. 运气好, 侥幸"
+        "phoneticUs": "/ˈlʌki/",
+        "zh": "adj. 幸运的, 运气好的"
       }
     ]
   },
@@ -9410,16 +12613,22 @@ window.ZK_WORDS = [
     "group": 21,
     "word": "animal",
     "note": "",
-    "phonetic": "/ˈænɪm(ə)l/",
-    "zh": "n. 动物"
+    "phonetic": "/ˈænɪml/",
+    "phoneticUs": "/ˈænɪml/",
+    "zh": "n. 动物",
+    "example": "The panda is my favorite wild animal.",
+    "exampleZh": "熊猫是我最喜欢的野生动物。"
   },
   {
     "id": 997,
     "group": 21,
     "word": "anyway",
     "note": "",
-    "phonetic": "/ˈenɪweɪ/",
-    "zh": "adv. 无论如何, 不管怎样, 总之"
+    "phonetic": "/ˈeniweɪ/",
+    "phoneticUs": "/ˈeniweɪ/",
+    "zh": "adv. 无论如何, 不管怎样, 反正",
+    "example": "It is raining, but we will go anyway.",
+    "exampleZh": "虽然在下雨，但无论如何我们还是要去。"
   },
   {
     "id": 998,
@@ -9427,15 +12636,21 @@ window.ZK_WORDS = [
     "word": "leather",
     "note": "",
     "phonetic": "/ˈleðə(r)/",
-    "zh": "n. 皮革"
+    "phoneticUs": "/ˈleðər/",
+    "zh": "n. 皮革",
+    "example": "My father bought a pair of black leather shoes.",
+    "exampleZh": "我爸爸买了一双黑色皮鞋。"
   },
   {
     "id": 999,
     "group": 21,
     "word": "neither",
     "note": "",
-    "phonetic": "/ˈnaɪðə(r), ˈniːðə(r)/",
-    "zh": "adj. （两者）都不, 也不"
+    "phonetic": "/ˈnaɪðə(r)/",
+    "phoneticUs": "/ˈniðɚ/",
+    "zh": "pron. 两者都不; adv. 也不; conj. 既不",
+    "example": "Neither of the two answers is completely right.",
+    "exampleZh": "这两个答案都不完全正确。"
   },
   {
     "id": 1000,
@@ -9443,7 +12658,10 @@ window.ZK_WORDS = [
     "word": "walk",
     "note": "",
     "phonetic": "/wɔːk/",
-    "zh": "n. / v. 步行, 散步"
+    "phoneticUs": "/wɔːk/",
+    "zh": "v. 走, 步行, 散步; n. 步行, 散步",
+    "example": "I usually walk to school with my best friend.",
+    "exampleZh": "我通常和最好的朋友一起走路上学。"
   },
   {
     "id": 1001,
@@ -9451,7 +12669,10 @@ window.ZK_WORDS = [
     "word": "message",
     "note": "",
     "phonetic": "/ˈmesɪdʒ/",
-    "zh": "n. 消息, 音信"
+    "phoneticUs": "/ˈmɛsɪdʒ/",
+    "zh": "n. 消息, 信息, 口信",
+    "example": "Could you take a message for Mr. Wang?",
+    "exampleZh": "你能给王老师捎个口信吗？"
   },
   {
     "id": 1002,
@@ -9459,15 +12680,21 @@ window.ZK_WORDS = [
     "word": "car",
     "note": "",
     "phonetic": "/kɑː(r)/",
-    "zh": "n. 汽车, 小卧车"
+    "phoneticUs": "/kɑr/",
+    "zh": "n. 汽车, 小汽车, 轿车",
+    "example": "My uncle drives his car to work every day.",
+    "exampleZh": "我叔叔每天开小汽车去上班。"
   },
   {
     "id": 1003,
     "group": 21,
     "word": "monkey",
     "note": "",
-    "phonetic": "/ˈmʌŋkɪ/",
-    "zh": "n. 猴子"
+    "phonetic": "/ˈmʌŋki/",
+    "phoneticUs": "/ˈmʌŋki/",
+    "zh": "n. 猴子",
+    "example": "The little monkey is climbing up the tall tree.",
+    "exampleZh": "那只小猴子正在往高树上爬。"
   },
   {
     "id": 1004,
@@ -9475,7 +12702,10 @@ window.ZK_WORDS = [
     "word": "toy",
     "note": "",
     "phonetic": "/tɔɪ/",
-    "zh": "n. 玩具, 玩物"
+    "phoneticUs": "/tɔɪ/",
+    "zh": "n. 玩具",
+    "example": "My little sister has many soft toy bears.",
+    "exampleZh": "我小妹妹有很多毛绒玩具熊。"
   },
   {
     "id": 1005,
@@ -9483,15 +12713,21 @@ window.ZK_WORDS = [
     "word": "afford",
     "note": "",
     "phonetic": "/əˈfɔːd/",
-    "zh": "vt. 负担得起（…的费用）, 抽得出（时间）, 提供"
+    "phoneticUs": "/əˈfɔrd/",
+    "zh": "v. 买得起, 负担得起, 抽得出（时间）",
+    "example": "They couldn't afford to buy a big house then.",
+    "exampleZh": "那时他们买不起大房子。"
   },
   {
     "id": 1006,
     "group": 21,
     "word": "low",
     "note": "",
-    "phonetic": "/ləʊ/",
-    "zh": "adj. / adv. 低, 矮"
+    "phonetic": "/ləu/",
+    "phoneticUs": "/loʊ/",
+    "zh": "adj. 低的, 矮的; adv. 低地, 向下",
+    "example": "Please speak in a low voice in the library.",
+    "exampleZh": "在图书馆里请小声说话。"
   },
   {
     "id": 1007,
@@ -9499,15 +12735,21 @@ window.ZK_WORDS = [
     "word": "driver",
     "note": "",
     "phonetic": "/ˈdraɪvə/",
-    "zh": "n. 驾驶员, 驱动程序, 起子, 传动器"
+    "phoneticUs": "/ˈdraɪvɚ/",
+    "zh": "n. 司机, 驾驶员",
+    "example": "The bus driver stopped the bus safely in time.",
+    "exampleZh": "公交车司机及时安全地停下了车。"
   },
   {
     "id": 1008,
     "group": 21,
     "word": "enemy",
     "note": "",
-    "phonetic": "/ˈenɪmɪ/",
-    "zh": "n. 敌人, 敌军"
+    "phonetic": "/ˈenəmi/",
+    "phoneticUs": "/ˈɛnəmi/",
+    "zh": "n. 敌人, 仇敌",
+    "example": "A true friend will never become your enemy.",
+    "exampleZh": "真正的朋友永远不会成为你的敌人。"
   },
   {
     "id": 1009,
@@ -9515,7 +12757,10 @@ window.ZK_WORDS = [
     "word": "goose",
     "note": "复数 geese",
     "phonetic": "/ɡuːs/",
-    "zh": "n. 鹅"
+    "phoneticUs": "/ɡuːs/",
+    "zh": "n. 鹅",
+    "example": "A white goose is swimming happily in the lake.",
+    "exampleZh": "一只白鹅正在湖里快乐地游泳。"
   },
   {
     "id": 1010,
@@ -9523,23 +12768,32 @@ window.ZK_WORDS = [
     "word": "dim",
     "note": "",
     "phonetic": "/dɪm/",
-    "zh": "adj. 昏暗的, 暗淡的"
+    "phoneticUs": "/dɪm/",
+    "zh": "adj. 昏暗的, 暗淡的, 模糊的",
+    "example": "Don't read books in such a dim light.",
+    "exampleZh": "不要在这么昏暗的灯光下看书。"
   },
   {
     "id": 1011,
     "group": 22,
     "word": "information",
     "note": "",
-    "phonetic": "/ɪnfəˈmeɪʃ(ə)n/",
-    "zh": "n. 信息"
+    "phonetic": "/ˌɪnfəˈmeɪʃn/",
+    "phoneticUs": "/ˈɪnfɚˈmeʃən/",
+    "zh": "n. 信息, 资料, 消息",
+    "example": "You can find more information on our school website.",
+    "exampleZh": "你可以在我们学校网站上找到更多信息。"
   },
   {
     "id": 1012,
     "group": 22,
     "word": "along",
     "note": "",
-    "phonetic": "/əˈlɔŋ; (US) əˈlɔŋ/",
-    "zh": "adv. 向前, 和…一起, 一同; prep. 沿着, 顺着"
+    "phonetic": "/əˈlɒŋ/",
+    "phoneticUs": "/əˈlɔːŋ/",
+    "zh": "prep. 沿着, 顺着; adv. 向前, 一起",
+    "example": "We walked slowly along the river after dinner.",
+    "exampleZh": "晚饭后我们沿着河边慢慢散步。"
   },
   {
     "id": 1013,
@@ -9547,12 +12801,16 @@ window.ZK_WORDS = [
     "word": "communicate",
     "note": "",
     "phonetic": "/kəˈmjuːnɪkeɪt/",
-    "zh": "v. 通讯, 传达, 相通, 交流",
+    "phoneticUs": "/kəˈmjunɪket/",
+    "zh": "v. 交流, 沟通, 传达",
+    "example": "We use emails to communicate with our pen pals.",
+    "exampleZh": "我们用电子邮件和笔友交流。",
     "variants": [
       {
         "word": "communication",
-        "phonetic": "/kəmjuːnɪˈkeɪʃ(ə)n/",
-        "zh": "n. 通讯, 通信, 交流, 信函"
+        "phonetic": "/kəˌmjuːnɪˈkeɪʃ(ə)n/",
+        "phoneticUs": "/kəˌmjuːnɪˈkeɪʃn/",
+        "zh": "n. 交流, 沟通, 通讯"
       }
     ]
   },
@@ -9561,40 +12819,55 @@ window.ZK_WORDS = [
     "group": 22,
     "word": "empty",
     "note": "",
-    "phonetic": "/ˈemptɪ/",
-    "zh": "adj. 空的"
+    "phonetic": "/ˈempti/",
+    "phoneticUs": "/ˈempti/",
+    "zh": "adj. 空的; v. 倒空, 清空",
+    "example": "The box is empty because someone took the apples.",
+    "exampleZh": "盒子是空的，因为有人把苹果拿走了。"
   },
   {
     "id": 1015,
     "group": 22,
     "word": "upon",
     "note": "",
-    "phonetic": "/əˈpɔn/",
-    "zh": "prep. 在…上面"
+    "phonetic": "/əˈpɒn/",
+    "phoneticUs": "/əˈpɑn/",
+    "zh": "prep. 在…之上",
+    "example": "Once upon a time, there lived a kind king.",
+    "exampleZh": "从前，那里住着一位善良的国王。"
   },
   {
     "id": 1016,
     "group": 22,
     "word": "telegraph",
     "note": "",
-    "phonetic": "/ˈtelɪɡrɑːf; (US) -ɡræf/",
-    "zh": "v. (拍) 电报"
+    "phonetic": "/ˈtelɪɡrɑːf/",
+    "phoneticUs": "/ˈtelɪɡræf/",
+    "zh": "n. 电报; v. 打电报",
+    "example": "People used the telegraph to send urgent news before.",
+    "exampleZh": "以前人们用电报发送紧急消息。"
   },
   {
     "id": 1017,
     "group": 22,
     "word": "best-seller",
     "note": "",
-    "phonetic": "/best- ˈselə(r)/",
-    "zh": "n. 畅销书"
+    "phonetic": "/ˌbestˈselə(r)/",
+    "phoneticUs": "/ˌbestˈselər/",
+    "zh": "n. 畅销书, 畅销品",
+    "example": "Her first novel quickly became a national best-seller.",
+    "exampleZh": "她的第一部小说很快成了一本全国畅销书。"
   },
   {
     "id": 1018,
     "group": 22,
     "word": "province",
     "note": "",
-    "phonetic": "/ˈprɔvɪns/",
-    "zh": "n. 省"
+    "phonetic": "/ˈprɒvɪns/",
+    "phoneticUs": "/ˈprɑːvɪns/",
+    "zh": "n. 省, 省份",
+    "example": "Hangzhou is the capital city of Zhejiang Province.",
+    "exampleZh": "杭州是浙江省的省会城市。"
   },
   {
     "id": 1019,
@@ -9602,7 +12875,10 @@ window.ZK_WORDS = [
     "word": "match",
     "note": "",
     "phonetic": "/mætʃ/",
-    "zh": "vt. 使相配, 使成对; n. 比赛, 竞赛; n. 火柴"
+    "phoneticUs": "/mætʃ/",
+    "zh": "n. 比赛, 竞赛, 火柴; v. 使相配, 匹配",
+    "example": "Our school will have a football match this afternoon.",
+    "exampleZh": "今天下午我们学校有一场足球比赛。"
   },
   {
     "id": 1020,
@@ -9610,15 +12886,21 @@ window.ZK_WORDS = [
     "word": "future",
     "note": "",
     "phonetic": "/ˈfjuːtʃə(r)/",
-    "zh": "n. 将来、未来"
+    "phoneticUs": "/ˈfjuːtʃər/",
+    "zh": "n. 将来, 未来; adj. 将来的, 未来的",
+    "example": "What do you want to be in the future?",
+    "exampleZh": "你将来想成为什么？"
   },
   {
     "id": 1021,
     "group": 22,
     "word": "pardon",
     "note": "",
-    "phonetic": "/ˈpɑːd(ə)n/",
-    "zh": "n. 原谅, 宽恕, 对不起"
+    "phonetic": "/ˈpɑːdn/",
+    "phoneticUs": "/ˈpɑrdn/",
+    "zh": "v. 原谅, 宽恕; n. 原谅, 宽恕",
+    "example": "Pardon me, could you say that sentence again?",
+    "exampleZh": "请原谅，你能把那句话再说一遍吗？"
   },
   {
     "id": 1022,
@@ -9626,15 +12908,21 @@ window.ZK_WORDS = [
     "word": "Arab",
     "note": "",
     "phonetic": "/ˈærəb/",
-    "zh": "adj. 阿拉伯的; n. 阿拉伯人"
+    "phoneticUs": "/ˈærəb/",
+    "zh": "adj. 阿拉伯的, 阿拉伯人的; n. 阿拉伯人",
+    "example": "We learned about Arab culture in history class.",
+    "exampleZh": "我们在历史课上了解了阿拉伯文化。"
   },
   {
     "id": 1023,
     "group": 22,
     "word": "into",
     "note": "",
-    "phonetic": "/ˈɪntʊ, ˈɪntə/",
-    "zh": "prep. 到…里, 向内, 变成"
+    "phonetic": "/ˈɪntuː/",
+    "phoneticUs": "/ˈɪntu/",
+    "zh": "prep. 到…里面, 进入, 变成",
+    "example": "She walked into the classroom with a smile.",
+    "exampleZh": "她面带微笑走进了教室。"
   },
   {
     "id": 1024,
@@ -9642,7 +12930,10 @@ window.ZK_WORDS = [
     "word": "league",
     "note": "",
     "phonetic": "/liːɡ/",
-    "zh": "n. 联盟, 社团"
+    "phoneticUs": "/liːɡ/",
+    "zh": "n. 联盟, 社团, 联合会",
+    "example": "He joined the Youth League when he was fourteen.",
+    "exampleZh": "他十四岁时加入了共青团。"
   },
   {
     "id": 1025,
@@ -9650,7 +12941,10 @@ window.ZK_WORDS = [
     "word": "school",
     "note": "",
     "phonetic": "/skuːl/",
-    "zh": "n. 学校"
+    "phoneticUs": "/skul/",
+    "zh": "n. 学校, 上课, 学业",
+    "example": "Our school starts at eight o'clock every morning.",
+    "exampleZh": "我们学校每天早上八点开始上课。"
   },
   {
     "id": 1026,
@@ -9658,7 +12952,10 @@ window.ZK_WORDS = [
     "word": "advise",
     "note": "",
     "phonetic": "/ədˈvaɪz/",
-    "zh": "v. 建议, 劝告, 忠告, 通知"
+    "phoneticUs": "/ədˈvaɪz/",
+    "zh": "v. 建议, 劝告, 忠告",
+    "example": "The doctor advised him to drink more water.",
+    "exampleZh": "医生建议他多喝水。"
   },
   {
     "id": 1027,
@@ -9666,7 +12963,10 @@ window.ZK_WORDS = [
     "word": "father",
     "note": "",
     "phonetic": "/ˈfɑːðə(r)/",
-    "zh": "n. 父亲"
+    "phoneticUs": "/ˈfɑːðər/",
+    "zh": "n. 父亲, 爸爸",
+    "example": "My father teaches math at a middle school.",
+    "exampleZh": "我爸爸在一所中学教数学。"
   },
   {
     "id": 1028,
@@ -9674,15 +12974,21 @@ window.ZK_WORDS = [
     "word": "heat",
     "note": "",
     "phonetic": "/hiːt/",
-    "zh": "n. 热; vt. 把…加热"
+    "phoneticUs": "/hit/",
+    "zh": "n. 热, 炎热, 热度; v. 加热, 变热",
+    "example": "Please heat the milk before you drink it.",
+    "exampleZh": "喝牛奶前请先热一下。"
   },
   {
     "id": 1029,
     "group": 22,
     "word": "green",
     "note": "",
-    "phonetic": "/ɡriːn/",
-    "zh": "adj. 绿色的, 青的; n. 绿色"
+    "phonetic": "/griːn/",
+    "phoneticUs": "/ɡrin/",
+    "zh": "adj. 绿色的, 青的, 未成熟的; n. 绿色",
+    "example": "The leaves on the trees turn green in spring.",
+    "exampleZh": "树上的叶子在春天变绿。"
   },
   {
     "id": 1030,
@@ -9690,15 +12996,21 @@ window.ZK_WORDS = [
     "word": "rail",
     "note": "",
     "phonetic": "/reɪl/",
-    "zh": "n. 铁路"
+    "phoneticUs": "/reɪl/",
+    "zh": "n. 铁路, 铁轨, 栏杆",
+    "example": "Many people travel to other cities by rail.",
+    "exampleZh": "许多人乘火车去其他城市旅行。"
   },
   {
     "id": 1031,
     "group": 22,
     "word": "sir",
     "note": "",
-    "phonetic": "/səː (r)/",
-    "zh": "n. 先生, 阁下"
+    "phonetic": "/sɜː(r)/",
+    "phoneticUs": "/sɝ/",
+    "zh": "n. 先生, 阁下",
+    "example": "Excuse me, sir, can you tell me the way to the station?",
+    "exampleZh": "打扰一下，先生，您能告诉我去车站的路怎么走吗？"
   },
   {
     "id": 1032,
@@ -9706,7 +13018,10 @@ window.ZK_WORDS = [
     "word": "ache",
     "note": "",
     "phonetic": "/eɪk/",
-    "zh": "v. 疼痛, 渴望; n. 疼痛"
+    "phoneticUs": "/ek/",
+    "zh": "v. 疼痛, 渴望; n. 疼痛",
+    "example": "My legs ache after walking for two hours.",
+    "exampleZh": "走了两个小时后，我的腿疼。"
   },
   {
     "id": 1033,
@@ -9714,7 +13029,10 @@ window.ZK_WORDS = [
     "word": "heart",
     "note": "",
     "phonetic": "/hɑːt/",
-    "zh": "n. 心, 心脏, 纸牌中的红桃"
+    "phoneticUs": "/hɑːrt/",
+    "zh": "n. 心, 心脏, 内心, 中心",
+    "example": "Regular exercise is good for your heart.",
+    "exampleZh": "经常锻炼对你的心脏有好处。"
   },
   {
     "id": 1034,
@@ -9722,7 +13040,10 @@ window.ZK_WORDS = [
     "word": "drum",
     "note": "",
     "phonetic": "/drʌm/",
-    "zh": "v. 击鼓, 大力争取; n. 鼓, 鼓声"
+    "phoneticUs": "/drʌm/",
+    "zh": "n. 鼓, 鼓声; v. 击鼓, 打鼓",
+    "example": "Tom plays the drum in our school band.",
+    "exampleZh": "汤姆在我们学校乐队里打鼓。"
   },
   {
     "id": 1035,
@@ -9730,7 +13051,10 @@ window.ZK_WORDS = [
     "word": "seldom",
     "note": "",
     "phonetic": "/ˈseldəm/",
-    "zh": "adv. 很少, 不常"
+    "phoneticUs": "/ˈsɛldəm/",
+    "zh": "adv. 很少, 不常",
+    "example": "He seldom eats fast food because it is unhealthy.",
+    "exampleZh": "他很少吃快餐，因为那样不健康。"
   },
   {
     "id": 1036,
@@ -9738,23 +13062,32 @@ window.ZK_WORDS = [
     "word": "coal",
     "note": "",
     "phonetic": "/kəʊl/",
-    "zh": "n. 煤, 煤块"
+    "phoneticUs": "/koʊl/",
+    "zh": "n. 煤, 煤块",
+    "example": "People used to burn coal to keep warm in winter.",
+    "exampleZh": "过去人们在冬天烧煤取暖。"
   },
   {
     "id": 1037,
     "group": 22,
     "word": "girl",
     "note": "",
-    "phonetic": "/ɡɜːl/",
-    "zh": "n. 女孩"
+    "phonetic": "/gɜːl/",
+    "phoneticUs": "/ɡɝl/",
+    "zh": "n. 女孩, 姑娘, 女儿",
+    "example": "The little girl is reading a picture book.",
+    "exampleZh": "这个小女孩正在看一本图画书。"
   },
   {
     "id": 1038,
     "group": 22,
     "word": "U.N./ UN",
     "note": "缩写 = the United Nations",
-    "phonetic": "/juː ˈən/",
-    "zh": "n. 联合国"
+    "phonetic": "/ˌjuː ˈen/",
+    "phoneticUs": "/ˌjuː ˈen/",
+    "zh": "n. 联合国",
+    "example": "China plays an important role in the UN.",
+    "exampleZh": "中国在联合国中发挥着重要作用。"
   },
   {
     "id": 1039,
@@ -9762,7 +13095,10 @@ window.ZK_WORDS = [
     "word": "toothbrush",
     "note": "",
     "phonetic": "/ˈtuːθbrʌʃ/",
-    "zh": "n. 牙刷"
+    "phoneticUs": "/ˈtuːθbrʌʃ/",
+    "zh": "n. 牙刷",
+    "example": "Don't forget to pack your toothbrush for the trip.",
+    "exampleZh": "旅行时别忘了带你的牙刷。"
   },
   {
     "id": 1040,
@@ -9770,7 +13106,10 @@ window.ZK_WORDS = [
     "word": "tear",
     "note": "",
     "phonetic": "/teə(r)/",
-    "zh": "n. 眼泪; v. 扯破, 撕开"
+    "phoneticUs": "/ter/",
+    "zh": "v. 撕开, 扯破; n. 眼泪, 泪水",
+    "example": "Be careful not to tear the paper by mistake.",
+    "exampleZh": "小心别把纸不小心撕破了。"
   },
   {
     "id": 1041,
@@ -9778,31 +13117,43 @@ window.ZK_WORDS = [
     "word": "dad",
     "note": "= daddy",
     "phonetic": "/dæd/",
-    "zh": "n. （口）爸爸, 爹爹"
+    "phoneticUs": "/dæd/",
+    "zh": "n. 爸爸, 父亲",
+    "example": "My dad drives me to school every morning.",
+    "exampleZh": "我爸爸每天早上开车送我去学校。"
   },
   {
     "id": 1042,
     "group": 22,
     "word": "monument",
     "note": "",
-    "phonetic": "/ˈmɔnjumənt/",
-    "zh": "n. 纪念碑, 纪念物"
+    "phonetic": "/ˈmɒnjumənt/",
+    "phoneticUs": "/ˈmɑːnjumənt/",
+    "zh": "n. 纪念碑, 纪念馆, 遗迹",
+    "example": "We visited a famous monument in the city center.",
+    "exampleZh": "我们参观了市中心的一座著名纪念碑。"
   },
   {
     "id": 1043,
     "group": 22,
     "word": "weather",
     "note": "",
-    "phonetic": "/weðə(r)/",
-    "zh": "n. 天气"
+    "phonetic": "/ˈweðə(r)/",
+    "phoneticUs": "/ˈwɛðɚ/",
+    "zh": "n. 天气, 气候",
+    "example": "What nice weather it is for a picnic today!",
+    "exampleZh": "今天去野餐的天气真好啊！"
   },
   {
     "id": 1044,
     "group": 22,
     "word": "slow",
     "note": "",
-    "phonetic": "/sləʊ/",
-    "zh": "adv. 慢慢地, 缓慢地"
+    "phonetic": "/sləu/",
+    "phoneticUs": "/sloʊ/",
+    "zh": "adj. 慢的, 缓慢的; v. 慢下来, 减速; adv. 慢慢地",
+    "example": "The bus was very slow because of the heavy snow.",
+    "exampleZh": "因为下大雪，公共汽车开得很慢。"
   },
   {
     "id": 1045,
@@ -9810,7 +13161,10 @@ window.ZK_WORDS = [
     "word": "dragon",
     "note": "",
     "phonetic": "/ˈdræɡən/",
-    "zh": "n. 龙"
+    "phoneticUs": "/ˈdræɡən/",
+    "zh": "n. 龙",
+    "example": "People often do dragon dances during the Spring Festival.",
+    "exampleZh": "人们经常在春节期间舞龙。"
   },
   {
     "id": 1046,
@@ -9818,7 +13172,10 @@ window.ZK_WORDS = [
     "word": "jump",
     "note": "",
     "phonetic": "/dʒʌmp/",
-    "zh": "n. 跳跃, 跳变; v. 跳跃, 惊起, 猛扑"
+    "phoneticUs": "/dʒʌmp/",
+    "zh": "v. 跳, 跳跃, 猛涨; n. 跳跃, 猛涨",
+    "example": "How high can you jump in the sports meeting?",
+    "exampleZh": "在运动会上你能跳多高？"
   },
   {
     "id": 1047,
@@ -9826,47 +13183,65 @@ window.ZK_WORDS = [
     "word": "something",
     "note": "",
     "phonetic": "/ˈsʌmθɪŋ/",
-    "zh": "pron. 某事, 某物"
+    "phoneticUs": "/ˈsʌmθɪŋ/",
+    "zh": "pron. 某事, 某物, 重要的事物",
+    "example": "I have something interesting to tell you after class.",
+    "exampleZh": "下课后我有件有趣的事要告诉你。"
   },
   {
     "id": 1048,
     "group": 22,
     "word": "sudden",
     "note": "",
-    "phonetic": "/ˈsʌd(ə)n/",
-    "zh": "adj. 突然的"
+    "phonetic": "/ˈsʌdn/",
+    "phoneticUs": "/ˈsʌdn/",
+    "zh": "adj. 突然的, 意外的",
+    "example": "A sudden rainstorm stopped us from going out.",
+    "exampleZh": "一场突如其来的暴雨阻止了我们出门。"
   },
   {
     "id": 1049,
     "group": 22,
     "word": "cock",
     "note": "",
-    "phonetic": "/kɔk/",
-    "zh": "n. 公鸡"
+    "phonetic": "/kɒk/",
+    "phoneticUs": "/kɑːk/",
+    "zh": "n. 公鸡",
+    "example": "The cock wakes everyone up early in the morning.",
+    "exampleZh": "公鸡每天一大早就把大家叫醒。"
   },
   {
     "id": 1050,
     "group": 22,
     "word": "college",
     "note": "",
-    "phonetic": "/ˈkɔlɪdʒ/",
-    "zh": "n. 学院, 专科学校"
+    "phonetic": "/ˈkɒlɪdʒ/",
+    "phoneticUs": "/ˈkɑlɪdʒ/",
+    "zh": "n. 学院, 大学",
+    "example": "My sister plans to study medicine at college.",
+    "exampleZh": "我姐姐计划在大学学习医学。"
   },
   {
     "id": 1051,
     "group": 22,
     "word": "choice",
     "note": "",
-    "phonetic": "/tʃɒɪs/",
-    "zh": "n. 选择, 选择权, 精选品; adj. 精选的, 仔细推敲的"
+    "phonetic": "/tʃɔɪs/",
+    "phoneticUs": "/tʃɔɪs/",
+    "zh": "n. 选择, 抉择, 选择权; adj. 精选的, 优质的",
+    "example": "Studying abroad is a good choice for her.",
+    "exampleZh": "出国留学对她来说是个不错的选择。"
   },
   {
     "id": 1052,
     "group": 22,
     "word": "row",
     "note": "",
-    "phonetic": "/rəu/",
-    "zh": "n. （一）排, （一）行; v. 划船"
+    "phonetic": "/rəʊ/",
+    "phoneticUs": "/ro/",
+    "zh": "n. 一排, 一行, 争吵; v. 划船, 争吵",
+    "example": "We sat in the front row to see clearly.",
+    "exampleZh": "为了看清楚，我们坐在了前排。"
   },
   {
     "id": 1053,
@@ -9874,7 +13249,10 @@ window.ZK_WORDS = [
     "word": "talk",
     "note": "",
     "phonetic": "/tɔːk/",
-    "zh": "n. / v. 谈话, 讲话, 演讲, 交谈"
+    "phoneticUs": "/tɔːk/",
+    "zh": "v. 谈话, 交谈, 讲话; n. 谈话, 讨论, 演讲",
+    "example": "Let's talk about our weekend plans after school.",
+    "exampleZh": "放学后我们聊聊周末计划吧。"
   },
   {
     "id": 1054,
@@ -9882,12 +13260,16 @@ window.ZK_WORDS = [
     "word": "develop",
     "note": "",
     "phonetic": "/dɪˈveləp/",
-    "zh": "v. （使）发展, 开发; vt. 冲洗（照片）",
+    "phoneticUs": "/dɪˈvɛləp/",
+    "zh": "v. 发展, 开发, 培养, 冲洗照片",
+    "example": "Reading every day helps develop a good habit.",
+    "exampleZh": "每天阅读有助于养成一个好习惯。",
     "variants": [
       {
         "word": "development",
         "phonetic": "/dɪˈveləpm(ə)nt/",
-        "zh": "n. 发展, 开发, 发育, 住宅小区（专指由同一开发商开发的）"
+        "phoneticUs": "/dɪˈvɛləpmənt/",
+        "zh": "n. 发展, 开发, 成长"
       }
     ]
   },
@@ -9897,7 +13279,10 @@ window.ZK_WORDS = [
     "word": "tree",
     "note": "",
     "phonetic": "/triː/",
-    "zh": "n. 树"
+    "phoneticUs": "/tri/",
+    "zh": "n. 树, 树木",
+    "example": "We planted a young tree in the park yesterday.",
+    "exampleZh": "昨天我们在公园里种了一棵小树。"
   },
   {
     "id": 1056,
@@ -9905,15 +13290,21 @@ window.ZK_WORDS = [
     "word": "behaviour",
     "note": "",
     "phonetic": "/bɪˈheɪvjə/",
-    "zh": "n. 行为, 习性, 运行状况（=behavior）"
+    "phoneticUs": "/bɪˈhevjər/",
+    "zh": "n. 行为, 举止, 习性",
+    "example": "Good behaviour in public shows respect for others.",
+    "exampleZh": "在公共场合举止得体体现了对他人的尊重。"
   },
   {
     "id": 1057,
     "group": 22,
     "word": "middle",
     "note": "",
-    "phonetic": "/ˈmɪd(ə)l/",
-    "zh": "n. 中间, 当中, 中级的"
+    "phonetic": "/ˈmɪdl/",
+    "phoneticUs": "/ˈmɪdl/",
+    "zh": "n. 中间, 中部, 当中; adj. 中间的, 中部的, 中级的",
+    "example": "There is a small table in the middle of the room.",
+    "exampleZh": "房间正中央有一张小桌子。"
   },
   {
     "id": 1058,
@@ -9921,7 +13312,10 @@ window.ZK_WORDS = [
     "word": "madam",
     "note": "也作 madame",
     "phonetic": "/ˈmædəm/",
-    "zh": "n. 夫人, 女士"
+    "phoneticUs": "/ˈmædəm/",
+    "zh": "n. 夫人, 女士",
+    "example": "May I take your order now, madam?",
+    "exampleZh": "女士，您现在可以点餐了吗？"
   },
   {
     "id": 1059,
@@ -9929,7 +13323,10 @@ window.ZK_WORDS = [
     "word": "chest",
     "note": "",
     "phonetic": "/tʃest/",
-    "zh": "n. 胸, 胸部, 衣柜, 箱子"
+    "phoneticUs": "/tʃest/",
+    "zh": "n. 胸, 胸部, 箱子, 柜子",
+    "example": "He felt a sharp pain in his chest.",
+    "exampleZh": "他感到胸口一阵剧痛。"
   },
   {
     "id": 1060,
@@ -9937,7 +13334,10 @@ window.ZK_WORDS = [
     "word": "pill",
     "note": "",
     "phonetic": "/pɪl/",
-    "zh": "n. 药丸, 药片"
+    "phoneticUs": "/pɪl/",
+    "zh": "n. 药丸, 药片",
+    "example": "Take one pill with warm water after dinner.",
+    "exampleZh": "晚饭后用温水服下一片药。"
   },
   {
     "id": 1061,
@@ -9945,7 +13345,10 @@ window.ZK_WORDS = [
     "word": "policeman",
     "note": "复数 -men",
     "phonetic": "/pəˈliːsmən/",
-    "zh": "n. 警察, 巡警 policewoman ( -women); n. 女警察"
+    "phoneticUs": "/pəˈliːsmən/",
+    "zh": "n. 警察, 男警察",
+    "example": "A policeman helped the lost boy find his mother.",
+    "exampleZh": "一位警察帮迷路的小男孩找到了妈妈。"
   },
   {
     "id": 1062,
@@ -9953,7 +13356,10 @@ window.ZK_WORDS = [
     "word": "then",
     "note": "",
     "phonetic": "/ðen/",
-    "zh": "adv. 当时, 那时, 然后, 那么"
+    "phoneticUs": "/ðɛn/",
+    "zh": "adv. 当时, 那时, 然后, 那么",
+    "example": "Finish your homework first, and then you can play.",
+    "exampleZh": "先把作业做完，然后你就可以玩了。"
   },
   {
     "id": 1063,
@@ -9961,7 +13367,10 @@ window.ZK_WORDS = [
     "word": "chopsticks",
     "note": "",
     "phonetic": "/ˈtʃɒpstɪks/",
-    "zh": "n. 筷子"
+    "phoneticUs": "/ˈtʃɑp,stɪks/",
+    "zh": "n. 筷子",
+    "example": "Most Chinese people eat meals with chopsticks.",
+    "exampleZh": "大多数中国人用筷子吃饭。"
   },
   {
     "id": 1064,
@@ -9969,23 +13378,32 @@ window.ZK_WORDS = [
     "word": "bury",
     "note": "",
     "phonetic": "/ˈberɪ/",
-    "zh": "vt. 埋, 葬"
+    "phoneticUs": "/ˈberi/",
+    "zh": "v. 埋, 埋葬, 掩埋",
+    "example": "The dog likes to bury bones in the garden.",
+    "exampleZh": "这只狗喜欢把骨头埋在花园里。"
   },
   {
     "id": 1065,
     "group": 23,
     "word": "southwest",
     "note": "",
-    "phonetic": "/sauθˈwest/",
-    "zh": "n. 西南"
+    "phonetic": "/ˌsaʊθˈwest/",
+    "phoneticUs": "/ˌsaʊθˈwest/",
+    "zh": "n. 西南, 西南部; adj. 西南的, 来自西南的; adv. 向西南",
+    "example": "Chengdu is a beautiful city in the southwest of China.",
+    "exampleZh": "成都是中国西南部一座美丽的城市。"
   },
   {
     "id": 1066,
     "group": 23,
     "word": "network",
     "note": "",
-    "phonetic": "/ˈnetwəːk/",
-    "zh": "n. 网络, 网状系统"
+    "phonetic": "/ˈnetwɜːk/",
+    "phoneticUs": "/ˈnetwɜːrk/",
+    "zh": "n. 网络, 关系网, 广播网",
+    "example": "The high-speed railway network connects many cities.",
+    "exampleZh": "高速铁路网络把许多城市连接起来。"
   },
   {
     "id": 1067,
@@ -9993,7 +13411,10 @@ window.ZK_WORDS = [
     "word": "menu",
     "note": "",
     "phonetic": "/ˈmenjuː/",
-    "zh": "n. 菜单"
+    "phoneticUs": "/ˈmɛnju/",
+    "zh": "n. 菜单",
+    "example": "Waiter, could we look at the menu, please?",
+    "exampleZh": "服务员，我们可以看一下菜单吗？"
   },
   {
     "id": 1068,
@@ -10001,7 +13422,10 @@ window.ZK_WORDS = [
     "word": "mark",
     "note": "",
     "phonetic": "/mɑːk/",
-    "zh": "n. 标记; vt. 标明, 作记号于"
+    "phoneticUs": "/mɑːrk/",
+    "zh": "n. 记号, 标记, 分数, 痕迹; v. 标明, 做记号, 打分",
+    "example": "She got a high mark in the English exam.",
+    "exampleZh": "她在英语考试中得了高分。"
   },
   {
     "id": 1069,
@@ -10009,7 +13433,10 @@ window.ZK_WORDS = [
     "word": "shoe",
     "note": "",
     "phonetic": "/ʃuː/",
-    "zh": "n. 鞋"
+    "phoneticUs": "/ʃu/",
+    "zh": "n. 鞋, 鞋子",
+    "example": "I need to buy a new pair of running shoes.",
+    "exampleZh": "我需要买一双新跑鞋。"
   },
   {
     "id": 1070,
@@ -10017,7 +13444,10 @@ window.ZK_WORDS = [
     "word": "smell",
     "note": "smelt, smelt / -ed, -ed",
     "phonetic": "/smel/",
-    "zh": "v. 嗅, 闻到, 发气味; n. 气味"
+    "phoneticUs": "/smel/",
+    "zh": "v. 闻, 嗅, 闻起来, 发出气味; n. 气味, 嗅觉",
+    "example": "The flowers in the garden smell very sweet.",
+    "exampleZh": "花园里的花闻起来很香。"
   },
   {
     "id": 1071,
@@ -10025,15 +13455,21 @@ window.ZK_WORDS = [
     "word": "whenever",
     "note": "",
     "phonetic": "/wenˈevə(r)/",
-    "zh": "conj. 每当, 无论何时"
+    "phoneticUs": "/wɛnˈɛvɚ/",
+    "zh": "conj. 每当, 无论何时",
+    "example": "You can ask me for help whenever you need it.",
+    "exampleZh": "无论你什么时候需要帮助，都可以找我。"
   },
   {
     "id": 1072,
     "group": 23,
     "word": "envy",
     "note": "",
-    "phonetic": "/ˈenvɪ/",
-    "zh": "vt. / n. 忌妒, 羡慕"
+    "phonetic": "/ˈenvi/",
+    "phoneticUs": "/ˈenvi/",
+    "zh": "v. 羡慕, 妒忌; n. 羡慕, 妒忌",
+    "example": "I really envy your chance to visit Beijing.",
+    "exampleZh": "我真羡慕你有机会去北京游玩。"
   },
   {
     "id": 1073,
@@ -10041,15 +13477,21 @@ window.ZK_WORDS = [
     "word": "standard",
     "note": "",
     "phonetic": "/ˈstændəd/",
-    "zh": "n. 标准, 水准, 旗, 度量衡标准; adj. 标准的, 合规格的, 公认为优秀的"
+    "phoneticUs": "/ˈstændərd/",
+    "zh": "n. 标准, 水准, 规范; adj. 标准的, 普通的, 规范的",
+    "example": "We should set a high standard for our work.",
+    "exampleZh": "我们应该为自己的学习制定高标准。"
   },
   {
     "id": 1074,
     "group": 23,
     "word": "so-so",
     "note": "",
-    "phonetic": "/səʊ-səʊ/",
-    "zh": "adj. 一般, 不怎么样, 凑合"
+    "phonetic": "/ˈsəʊ səʊ/",
+    "phoneticUs": "/ˈsoʊ soʊ/",
+    "zh": "adj. 一般的, 不怎么样的, 马马虎虎的; adv. 一般地, 凑合地",
+    "example": "My cooking skills are just so-so, not very good.",
+    "exampleZh": "我的厨艺也就一般般，不算太好。"
   },
   {
     "id": 1075,
@@ -10057,15 +13499,21 @@ window.ZK_WORDS = [
     "word": "star",
     "note": "",
     "phonetic": "/stɑː(r)/",
-    "zh": "n. 星, 恒星"
+    "phoneticUs": "/stɑːr/",
+    "zh": "n. 星, 恒星, 明星; v. 主演, 担任主角",
+    "example": "Look at the bright star in the night sky.",
+    "exampleZh": "看夜空中那颗明亮的星星。"
   },
   {
     "id": 1076,
     "group": 23,
     "word": "finger",
     "note": "",
-    "phonetic": "/ˈfɪŋɡə(r)/",
-    "zh": "n. 手指"
+    "phonetic": "/ˈfɪŋgə(r)/",
+    "phoneticUs": "/ˈfɪŋɡɚ/",
+    "zh": "n. 手指",
+    "example": "I hurt my finger while cutting apples yesterday.",
+    "exampleZh": "昨天切苹果时我弄伤了手指。"
   },
   {
     "id": 1077,
@@ -10073,12 +13521,16 @@ window.ZK_WORDS = [
     "word": "feel",
     "note": "felt, felt",
     "phonetic": "/fiːl/",
-    "zh": "v. 感觉, 觉得, 摸, 触",
+    "phoneticUs": "/fiːl/",
+    "zh": "v. 感觉, 觉得, 摸起来, 触摸; n. 感觉, 触觉",
+    "example": "I feel very happy when my friends visit me.",
+    "exampleZh": "朋友们来看我时，我感到非常开心。",
     "variants": [
       {
         "word": "feeling",
         "phonetic": "/ˈfiːlɪŋ/",
-        "zh": "n. 感情, 感觉"
+        "phoneticUs": "/ˈfiːlɪŋ/",
+        "zh": "n. 感觉, 感情, 情绪"
       }
     ]
   },
@@ -10087,13 +13539,17 @@ window.ZK_WORDS = [
     "group": 23,
     "word": "able",
     "note": "",
-    "phonetic": "/ˈeɪb(ə)l/",
-    "zh": "adj. 能够, 有能力的",
+    "phonetic": "/ˈ3ɪbl/",
+    "phoneticUs": "/ˈebl/",
+    "zh": "adj. 能够的, 有能力的, 能干的",
+    "example": "Will you be able to come to my birthday party?",
+    "exampleZh": "你能来参加我的生日聚会吗？",
     "variants": [
       {
         "word": "ability",
-        "phonetic": "/əˈbɪlɪtɪ/",
-        "zh": "n. 能力, 才能"
+        "phonetic": "/əˈbɪlətɪ/",
+        "phoneticUs": "/əˈbɪlətɪ/",
+        "zh": "n. 能力, 才能, 本领"
       }
     ]
   },
@@ -10102,8 +13558,11 @@ window.ZK_WORDS = [
     "group": 23,
     "word": "boring",
     "note": "",
-    "phonetic": "/`bɔrɪŋ/",
-    "zh": "adj. 乏味的, 无聊的"
+    "phonetic": "/ˈbɔːrɪŋ/",
+    "phoneticUs": "/ˈbɔːrɪŋ/",
+    "zh": "adj. 无聊的, 乏味的, 令人厌烦的",
+    "example": "The movie was so boring that I fell asleep.",
+    "exampleZh": "那部电影太无聊了，我都睡着了。"
   },
   {
     "id": 1080,
@@ -10111,7 +13570,10 @@ window.ZK_WORDS = [
     "word": "cover",
     "note": "",
     "phonetic": "/ˈkʌvə(r)/",
-    "zh": "n. 盖子, 罩; v. 覆盖, 遮盖, 掩盖"
+    "phoneticUs": "/ˈkʌvɚ/",
+    "zh": "v. 覆盖, 遮盖, 包括, 报道; n. 盖子, 封面, 罩",
+    "example": "White snow covered the whole village overnight.",
+    "exampleZh": "一夜之间白雪覆盖了整个村庄。"
   },
   {
     "id": 1081,
@@ -10119,23 +13581,32 @@ window.ZK_WORDS = [
     "word": "thus",
     "note": "",
     "phonetic": "/ðʌs/",
-    "zh": "adv. 这样, 因而"
+    "phoneticUs": "/ðʌs/",
+    "zh": "adv. 这样, 如此, 因而, 因此",
+    "example": "He studied very hard and thus passed the exam.",
+    "exampleZh": "他学习非常努力，因此通过了考试。"
   },
   {
     "id": 1082,
     "group": 23,
     "word": "tiny",
     "note": "",
-    "phonetic": "/ˈtaɪnɪ/",
-    "zh": "adj. 微小的, 很少的"
+    "phonetic": "/ˈtaɪni/",
+    "phoneticUs": "/ˈtaɪni/",
+    "zh": "adj. 极小的, 微小的",
+    "example": "The baby has tiny hands and tiny feet.",
+    "exampleZh": "这个小宝宝有一双小巧的手和脚。"
   },
   {
     "id": 1083,
     "group": 23,
     "word": "box",
     "note": "",
-    "phonetic": "/bɔks/",
-    "zh": "n. 盒子, 箱子"
+    "phonetic": "/bɒks/",
+    "phoneticUs": "/bɑks/",
+    "zh": "n. 盒子, 箱子, 包厢; v. 装箱, 拳击",
+    "example": "There are some old photos in this wooden box.",
+    "exampleZh": "这个木盒子里有一些老照片。"
   },
   {
     "id": 1084,
@@ -10143,7 +13614,10 @@ window.ZK_WORDS = [
     "word": "Olympic",
     "note": "",
     "phonetic": "/əʊˈlɪmpɪk/",
-    "zh": "adj. / n. 奥林匹克"
+    "phoneticUs": "/əˈlɪmpɪk/",
+    "zh": "adj. 奥林匹克运动会的, 奥运会的; n. 奥运会",
+    "example": "Every player dreams of winning an Olympic gold medal.",
+    "exampleZh": "每位运动员都梦想赢得一枚奥运金牌。"
   },
   {
     "id": 1085,
@@ -10151,7 +13625,10 @@ window.ZK_WORDS = [
     "word": "drug",
     "note": "",
     "phonetic": "/drʌg/",
-    "zh": "n. 药, 毒品, 麻醉药, 滞销货; v. 使服麻醉药, 使服毒品, 掺麻醉药于"
+    "phoneticUs": "/drʌg/",
+    "zh": "n. 药, 药物, 毒品",
+    "example": "Young people must stay away from dangerous drugs.",
+    "exampleZh": "年轻人必须远离危险的毒品。"
   },
   {
     "id": 1086,
@@ -10159,12 +13636,16 @@ window.ZK_WORDS = [
     "word": "village",
     "note": "",
     "phonetic": "/ˈvɪlɪdʒ/",
+    "phoneticUs": "/ˈvɪlɪdʒ/",
     "zh": "n. 村庄, 乡村",
+    "example": "My grandparents live in a quiet village near the river.",
+    "exampleZh": "我的祖父母住在河边一个安静的村庄里。",
     "variants": [
       {
         "word": "villager",
-        "phonetic": "/ˈvilidʒə/",
-        "zh": "n. 村民"
+        "phonetic": "/ˈvɪlɪdʒə(r)/",
+        "phoneticUs": "/ˈvɪlɪdʒər/",
+        "zh": "n. 村民, 乡村居民"
       }
     ]
   },
@@ -10174,15 +13655,21 @@ window.ZK_WORDS = [
     "word": "stay",
     "note": "",
     "phonetic": "/steɪ/",
-    "zh": "n. / vi. 停留, 逗留, 呆"
+    "phoneticUs": "/ste/",
+    "zh": "v. 停留, 逗留, 保持; n. 停留, 逗留",
+    "example": "I will stay at home and read books today.",
+    "exampleZh": "我今天将待在家里看书。"
   },
   {
     "id": 1088,
     "group": 23,
     "word": "coat",
     "note": "",
-    "phonetic": "/kəʊt/",
-    "zh": "n. 外套, 涂层, 表皮, 皮毛"
+    "phonetic": "/kəut/",
+    "phoneticUs": "/kot/",
+    "zh": "n. 外套, 大衣, 表皮, 涂层; v. 给……涂上",
+    "example": "Put on your warm coat before going outside.",
+    "exampleZh": "出门前穿上你的暖和外套。"
   },
   {
     "id": 1089,
@@ -10190,7 +13677,10 @@ window.ZK_WORDS = [
     "word": "allow",
     "note": "",
     "phonetic": "/əˈlaʊ/",
-    "zh": "vt. 允许, 准许"
+    "phoneticUs": "/əˈlaʊ/",
+    "zh": "v. 允许, 准许",
+    "example": "My parents don't allow me to stay out late.",
+    "exampleZh": "我父母不允许我在外面待到很晚。"
   },
   {
     "id": 1090,
@@ -10198,15 +13688,21 @@ window.ZK_WORDS = [
     "word": "cool",
     "note": "",
     "phonetic": "/kuːl/",
-    "zh": "adj. 凉的, 凉爽的, 酷"
+    "phoneticUs": "/kul/",
+    "zh": "adj. 凉的, 凉爽的, 冷静的, 酷的; v. 变凉, 冷却",
+    "example": "The evening air feels cool after a hot day.",
+    "exampleZh": "炎热的一天过后，傍晚的空气让人觉得很凉爽。"
   },
   {
     "id": 1091,
     "group": 23,
     "word": "type",
     "note": "",
-    "phonetic": "/ˈtaɪp/",
-    "zh": "vt. 打字; n. 种类, 类型"
+    "phonetic": "/taɪp/",
+    "phoneticUs": "/taɪp/",
+    "zh": "n. 类型, 种类; v. 打字",
+    "example": "What type of music do you like listening to?",
+    "exampleZh": "你喜欢听哪种类型的音乐？"
   },
   {
     "id": 1092,
@@ -10214,7 +13710,10 @@ window.ZK_WORDS = [
     "word": "telegram",
     "note": "",
     "phonetic": "/ˈtelɪɡræm/",
-    "zh": "n. 电报"
+    "phoneticUs": "/ˈtelɪɡræm/",
+    "zh": "n. 电报",
+    "example": "She sent a telegram to tell us the good news.",
+    "exampleZh": "她发了一封电报告诉我们这个好消息。"
   },
   {
     "id": 1093,
@@ -10222,15 +13721,21 @@ window.ZK_WORDS = [
     "word": "sense",
     "note": "",
     "phonetic": "/sens/",
-    "zh": "n. 感觉, 功能, 观念, 道理; v. 感觉到, 检测"
+    "phoneticUs": "/sɛns/",
+    "zh": "n. 感觉, 意识, 判断力, 道理; v. 感觉到, 意识到",
+    "example": "Our teacher has a very good sense of humor.",
+    "exampleZh": "我们的老师很有幽默感。"
   },
   {
     "id": 1094,
     "group": 23,
     "word": "bath",
     "note": "",
-    "phonetic": "/bɑːθ; (US) bæθ/",
-    "zh": "n. 洗澡, 浴室, 澡盆"
+    "phonetic": "/bɑːθ/",
+    "phoneticUs": "/bæθ/",
+    "zh": "n. 洗澡, 沐浴, 浴缸; v. 洗澡",
+    "example": "I like to take a hot bath before bedtime.",
+    "exampleZh": "我喜欢在睡前洗个热水澡。"
   },
   {
     "id": 1095,
@@ -10238,31 +13743,43 @@ window.ZK_WORDS = [
     "word": "arm",
     "note": "",
     "phonetic": "/ɑːm/",
-    "zh": "n. 臂, 支架, （美）武器, 武力"
+    "phoneticUs": "/ɑrm/",
+    "zh": "n. 手臂, 臂, 扶手, 武器; v. 武装, 装备",
+    "example": "He broke his left arm in a basketball game.",
+    "exampleZh": "他在一场篮球比赛中摔断了左臂。"
   },
   {
     "id": 1096,
     "group": 23,
     "word": "cotton",
     "note": "",
-    "phonetic": "/ˈkɔt(ə)n/",
-    "zh": "n. 棉花; adj. 棉花的"
+    "phonetic": "/ˈkɒtn/",
+    "phoneticUs": "/ˈkɑtn/",
+    "zh": "n. 棉花, 棉线, 棉布; adj. 棉的, 棉制的",
+    "example": "This T-shirt is made of soft white cotton.",
+    "exampleZh": "这件T恤衫是用柔软的白棉制成的。"
   },
   {
     "id": 1097,
     "group": 23,
     "word": "white",
     "note": "",
-    "phonetic": "/waɪt; (US) hwaɪt/",
-    "zh": "adj. 白色的; n. 白色"
+    "phonetic": "/waɪt/",
+    "phoneticUs": "/hwaɪt/",
+    "zh": "adj. 白色的, 白的; n. 白色, 蛋白",
+    "example": "She wore a clean white dress to the party.",
+    "exampleZh": "她穿了一条干净的白色连衣裙去参加派对。"
   },
   {
     "id": 1098,
     "group": 23,
     "word": "body",
     "note": "",
-    "phonetic": "/bɔːdi/",
-    "zh": "n. 身体"
+    "phonetic": "/ˈbɒdi/",
+    "phoneticUs": "/ˈbɑdi/",
+    "zh": "n. 身体, 躯体, 主体, 物体",
+    "example": "Doing sports helps keep our body healthy and strong.",
+    "exampleZh": "做运动有助于保持我们的身体健康强壮。"
   },
   {
     "id": 1099,
@@ -10270,7 +13787,10 @@ window.ZK_WORDS = [
     "word": "accident",
     "note": "",
     "phonetic": "/ˈæksɪdənt/",
-    "zh": "n. 事故, 意外"
+    "phoneticUs": "/ˈæksədənt/",
+    "zh": "n. 事故, 意外, 车祸",
+    "example": "Nobody was hurt in the car accident this morning.",
+    "exampleZh": "今天早上的车祸中没有人受伤。"
   },
   {
     "id": 1100,
@@ -10278,7 +13798,10 @@ window.ZK_WORDS = [
     "word": "shame",
     "note": "",
     "phonetic": "/ʃeɪm/",
-    "zh": "n. 羞耻, 羞愧, 憾事, 带来耻辱的人; v. 使丢脸, 使羞愧"
+    "phoneticUs": "/ʃem/",
+    "zh": "n. 羞耻, 羞愧, 遗憾的事; v. 使羞愧, 使丢脸",
+    "example": "What a shame that you missed the school concert!",
+    "exampleZh": "你错过了学校的音乐会，真是太遗憾了！"
   },
   {
     "id": 1101,
@@ -10286,7 +13809,10 @@ window.ZK_WORDS = [
     "word": "severe",
     "note": "",
     "phonetic": "/sɪˈvɪə(r)/",
-    "zh": "adj. 极为恶劣, 十分严重的"
+    "phoneticUs": "/sɪˈvɪr/",
+    "zh": "adj. 严重的, 严峻的, 严厉的",
+    "example": "The city suffered from a severe storm last night.",
+    "exampleZh": "昨晚这座城市遭遇了一场严重的暴风雨。"
   },
   {
     "id": 1102,
@@ -10294,7 +13820,10 @@ window.ZK_WORDS = [
     "word": "whale",
     "note": "",
     "phonetic": "/weɪl/",
-    "zh": "v. 猛揍, 使惨败; n. 鲸, 巨大的东西"
+    "phoneticUs": "/wel/",
+    "zh": "n. 鲸, 鲸鱼",
+    "example": "The blue whale is the largest animal in the ocean.",
+    "exampleZh": "蓝鲸是海洋里最大的动物。"
   },
   {
     "id": 1103,
@@ -10302,23 +13831,32 @@ window.ZK_WORDS = [
     "word": "field",
     "note": "",
     "phonetic": "/fiːld/",
-    "zh": "n. 田地, 牧场, 场地"
+    "phoneticUs": "/fild/",
+    "zh": "n. 田地, 牧场, 场地, 领域",
+    "example": "The farmers are working hard in the green field.",
+    "exampleZh": "农民们正在绿油油的田地里辛勤劳作。"
   },
   {
     "id": 1104,
     "group": 23,
     "word": "example",
     "note": "",
-    "phonetic": "/ɪɡˈzɑːmp(ə)l; (US) ɪɡˈzæmpl/",
-    "zh": "n. 例子, 榜样"
+    "phonetic": "/ɪɡˈzɑːmp(ə)l/",
+    "phoneticUs": "/ɪɡˈzæmp(ə)l/",
+    "zh": "n. 例子, 实例, 榜样",
+    "example": "Our monitor sets a good example for all of us.",
+    "exampleZh": "我们的班长为我们大家树立了好榜样。"
   },
   {
     "id": 1105,
     "group": 23,
     "word": "o'clock",
     "note": "",
-    "phonetic": "/əʃklɔk/",
-    "zh": "n. 点钟"
+    "phonetic": "/əˈklɒk/",
+    "phoneticUs": "/əˈklɑːk/",
+    "zh": "adv. 点钟",
+    "example": "Our first class usually begins at eight o'clock.",
+    "exampleZh": "我们的第一节课通常在八点钟开始。"
   },
   {
     "id": 1106,
@@ -10326,7 +13864,10 @@ window.ZK_WORDS = [
     "word": "steep",
     "note": "",
     "phonetic": "/stiːp/",
-    "zh": "adj. 险峻的, 陡峭的"
+    "phoneticUs": "/stiːp/",
+    "zh": "adj. 陡峭的, 险峻的, 急剧的",
+    "example": "It is hard to climb up such a steep hill.",
+    "exampleZh": "爬上这么陡峭的小山很难。"
   },
   {
     "id": 1107,
@@ -10334,7 +13875,10 @@ window.ZK_WORDS = [
     "word": "mail",
     "note": "",
     "phonetic": "/meɪl/",
-    "zh": "n. 邮政, 邮递; v. (美)邮寄"
+    "phoneticUs": "/mel/",
+    "zh": "n. 邮件, 邮政; v. 邮寄",
+    "example": "I received a lot of mail on my birthday.",
+    "exampleZh": "我在生日那天收到了很多邮件。"
   },
   {
     "id": 1108,
@@ -10342,7 +13886,10 @@ window.ZK_WORDS = [
     "word": "Mrs.",
     "note": "mistress",
     "phonetic": "/ˈmɪsɪz/",
-    "zh": "n. 夫人, 太太（称呼已婚妇女）"
+    "phoneticUs": "/ˈmɪsɪz/",
+    "zh": "n. 夫人, 太太（对已婚妇女的称呼）",
+    "example": "Mrs. Brown teaches us English in our middle school.",
+    "exampleZh": "布朗夫人在我们中学教我们英语。"
   },
   {
     "id": 1109,
@@ -10350,31 +13897,43 @@ window.ZK_WORDS = [
     "word": "soup",
     "note": "",
     "phonetic": "/suːp/",
-    "zh": "n. 汤"
+    "phoneticUs": "/sup/",
+    "zh": "n. 汤",
+    "example": "My mother made a bowl of hot tomato soup.",
+    "exampleZh": "我妈妈做了一碗热腾腾的西红柿汤。"
   },
   {
     "id": 1110,
     "group": 23,
     "word": "pocket",
     "note": "",
-    "phonetic": "/ˈpɔkɪt/",
-    "zh": "n. （衣服的）口袋"
+    "phonetic": "/ˈpɒkɪt/",
+    "phoneticUs": "/ˈpɑkɪt/",
+    "zh": "n. 口袋, 衣袋; adj. 袖珍的, 小型的",
+    "example": "He put his keys into his coat pocket quickly.",
+    "exampleZh": "他很快把钥匙放进了外套口袋里。"
   },
   {
     "id": 1111,
     "group": 24,
     "word": "northeast",
     "note": "",
-    "phonetic": "/nɔːθˈiːst/",
-    "zh": "n. 东北（部）"
+    "phonetic": "/ˌnɔːθˈiːst/",
+    "phoneticUs": "/ˌnɔːrθˈiːst/",
+    "zh": "n. 东北, 东北部; adj. 东北方的",
+    "example": "Harbin is a famous cold city in northeast China.",
+    "exampleZh": "哈尔滨是中国东北一座著名的寒冷城市。"
   },
   {
     "id": 1112,
     "group": 24,
     "word": "word",
     "note": "",
-    "phonetic": "/wəːd/",
-    "zh": "n. 词, 单词, 话"
+    "phonetic": "/wɜːd/",
+    "phoneticUs": "/wɝd/",
+    "zh": "n. 词, 单词, 话语",
+    "example": "Can you spell this new English word for me?",
+    "exampleZh": "你能为我拼写一下这个新英语单词吗？"
   },
   {
     "id": 1113,
@@ -10382,7 +13941,10 @@ window.ZK_WORDS = [
     "word": "whom",
     "note": "",
     "phonetic": "/huːm/",
-    "zh": "pron. (who的宾格 )"
+    "phoneticUs": "/huːm/",
+    "zh": "pron. 谁（who的宾格）",
+    "example": "The boy whom we met yesterday is my classmate.",
+    "exampleZh": "我们昨天遇到的那个男孩是我的同班同学。"
   },
   {
     "id": 1114,
@@ -10390,12 +13952,16 @@ window.ZK_WORDS = [
     "word": "tire",
     "note": "",
     "phonetic": "/ˈtaɪə(r)/",
-    "zh": "vi. 使疲劳",
+    "phoneticUs": "/ˈtaɪər/",
+    "zh": "v. 使疲劳, 使厌倦; n. 轮胎",
+    "example": "Working all day without rest will tire you out.",
+    "exampleZh": "整天工作不休息会让你感到疲劳。",
     "variants": [
       {
         "word": "tired",
         "phonetic": "/ˈtaɪəd/",
-        "zh": "adj. 疲劳的, 累的"
+        "phoneticUs": "/ˈtaɪrd/",
+        "zh": "adj. 疲劳的, 累的, 厌倦的"
       }
     ]
   },
@@ -10405,15 +13971,21 @@ window.ZK_WORDS = [
     "word": "tower",
     "note": "",
     "phonetic": "/ˈtaʊə(r)/",
-    "zh": "n. 塔"
+    "phoneticUs": "/ˈtaʊər/",
+    "zh": "n. 塔, 塔楼",
+    "example": "We can see the whole city from the tower.",
+    "exampleZh": "我们可以从那座塔上看到整座城市。"
   },
   {
     "id": 1116,
     "group": 24,
     "word": "ordinary",
     "note": "",
-    "phonetic": "/ˈɔːdɪnərɪ; (US) ˈɔːrdənerɪ/",
-    "zh": "adj. 普通的, 平常的"
+    "phonetic": "/ˈɔːdnri/",
+    "phoneticUs": "/ˈɔːrdəneri/",
+    "zh": "adj. 普通的, 平常的",
+    "example": "She lives an ordinary life in a small town.",
+    "exampleZh": "她在一个小镇上过着普通的生活。"
   },
   {
     "id": 1117,
@@ -10421,7 +13993,10 @@ window.ZK_WORDS = [
     "word": "bank",
     "note": "",
     "phonetic": "/bæŋk/",
-    "zh": "n. （河海湖的）岸, 堤, 银行"
+    "phoneticUs": "/bæŋk/",
+    "zh": "n. 银行, 岸, 堤",
+    "example": "I need to go to the bank to save money.",
+    "exampleZh": "我需要去银行存钱。"
   },
   {
     "id": 1118,
@@ -10429,15 +14004,21 @@ window.ZK_WORDS = [
     "word": "go",
     "note": "went, gone",
     "phonetic": "/ɡəʊ/",
-    "zh": "vi. 去, 走, 驶, 通到, 到达; n. 尝试（做某事）"
+    "phoneticUs": "/ɡoʊ/",
+    "zh": "v. 去, 走, 驶, 变得; n. 尝试",
+    "example": "We usually go to school by bike every morning.",
+    "exampleZh": "我们通常每天早上骑自行车去上学。"
   },
   {
     "id": 1119,
     "group": 24,
     "word": "uncle",
     "note": "",
-    "phonetic": "/ˈʌŋk(ə)l/",
-    "zh": "n. 叔, 伯, 舅, 姑夫, 姨父"
+    "phonetic": "/ˈʌŋkl/",
+    "phoneticUs": "/ˈʌŋkl/",
+    "zh": "n. 叔, 伯, 舅, 姑夫, 姨父",
+    "example": "My uncle works as a doctor in a hospital.",
+    "exampleZh": "我叔叔在一家医院当医生。"
   },
   {
     "id": 1120,
@@ -10445,15 +14026,21 @@ window.ZK_WORDS = [
     "word": "how",
     "note": "",
     "phonetic": "/haʊ/",
-    "zh": "adv. 怎样, 如何, 多么"
+    "phoneticUs": "/haʊ/",
+    "zh": "adv. 怎样, 如何, 多么, 多少",
+    "example": "Could you tell me how to get to the zoo?",
+    "exampleZh": "你能告诉我怎么去动物园吗？"
   },
   {
     "id": 1121,
     "group": 24,
     "word": "challenge",
     "note": "",
-    "phonetic": "/ˈtʃælɪndʒ/",
-    "zh": "n. 挑战(性)"
+    "phonetic": "/ˈtʃæləndʒ/",
+    "phoneticUs": "/ˈtʃælɪndʒ/",
+    "zh": "n. 挑战, 艰巨任务; v. 向…挑战, 质疑",
+    "example": "Learning a new language is a big challenge for me.",
+    "exampleZh": "学习一门新语言对我来说是一个很大的挑战。"
   },
   {
     "id": 1122,
@@ -10461,7 +14048,10 @@ window.ZK_WORDS = [
     "word": "bookstore",
     "note": "",
     "phonetic": "/ˈbʊkstɔː(r)/",
-    "zh": "n. 书店"
+    "phoneticUs": "/ˈbʊkstɔːr/",
+    "zh": "n. 书店",
+    "example": "I bought an interesting storybook at the bookstore yesterday.",
+    "exampleZh": "我昨天在书店买了一本有趣的故事书。"
   },
   {
     "id": 1123,
@@ -10469,7 +14059,10 @@ window.ZK_WORDS = [
     "word": "grand",
     "note": "",
     "phonetic": "/ɡrænd/",
-    "zh": "adj. 宏伟的"
+    "phoneticUs": "/ɡrænd/",
+    "zh": "adj. 宏伟的, 盛大的, 极好的",
+    "example": "They held a grand party to celebrate the festival.",
+    "exampleZh": "他们举办了一场盛大的聚会来庆祝这个节日。"
   },
   {
     "id": 1124,
@@ -10477,39 +14070,54 @@ window.ZK_WORDS = [
     "word": "recite",
     "note": "",
     "phonetic": "/rɪˈsaɪt/",
-    "zh": "v. 背诵, 叙述, 列举"
+    "phoneticUs": "/rɪˈsaɪt/",
+    "zh": "v. 背诵, 朗诵, 列举",
+    "example": "Our teacher asked us to recite the short poem.",
+    "exampleZh": "老师让我们背诵这首短诗。"
   },
   {
     "id": 1125,
     "group": 24,
     "word": "office",
     "note": "",
-    "phonetic": "/ˈɔfɪs/",
-    "zh": "n. 办公室"
+    "phonetic": "/ˈɒfɪs/",
+    "phoneticUs": "/ˈɔfɪs/",
+    "zh": "n. 办公室, 办事处",
+    "example": "My father works in a tall office building downtown.",
+    "exampleZh": "我爸爸在市中心的一栋高大办公楼里工作。"
   },
   {
     "id": 1126,
     "group": 24,
     "word": "history",
     "note": "",
-    "phonetic": "/ˈhɪstərɪ/",
-    "zh": "n. 历史, 历史学"
+    "phonetic": "/ˈhɪst(ə)rɪ/",
+    "phoneticUs": "/ˈhɪstəri/",
+    "zh": "n. 历史, 历史学",
+    "example": "China has a long history of over five thousand years.",
+    "exampleZh": "中国有着五千多年的悠久历史。"
   },
   {
     "id": 1127,
     "group": 24,
     "word": "dollar",
     "note": "",
-    "phonetic": "/dɔlə/",
-    "zh": "n. 元（美国、加拿大、澳大利亚等国货币单位）"
+    "phonetic": "/ˈdɒlə(r)/",
+    "phoneticUs": "/ˈdɑlɚ/",
+    "zh": "n. 元, 美元",
+    "example": "This pair of sports shoes costs fifty dollars.",
+    "exampleZh": "这双运动鞋要五十美元。"
   },
   {
     "id": 1128,
     "group": 24,
     "word": "listen",
     "note": "",
-    "phonetic": "/ˈlɪs(ə)n/",
-    "zh": "vi. 听, 仔细听"
+    "phonetic": "/ˈlɪsn/",
+    "phoneticUs": "/ˈlɪsn/",
+    "zh": "v. 听, 倾听",
+    "example": "We should listen carefully to the teacher in class.",
+    "exampleZh": "我们在课堂上应该认真听老师讲课。"
   },
   {
     "id": 1129,
@@ -10517,31 +14125,43 @@ window.ZK_WORDS = [
     "word": "awful",
     "note": "",
     "phonetic": "/ˈɔːfl/",
-    "zh": "adj. 极坏的、极讨厌的、糟糕的、可怕的"
+    "phoneticUs": "/ˈɔfl/",
+    "zh": "adj. 极坏的, 糟糕的, 可怕的",
+    "example": "The weather was awful, so we stayed at home.",
+    "exampleZh": "天气糟透了，所以我们待在了家里。"
   },
   {
     "id": 1130,
     "group": 24,
     "word": "song",
     "note": "",
-    "phonetic": "/sɔŋ/",
-    "zh": "n. 歌唱, 歌曲"
+    "phonetic": "/sɒŋ/",
+    "phoneticUs": "/sɔŋ/",
+    "zh": "n. 歌, 歌曲, 歌声",
+    "example": "Everyone likes to sing this popular English song together.",
+    "exampleZh": "大家都喜欢一起唱这首流行的英文歌。"
   },
   {
     "id": 1131,
     "group": 24,
     "word": "cruel",
     "note": "",
-    "phonetic": "/krʊəl/",
-    "zh": "adj. 残酷的, 残忍的, 使人痛苦的, 让人受难的"
+    "phonetic": "/ˈkruːəl/",
+    "phoneticUs": "/ˈkruːəl/",
+    "zh": "adj. 残酷的, 残忍的, 令人痛苦的",
+    "example": "It is very cruel to hurt poor little animals.",
+    "exampleZh": "伤害可怜的小动物是非常残忍的。"
   },
   {
     "id": 1132,
     "group": 24,
     "word": "family",
     "note": "",
-    "phonetic": "/ˈfæmɪlɪ/",
-    "zh": "n. 家庭, 家族, 子女"
+    "phonetic": "/ˈfæməli/",
+    "phoneticUs": "/ˈfæməlɪ/",
+    "zh": "n. 家, 家庭, 家人, 家族",
+    "example": "There are four people in my happy family.",
+    "exampleZh": "我幸福的家里有四口人。"
   },
   {
     "id": 1133,
@@ -10549,7 +14169,10 @@ window.ZK_WORDS = [
     "word": "continue",
     "note": "",
     "phonetic": "/kənˈtɪnjuː/",
-    "zh": "vi. 继续"
+    "phoneticUs": "/kənˈtɪnju/",
+    "zh": "v. 继续, 延续, 延伸",
+    "example": "After a short rest, we decided to continue walking.",
+    "exampleZh": "短暂休息后，我们决定继续走路。"
   },
   {
     "id": 1134,
@@ -10557,15 +14180,21 @@ window.ZK_WORDS = [
     "word": "chart",
     "note": "",
     "phonetic": "/tʃɑːt/",
-    "zh": "n. 图表, 航海图"
+    "phoneticUs": "/tʃɑːrt/",
+    "zh": "n. 图表, 曲线图, 海图; v. 绘制, 记录",
+    "example": "Look at the chart to see our monthly sales.",
+    "exampleZh": "看这张图表来了解我们每月的销售额。"
   },
   {
     "id": 1135,
     "group": 24,
     "word": "northwest",
     "note": "",
-    "phonetic": "/nɔːθˈwest/",
-    "zh": "n. 西北"
+    "phonetic": "/ˌnɔːθˈwest/",
+    "phoneticUs": "/ˌnɔːrθˈwest/",
+    "zh": "n. 西北, 西北部; adj. 西北方的",
+    "example": "My hometown lies in the northwest of the country.",
+    "exampleZh": "我的家乡位于这个国家的西北部。"
   },
   {
     "id": 1136,
@@ -10573,11 +14202,15 @@ window.ZK_WORDS = [
     "word": "fool",
     "note": "",
     "phonetic": "/fuːl/",
-    "zh": "n. 傻子, 蠢人",
+    "phoneticUs": "/ful/",
+    "zh": "n. 傻瓜, 蠢人; v. 欺骗, 愚弄",
+    "example": "He felt like a fool when he made that mistake.",
+    "exampleZh": "当他犯那个错误时，他觉得自己像个傻瓜。",
     "variants": [
       {
         "word": "foolish",
         "phonetic": "/ˈfuːlɪʃ/",
+        "phoneticUs": "/ˈfuːlɪʃ/",
         "zh": "adj. 愚蠢的, 傻的"
       }
     ]
@@ -10588,7 +14221,10 @@ window.ZK_WORDS = [
     "word": "jacket",
     "note": "",
     "phonetic": "/ˈdʒækɪt/",
-    "zh": "n. 短上衣, 夹克衫"
+    "phoneticUs": "/ˈdʒækɪt/",
+    "zh": "n. 夹克衫, 短上衣",
+    "example": "Put on your warm jacket before you go outside.",
+    "exampleZh": "出门前穿上你的暖和夹克。"
   },
   {
     "id": 1138,
@@ -10596,7 +14232,10 @@ window.ZK_WORDS = [
     "word": "ladder",
     "note": "",
     "phonetic": "/ˈlædə(r)/",
-    "zh": "n. 梯子"
+    "phoneticUs": "/ˈlædər/",
+    "zh": "n. 梯子, 阶梯",
+    "example": "He climbed up the wooden ladder to pick apples.",
+    "exampleZh": "他爬上木梯去摘苹果。"
   },
   {
     "id": 1139,
@@ -10604,7 +14243,10 @@ window.ZK_WORDS = [
     "word": "ring",
     "note": "rang, rung",
     "phonetic": "/rɪŋ/",
-    "zh": "v. （钟、铃等）响, 打电话; n. 铃声; n. 环形物（如环、圈、戒指等）"
+    "phoneticUs": "/rɪŋ/",
+    "zh": "v. 响, 按铃, 打电话; n. 铃声, 戒指, 圆环",
+    "example": "The school bell will ring in five minutes.",
+    "exampleZh": "学校的铃声将在五分钟后响起。"
   },
   {
     "id": 1140,
@@ -10612,15 +14254,21 @@ window.ZK_WORDS = [
     "word": "milk",
     "note": "",
     "phonetic": "/mɪlk/",
-    "zh": "n. 牛奶; vt. 挤奶"
+    "phoneticUs": "/mɪlk/",
+    "zh": "n. 牛奶; v. 挤奶",
+    "example": "Drinking a glass of milk helps you sleep well.",
+    "exampleZh": "喝一杯牛奶有助于你睡个好觉。"
   },
   {
     "id": 1141,
     "group": 24,
     "word": "party",
     "note": "",
-    "phonetic": "/ˈpɑːtɪ/",
-    "zh": "n. 聚会, 晚会, 党派"
+    "phonetic": "/ˈpɑːti/",
+    "phoneticUs": "/ˈpɑːrti/",
+    "zh": "n. 聚会, 派对, 政党",
+    "example": "We are going to have a birthday party tonight.",
+    "exampleZh": "我们今晚打算举办一个生日聚会。"
   },
   {
     "id": 1142,
@@ -10628,15 +14276,21 @@ window.ZK_WORDS = [
     "word": "black",
     "note": "",
     "phonetic": "/blæk/",
-    "zh": "n. 黑色; adj. 黑色的"
+    "phoneticUs": "/blæk/",
+    "zh": "adj. 黑色的, 黑暗的; n. 黑色",
+    "example": "She likes wearing a black coat in winter.",
+    "exampleZh": "她冬天喜欢穿一件黑色的外套。"
   },
   {
     "id": 1143,
     "group": 24,
     "word": "gate",
     "note": "",
-    "phonetic": "/ɡeɪt/",
-    "zh": "n. 大门"
+    "phonetic": "/geɪt/",
+    "phoneticUs": "/ɡet/",
+    "zh": "n. 大门, 出入口",
+    "example": "Let us meet at the school gate at eight.",
+    "exampleZh": "我们八点在学校大门口见面吧。"
   },
   {
     "id": 1144,
@@ -10644,39 +14298,54 @@ window.ZK_WORDS = [
     "word": "man",
     "note": "复数 men",
     "phonetic": "/mæn/",
-    "zh": "n. 成年男人, 人类"
+    "phoneticUs": "/mæn/",
+    "zh": "n. 男人, 成年男子, 人类",
+    "example": "The tall man over there is our math teacher.",
+    "exampleZh": "那边那个高个子男人是我们的数学老师。"
   },
   {
     "id": 1145,
     "group": 24,
     "word": "geography",
     "note": "",
-    "phonetic": "/dʒɪˈɔɡrəfɪ/",
-    "zh": "n. 地理学"
+    "phonetic": "/dʒiˈɒɡrəfi/",
+    "phoneticUs": "/dʒiˈɑːɡrəfi/",
+    "zh": "n. 地理, 地理学",
+    "example": "We learn about mountains and rivers in geography class.",
+    "exampleZh": "我们在地理课上学习关于山脉和河流的知识。"
   },
   {
     "id": 1146,
     "group": 24,
     "word": "modern",
     "note": "",
-    "phonetic": "/ˈmɔd(ə)n/",
-    "zh": "adj. 现代的"
+    "phonetic": "/ˈmɒdn/",
+    "phoneticUs": "/ˈmɑdɚn/",
+    "zh": "adj. 现代的, 近代的, 新式的",
+    "example": "Shanghai is a busy and modern international city.",
+    "exampleZh": "上海是一座繁忙而现代的国际化城市。"
   },
   {
     "id": 1147,
     "group": 24,
     "word": "robot",
     "note": "",
-    "phonetic": "/ˈrəubɔt/",
-    "zh": "n. 机器人"
+    "phonetic": "/ˈrəʊbɒt/",
+    "phoneticUs": "/ˈroʊbɑːt/",
+    "zh": "n. 机器人",
+    "example": "A smart robot can help us clean the floor.",
+    "exampleZh": "一个智能机器人可以帮我们打扫地板。"
   },
   {
     "id": 1148,
     "group": 24,
     "word": "control",
     "note": "",
-    "phonetic": "/kənˈtrəʊl/",
-    "zh": "n. 控制, 管理, 抑制, 操纵装置; v. 控制, 管理, 抑制"
+    "phonetic": "/kənˈtrəul/",
+    "phoneticUs": "/kənˈtrol/",
+    "zh": "v. 控制, 支配, 管理; n. 控制, 管理, 操纵装置",
+    "example": "You should learn to control your anger when upset.",
+    "exampleZh": "心烦时你应该学会控制自己的脾气。"
   },
   {
     "id": 1149,
@@ -10684,7 +14353,10 @@ window.ZK_WORDS = [
     "word": "arrow",
     "note": "",
     "phonetic": "/ˈærəʊ/",
-    "zh": "n. 箭, 箭头"
+    "phoneticUs": "/ˈæroʊ/",
+    "zh": "n. 箭, 箭头",
+    "example": "Follow the green arrow to find the exit.",
+    "exampleZh": "跟着绿色箭头就能找到出口。"
   },
   {
     "id": 1150,
@@ -10692,7 +14364,10 @@ window.ZK_WORDS = [
     "word": "bake",
     "note": "",
     "phonetic": "/beɪk/",
-    "zh": "v. 烤, 烘（面包）"
+    "phoneticUs": "/beɪk/",
+    "zh": "v. 烤, 烘, 烘焙",
+    "example": "My sister loves to bake cookies on weekends.",
+    "exampleZh": "我姐姐喜欢在周末烤饼干。"
   },
   {
     "id": 1151,
@@ -10700,22 +14375,28 @@ window.ZK_WORDS = [
     "word": "please",
     "note": "",
     "phonetic": "/pliːz/",
-    "zh": "v. 请, 使人高兴, 使人满意",
+    "phoneticUs": "/pliz/",
+    "zh": "int. 请; v. 使高兴, 使满意",
+    "example": "Please close the window because it is getting cold.",
+    "exampleZh": "天变冷了，请关上窗户。",
     "variants": [
       {
         "word": "pleased",
         "phonetic": "/pliːzd/",
-        "zh": "adj. 高兴的"
+        "phoneticUs": "/pliːzd/",
+        "zh": "adj. 高兴的, 满意的"
       },
       {
         "word": "pleasant",
-        "phonetic": "/ˈplezənt/",
+        "phonetic": "/ˈpleznt/",
+        "phoneticUs": "/ˈplɛznt/",
         "zh": "adj. 令人愉快的, 舒适的"
       },
       {
         "word": "pleasure",
-        "phonetic": "/ˈpleʒə/",
-        "zh": "n. 高兴, 愉快"
+        "phonetic": "/ˈpleʒə(r)/",
+        "phoneticUs": "/ˈplɛʒɚ/",
+        "zh": "n. 高兴, 愉快, 乐事"
       }
     ]
   },
@@ -10725,7 +14406,10 @@ window.ZK_WORDS = [
     "word": "tail",
     "note": "",
     "phonetic": "/teɪl/",
-    "zh": "n. (动物的)尾巴"
+    "phoneticUs": "/tel/",
+    "zh": "n. 尾巴, 尾部",
+    "example": "The happy dog wagged its tail at the door.",
+    "exampleZh": "那只开心的小狗在门口摇着尾巴。"
   },
   {
     "id": 1153,
@@ -10733,15 +14417,21 @@ window.ZK_WORDS = [
     "word": "at",
     "note": "",
     "phonetic": "/æt/",
-    "zh": "prep. 在（几点钟）, 在（某处）"
+    "phoneticUs": "/æt/",
+    "zh": "prep. 在（某处或某时）, 以, 向",
+    "example": "Our morning classes always start at eight o'clock.",
+    "exampleZh": "我们的早课总是在八点钟开始。"
   },
   {
     "id": 1154,
     "group": 24,
     "word": "toilet",
     "note": "",
-    "phonetic": "/ˈtɔɪlɪt/",
-    "zh": "n. 厕所"
+    "phonetic": "/ˈtɔɪlət/",
+    "phoneticUs": "/ˈtɔɪlɪt/",
+    "zh": "n. 厕所, 洗手间, 马桶",
+    "example": "Excuse me, could you tell me where the toilet is?",
+    "exampleZh": "打扰一下，请问洗手间在哪里？"
   },
   {
     "id": 1155,
@@ -10749,7 +14439,10 @@ window.ZK_WORDS = [
     "word": "report",
     "note": "",
     "phonetic": "/rɪˈpɔːt/",
-    "zh": "n. / v. 报道, 报告"
+    "phoneticUs": "/rɪˈpɔrt/",
+    "zh": "n. 报告, 报道; v. 报告, 汇报, 报道",
+    "example": "Students must finish their science report by Friday.",
+    "exampleZh": "学生们必须在星期五前完成他们的科学报告。"
   },
   {
     "id": 1156,
@@ -10757,28 +14450,38 @@ window.ZK_WORDS = [
     "word": "fisherman",
     "note": "",
     "phonetic": "/ˈfɪʃəmən/",
-    "zh": "n. 渔民, 钓鱼健身者"
+    "phoneticUs": "/ˈfɪʃɚmən/",
+    "zh": "n. 渔民, 渔夫",
+    "example": "The old fisherman goes out to sea every morning.",
+    "exampleZh": "那位老渔夫每天早上都出海捕鱼。"
   },
   {
     "id": 1157,
     "group": 24,
     "word": "around",
     "note": "",
-    "phonetic": "/əˈraʊnd/",
-    "zh": "adv. 在周围, 在附近; prep. 在…周围, 大约"
+    "phonetic": "/əˈraund/",
+    "phoneticUs": "/əˈraʊnd/",
+    "zh": "prep. 在…周围, 遍及, 大约; adv. 在周围, 在附近, 到处",
+    "example": "We sat around the table and talked happily.",
+    "exampleZh": "我们围坐在桌子旁开心地聊天。"
   },
   {
     "id": 1158,
     "group": 24,
     "word": "seven",
     "note": "",
-    "phonetic": "/ˈsev(ə)n/",
-    "zh": "num. 七",
+    "phonetic": "/ˈsevn/",
+    "phoneticUs": "/ˈsɛvn/",
+    "zh": "num. 七, 七个",
+    "example": "There are seven days in a single week.",
+    "exampleZh": "一周有七天。",
     "variants": [
       {
         "word": "seventh",
-        "phonetic": "/ˈsevənθ/",
-        "zh": "num. 第七"
+        "phonetic": "/ˈsevnθ/",
+        "phoneticUs": "/ˈsɛvənθ/",
+        "zh": "num. 第七; n. 七分之一"
       }
     ]
   },
@@ -10788,7 +14491,10 @@ window.ZK_WORDS = [
     "word": "salesgirl",
     "note": "",
     "phonetic": "/ˈseɪlzɡɜːl/",
-    "zh": "n. 女售货员"
+    "phoneticUs": "/ˈseɪlzɡɜːrl/",
+    "zh": "n. 女售货员, 女店员",
+    "example": "The friendly salesgirl helped me choose a nice gift.",
+    "exampleZh": "那位友好的女售货员帮我选了一件不错的礼物。"
   },
   {
     "id": 1160,
@@ -10796,15 +14502,21 @@ window.ZK_WORDS = [
     "word": "rude",
     "note": "",
     "phonetic": "/ruːd/",
-    "zh": "adj. 无理的, 粗鲁的"
+    "phoneticUs": "/ruːd/",
+    "zh": "adj. 粗鲁的, 无礼的",
+    "example": "It is rude to shout at your parents.",
+    "exampleZh": "朝父母大喊大叫是不礼貌的。"
   },
   {
     "id": 1161,
     "group": 25,
     "word": "reason",
     "note": "",
-    "phonetic": "/ˈriːz(ə)n/",
-    "zh": "n. 理由, 原因"
+    "phonetic": "/ˈriːzn/",
+    "phoneticUs": "/ˈrizən/",
+    "zh": "n. 原因, 理由; v. 推理, 劝告",
+    "example": "Tell me the real reason why you were late.",
+    "exampleZh": "告诉我你迟到的真正原因。"
   },
   {
     "id": 1162,
@@ -10812,17 +14524,22 @@ window.ZK_WORDS = [
     "word": "care",
     "note": "",
     "phonetic": "/keə(r)/",
-    "zh": "n. 照料, 保护, 小心; v. 介意…, 在乎, 关心",
+    "phoneticUs": "/kɛr/",
+    "zh": "n. 照顾, 照料, 小心; v. 关心, 照料, 介意",
+    "example": "Good friends always care about each other's feelings.",
+    "exampleZh": "好朋友总是关心彼此的感受。",
     "variants": [
       {
         "word": "careful",
-        "phonetic": "/ˈkeəfʊl/",
-        "zh": "adj. 小心, 仔细, 谨慎的"
+        "phonetic": "/ˈkeəfl/",
+        "phoneticUs": "/ˈkɛrfl/",
+        "zh": "adj. 小心的, 仔细的, 谨慎的"
       },
       {
         "word": "careless",
-        "phonetic": "/ˈkeəlɪs/",
-        "zh": "adj. 粗心的, 漫不经心的"
+        "phonetic": "/ˈkeələs/",
+        "phoneticUs": "/ˈkɛrləs/",
+        "zh": "adj. 粗心的, 疏忽的"
       }
     ]
   },
@@ -10831,8 +14548,11 @@ window.ZK_WORDS = [
     "group": 25,
     "word": "life",
     "note": "复数 lives",
-    "phonetic": "/laif/",
-    "zh": "n. 生命, 生涯, 生活, 人生, 生物"
+    "phonetic": "/laɪf/",
+    "phoneticUs": "/laɪf/",
+    "zh": "n. 生命, 生活, 一生, 生物",
+    "example": "Hard work can make your school life more colorful.",
+    "exampleZh": "努力学习能让你的校园生活更加丰富多彩。"
   },
   {
     "id": 1164,
@@ -10840,7 +14560,10 @@ window.ZK_WORDS = [
     "word": "smart",
     "note": "",
     "phonetic": "/smɑːt/",
-    "zh": "adj. 聪明的, 巧妙的, 敏捷的, 厉害的"
+    "phoneticUs": "/smɑrt/",
+    "zh": "adj. 聪明的, 机灵的, 漂亮的",
+    "example": "That smart dog knows how to open the door.",
+    "exampleZh": "那只聪明的狗知道怎么开门。"
   },
   {
     "id": 1165,
@@ -10848,7 +14571,10 @@ window.ZK_WORDS = [
     "word": "parent",
     "note": "",
     "phonetic": "/ˈpeərənt/",
-    "zh": "n. 父(母), 双亲"
+    "phoneticUs": "/ˈpɛrənt/",
+    "zh": "n. 父亲或母亲, 家长",
+    "example": "Every parent hopes their child stays healthy and happy.",
+    "exampleZh": "每位家长都希望自己的孩子健康快乐。"
   },
   {
     "id": 1166,
@@ -10856,23 +14582,32 @@ window.ZK_WORDS = [
     "word": "before",
     "note": "",
     "phonetic": "/bɪˈfɔː(r)/",
-    "zh": "prep. 在…以前, 在…前面; adv. 以前; conj. 在…之前"
+    "phoneticUs": "/bɪˈfɔr/",
+    "zh": "prep. 在…以前, 在…前面; conj. 在…以前; adv. 以前, 过去",
+    "example": "Always wash your hands before eating dinner at home.",
+    "exampleZh": "在家吃晚饭前一定要先洗手。"
   },
   {
     "id": 1167,
     "group": 25,
     "word": "taxi",
     "note": "",
-    "phonetic": "/ˈtæksɪ/",
-    "zh": "n. 出租汽车"
+    "phonetic": "/ˈtæksi/",
+    "phoneticUs": "/ˈtæksi/",
+    "zh": "n. 出租车, 计程车",
+    "example": "We took a taxi to the airport this morning.",
+    "exampleZh": "今天早上我们乘出租车去了机场。"
   },
   {
     "id": 1168,
     "group": 25,
     "word": "recent",
     "note": "",
-    "phonetic": "/ˈriːsənt/",
-    "zh": "adj. 近来的, 最近的"
+    "phonetic": "/ˈriːsnt/",
+    "phoneticUs": "/ˈrisnt/",
+    "zh": "adj. 近来的, 最近的",
+    "example": "Have you heard any recent news about the match?",
+    "exampleZh": "你听说最近关于这场比赛的消息了吗？"
   },
   {
     "id": 1169,
@@ -10880,7 +14615,10 @@ window.ZK_WORDS = [
     "word": "examine",
     "note": "",
     "phonetic": "/ɪɡˈzæmɪn/",
-    "zh": "vt. 检查, 诊察"
+    "phoneticUs": "/ɪɡˈzæmɪn/",
+    "zh": "v. 检查, 诊察, 测验",
+    "example": "The doctor will examine your eyes in five minutes.",
+    "exampleZh": "医生五分钟后就会检查你的眼睛。"
   },
   {
     "id": 1170,
@@ -10888,15 +14626,21 @@ window.ZK_WORDS = [
     "word": "blood",
     "note": "",
     "phonetic": "/blʌd/",
-    "zh": "n. 血, 血液, 血统; v. 从…抽血, 使先取得经验"
+    "phoneticUs": "/blʌd/",
+    "zh": "n. 血, 血液, 血统",
+    "example": "The nurse took a little blood from my arm.",
+    "exampleZh": "护士从我的手臂上抽了一点血。"
   },
   {
     "id": 1171,
     "group": 25,
     "word": "e-mail",
     "note": "",
-    "phonetic": "/iː-meɪl/",
-    "zh": "n. 电子邮件"
+    "phonetic": "/ˈiː meɪl/",
+    "phoneticUs": "/ˈiː meɪl/",
+    "zh": "n. 电子邮件; v. 发电子邮件",
+    "example": "I will send you an e-mail after the meeting.",
+    "exampleZh": "会议结束后我会给你发一封电子邮件。"
   },
   {
     "id": 1172,
@@ -10904,7 +14648,10 @@ window.ZK_WORDS = [
     "word": "brave",
     "note": "",
     "phonetic": "/breɪv/",
-    "zh": "adj. 勇敢的, 华丽的; v. 勇敢地面对; n. 勇士"
+    "phoneticUs": "/brev/",
+    "zh": "adj. 勇敢的, 无畏的; v. 勇敢面对",
+    "example": "The brave firefighter saved the little cat from fire.",
+    "exampleZh": "那位勇敢的消防员从火中救出了小猫。"
   },
   {
     "id": 1173,
@@ -10912,15 +14659,21 @@ window.ZK_WORDS = [
     "word": "supermarket",
     "note": "",
     "phonetic": "/ˈsuːpəmɑːkɪt/",
-    "zh": "n. 超级市场"
+    "phoneticUs": "/ˈsʊpɚˈmɑrkɪt/",
+    "zh": "n. 超市, 超级市场",
+    "example": "Mom buys fresh vegetables at the supermarket every Sunday.",
+    "exampleZh": "妈妈每周日都在超市买新鲜蔬菜。"
   },
   {
     "id": 1174,
     "group": 25,
     "word": "cousin",
     "note": "",
-    "phonetic": "/ˈkʌz(ə)n/",
-    "zh": "n. 堂（表）兄弟, 堂（表）姐妹"
+    "phonetic": "/ˈkʌzn/",
+    "phoneticUs": "/ˈkʌzn/",
+    "zh": "n. 堂兄妹, 表兄妹",
+    "example": "My cousin will come to visit us next week.",
+    "exampleZh": "我的表兄下周要来看望我们。"
   },
   {
     "id": 1175,
@@ -10928,15 +14681,21 @@ window.ZK_WORDS = [
     "word": "tonight",
     "note": "",
     "phonetic": "/təˈnaɪt/",
-    "zh": "adv. / n. 今晚, 今夜"
+    "phoneticUs": "/təˈnaɪt/",
+    "zh": "adv. 在今晚, 在今夜; n. 今晚, 今夜",
+    "example": "Would you like to watch a movie tonight?",
+    "exampleZh": "你今晚想去看电影吗？"
   },
   {
     "id": 1176,
     "group": 25,
     "word": "money",
     "note": "",
-    "phonetic": "/ˈmʌnɪ/",
-    "zh": "n. 钱, 货币"
+    "phonetic": "/ˈmʌni/",
+    "phoneticUs": "/ˈmʌni/",
+    "zh": "n. 钱, 货币",
+    "example": "I am saving my pocket money for a bike.",
+    "exampleZh": "我正在攒零花钱买一辆自行车。"
   },
   {
     "id": 1177,
@@ -10944,7 +14703,10 @@ window.ZK_WORDS = [
     "word": "Miss.",
     "note": "",
     "phonetic": "/mɪs/",
-    "zh": "n. 小姐, 女士(称呼未婚妇女)"
+    "phoneticUs": "/mɪs/",
+    "zh": "n. 小姐, 女士（对未婚女性的称呼）",
+    "example": "Miss. Li teaches us how to sing English songs.",
+    "exampleZh": "李老师教我们唱英文歌。"
   },
   {
     "id": 1178,
@@ -10952,20 +14714,27 @@ window.ZK_WORDS = [
     "word": "cocoa",
     "note": "",
     "phonetic": "/ˈkəʊkəʊ/",
-    "zh": "n. 可可粉"
+    "phoneticUs": "/ˈkoʊkoʊ/",
+    "zh": "n. 可可粉, 可可饮料",
+    "example": "She drank a cup of hot cocoa before bed.",
+    "exampleZh": "她睡前喝了一杯热可可。"
   },
   {
     "id": 1179,
     "group": 25,
     "word": "south",
     "note": "",
-    "phonetic": "/ˈsauθ/",
-    "zh": "adj. 南(方)的; adv. 在南方, 向南方; n. 南, 南方, 南部",
+    "phonetic": "/sauθ/",
+    "phoneticUs": "/saʊθ/",
+    "zh": "n. 南, 南方, 南部; adj. 南方的, 南部的; adv. 向南方",
+    "example": "Many birds fly south when winter comes every year.",
+    "exampleZh": "每年冬天来临时，许多鸟都会飞往南方。",
     "variants": [
       {
         "word": "southern",
         "phonetic": "/ˈsʌðən/",
-        "zh": "adj. 南部的, 南方的"
+        "phoneticUs": "/ˈsʌðɚn/",
+        "zh": "adj. 南方的, 南部的"
       }
     ]
   },
@@ -10975,15 +14744,21 @@ window.ZK_WORDS = [
     "word": "water",
     "note": "",
     "phonetic": "/ˈwɔːtə(r)/",
-    "zh": "n. 水v. 浇水"
+    "phoneticUs": "/ˈwɔtɚ/",
+    "zh": "n. 水, 雨水; v. 浇水",
+    "example": "Remember to drink plenty of water every single day.",
+    "exampleZh": "记得每天都要喝足够的水。"
   },
   {
     "id": 1181,
     "group": 25,
     "word": "circle",
     "note": "",
-    "phonetic": "/ˈsɜːk(ə)l/",
-    "zh": "n. / vt. 圆, 环绕"
+    "phonetic": "/ˈsɜːkl/",
+    "phoneticUs": "/ˈsɝkl/",
+    "zh": "n. 圆, 圆圈, 圈子; v. 环绕, 圈出",
+    "example": "The children stood in a big circle and played.",
+    "exampleZh": "孩子们站成一个大圆圈玩耍。"
   },
   {
     "id": 1182,
@@ -10991,7 +14766,10 @@ window.ZK_WORDS = [
     "word": "dentist",
     "note": "",
     "phonetic": "/ˈdentɪst/",
-    "zh": "n. 牙科医生"
+    "phoneticUs": "/ˈdentɪst/",
+    "zh": "n. 牙科医生, 牙医",
+    "example": "You should see a dentist if your tooth hurts.",
+    "exampleZh": "如果你牙疼，你应该去看牙医。"
   },
   {
     "id": 1183,
@@ -10999,7 +14777,10 @@ window.ZK_WORDS = [
     "word": "head",
     "note": "",
     "phonetic": "/hed/",
-    "zh": "n. 头, 头脑, 首脑, 标题; adj. 头部的, 主要的; v. 率领, 驶向"
+    "phoneticUs": "/hɛd/",
+    "zh": "n. 头, 头部, 领导, 首脑; v. 率领, 朝…行进; adj. 主要的, 头部的",
+    "example": "He wore a warm hat on his head today.",
+    "exampleZh": "他今天头上戴了一顶暖和的帽子。"
   },
   {
     "id": 1184,
@@ -11007,23 +14788,32 @@ window.ZK_WORDS = [
     "word": "moment",
     "note": "",
     "phonetic": "/ˈməumənt/",
-    "zh": "n. 片刻, 瞬间"
+    "phoneticUs": "/ˈmomənt/",
+    "zh": "n. 片刻, 瞬间, 时刻",
+    "example": "Please wait a moment while I get my coat.",
+    "exampleZh": "请稍等片刻，我去拿我的外套。"
   },
   {
     "id": 1185,
     "group": 25,
     "word": "clock",
     "note": "",
-    "phonetic": "/klɔk/",
-    "zh": "n. 钟"
+    "phonetic": "/klɒk/",
+    "phoneticUs": "/klɑk/",
+    "zh": "n. 钟, 时钟",
+    "example": "The clock on the wall shows it is ten.",
+    "exampleZh": "墙上的时钟显示现在是十点。"
   },
   {
     "id": 1186,
     "group": 25,
     "word": "fountain",
     "note": "",
-    "phonetic": "/ˈfaʊntɪn; (US) ˈfaʊntn/",
-    "zh": "n. 喷泉"
+    "phonetic": "/ˈfaʊntɪn/",
+    "phoneticUs": "/ˈfaʊntn/",
+    "zh": "n. 喷泉",
+    "example": "Children love playing near the fountain in the park.",
+    "exampleZh": "孩子们喜欢在公园的喷泉旁玩耍。"
   },
   {
     "id": 1187,
@@ -11031,7 +14821,10 @@ window.ZK_WORDS = [
     "word": "clever",
     "note": "",
     "phonetic": "/ˈklevə(r)/",
-    "zh": "adj. 聪明的, 伶俐的"
+    "phoneticUs": "/ˈklevər/",
+    "zh": "adj. 聪明的, 机灵的, 灵巧的",
+    "example": "The clever boy solved the difficult math problem quickly.",
+    "exampleZh": "这个聪明的男孩很快解出了那道数学难题。"
   },
   {
     "id": 1188,
@@ -11039,7 +14832,10 @@ window.ZK_WORDS = [
     "word": "fetch",
     "note": "",
     "phonetic": "/fetʃ/",
-    "zh": "vt. （去）取（物）来, （去）带（人）来"
+    "phoneticUs": "/fɛtʃ/",
+    "zh": "v. 去取来, 拿来, 叫来",
+    "example": "Please fetch me a glass of water from the kitchen.",
+    "exampleZh": "请从厨房给我拿一杯水来。"
   },
   {
     "id": 1189,
@@ -11047,15 +14843,21 @@ window.ZK_WORDS = [
     "word": "forth",
     "note": "",
     "phonetic": "/fɔːθ/",
-    "zh": "n. 向前, 往外"
+    "phoneticUs": "/fɔːrθ/",
+    "zh": "adv. 向前, 往外, 离去",
+    "example": "They walked back and forth along the quiet street.",
+    "exampleZh": "他们沿着安静的街道来回走动。"
   },
   {
     "id": 1190,
     "group": 25,
     "word": "inch",
     "note": "",
-    "phonetic": "/ɪntʃ/",
-    "zh": "n. 英寸"
+    "phonetic": "/ɪn(t)ʃ/",
+    "phoneticUs": "/ɪntʃ/",
+    "zh": "n. 英寸, 少许; v. 缓慢移动",
+    "example": "This new ruler is twelve inches long.",
+    "exampleZh": "这把新尺子有十二英寸长。"
   },
   {
     "id": 1191,
@@ -11063,7 +14865,10 @@ window.ZK_WORDS = [
     "word": "skateboard",
     "note": "",
     "phonetic": "/ˈskeɪtbɔːd/",
-    "zh": "n. 冰鞋, 滑板"
+    "phoneticUs": "/ˈskeɪtbɔːrd/",
+    "zh": "n. 滑板; v. 踩滑板",
+    "example": "My brother rides his skateboard in the square every weekend.",
+    "exampleZh": "我哥哥每个周末都在广场上玩滑板。"
   },
   {
     "id": 1192,
@@ -11071,7 +14876,10 @@ window.ZK_WORDS = [
     "word": "servant",
     "note": "",
     "phonetic": "/ˈsɜːvənt/",
-    "zh": "n. 仆人, 佣人"
+    "phoneticUs": "/ˈsɝvənt/",
+    "zh": "n. 仆人, 佣人",
+    "example": "The kind servant worked hard for the family.",
+    "exampleZh": "这位善良的仆人为这家人辛勤工作。"
   },
   {
     "id": 1193,
@@ -11079,7 +14887,10 @@ window.ZK_WORDS = [
     "word": "blackboard",
     "note": "",
     "phonetic": "/ˈblækbɔːd/",
-    "zh": "n. 黑板"
+    "phoneticUs": "/ˈblækbɔrd/",
+    "zh": "n. 黑板",
+    "example": "Our teacher wrote three new words on the blackboard.",
+    "exampleZh": "我们老师在黑板上写了三个新单词。"
   },
   {
     "id": 1194,
@@ -11087,15 +14898,21 @@ window.ZK_WORDS = [
     "word": "hang",
     "note": "hung, hung",
     "phonetic": "/hæŋ/",
-    "zh": "v. 悬挂, 吊着, 把…吊起 hang (hung, hung) 绞死"
+    "phoneticUs": "/hæŋ/",
+    "zh": "v. 悬挂, 吊着, 绞死",
+    "example": "Please hang your wet coat behind the door.",
+    "exampleZh": "请把你的湿外套挂在门后。"
   },
   {
     "id": 1195,
     "group": 25,
     "word": "sink",
     "note": "sank, sunk",
-    "phonetic": "/siŋk/",
-    "zh": "vi. 下沉, 消沉; n. 洗涤槽, 污水槽"
+    "phonetic": "/sɪŋk/",
+    "phoneticUs": "/sɪŋk/",
+    "zh": "v. 下沉, 沉没; n. 洗涤槽, 水池",
+    "example": "Heavy stones always sink quickly to the bottom of water.",
+    "exampleZh": "重石头总是会很快沉到水底。"
   },
   {
     "id": 1196,
@@ -11103,39 +14920,54 @@ window.ZK_WORDS = [
     "word": "theatre",
     "note": "美式 theater",
     "phonetic": "/ˈθɪətə(r)/",
-    "zh": "n. 剧场, 戏院"
+    "phoneticUs": "/ˈθiətər/",
+    "zh": "n. 剧场, 戏院",
+    "example": "We are going to watch a play at the theatre.",
+    "exampleZh": "我们打算去剧院看一场戏剧。"
   },
   {
     "id": 1197,
     "group": 25,
     "word": "note",
     "note": "",
-    "phonetic": "/nəʊt/",
-    "zh": "n. 便条, 笔记, 注释, 钞票, 音调"
+    "phonetic": "/nəut/",
+    "phoneticUs": "/not/",
+    "zh": "n. 便条, 笔记, 钞票, 音符; v. 注意, 记录",
+    "example": "She left a short note on my desk before leaving.",
+    "exampleZh": "她离开前在我桌上留了一张简短的便条。"
   },
   {
     "id": 1198,
     "group": 25,
     "word": "movie",
     "note": "",
-    "phonetic": "/ˈmuːvɪ/",
-    "zh": "n. （口语）电影"
+    "phonetic": "/ˈmuːvi/",
+    "phoneticUs": "/ˈmuvi/",
+    "zh": "n. 电影, 影片",
+    "example": "We watched an interesting movie together last Friday night.",
+    "exampleZh": "上周五晚上我们一起看了一部有趣的电影。"
   },
   {
     "id": 1199,
     "group": 25,
     "word": "candle",
     "note": "",
-    "phonetic": "/ˈkænd(ə)l/",
-    "zh": "n. 蜡烛"
+    "phonetic": "/ˈkændl/",
+    "phoneticUs": "/ˈkændl/",
+    "zh": "n. 蜡烛",
+    "example": "They lit a candle when the lights went out.",
+    "exampleZh": "灯灭的时候他们点亮了一支蜡烛。"
   },
   {
     "id": 1200,
     "group": 25,
     "word": "class",
     "note": "",
-    "phonetic": "/klɑːs; (US) klæs/",
-    "zh": "n. （学校的）班, 年级, 课"
+    "phonetic": "/klɑːs/",
+    "phoneticUs": "/klæs/",
+    "zh": "n. 班级, 年级, 课, 种类",
+    "example": "There are forty students in our English class.",
+    "exampleZh": "我们英语班有四十名学生。"
   },
   {
     "id": 1201,
@@ -11143,15 +14975,21 @@ window.ZK_WORDS = [
     "word": "stomach",
     "note": "",
     "phonetic": "/ˈstʌmək/",
-    "zh": "n. 胃, 胃部"
+    "phoneticUs": "/ˈstʌmək/",
+    "zh": "n. 胃, 腹部, 肚子",
+    "example": "Don't eat too much ice cream, or your stomach will hurt.",
+    "exampleZh": "别吃太多冰淇淋，不然你的胃会疼。"
   },
   {
     "id": 1202,
     "group": 25,
     "word": "demand",
     "note": "",
-    "phonetic": "/dɪˈmɑːnd; (US) dɪˈmænd/",
-    "zh": "vt. 要求"
+    "phonetic": "/dɪˈmɑːnd/",
+    "phoneticUs": "/dɪˈmænd/",
+    "zh": "v. 要求, 强烈要求; n. 要求, 需求",
+    "example": "The workers demand better working conditions and higher pay.",
+    "exampleZh": "工人们要求更好的工作条件和更高的薪水。"
   },
   {
     "id": 1203,
@@ -11159,47 +14997,65 @@ window.ZK_WORDS = [
     "word": "desk",
     "note": "",
     "phonetic": "/desk/",
-    "zh": "n. 书桌, 写字台"
+    "phoneticUs": "/desk/",
+    "zh": "n. 书桌, 办公桌, 写字台",
+    "example": "Keep your desk clean and tidy before you leave school.",
+    "exampleZh": "放学前把你的书桌收拾干净整洁。"
   },
   {
     "id": 1204,
     "group": 25,
     "word": "town",
     "note": "",
-    "phonetic": "/taʊn/",
-    "zh": "n. 城镇, 城"
+    "phonetic": "/taun/",
+    "phoneticUs": "/taʊn/",
+    "zh": "n. 城镇, 市镇",
+    "example": "My grandparents live in a small quiet town near Beijing.",
+    "exampleZh": "我的祖父母住在北京附近一个安静的小镇上。"
   },
   {
     "id": 1205,
     "group": 25,
     "word": "vehicle",
     "note": "",
-    "phonetic": "/ˈviːɪk(ə)l/",
-    "zh": "n. 车辆, 工具, 交通工具, 运载工具"
+    "phonetic": "/ˈviːəkl/",
+    "phoneticUs": "/ˈviːəkl/",
+    "zh": "n. 车辆, 交通工具, 运载工具",
+    "example": "Buses and cars are common vehicles on city roads.",
+    "exampleZh": "公交车和小汽车是城市道路上常见的交通工具。"
   },
   {
     "id": 1206,
     "group": 25,
     "word": "tiger",
     "note": "",
-    "phonetic": "/ˈtaɪɡə(r)/",
-    "zh": "n. 老虎"
+    "phonetic": "/ˈtaɪgə(r)/",
+    "phoneticUs": "/ˈtaɪɡɚ/",
+    "zh": "n. 老虎",
+    "example": "We saw a strong tiger walking around in the zoo.",
+    "exampleZh": "我们在动物园里看到一只强壮的老虎在走动。"
   },
   {
     "id": 1207,
     "group": 25,
     "word": "night-club",
     "note": "",
-    "phonetic": "/naɪt-klʌb/",
-    "zh": "n. 夜总会"
+    "phonetic": "/ˈnaɪt klʌb/",
+    "phoneticUs": "/ˈnaɪt klʌb/",
+    "zh": "n. 夜总会",
+    "example": "Loud music came from the night-club across the street.",
+    "exampleZh": "喧闹的音乐声从街对面的夜总会传了出来。"
   },
   {
     "id": 1208,
     "group": 25,
     "word": "capital",
     "note": "",
-    "phonetic": "/ˈkæpɪt(ə)l/",
-    "zh": "n. 首都, 省会, 大写, 资本"
+    "phonetic": "/ˈkæpɪtl/",
+    "phoneticUs": "/ˈkæpɪtl/",
+    "zh": "n. 首都, 省会, 大写字母, 资本; adj. 大写的, 首要的",
+    "example": "Beijing is the capital of China with a long history.",
+    "exampleZh": "北京是中国的首都，有着悠久的历史。"
   },
   {
     "id": 1209,
@@ -11207,20 +15063,27 @@ window.ZK_WORDS = [
     "word": "boot",
     "note": "",
     "phonetic": "/buːt/",
-    "zh": "n. 长筒靴, 靴"
+    "phoneticUs": "/buːt/",
+    "zh": "n. 长筒靴, 靴子",
+    "example": "She wore a pair of warm boots in the snow.",
+    "exampleZh": "她在雪地里穿了一双暖和的靴子。"
   },
   {
     "id": 1210,
     "group": 25,
     "word": "different",
     "note": "",
-    "phonetic": "/ˈdɪfərənt/",
+    "phonetic": "/ˈdɪfrənt/",
+    "phoneticUs": "/ˈdɪfrənt/",
     "zh": "adj. 不同的, 有差异的",
+    "example": "My school bag is quite different from yours.",
+    "exampleZh": "我的书包和你的很不一样。",
     "variants": [
       {
         "word": "difference",
-        "phonetic": "/ˈdɪfərəns/",
-        "zh": "n. 不同"
+        "phonetic": "/ˈdɪfrəns/",
+        "phoneticUs": "/ˈdɪfrəns/",
+        "zh": "n. 差别, 差异, 不同"
       }
     ]
   },
@@ -11229,16 +15092,22 @@ window.ZK_WORDS = [
     "group": 26,
     "word": "promise",
     "note": "",
-    "phonetic": "/ˈprɔmɪs/",
-    "zh": "n. / vi. 答应, 允诺"
+    "phonetic": "/ˈprɒmɪs/",
+    "phoneticUs": "/ˈprɑmɪs/",
+    "zh": "v. 答应, 允诺; n. 承诺, 诺言",
+    "example": "You should keep your promise and help him today.",
+    "exampleZh": "你应该信守诺言，今天去帮帮他。"
   },
   {
     "id": 1212,
     "group": 26,
     "word": "climb",
     "note": "",
-    "phonetic": "/klaɪm/",
-    "zh": "v. 爬, 攀登"
+    "phonetic": "/ˈklaɪm/",
+    "phoneticUs": "/klaɪm/",
+    "zh": "v. 爬, 攀登",
+    "example": "Let's climb the mountain together early tomorrow morning.",
+    "exampleZh": "我们明天一大早一起去爬山吧。"
   },
   {
     "id": 1213,
@@ -11246,23 +15115,32 @@ window.ZK_WORDS = [
     "word": "seagull",
     "note": "",
     "phonetic": "/ˈsiːɡʌl/",
-    "zh": "n. 海鸥"
+    "phoneticUs": "/ˈsiːɡʌl/",
+    "zh": "n. 海鸥",
+    "example": "Several white seagulls are flying over the blue sea.",
+    "exampleZh": "几只白色的海鸥正在蔚蓝的大海上空飞翔。"
   },
   {
     "id": 1214,
     "group": 26,
     "word": "needle",
     "note": "",
-    "phonetic": "/niːd(ə)l/",
-    "zh": "n. 针"
+    "phonetic": "/ˈniːdl/",
+    "phoneticUs": "/ˈniːdl/",
+    "zh": "n. 针, 缝衣针, 指针",
+    "example": "My grandmother used a needle to mend my torn shirt.",
+    "exampleZh": "我奶奶用一根针帮我缝补了破掉的衬衫。"
   },
   {
     "id": 1215,
     "group": 26,
     "word": "spot",
     "note": "",
-    "phonetic": "/spɔt/",
-    "zh": "n. 斑点, 污点, 场所, 地点; v. 沾上污渍, 弄脏"
+    "phonetic": "/spɒt/",
+    "phoneticUs": "/spɑːt/",
+    "zh": "n. 斑点, 污点, 地点, 场所; v. 看见, 发现, 弄脏",
+    "example": "There is a black spot on your white shirt.",
+    "exampleZh": "你的白衬衫上有一个黑点。"
   },
   {
     "id": 1216,
@@ -11270,7 +15148,10 @@ window.ZK_WORDS = [
     "word": "mirror",
     "note": "",
     "phonetic": "/ˈmɪrə(r)/",
-    "zh": "n. 镜子"
+    "phoneticUs": "/ˈmɪrɚ/",
+    "zh": "n. 镜子; v. 反映, 映照",
+    "example": "She looked at herself in the mirror before going out.",
+    "exampleZh": "她出门前照了照镜子。"
   },
   {
     "id": 1217,
@@ -11278,7 +15159,10 @@ window.ZK_WORDS = [
     "word": "mile",
     "note": "",
     "phonetic": "/maɪl/",
-    "zh": "n. 英里"
+    "phoneticUs": "/maɪl/",
+    "zh": "n. 英里",
+    "example": "My home is about two miles away from our school.",
+    "exampleZh": "我家离我们学校大约有两英里远。"
   },
   {
     "id": 1218,
@@ -11286,7 +15170,10 @@ window.ZK_WORDS = [
     "word": "February",
     "note": "",
     "phonetic": "/ˈfebruəri/",
-    "zh": "n. 2月"
+    "phoneticUs": "/ˈfebrʊerɪ/",
+    "zh": "n. 二月",
+    "example": "The Spring Festival often falls in January or February.",
+    "exampleZh": "春节通常在一月或二月。"
   },
   {
     "id": 1219,
@@ -11294,7 +15181,10 @@ window.ZK_WORDS = [
     "word": "sea",
     "note": "",
     "phonetic": "/siː/",
-    "zh": "n. 海, 海洋"
+    "phoneticUs": "/si/",
+    "zh": "n. 海, 海洋",
+    "example": "Many children love swimming in the sea during summer.",
+    "exampleZh": "许多孩子喜欢在夏天去海里游泳。"
   },
   {
     "id": 1220,
@@ -11302,7 +15192,10 @@ window.ZK_WORDS = [
     "word": "pet",
     "note": "",
     "phonetic": "/pet/",
-    "zh": "n. 宠物, 爱畜"
+    "phoneticUs": "/pɛt/",
+    "zh": "n. 宠物, 爱畜",
+    "example": "I keep a cute white cat as my pet.",
+    "exampleZh": "我养了一只可爱的白猫当宠物。"
   },
   {
     "id": 1221,
@@ -11310,7 +15203,10 @@ window.ZK_WORDS = [
     "word": "CD",
     "note": "",
     "phonetic": "/ˌsiːˈdiː/",
-    "zh": "n. 光盘 (compact disk 的缩写)"
+    "phoneticUs": "/ˌsiːˈdiː/",
+    "zh": "n. 光盘, 激光唱片",
+    "example": "He bought a new music CD from the shop yesterday.",
+    "exampleZh": "他昨天从商店买了一张新的音乐光盘。"
   },
   {
     "id": 1222,
@@ -11318,7 +15214,10 @@ window.ZK_WORDS = [
     "word": "zero",
     "note": "",
     "phonetic": "/ˈzɪərəʊ/",
-    "zh": "n. / num. 零, 零度, 零点"
+    "phoneticUs": "/ˈzɪroʊ/",
+    "zh": "num. 零; n. 零度, 零点",
+    "example": "The temperature dropped below zero late last night.",
+    "exampleZh": "昨晚深夜气温降到了零度以下。"
   },
   {
     "id": 1223,
@@ -11326,7 +15225,10 @@ window.ZK_WORDS = [
     "word": "salesman",
     "note": "",
     "phonetic": "/ˈseɪlzmən/",
-    "zh": "n. 男售货员"
+    "phoneticUs": "/ˈseɪlzmən/",
+    "zh": "n. 男售货员, 推销员",
+    "example": "The friendly salesman showed us several pairs of shoes.",
+    "exampleZh": "那位友好的男售货员给我们看了几双鞋。"
   },
   {
     "id": 1224,
@@ -11334,35 +15236,48 @@ window.ZK_WORDS = [
     "word": "No.",
     "note": "缩写 = number",
     "phonetic": "/ˈnʌmbə(r)/",
-    "zh": "n. 数字, 号码"
+    "phoneticUs": "/ˈnʌmbər/",
+    "zh": "abbr. 第……号, 号码; n. 数字, 号码",
+    "example": "Please write down your bus No. on the paper.",
+    "exampleZh": "请把你的公交车号写在纸上。"
   },
   {
     "id": 1225,
     "group": 26,
     "word": "together",
     "note": "",
-    "phonetic": "/təˈgeðə/",
-    "zh": "adv. 一起, 共同"
+    "phonetic": "/təˈgeðə(r)/",
+    "phoneticUs": "/təˈɡɛðɚ/",
+    "zh": "adv. 一起, 共同",
+    "example": "Let's work together to finish this project on time.",
+    "exampleZh": "让我们一起努力按时完成这个项目吧。"
   },
   {
     "id": 1226,
     "group": 26,
     "word": "great",
     "note": "",
-    "phonetic": "/ɡreɪt/",
-    "zh": "adj. 伟大的, 重要的, 好极了; adv. （口语）好极了, 很好"
+    "phonetic": "/greɪt/",
+    "phoneticUs": "/ɡret/",
+    "zh": "adj. 伟大的, 重要的, 极好的; adv. 极好地, 很棒",
+    "example": "You did a great job in the English speech contest.",
+    "exampleZh": "你在英语演讲比赛中表现得非常棒。"
   },
   {
     "id": 1227,
     "group": 26,
     "word": "smoke",
     "note": "",
-    "phonetic": "/sməʊk/",
-    "zh": "n. 烟; v. 冒烟, 吸烟",
+    "phonetic": "/sməuk/",
+    "phoneticUs": "/smok/",
+    "zh": "n. 烟, 烟尘; v. 冒烟, 吸烟",
+    "example": "People should not smoke in public places like hospitals.",
+    "exampleZh": "人们不应该在医院这样的公共场所吸烟。",
     "variants": [
       {
         "word": "smoking",
         "phonetic": "/ˈsməʊkɪŋ/",
+        "phoneticUs": "/ˈsmoʊkɪŋ/",
         "zh": "n. 吸烟, 抽烟, 冒烟"
       }
     ]
@@ -11373,15 +15288,21 @@ window.ZK_WORDS = [
     "word": "swimming pool",
     "note": "",
     "phonetic": "/ˈswɪmɪŋ puːl/",
-    "zh": "n. 游泳池"
+    "phoneticUs": "/ˈswɪmɪŋ puːl/",
+    "zh": "n. 游泳池",
+    "example": "Our school built a large new swimming pool last year.",
+    "exampleZh": "我们学校去年建了一个很大的新游泳池。"
   },
   {
     "id": 1229,
     "group": 26,
     "word": "stop",
     "note": "",
-    "phonetic": "/stɔp/",
-    "zh": "n. 停, （停车）站; v. 停, 停止, 阻止"
+    "phonetic": "/stɒp/",
+    "phoneticUs": "/stɑp/",
+    "zh": "v. 停止, 阻止, 停下; n. 停, 车站",
+    "example": "Please stop talking and listen carefully to the teacher.",
+    "exampleZh": "请停止说话，认真听老师讲课。"
   },
   {
     "id": 1230,
@@ -11389,32 +15310,43 @@ window.ZK_WORDS = [
     "word": "either",
     "note": "",
     "phonetic": "/ˈaɪðə(r)/",
-    "zh": "adj. 两方任一方的, 二者之一; conj. 二者之一, 要么; adv. 也"
+    "phoneticUs": "/ˈiðɚ/",
+    "zh": "adj. 两者之一的, 任一的; conj. 要么, 或者; adv. 也",
+    "example": "I don't like coffee, and my sister doesn't either.",
+    "exampleZh": "我不喜欢喝咖啡，我妹妹也不喜欢。"
   },
   {
     "id": 1231,
     "group": 26,
     "word": "nervous",
     "note": "",
-    "phonetic": "/ˈnəːvəs/",
-    "zh": "adj. 紧张不安的"
+    "phonetic": "/ˈnɜːvəs/",
+    "phoneticUs": "/ˈnɝvəs/",
+    "zh": "adj. 紧张的, 焦虑不安的",
+    "example": "I always feel a little nervous before an important exam.",
+    "exampleZh": "我在重要考试前总是感到有点紧张。"
   },
   {
     "id": 1232,
     "group": 26,
     "word": "be",
     "note": "",
-    "phonetic": "/biː/",
-    "zh": "v. 是 (am, is, are, was, were, being, been), 成为",
+    "phonetic": "/bi/",
+    "phoneticUs": "/bi/",
+    "zh": "v. 是, 成为, 存在",
+    "example": "She wants to be a doctor in the future.",
+    "exampleZh": "她将来想成为一名医生。",
     "variants": [
       {
         "word": "am",
         "phonetic": "/æm/",
-        "zh": "v. be 的人称形式之一"
+        "phoneticUs": "/ɛm/",
+        "zh": "v. 是"
       },
       {
         "word": "is",
-        "phonetic": "/iz/",
+        "phonetic": "/ɪz/",
+        "phoneticUs": "/ɪz/",
         "zh": "v. 是"
       }
     ]
@@ -11424,8 +15356,11 @@ window.ZK_WORDS = [
     "group": 26,
     "word": "postcard",
     "note": "",
-    "phonetic": "/ˈpəʊstkɑːd/",
-    "zh": "n. 明信片"
+    "phonetic": "/ˈpəustkɑːd/",
+    "phoneticUs": "/ˈpostˈkɑrd/",
+    "zh": "n. 明信片",
+    "example": "He sent me a beautiful postcard from Paris.",
+    "exampleZh": "他从巴黎给我寄了一张漂亮的明信片。"
   },
   {
     "id": 1234,
@@ -11433,7 +15368,10 @@ window.ZK_WORDS = [
     "word": "finish",
     "note": "",
     "phonetic": "/ˈfɪnɪʃ/",
-    "zh": "v. 结束, 做完"
+    "phoneticUs": "/ˈfɪnɪʃ/",
+    "zh": "v. 结束, 完成, 做完; n. 结束, 末尾",
+    "example": "I must finish my homework before watching TV tonight.",
+    "exampleZh": "今晚看电视前我必须先做完作业。"
   },
   {
     "id": 1235,
@@ -11441,12 +15379,16 @@ window.ZK_WORDS = [
     "word": "art",
     "note": "",
     "phonetic": "/ɑːt/",
+    "phoneticUs": "/ɑrt/",
     "zh": "n. 艺术, 美术, 技艺",
+    "example": "Drawing and painting are my favorite art activities.",
+    "exampleZh": "素描和绘画是我最喜欢的艺术活动。",
     "variants": [
       {
         "word": "artist",
         "phonetic": "/ˈɑːtɪst/",
-        "zh": "n. 艺术家, 美术家"
+        "phoneticUs": "/ˈɑrtɪst/",
+        "zh": "n. 艺术家, 画家, 美术家"
       }
     ]
   },
@@ -11455,24 +15397,33 @@ window.ZK_WORDS = [
     "group": 26,
     "word": "radio",
     "note": "",
-    "phonetic": "/reɪdɪəʊ/",
-    "zh": "n. 无线电, 收音机"
+    "phonetic": "/ˈreɪdiəu/",
+    "phoneticUs": "/ˈredɪo/",
+    "zh": "n. 无线电, 收音机, 广播",
+    "example": "My grandfather likes listening to news on the radio.",
+    "exampleZh": "我爷爷喜欢通过收音机听新闻。"
   },
   {
     "id": 1237,
     "group": 26,
     "word": "rock",
     "note": "",
-    "phonetic": "/rɔk/",
-    "zh": "n. 岩石, 大石头; vt. 摇, 摇晃"
+    "phonetic": "/rɒk/",
+    "phoneticUs": "/rɑk/",
+    "zh": "n. 岩石, 大石头, 摇滚乐; v. 摇, 摇晃",
+    "example": "A big rock fell down from the high mountain.",
+    "exampleZh": "一块大石头从高山上滚落下来。"
   },
   {
     "id": 1238,
     "group": 26,
     "word": "million",
     "note": "",
-    "phonetic": "/ˈmɪlɪən/",
-    "zh": "num. 百万; n. 百万个（人或物）"
+    "phonetic": "/ˈmɪljən/",
+    "phoneticUs": "/ˈmɪljən/",
+    "zh": "num. 百万; n. 百万个",
+    "example": "Over ten million people live in this big city.",
+    "exampleZh": "超过一千万人居住在这座大城市里。"
   },
   {
     "id": 1239,
@@ -11480,7 +15431,10 @@ window.ZK_WORDS = [
     "word": "toward",
     "note": "",
     "phonetic": "/təˈwɔːd(z)/",
-    "zh": "prep. 向, 朝, 对于"
+    "phoneticUs": "/tɔrd/",
+    "zh": "prep. 向, 朝, 面对, 接近",
+    "example": "The little dog ran happily toward its owner.",
+    "exampleZh": "小狗高兴地朝主人跑去。"
   },
   {
     "id": 1240,
@@ -11488,11 +15442,15 @@ window.ZK_WORDS = [
     "word": "thank",
     "note": "",
     "phonetic": "/θæŋk/",
-    "zh": "vt. 感谢, 致谢, 道谢; n. （复）感谢, 谢意",
+    "phoneticUs": "/θæŋk/",
+    "zh": "v. 感谢, 致谢, 道谢; n. 感谢, 谢意",
+    "example": "I want to thank you for your kind help.",
+    "exampleZh": "我想感谢你的热心帮助。",
     "variants": [
       {
         "word": "thankful",
         "phonetic": "/ˈθæŋkfʊl/",
+        "phoneticUs": "/ˈθæŋkfl/",
         "zh": "adj. 感谢的, 感激的"
       }
     ]
@@ -11503,7 +15461,10 @@ window.ZK_WORDS = [
     "word": "return",
     "note": "",
     "phonetic": "/rɪˈtɜːn/",
-    "zh": "v. 归还"
+    "phoneticUs": "/rɪˈtɝn/",
+    "zh": "v. 返回, 回来, 归还; n. 返回, 归还",
+    "example": "Please return the library books on time next Monday.",
+    "exampleZh": "请下周一按时归还图书馆的书。"
   },
   {
     "id": 1242,
@@ -11511,7 +15472,10 @@ window.ZK_WORDS = [
     "word": "dinner",
     "note": "",
     "phonetic": "/ˈdɪnə(r)/",
-    "zh": "n. 正餐, 宴会"
+    "phoneticUs": "/ˈdɪnɚ/",
+    "zh": "n. 正餐, 晚餐, 宴会",
+    "example": "My family usually has dinner together at seven o'clock.",
+    "exampleZh": "我们一家人通常在七点钟一起吃晚饭。"
   },
   {
     "id": 1243,
@@ -11519,15 +15483,21 @@ window.ZK_WORDS = [
     "word": "fireplace",
     "note": "",
     "phonetic": "/ˈfaɪəpleɪs/",
-    "zh": "n. 壁炉"
+    "phoneticUs": "/ˈfaɪərpleɪs/",
+    "zh": "n. 壁炉",
+    "example": "We sat around the warm fireplace on snowy days.",
+    "exampleZh": "下雪天我们围坐在温暖的壁炉旁。"
   },
   {
     "id": 1244,
     "group": 26,
     "word": "seventeen",
     "note": "",
-    "phonetic": "/sevənˈtiːn/",
-    "zh": "num. 十七"
+    "phonetic": "/ˌsevnˈtiːn/",
+    "phoneticUs": "/,sɛvnˈtin/",
+    "zh": "num. 十七",
+    "example": "My cousin is seventeen years old this year.",
+    "exampleZh": "我表哥今年十七岁了。"
   },
   {
     "id": 1245,
@@ -11535,7 +15505,10 @@ window.ZK_WORDS = [
     "word": "just",
     "note": "",
     "phonetic": "/dʒʌst/",
-    "zh": "adv. 刚才, 恰好, 不过, 仅; adj. 公正的"
+    "phoneticUs": "/dʒʌst/",
+    "zh": "adv. 刚才, 恰好, 仅仅, 不过; adj. 公正的",
+    "example": "I have just finished reading this interesting storybook.",
+    "exampleZh": "我刚刚读完这本有趣的故事书。"
   },
   {
     "id": 1246,
@@ -11543,15 +15516,21 @@ window.ZK_WORDS = [
     "word": "other",
     "note": "",
     "phonetic": "/ˈʌðə(r)/",
-    "zh": "pron. 别人, 别的东西; adj. 别的, 另外的"
+    "phoneticUs": "/ˈʌðɚ/",
+    "zh": "adj. 别的, 另外的, 其余的; pron. 别人, 别的东西",
+    "example": "Some students like singing, while other students like dancing.",
+    "exampleZh": "一些学生喜欢唱歌，而另一些学生喜欢跳舞。"
   },
   {
     "id": 1247,
     "group": 26,
     "word": "home",
     "note": "",
-    "phonetic": "/həʊm/",
-    "zh": "n. 家; adv. 到家, 回家"
+    "phonetic": "/həum/",
+    "phoneticUs": "/hom/",
+    "zh": "n. 家, 家乡, 家庭; adv. 到家, 回家; adj. 家庭的, 家用的",
+    "example": "I usually walk home with my best friend after school.",
+    "exampleZh": "放学后我通常和最好的朋友一起走回家。"
   },
   {
     "id": 1248,
@@ -11559,7 +15538,10 @@ window.ZK_WORDS = [
     "word": "postbox",
     "note": "",
     "phonetic": "/ˈpəʊstbɔks/",
-    "zh": "n. 邮箱"
+    "phoneticUs": "/ˈpoʊstbɑːks/",
+    "zh": "n. 邮箱, 邮筒",
+    "example": "He dropped the letter into the red postbox outside.",
+    "exampleZh": "他把信投进了外面的红色邮筒里。"
   },
   {
     "id": 1249,
@@ -11567,7 +15549,10 @@ window.ZK_WORDS = [
     "word": "Middle East",
     "note": "",
     "phonetic": "/ˈmɪd(ə)liːst/",
-    "zh": "n. 中东"
+    "phoneticUs": "/ˌmɪdl ˈiːst/",
+    "zh": "n. 中东",
+    "example": "The Middle East is famous for its ancient history.",
+    "exampleZh": "中东以其悠久的历史而闻名。"
   },
   {
     "id": 1250,
@@ -11575,7 +15560,10 @@ window.ZK_WORDS = [
     "word": "plus",
     "note": "",
     "phonetic": "/plʌs/",
-    "zh": "prep. 加, 加上"
+    "phoneticUs": "/plʌs/",
+    "zh": "prep. 加, 加上; n. 加号, 优点",
+    "example": "Two plus three equals five in simple math.",
+    "exampleZh": "在简单数学中，二加三等于五。"
   },
   {
     "id": 1251,
@@ -11583,11 +15571,15 @@ window.ZK_WORDS = [
     "word": "king",
     "note": "",
     "phonetic": "/kɪŋ/",
-    "zh": "n. 国王",
+    "phoneticUs": "/kɪŋ/",
+    "zh": "n. 国王, 君主",
+    "example": "The wise king ruled his country fairly for many years.",
+    "exampleZh": "这位明智的国王公正地统治了他的国家很多年。",
     "variants": [
       {
         "word": "kingdom",
         "phonetic": "/ˈkɪŋdəm/",
+        "phoneticUs": "/ˈkɪŋdəm/",
         "zh": "n. 王国"
       }
     ]
@@ -11598,7 +15590,10 @@ window.ZK_WORDS = [
     "word": "nor",
     "note": "",
     "phonetic": "/nɔː(r)/",
-    "zh": "conj. 也不"
+    "phoneticUs": "/nɔr/",
+    "zh": "conj. 也不, 也没有",
+    "example": "Neither Tom nor Jack knows the answer to it.",
+    "exampleZh": "汤姆和杰克都不知道这个问题的答案。"
   },
   {
     "id": 1253,
@@ -11606,7 +15601,10 @@ window.ZK_WORDS = [
     "word": "golf",
     "note": "",
     "phonetic": "/ɡɔlf/",
-    "zh": "n. 高尔夫球"
+    "phoneticUs": "/ɡɑːlf/",
+    "zh": "n. 高尔夫球",
+    "example": "My father likes playing golf with his friends on Sundays.",
+    "exampleZh": "我爸爸喜欢星期天和朋友们一起打高尔夫球。"
   },
   {
     "id": 1254,
@@ -11614,7 +15612,10 @@ window.ZK_WORDS = [
     "word": "pool",
     "note": "",
     "phonetic": "/puːl/",
-    "zh": "n. 水塘, 水池"
+    "phoneticUs": "/pul/",
+    "zh": "n. 水塘, 水池, 游泳池",
+    "example": "The children had fun swimming in the cool pool.",
+    "exampleZh": "孩子们在凉爽的泳池里游泳玩得很开心。"
   },
   {
     "id": 1255,
@@ -11622,15 +15623,21 @@ window.ZK_WORDS = [
     "word": "pig",
     "note": "",
     "phonetic": "/pɪg/",
-    "zh": "n. 猪"
+    "phoneticUs": "/pɪɡ/",
+    "zh": "n. 猪",
+    "example": "The farmer feeds three fat pigs on his farm.",
+    "exampleZh": "那位农民在他的农场里养了三头肥猪。"
   },
   {
     "id": 1256,
     "group": 26,
     "word": "poem",
     "note": "",
-    "phonetic": "/ˈpəʊɪm/",
-    "zh": "n. 诗"
+    "phonetic": "/ˈpəuɪm/",
+    "phoneticUs": "/ˈpoəm/",
+    "zh": "n. 诗, 诗歌",
+    "example": "We learned a beautiful ancient Chinese poem in class.",
+    "exampleZh": "我们在课上学习了一首优美的中国古诗。"
   },
   {
     "id": 1257,
@@ -11638,7 +15645,10 @@ window.ZK_WORDS = [
     "word": "some",
     "note": "",
     "phonetic": "/sʌm/",
-    "zh": "adj. 一些, 若干, 有些, 某一; pron. 若干, 一些"
+    "phoneticUs": "/sʌm/",
+    "zh": "adj. 一些, 若干, 某一; pron. 一些, 若干",
+    "example": "Would you like some warm tea or milk?",
+    "exampleZh": "你想喝点热茶还是牛奶？"
   },
   {
     "id": 1258,
@@ -11646,7 +15656,10 @@ window.ZK_WORDS = [
     "word": "headteacher",
     "note": "",
     "phonetic": "/ˈhedˈtiːtʃə(r)/",
-    "zh": "n. 中小学班主任"
+    "phoneticUs": "/ˌhedˈtiːtʃər/",
+    "zh": "n. 班主任, 校长",
+    "example": "Our headteacher always cares about our study and health.",
+    "exampleZh": "我们的班主任总是关心我们的学习和健康。"
   },
   {
     "id": 1259,
@@ -11654,15 +15667,21 @@ window.ZK_WORDS = [
     "word": "trade",
     "note": "",
     "phonetic": "/treɪd/",
-    "zh": "n. 商业, 贸易; vt. 交易"
+    "phoneticUs": "/tred/",
+    "zh": "n. 商业, 贸易, 行业; v. 贸易, 交易, 交换",
+    "example": "China has active trade with many countries around the world.",
+    "exampleZh": "中国与世界上许多国家有着活跃的贸易往来。"
   },
   {
     "id": 1260,
     "group": 26,
     "word": "hamburger",
     "note": "",
-    "phonetic": "/ˈhæmbɜːɡə(r)/",
-    "zh": "n. 汉堡包"
+    "phonetic": "/ˈhæmbɜːgə(r)/",
+    "phoneticUs": "/hæmbɝ​ɡɚ/",
+    "zh": "n. 汉堡包",
+    "example": "He ordered a big hamburger and a cup of juice.",
+    "exampleZh": "他点了一个大汉堡包和一杯果汁。"
   },
   {
     "id": 1261,
@@ -11670,12 +15689,16 @@ window.ZK_WORDS = [
     "word": "satisfy",
     "note": "",
     "phonetic": "/ˈsætɪsfaɪ/",
-    "zh": "vt. 满足, 使满意",
+    "phoneticUs": "/ˈsætɪsfaɪ/",
+    "zh": "v. 满足, 使满意",
+    "example": "The delicious meal will surely satisfy every hungry guest.",
+    "exampleZh": "这顿美味的饭菜一定会让每位饥饿的客人满意。",
     "variants": [
       {
         "word": "satisfaction",
         "phonetic": "/sætɪsˈfækʃ(ə)n/",
-        "zh": "n. 满意"
+        "phoneticUs": "/ˌsætɪsˈfækʃn/",
+        "zh": "n. 满意, 满足"
       }
     ]
   },
@@ -11684,8 +15707,11 @@ window.ZK_WORDS = [
     "group": 27,
     "word": "last",
     "note": "",
-    "phonetic": "/lɑːst; (US) læst/",
-    "zh": "adj. 最后的; adv. 最后地; n. 最后; v. 持续"
+    "phonetic": "/lɑːst/",
+    "phoneticUs": "/læst/",
+    "zh": "adj. 最后的, 刚过去的; adv. 最后; v. 持续",
+    "example": "We visited the science museum with our teacher last Sunday.",
+    "exampleZh": "上周日我们和老师一起参观了科学博物馆。"
   },
   {
     "id": 1263,
@@ -11693,15 +15719,21 @@ window.ZK_WORDS = [
     "word": "army",
     "note": "",
     "phonetic": "/ˈɑːmɪ/",
-    "zh": "n. 军队"
+    "phoneticUs": "/ˈɑrmi/",
+    "zh": "n. 军队, 陆军",
+    "example": "His elder brother joined the army two years ago.",
+    "exampleZh": "他哥哥两年前参了军。"
   },
   {
     "id": 1264,
     "group": 27,
     "word": "do",
     "note": "did, done",
-    "phonetic": "/dʊ, duː/",
-    "zh": "v. / aux. 做, 干"
+    "phonetic": "/duː/",
+    "phoneticUs": "/du/",
+    "zh": "v. 做, 干; aux. 助动词",
+    "example": "What do you usually do after school on Fridays?",
+    "exampleZh": "星期五放学后你通常做什么？"
   },
   {
     "id": 1265,
@@ -11709,7 +15741,10 @@ window.ZK_WORDS = [
     "word": "works",
     "note": "",
     "phonetic": "/wəːks/",
-    "zh": "n. 著作, 作品"
+    "phoneticUs": "/wɜːrks/",
+    "zh": "n. 著作, 作品",
+    "example": "I enjoy reading the works of William Shakespeare.",
+    "exampleZh": "我喜欢读威廉·莎士比亚的作品。"
   },
   {
     "id": 1266,
@@ -11717,7 +15752,10 @@ window.ZK_WORDS = [
     "word": "queen",
     "note": "",
     "phonetic": "/kwiːn/",
-    "zh": "n. 皇后, 女王"
+    "phoneticUs": "/kwin/",
+    "zh": "n. 女王, 王后",
+    "example": "The queen lives in a beautiful old palace.",
+    "exampleZh": "女王住在一座美丽的古宫殿里。"
   },
   {
     "id": 1267,
@@ -11725,7 +15763,10 @@ window.ZK_WORDS = [
     "word": "rice",
     "note": "",
     "phonetic": "/raɪs/",
-    "zh": "n. 稻米, 米饭"
+    "phoneticUs": "/raɪs/",
+    "zh": "n. 大米, 米饭, 稻",
+    "example": "We usually have rice and vegetables for dinner.",
+    "exampleZh": "我们晚饭通常吃米饭和蔬菜。"
   },
   {
     "id": 1268,
@@ -11733,27 +15774,34 @@ window.ZK_WORDS = [
     "word": "they",
     "note": "",
     "phonetic": "/ðeɪ/",
-    "zh": "pron. 他（她）们, 它们",
+    "phoneticUs": "/ðe/",
+    "zh": "pron. 他们, 她们, 它们",
+    "example": "They play basketball together after school every day.",
+    "exampleZh": "他们每天放学后一起打篮球。",
     "variants": [
       {
         "word": "them",
-        "phonetic": "/ð(ə)m, ðem/",
-        "zh": "pron. 他/她/它们（宾格）"
+        "phonetic": "/ðəm/",
+        "phoneticUs": "/ðɛm/",
+        "zh": "pron. 他们, 她们, 它们（宾格）"
       },
       {
         "word": "their",
         "phonetic": "/ðeə(r)/",
-        "zh": "pron. 他(她, 它)们的"
+        "phoneticUs": "/ðɛr/",
+        "zh": "pron. 他们的, 她们的, 它们的"
       },
       {
         "word": "theirs",
         "phonetic": "/ðeəz/",
-        "zh": "pron. 他（她, 它）们的"
+        "phoneticUs": "/ðɛrz/",
+        "zh": "pron. 他们的, 她们的, 它们的"
       },
       {
         "word": "themselves",
         "phonetic": "/ðəmˈselvz/",
-        "zh": "pron. 他/她/它们自己"
+        "phoneticUs": "/ðɛmˈsɛlvz/",
+        "zh": "pron. 他们自己, 她们自己, 它们自己"
       }
     ]
   },
@@ -11763,7 +15811,10 @@ window.ZK_WORDS = [
     "word": "bag",
     "note": "",
     "phonetic": "/bæg/",
-    "zh": "n. 袋, 猎获物, （俚）一瓶啤酒; v. 猎获, 把…装入袋中, 占据, 私吞"
+    "phoneticUs": "/bæɡ/",
+    "zh": "n. 袋, 包, 手提包; v. 把…装入袋中",
+    "example": "She put her books and pens into the bag.",
+    "exampleZh": "她把书和钢笔放进了包里。"
   },
   {
     "id": 1270,
@@ -11771,23 +15822,32 @@ window.ZK_WORDS = [
     "word": "airplane",
     "note": "",
     "phonetic": "/ˈeəpleɪn/",
-    "zh": "n. （美）飞机"
+    "phoneticUs": "/ˈɛrplen/",
+    "zh": "n. 飞机",
+    "example": "We will travel to Beijing by airplane next week.",
+    "exampleZh": "我们下周将乘飞机去北京旅行。"
   },
   {
     "id": 1271,
     "group": 27,
     "word": "thousand",
     "note": "",
-    "phonetic": "/ˈθaʊzənd/",
-    "zh": "num. 千"
+    "phonetic": "/ˈθauznd/",
+    "phoneticUs": "/ˈθaʊznd/",
+    "zh": "num. 一千, 千",
+    "example": "There are more than two thousand students in our school.",
+    "exampleZh": "我们学校有两千多名学生。"
   },
   {
     "id": 1272,
     "group": 27,
     "word": "fifteen",
     "note": "",
-    "phonetic": "/fɪfˈtiːn/",
-    "zh": "num. 十五"
+    "phonetic": "/ˌfɪfˈtiːn/",
+    "phoneticUs": "/,fɪfˈtin/",
+    "zh": "num. 十五",
+    "example": "My brother is fifteen years old this year.",
+    "exampleZh": "我哥哥今年十五岁了。"
   },
   {
     "id": 1273,
@@ -11795,23 +15855,32 @@ window.ZK_WORDS = [
     "word": "minibus",
     "note": "",
     "phonetic": "/ˈmɪnɪbʌs/",
-    "zh": "n. 小型公共汽车"
+    "phoneticUs": "/ˈmɪnɪbʌs/",
+    "zh": "n. 小型公共汽车, 中巴",
+    "example": "Twenty students took a minibus to the science museum.",
+    "exampleZh": "二十名学生乘一辆小型公共汽车去了科学博物馆。"
   },
   {
     "id": 1274,
     "group": 27,
     "word": "cow",
     "note": "",
-    "phonetic": "/kaʊ/",
-    "zh": "n. 母牛, 奶牛"
+    "phonetic": "/kau/",
+    "phoneticUs": "/kaʊ/",
+    "zh": "n. 母牛, 奶牛",
+    "example": "The farmer keeps a black and white cow.",
+    "exampleZh": "这位农民养了一头黑白相间的奶牛。"
   },
   {
     "id": 1275,
     "group": 27,
     "word": "seventy",
     "note": "",
-    "phonetic": "/ˈsevəntɪ/",
-    "zh": "num. 七十"
+    "phonetic": "/ˈsevnti/",
+    "phoneticUs": "/ˈsɛvnti/",
+    "zh": "num. 七十",
+    "example": "My grandfather is seventy years old, but he looks young.",
+    "exampleZh": "我爷爷七十岁了，但他看起来很年轻。"
   },
   {
     "id": 1276,
@@ -11819,7 +15888,10 @@ window.ZK_WORDS = [
     "word": "all",
     "note": "",
     "phonetic": "/ɔːl/",
-    "zh": "adv. 全部地; adj. 全（部）, 所有的, 总, 整; pron. 全部, 全体"
+    "phoneticUs": "/ɔl/",
+    "zh": "adj. 所有的, 全部的; pron. 全部, 全体; adv. 完全地, 十分",
+    "example": "All the students in our class like English.",
+    "exampleZh": "我们班所有的学生都喜欢英语。"
   },
   {
     "id": 1277,
@@ -11827,21 +15899,27 @@ window.ZK_WORDS = [
     "word": "I",
     "note": "",
     "phonetic": "/aɪ/",
+    "phoneticUs": "/aɪ/",
     "zh": "pron. 我",
+    "example": "I usually get up at six thirty in the morning.",
+    "exampleZh": "我通常早上六点半起床。",
     "variants": [
       {
         "word": "me",
-        "phonetic": "/miː, mɪ/",
+        "phonetic": "/miː/",
+        "phoneticUs": "/mi/",
         "zh": "pron. 我（宾格）"
       },
       {
         "word": "my",
         "phonetic": "/maɪ/",
+        "phoneticUs": "/maɪ/",
         "zh": "pron. 我的"
       },
       {
         "word": "myself",
         "phonetic": "/maɪˈself/",
+        "phoneticUs": "/maɪˈsɛlf/",
         "zh": "pron. 我自己"
       }
     ]
@@ -11851,16 +15929,22 @@ window.ZK_WORDS = [
     "group": 27,
     "word": "window",
     "note": "",
-    "phonetic": "/ˈwɪndəʊ/",
-    "zh": "n. 窗户, 计算机的窗"
+    "phonetic": "/ˈwɪndəu/",
+    "phoneticUs": "/ˈwɪndo/",
+    "zh": "n. 窗户, 窗口",
+    "example": "Please open the window to let some fresh air in.",
+    "exampleZh": "请打开窗户让新鲜空气进来。"
   },
   {
     "id": 1279,
     "group": 27,
     "word": "lonely",
     "note": "",
-    "phonetic": "/ˈləʊnlɪ/",
-    "zh": "adj. 孤独的, 寂寞的"
+    "phonetic": "/ˈləunli/",
+    "phoneticUs": "/ˈlonli/",
+    "zh": "adj. 孤独的, 寂寞的, 偏僻的",
+    "example": "The old man felt lonely when his children left home.",
+    "exampleZh": "孩子们离开家后，这位老人感到很孤独。"
   },
   {
     "id": 1280,
@@ -11868,23 +15952,32 @@ window.ZK_WORDS = [
     "word": "canoe",
     "note": "",
     "phonetic": "/kəˈnuː/",
-    "zh": "n. 独木舟; v. 乘独木舟"
+    "phoneticUs": "/kəˈnuː/",
+    "zh": "n. 独木舟; v. 乘独木舟, 划独木舟",
+    "example": "They crossed the quiet lake in a wooden canoe.",
+    "exampleZh": "他们乘一只木制独木舟穿过了平静的湖面。"
   },
   {
     "id": 1281,
     "group": 27,
     "word": "long",
     "note": "",
-    "phonetic": "/lɔŋ; (US) lɔːŋ/",
-    "zh": "adj. 长的, 远; adv. 长久"
+    "phonetic": "/lɒŋ/",
+    "phoneticUs": "/lɔŋ/",
+    "zh": "adj. 长的, 长期的; adv. 长久地, 长期地; v. 渴望",
+    "example": "The river is very long and runs through the city.",
+    "exampleZh": "这条河很长，穿过整座城市。"
   },
   {
     "id": 1282,
     "group": 27,
     "word": "notice",
     "note": "",
-    "phonetic": "/ˈnəʊtɪs/",
-    "zh": "n. 布告, 通告, 注意; vt. 注意, 注意到"
+    "phonetic": "/ˈnəutɪs/",
+    "phoneticUs": "/ˈnotɪs/",
+    "zh": "n. 通知, 布告, 注意; v. 注意到, 察觉",
+    "example": "Did you notice the new sign on the wall?",
+    "exampleZh": "你注意到墙上的新标志了吗？"
   },
   {
     "id": 1283,
@@ -11892,15 +15985,21 @@ window.ZK_WORDS = [
     "word": "butterfly",
     "note": "",
     "phonetic": "/ˈbʌtəflaɪ/",
-    "zh": "n. 蝴蝶"
+    "phoneticUs": "/ˈbʌtɚflaɪ/",
+    "zh": "n. 蝴蝶",
+    "example": "A colorful butterfly landed gently on the yellow flower.",
+    "exampleZh": "一只五颜六色的蝴蝶轻轻落在了黄花上。"
   },
   {
     "id": 1284,
     "group": 27,
     "word": "honest",
     "note": "",
-    "phonetic": "/ˈɔnɪst/",
-    "zh": "adj. 诚实的, 正直的"
+    "phonetic": "/ˈɒnɪst/",
+    "phoneticUs": "/ˈɑnɪst/",
+    "zh": "adj. 诚实的, 正直的",
+    "example": "Tom is an honest boy who never tells lies.",
+    "exampleZh": "汤姆是个诚实的男孩，从不说谎。"
   },
   {
     "id": 1285,
@@ -11908,17 +16007,22 @@ window.ZK_WORDS = [
     "word": "die",
     "note": "",
     "phonetic": "/daɪ/",
-    "zh": "v. 死",
+    "phoneticUs": "/daɪ/",
+    "zh": "v. 死, 死亡, 消失",
+    "example": "Plants will die if they do not get enough water.",
+    "exampleZh": "如果得不到足够的水，植物就会死亡。",
     "variants": [
       {
         "word": "dead",
         "phonetic": "/ded/",
+        "phoneticUs": "/dɛd/",
         "zh": "adj. 死的, 无生命的"
       },
       {
         "word": "death",
         "phonetic": "/deθ/",
-        "zh": "n. 死"
+        "phoneticUs": "/dɛθ/",
+        "zh": "n. 死, 死亡"
       }
     ]
   },
@@ -11928,7 +16032,10 @@ window.ZK_WORDS = [
     "word": "colour",
     "note": "美式 color",
     "phonetic": "/ˈkʌlə/",
-    "zh": "n. 颜色; vt. 给…着色, 涂色"
+    "phoneticUs": "/ˈkʌlər/",
+    "zh": "n. 颜色, 色彩; v. 给…涂色, 着色",
+    "example": "Blue is my favorite colour for summer clothes.",
+    "exampleZh": "蓝色是我最喜欢的夏装颜色。"
   },
   {
     "id": 1287,
@@ -11936,7 +16043,10 @@ window.ZK_WORDS = [
     "word": "pair",
     "note": "",
     "phonetic": "/peə(r)/",
-    "zh": "n. 一双, 一对"
+    "phoneticUs": "/pɛr/",
+    "zh": "n. 一双, 一对, 一副; v. 配对, 成对",
+    "example": "My mother bought me a new pair of running shoes.",
+    "exampleZh": "妈妈给我买了一双新的跑鞋。"
   },
   {
     "id": 1288,
@@ -11944,7 +16054,10 @@ window.ZK_WORDS = [
     "word": "decorate",
     "note": "",
     "phonetic": "/ˈdekəreɪt/",
-    "zh": "vt. 装饰, 修饰"
+    "phoneticUs": "/ˈdekəreɪt/",
+    "zh": "v. 装饰, 布置, 修饰",
+    "example": "We will decorate the classroom with balloons for the party.",
+    "exampleZh": "我们将用气球装饰教室来迎接聚会。"
   },
   {
     "id": 1289,
@@ -11952,15 +16065,21 @@ window.ZK_WORDS = [
     "word": "permit",
     "note": "",
     "phonetic": "/pəˈmɪt/",
-    "zh": "vt. 许可, 允许, 执照; n. 许可证"
+    "phoneticUs": "/pərˈmɪt/",
+    "zh": "v. 允许, 许可; n. 许可证, 执照",
+    "example": "Visitors are not permitted to take photos inside the museum.",
+    "exampleZh": "游客不允许在博物馆内拍照。"
   },
   {
     "id": 1290,
     "group": 27,
     "word": "simple",
     "note": "",
-    "phonetic": "/ˈsimp(ə)l/",
-    "zh": "adj. 简单的, 简易的"
+    "phonetic": "/ˈsɪmpl/",
+    "phoneticUs": "/ˈsɪmpl/",
+    "zh": "adj. 简单的, 简易的, 朴素的",
+    "example": "The math problem is so simple that everyone can solve it.",
+    "exampleZh": "这道数学题非常简单，每个人都能做出来。"
   },
   {
     "id": 1291,
@@ -11968,15 +16087,21 @@ window.ZK_WORDS = [
     "word": "sky",
     "note": "",
     "phonetic": "/skaɪ/",
-    "zh": "n. 天, 天空"
+    "phoneticUs": "/skaɪ/",
+    "zh": "n. 天, 天空",
+    "example": "Look at the bright stars in the night sky.",
+    "exampleZh": "看夜空中明亮的星星。"
   },
   {
     "id": 1292,
     "group": 27,
     "word": "against",
     "note": "",
-    "phonetic": "/əˈɡeɪnst/",
-    "zh": "prep. 对着, 反对, 倚靠"
+    "phonetic": "/əˈgenst/",
+    "phoneticUs": "/əˈɡɛnst/",
+    "zh": "prep. 反对, 倚靠, 对着",
+    "example": "Our school team will play against theirs this Friday.",
+    "exampleZh": "我们校队本周五将和他们队比赛。"
   },
   {
     "id": 1293,
@@ -11984,7 +16109,10 @@ window.ZK_WORDS = [
     "word": "joy",
     "note": "",
     "phonetic": "/dʒɔɪ/",
-    "zh": "n. 欢乐, 高兴, 乐趣"
+    "phoneticUs": "/dʒɔɪ/",
+    "zh": "n. 欢乐, 高兴, 乐趣",
+    "example": "Her eyes were full of joy when she heard the good news.",
+    "exampleZh": "听到这个好消息时，她眼里充满了喜悦。"
   },
   {
     "id": 1294,
@@ -11992,7 +16120,10 @@ window.ZK_WORDS = [
     "word": "oil",
     "note": "",
     "phonetic": "/ɔɪl/",
-    "zh": "n. 油"
+    "phoneticUs": "/ɔɪl/",
+    "zh": "n. 油, 食用油, 石油",
+    "example": "Heat a little oil in the pan before adding the eggs.",
+    "exampleZh": "加鸡蛋前先在平底锅里烧热一点油。"
   },
   {
     "id": 1295,
@@ -12000,7 +16131,10 @@ window.ZK_WORDS = [
     "word": "pay",
     "note": "paid, paid",
     "phonetic": "/peɪ/",
-    "zh": "v. 付钱, 给…报酬; n. 工资"
+    "phoneticUs": "/pe/",
+    "zh": "v. 付钱, 支付, 给…报酬; n. 工资, 薪水",
+    "example": "How much did you pay for that new bicycle?",
+    "exampleZh": "你买那辆新自行车花了多少钱？"
   },
   {
     "id": 1296,
@@ -12008,7 +16142,10 @@ window.ZK_WORDS = [
     "word": "tick",
     "note": "",
     "phonetic": "/tɪk/",
-    "zh": "vt. 作记号; n. 记号, 符号, 滴答声"
+    "phoneticUs": "/tɪk/",
+    "zh": "v. 打勾, 作记号, 滴答响; n. 记号, 勾号, 滴答声",
+    "example": "Please tick the correct answer on your test paper.",
+    "exampleZh": "请在试卷上勾选正确的答案。"
   },
   {
     "id": 1297,
@@ -12016,23 +16153,32 @@ window.ZK_WORDS = [
     "word": "base",
     "note": "",
     "phonetic": "/beɪs/",
-    "zh": "n. 根据地, 基地, （棒球）垒"
+    "phoneticUs": "/beɪs/",
+    "zh": "n. 基础, 底部, 基地; v. 以…为基础",
+    "example": "The movie is based on a true story from history.",
+    "exampleZh": "这部电影改编自一个真实的历史故事。"
   },
   {
     "id": 1298,
     "group": 27,
     "word": "granddaughter",
     "note": "",
-    "phonetic": "/ˈɡrændɔːtə(r)/",
-    "zh": "n. （外）孙女"
+    "phonetic": "/ˈgrændɔːtə/",
+    "phoneticUs": "/ˈɡrændɔtɚ/",
+    "zh": "n. 孙女, 外孙女",
+    "example": "The kind grandma often makes cookies for her granddaughter.",
+    "exampleZh": "慈祥的奶奶经常给她的孙女做饼干。"
   },
   {
     "id": 1299,
     "group": 27,
     "word": "potential",
     "note": "",
-    "phonetic": "/pəʊtenʃ (ə)l/",
-    "zh": "adj. 潜在的, 可能的"
+    "phonetic": "/pəˈtenʃl/",
+    "phoneticUs": "/pəˈtenʃl/",
+    "zh": "adj. 潜在的, 可能的; n. 潜力, 潜能",
+    "example": "Every student has the potential to learn a new language.",
+    "exampleZh": "每个学生都有学习一门新语言的潜力。"
   },
   {
     "id": 1300,
@@ -12040,7 +16186,10 @@ window.ZK_WORDS = [
     "word": "tractor",
     "note": "",
     "phonetic": "/ˈtræktə(r)/",
-    "zh": "n. 拖拉机"
+    "phoneticUs": "/ˈtræktər/",
+    "zh": "n. 拖拉机",
+    "example": "My uncle drives a tractor to work on his farm.",
+    "exampleZh": "我叔叔开着拖拉机在他的农场干活。"
   },
   {
     "id": 1301,
@@ -12048,7 +16197,10 @@ window.ZK_WORDS = [
     "word": "nail",
     "note": "",
     "phonetic": "/neɪl/",
-    "zh": "n. 钉, 钉子"
+    "phoneticUs": "/neɪl/",
+    "zh": "n. 钉子, 指甲; v. 钉住, 固定",
+    "example": "He used a hammer to hit the nail into the wall.",
+    "exampleZh": "他用锤子把钉子敲进了墙里。"
   },
   {
     "id": 1302,
@@ -12056,7 +16208,10 @@ window.ZK_WORDS = [
     "word": "fat",
     "note": "",
     "phonetic": "/fæt/",
-    "zh": "n. 脂肪; adj. 胖的, 肥的"
+    "phoneticUs": "/fæt/",
+    "zh": "adj. 胖的, 肥的; n. 脂肪, 肥肉",
+    "example": "Eating too much sweet food can make you get fat.",
+    "exampleZh": "吃太多甜食会让你变胖。"
   },
   {
     "id": 1303,
@@ -12064,23 +16219,32 @@ window.ZK_WORDS = [
     "word": "basic",
     "note": "",
     "phonetic": "/ˈbeɪsɪk/",
-    "zh": "adj. 基本的, 基础的; n. 基础, 要素"
+    "phoneticUs": "/ˈbesɪk/",
+    "zh": "adj. 基本的, 基础的; n. 基础, 要素",
+    "example": "Reading and writing are basic skills for all students.",
+    "exampleZh": "阅读和写作是所有学生的基本技能。"
   },
   {
     "id": 1304,
     "group": 27,
     "word": "whatever",
     "note": "",
-    "phonetic": "/wɔtˈevə(r)/",
-    "zh": "conj. / pron. 无论什么, 不管什么"
+    "phonetic": "/wɒtˈevə(r)/",
+    "phoneticUs": "/wətˈɛvɚ/",
+    "zh": "pron. 无论什么, 不管什么; conj. 无论什么",
+    "example": "You can choose whatever you like from the menu.",
+    "exampleZh": "你可以从菜单上选择你喜欢的任何食物。"
   },
   {
     "id": 1305,
     "group": 27,
     "word": "where",
     "note": "",
-    "phonetic": "/weə(r); (US) hweər/",
-    "zh": "adv. 在哪里, 往哪里"
+    "phonetic": "/weə/",
+    "phoneticUs": "/wɛr/",
+    "zh": "adv. 在哪里, 往哪里; conj. 在…的地方",
+    "example": "Do you know where the nearest post office is?",
+    "exampleZh": "你知道最近的邮局在哪里吗？"
   },
   {
     "id": 1306,
@@ -12088,12 +16252,16 @@ window.ZK_WORDS = [
     "word": "nature",
     "note": "",
     "phonetic": "/ˈneɪtʃə(r)/",
-    "zh": "n. 自然, 性质, 种类",
+    "phoneticUs": "/ˈnetʃɚ/",
+    "zh": "n. 自然界, 大自然, 本性",
+    "example": "We should protect nature and keep the environment clean.",
+    "exampleZh": "我们应该保护大自然，保持环境清洁。",
     "variants": [
       {
         "word": "natural",
-        "phonetic": "/ˈnætʃər(ə)l/",
-        "zh": "adj. 自然的"
+        "phonetic": "/ˈnætʃrəl/",
+        "phoneticUs": "/ˈnætʃrəl/",
+        "zh": "adj. 自然的, 天然的, 正常的"
       }
     ]
   },
@@ -12103,7 +16271,10 @@ window.ZK_WORDS = [
     "word": "destroy",
     "note": "",
     "phonetic": "/dɪˈstrɔɪ/",
-    "zh": "vt. 破坏, 毁坏"
+    "phoneticUs": "/dɪˈstrɔɪ/",
+    "zh": "v. 破坏, 毁坏, 毁灭",
+    "example": "The big fire destroyed many trees in the forest.",
+    "exampleZh": "那场大火毁坏了森林里的许多树木。"
   },
   {
     "id": 1308,
@@ -12111,7 +16282,10 @@ window.ZK_WORDS = [
     "word": "wing",
     "note": "",
     "phonetic": "/wɪŋ/",
-    "zh": "n. 翼, 翅膀, 飞翔, 派别; v. 使飞, 飞过, 空运, 增加…速度"
+    "phoneticUs": "/wɪŋ/",
+    "zh": "n. 翅膀, 翼",
+    "example": "The little bird hurt its left wing and could not fly.",
+    "exampleZh": "那只小鸟左翅膀受伤了，飞不起来。"
   },
   {
     "id": 1309,
@@ -12119,7 +16293,10 @@ window.ZK_WORDS = [
     "word": "hard",
     "note": "",
     "phonetic": "/hɑːd/",
-    "zh": "adv. 努力地, 猛烈地; adj. 硬的, 困难的, 艰难的"
+    "phoneticUs": "/hɑrd/",
+    "zh": "adj. 困难的, 坚硬的, 勤奋的; adv. 努力地, 猛烈地",
+    "example": "If you study hard, you will get good grades.",
+    "exampleZh": "如果你努力学习，就会取得好成绩。"
   },
   {
     "id": 1310,
@@ -12127,15 +16304,21 @@ window.ZK_WORDS = [
     "word": "daughter",
     "note": "",
     "phonetic": "/ˈdɔːtə(r)/",
-    "zh": "n. 女儿"
+    "phoneticUs": "/ˈdɔtɚ/",
+    "zh": "n. 女儿",
+    "example": "Mrs. Smith is very proud of her clever daughter.",
+    "exampleZh": "史密斯夫人为她聪明的女儿感到非常自豪。"
   },
   {
     "id": 1311,
     "group": 28,
     "word": "passport",
     "note": "",
-    "phonetic": "/ˈpɑːspɔːt; (US) ˈpæspɔːt/",
-    "zh": "n. 护照"
+    "phonetic": "/ˈpɑːspɔːt/",
+    "phoneticUs": "/ˈpæspɔrt/",
+    "zh": "n. 护照",
+    "example": "Do not forget to take your passport to the airport.",
+    "exampleZh": "别忘了把你的护照带去机场。"
   },
   {
     "id": 1312,
@@ -12143,7 +16326,10 @@ window.ZK_WORDS = [
     "word": "feed",
     "note": "fed, fed",
     "phonetic": "/fiːd/",
-    "zh": "vt. 喂（养）, 饲（养）"
+    "phoneticUs": "/fid/",
+    "zh": "v. 喂养, 饲养, 为…提供食物",
+    "example": "Remember to feed the dog before you go to school.",
+    "exampleZh": "去上学前记得喂狗。"
   },
   {
     "id": 1313,
@@ -12151,7 +16337,10 @@ window.ZK_WORDS = [
     "word": "one",
     "note": "",
     "phonetic": "/wʌn/",
-    "zh": "pron. 一（个, 只…）"
+    "phoneticUs": "/wʌn/",
+    "zh": "num. 一, 一个; pron. 一个人, 一个",
+    "example": "I lost my pen, so I need to buy a new one.",
+    "exampleZh": "我丢了钢笔，所以我需要买一支新的。"
   },
   {
     "id": 1314,
@@ -12159,11 +16348,15 @@ window.ZK_WORDS = [
     "word": "nine",
     "note": "",
     "phonetic": "/naɪn/",
+    "phoneticUs": "/naɪn/",
     "zh": "num. 九",
+    "example": "Our first class usually begins at nine in the morning.",
+    "exampleZh": "我们的第一节课通常在早上九点开始。",
     "variants": [
       {
         "word": "ninth",
         "phonetic": "/naɪnθ/",
+        "phoneticUs": "/naɪnθ/",
         "zh": "num. 第九"
       }
     ]
@@ -12173,8 +16366,11 @@ window.ZK_WORDS = [
     "group": 28,
     "word": "explain",
     "note": "",
-    "phonetic": "/ɪksˈpleɪn/",
-    "zh": "vt. 解释, 说明"
+    "phonetic": "/ɪkˈspleɪn/",
+    "phoneticUs": "/ɪkˈsplen/",
+    "zh": "v. 解释, 说明",
+    "example": "Could you explain this grammar rule to me again?",
+    "exampleZh": "你能再给我解释一下这条语法规则吗？"
   },
   {
     "id": 1316,
@@ -12182,23 +16378,32 @@ window.ZK_WORDS = [
     "word": "floor",
     "note": "",
     "phonetic": "/flɔː(r)/",
-    "zh": "n. 地面, 地板.（楼房的）层"
+    "phoneticUs": "/flɔr/",
+    "zh": "n. 地板, 地面, 楼层",
+    "example": "Our English classroom is on the third floor.",
+    "exampleZh": "我们的英语教室在三楼。"
   },
   {
     "id": 1317,
     "group": 28,
     "word": "borrow",
     "note": "",
-    "phonetic": "/ˈbɔrəʊ/",
-    "zh": "v. （向别人）借用, 借"
+    "phonetic": "/ˈbɒrəu/",
+    "phoneticUs": "/ˈbɑro/",
+    "zh": "v. 借, 借入, 借用",
+    "example": "May I borrow your dictionary for a few minutes?",
+    "exampleZh": "我可以借你的字典用几分钟吗？"
   },
   {
     "id": 1318,
     "group": 28,
     "word": "though",
     "note": "",
-    "phonetic": "/ðəʊ/",
-    "zh": "conj. 虽然, 可是"
+    "phonetic": "/ðəu/",
+    "phoneticUs": "/ðo/",
+    "zh": "conj. 虽然, 尽管; adv. 不过, 可是",
+    "example": "Though it was raining heavily, they still went to school.",
+    "exampleZh": "虽然雨下得很大，他们还是去上学了。"
   },
   {
     "id": 1319,
@@ -12206,17 +16411,22 @@ window.ZK_WORDS = [
     "word": "much",
     "note": "more, most",
     "phonetic": "/mʌtʃ/",
-    "zh": "adj. / adv. 许多, 大量, 非常, 更加",
+    "phoneticUs": "/mʌtʃ/",
+    "zh": "adj. 许多的, 大量的; adv. 非常, 很; pron. 许多, 大量",
+    "example": "Thank you very much for helping me with my homework.",
+    "exampleZh": "非常感谢你帮我辅导作业。",
     "variants": [
       {
         "word": "more",
         "phonetic": "/mɔː(r)/",
-        "zh": "adj. / adv. 另外的, 较多的, 而且, 更; n. 更多的量"
+        "phoneticUs": "/mɔr/",
+        "zh": "adj. 更多的; adv. 更, 更多; pron. 更多"
       },
       {
         "word": "most",
-        "phonetic": "/məʊst; (US) mɔːst/",
-        "zh": "adj. / adv. 最多; n. 大部分, 大多数"
+        "phonetic": "/məust/",
+        "phoneticUs": "/most/",
+        "zh": "adj. 最多的, 大多数的; adv. 最, 十分; pron. 大多数, 大部分"
       }
     ]
   },
@@ -12226,7 +16436,10 @@ window.ZK_WORDS = [
     "word": "jeans",
     "note": "",
     "phonetic": "/dʒiːnz/",
-    "zh": "n. 牛仔裤, 工装裤"
+    "phoneticUs": "/dʒiːnz/",
+    "zh": "n. 牛仔裤",
+    "example": "He likes wearing a white T-shirt and blue jeans.",
+    "exampleZh": "他喜欢穿一件白色T恤和一条蓝色牛仔裤。"
   },
   {
     "id": 1321,
@@ -12234,15 +16447,21 @@ window.ZK_WORDS = [
     "word": "name",
     "note": "",
     "phonetic": "/neɪm/",
-    "zh": "n. 名字, 姓名, 名称; vt. 命名, 名叫"
+    "phoneticUs": "/nem/",
+    "zh": "n. 名字, 姓名, 名称; v. 命名, 给…取名",
+    "example": "Could you please write your name on the paper?",
+    "exampleZh": "请把你的名字写在这张纸上好吗？"
   },
   {
     "id": 1322,
     "group": 28,
     "word": "very",
     "note": "",
-    "phonetic": "/ˈverɪ/",
-    "zh": "adv. 很, 非常"
+    "phonetic": "/ˈveri/",
+    "phoneticUs": "/ˈvɛrɪ/",
+    "zh": "adv. 很, 非常; adj. 正是的, 恰好的",
+    "example": "This storybook is very interesting and easy to read.",
+    "exampleZh": "这本故事书非常有趣，而且很容易读。"
   },
   {
     "id": 1323,
@@ -12250,7 +16469,10 @@ window.ZK_WORDS = [
     "word": "review",
     "note": "",
     "phonetic": "/rɪˈvjuː/",
-    "zh": "vt. 重新调查, 回顾, 复习; n. 复查, 复习, 评论"
+    "phoneticUs": "/rɪˈvju/",
+    "zh": "v. 复习, 温习, 回顾; n. 复习, 评论, 回顾",
+    "example": "You should review your notes before the final exam.",
+    "exampleZh": "期末考试前你应该复习一下笔记。"
   },
   {
     "id": 1324,
@@ -12258,7 +16480,10 @@ window.ZK_WORDS = [
     "word": "solid",
     "note": "",
     "phonetic": "/ˈsɒlɪd/",
-    "zh": "adj. 固体的, 可靠的, 立体的, 结实的; n. 固体, 立方体"
+    "phoneticUs": "/ˈsɑlɪd/",
+    "zh": "adj. 固体的, 结实的, 可靠的; n. 固体",
+    "example": "Ice is the solid form of water.",
+    "exampleZh": "冰是水的固态形式。"
   },
   {
     "id": 1325,
@@ -12266,11 +16491,15 @@ window.ZK_WORDS = [
     "word": "six",
     "note": "",
     "phonetic": "/sɪks/",
+    "phoneticUs": "/sɪks/",
     "zh": "num. 六",
+    "example": "There are six apples in the basket on the table.",
+    "exampleZh": "桌子上的篮子里有六个苹果。",
     "variants": [
       {
         "word": "sixth",
         "phonetic": "/sɪksθ/",
+        "phoneticUs": "/sɪksθ/",
         "zh": "num. 第六"
       }
     ]
@@ -12280,16 +16509,22 @@ window.ZK_WORDS = [
     "group": 28,
     "word": "soldier",
     "note": "",
-    "phonetic": "/ˈsəʊldʒə(r)/",
-    "zh": "n. 士兵, 战士"
+    "phonetic": "/ˈsəuldʒə(r)/",
+    "phoneticUs": "/ˈsoldʒɚ/",
+    "zh": "n. 士兵, 战士",
+    "example": "The brave soldier helped the people during the flood.",
+    "exampleZh": "那位勇敢的士兵在洪水期间帮助了民众。"
   },
   {
     "id": 1327,
     "group": 28,
     "word": "rather",
     "note": "",
-    "phonetic": "/ˈrɑːðə; (US) ˈræðər/",
-    "zh": "adv. 相当, 宁可"
+    "phonetic": "/ˈrɑːðə(r)/",
+    "phoneticUs": "/ˈræðɚ/",
+    "zh": "adv. 相当, 宁可, 宁愿",
+    "example": "I would rather stay at home than go out today.",
+    "exampleZh": "我今天宁愿待在家里也不愿出门。"
   },
   {
     "id": 1328,
@@ -12297,7 +16532,10 @@ window.ZK_WORDS = [
     "word": "mainland",
     "note": "",
     "phonetic": "/ˈmeɪnlənd/",
-    "zh": "n. 大陆"
+    "phoneticUs": "/ˈmeɪnlænd/",
+    "zh": "n. 大陆, 本土",
+    "example": "A long bridge connects the island to the mainland.",
+    "exampleZh": "一座长桥把这座岛屿和大陆连接起来。"
   },
   {
     "id": 1329,
@@ -12305,7 +16543,10 @@ window.ZK_WORDS = [
     "word": "cushion",
     "note": "",
     "phonetic": "/ˈkʊʃ(ə)n/",
-    "zh": "n. 垫子"
+    "phoneticUs": "/ˈkʊʃən/",
+    "zh": "n. 垫子, 软垫, 靠垫",
+    "example": "She put a soft cushion behind her back on the sofa.",
+    "exampleZh": "她在沙发上把一个软靠垫放在了背后面。"
   },
   {
     "id": 1330,
@@ -12313,23 +16554,32 @@ window.ZK_WORDS = [
     "word": "rush",
     "note": "",
     "phonetic": "/rʌʃ/",
-    "zh": "vi. 冲, 奔跑"
+    "phoneticUs": "/rʌʃ/",
+    "zh": "v. 冲, 奔跑, 仓促行事; n. 冲, 匆忙",
+    "example": "Do not rush across the street when the light is red.",
+    "exampleZh": "红灯时不要冲过马路。"
   },
   {
     "id": 1331,
     "group": 28,
     "word": "mooncake",
     "note": "",
-    "phonetic": "/muːnkeɪk/",
-    "zh": "n. 月饼"
+    "phonetic": "/ˈmuːnkeɪk/",
+    "phoneticUs": "/ˈmuːnkeɪk/",
+    "zh": "n. 月饼",
+    "example": "Chinese families eat sweet mooncakes on the Mid-Autumn Festival.",
+    "exampleZh": "中国家庭在中秋节吃甜月饼。"
   },
   {
     "id": 1332,
     "group": 28,
     "word": "banana",
     "note": "",
-    "phonetic": "/bəˈnɑːnə; (US) bəˈnænə/",
-    "zh": "n. 香蕉"
+    "phonetic": "/bəˈnɑːnə/",
+    "phoneticUs": "/bəˈnænə/",
+    "zh": "n. 香蕉",
+    "example": "Monkeys like eating yellow bananas very much.",
+    "exampleZh": "猴子非常喜欢吃黄色的香蕉。"
   },
   {
     "id": 1333,
@@ -12337,7 +16587,10 @@ window.ZK_WORDS = [
     "word": "beyond",
     "note": "",
     "phonetic": "/bɪˈjɒnd/",
-    "zh": "prep. 超过, 越过, 那一边, 在较远的一边; adv. 在远处, 在更远处; n. 远处"
+    "phoneticUs": "/bɪˈjɑnd/",
+    "zh": "prep. 超过, 超出, 在…的那边",
+    "example": "The beauty of the sunset was beyond words.",
+    "exampleZh": "日落的美景难以用语言形容。"
   },
   {
     "id": 1334,
@@ -12345,15 +16598,21 @@ window.ZK_WORDS = [
     "word": "someone",
     "note": "",
     "phonetic": "/ˈsʌmwʌn/",
-    "zh": "pron. 某一个人"
+    "phoneticUs": "/ˈsʌmwʌn/",
+    "zh": "pron. 某人, 有人",
+    "example": "Someone is knocking at the front door right now.",
+    "exampleZh": "现在有人正在敲前门。"
   },
   {
     "id": 1335,
     "group": 28,
     "word": "novel",
     "note": "",
-    "phonetic": "/ˈnɔv(ə)l/",
-    "zh": "n. （长篇）小说"
+    "phonetic": "/ˈnɒv(ə)l/",
+    "phoneticUs": "/ˈnɑːvəl/",
+    "zh": "n. 长篇小说, 小说",
+    "example": "I spent the whole weekend reading an interesting novel.",
+    "exampleZh": "我花了整个周末读一本有趣的小说。"
   },
   {
     "id": 1336,
@@ -12361,7 +16620,10 @@ window.ZK_WORDS = [
     "word": "deaf",
     "note": "",
     "phonetic": "/def/",
-    "zh": "adj. 聋的"
+    "phoneticUs": "/dɛf/",
+    "zh": "adj. 聋的",
+    "example": "The deaf girl learned to communicate using sign language.",
+    "exampleZh": "那个失聪的女孩学会了用手语交流。"
   },
   {
     "id": 1337,
@@ -12369,16 +16631,21 @@ window.ZK_WORDS = [
     "word": "friend",
     "note": "",
     "phonetic": "/frend/",
-    "zh": "n. 朋友",
+    "phoneticUs": "/frɛnd/",
+    "zh": "n. 朋友, 友人",
+    "example": "Lucy is my best friend and we share everything.",
+    "exampleZh": "露西是我最好的朋友，我们什么都分享。",
     "variants": [
       {
         "word": "friendly",
-        "phonetic": "/ˈfrendlɪ/",
-        "zh": "adj. 友好的"
+        "phonetic": "/ˈfren(d)lɪ/",
+        "phoneticUs": "/ˈfrɛndli/",
+        "zh": "adj. 友好的, 亲切的"
       },
       {
         "word": "friendship",
         "phonetic": "/ˈfrendʃɪp/",
+        "phoneticUs": "/ˈfrɛndʃɪp/",
         "zh": "n. 友谊, 友情"
       }
     ]
@@ -12389,12 +16656,16 @@ window.ZK_WORDS = [
     "word": "fame",
     "note": "",
     "phonetic": "/feɪm/",
+    "phoneticUs": "/feɪm/",
     "zh": "n. 名声, 名望, 名誉",
+    "example": "The young singer won great fame after the show.",
+    "exampleZh": "那位年轻歌手在演出后赢得了很大的名声。",
     "variants": [
       {
         "word": "famous",
         "phonetic": "/ˈfeɪməs/",
-        "zh": "adj. 著名的"
+        "phoneticUs": "/ˈfeməs/",
+        "zh": "adj. 著名的, 出名的"
       }
     ]
   },
@@ -12404,15 +16675,21 @@ window.ZK_WORDS = [
     "word": "round",
     "note": "",
     "phonetic": "/raund/",
-    "zh": "adv. 转过来; prep. 环绕一周, 围着; adj. 圆的, 球形的"
+    "phoneticUs": "/raʊnd/",
+    "zh": "adj. 圆的, 球形的; prep. 围绕, 环绕; adv. 周围, 转过来",
+    "example": "The moon looks big and round tonight.",
+    "exampleZh": "今晚的月亮看起来又大又圆。"
   },
   {
     "id": 1340,
     "group": 28,
     "word": "porridge",
     "note": "",
-    "phonetic": "/ˈpɔrɪdʒ; (US) ˈpɔːrɪdʒ/",
-    "zh": "n. 稀饭, 粥"
+    "phonetic": "/ˈpɒrɪdʒ/",
+    "phoneticUs": "/ˈpɔrɪdʒ/",
+    "zh": "n. 粥, 稀饭",
+    "example": "I often have warm porridge and eggs for breakfast.",
+    "exampleZh": "我早饭经常喝热粥和吃鸡蛋。"
   },
   {
     "id": 1341,
@@ -12420,7 +16697,10 @@ window.ZK_WORDS = [
     "word": "kite",
     "note": "",
     "phonetic": "/kaɪt/",
-    "zh": "n. 风筝"
+    "phoneticUs": "/kaɪt/",
+    "zh": "n. 风筝",
+    "example": "Children love flying kites in the park in spring.",
+    "exampleZh": "孩子们喜欢春天在公园里放风筝。"
   },
   {
     "id": 1342,
@@ -12428,7 +16708,10 @@ window.ZK_WORDS = [
     "word": "channel",
     "note": "",
     "phonetic": "/ˈtʃæn(ə)l/",
-    "zh": "n. 频道, 通道, 水渠"
+    "phoneticUs": "/ˈtʃænəl/",
+    "zh": "n. 频道, 通道, 水渠",
+    "example": "Which TV channel is showing the football match tonight?",
+    "exampleZh": "今晚哪个电视频道播足球比赛？"
   },
   {
     "id": 1343,
@@ -12436,31 +16719,43 @@ window.ZK_WORDS = [
     "word": "palace",
     "note": "",
     "phonetic": "/ˈpælɪs/",
-    "zh": "n. 宫, 宫殿"
+    "phoneticUs": "/ˈpælis/",
+    "zh": "n. 宫殿, 王宫",
+    "example": "We visited the Summer Palace in Beijing last summer.",
+    "exampleZh": "我们去年夏天参观了北京的颐和园。"
   },
   {
     "id": 1344,
     "group": 28,
     "word": "keyboard",
     "note": "",
-    "phonetic": "/kiːbɔːd/",
-    "zh": "n. 键盘"
+    "phonetic": "/ˈkiːbɔːd/",
+    "phoneticUs": "/ˈkiˈbɔrd/",
+    "zh": "n. 键盘",
+    "example": "I need to buy a new keyboard for my computer.",
+    "exampleZh": "我需要为我的电脑买一个新键盘。"
   },
   {
     "id": 1345,
     "group": 28,
     "word": "pretty",
     "note": "",
-    "phonetic": "/ˈprɪtɪ/",
-    "zh": "adj. 漂亮的, 俊俏的"
+    "phonetic": "/ˈprɪti/",
+    "phoneticUs": "/ˈprɪtɪ/",
+    "zh": "adj. 漂亮的, 美丽的; adv. 相当, 很",
+    "example": "She looks very pretty in that blue dress today.",
+    "exampleZh": "她今天穿那条蓝色连衣裙看起来很漂亮。"
   },
   {
     "id": 1346,
     "group": 28,
     "word": "cough",
     "note": "",
-    "phonetic": "/kɔf; (US) kɔːf/",
-    "zh": "n. / vi. 咳嗽"
+    "phonetic": "/kɒf/",
+    "phoneticUs": "/kɔf/",
+    "zh": "n. 咳嗽; v. 咳嗽",
+    "example": "Cover your mouth when you cough in public places.",
+    "exampleZh": "在公共场所咳嗽时要捂住嘴巴。"
   },
   {
     "id": 1347,
@@ -12468,7 +16763,10 @@ window.ZK_WORDS = [
     "word": "universe",
     "note": "",
     "phonetic": "/ˈjuːnɪvɜːs/",
-    "zh": "n. 宇宙"
+    "phoneticUs": "/ˈjuːnɪvɜːrs/",
+    "zh": "n. 宇宙",
+    "example": "Scientists are still exploring the secrets of the universe.",
+    "exampleZh": "科学家们仍在探索宇宙的奥秘。"
   },
   {
     "id": 1348,
@@ -12476,15 +16774,21 @@ window.ZK_WORDS = [
     "word": "up",
     "note": "",
     "phonetic": "/ʌp/",
-    "zh": "adv. 向上, 在上方; prep. 向(高处), 向(在)…上(面)游"
+    "phoneticUs": "/ʌp/",
+    "zh": "adv. 向上, 在上方, 起来; prep. 向上, 沿着",
+    "example": "Stand up and look at the blackboard carefully, please.",
+    "exampleZh": "请站起来仔细看黑板。"
   },
   {
     "id": 1349,
     "group": 28,
     "word": "restaurant",
     "note": "",
-    "phonetic": "/ˈrestərɔnt; (US) ˈrestərənt/",
-    "zh": "n. 饭馆, 饭店"
+    "phonetic": "/ˈrestrɒnt/",
+    "phoneticUs": "/ˈrestərənt/",
+    "zh": "n. 餐馆, 饭店",
+    "example": "We had dinner at a small Italian restaurant yesterday.",
+    "exampleZh": "我们昨天在一家小意大利餐馆吃了晚饭。"
   },
   {
     "id": 1350,
@@ -12492,15 +16796,21 @@ window.ZK_WORDS = [
     "word": "Pacific",
     "note": "",
     "phonetic": "/pəˈsɪfɪk/",
-    "zh": "adj. 太平洋的"
+    "phoneticUs": "/pəˈsɪfɪk/",
+    "zh": "adj. 太平洋的; n. 太平洋",
+    "example": "The Pacific Ocean is the largest ocean on Earth.",
+    "exampleZh": "太平洋是地球上最大的海洋。"
   },
   {
     "id": 1351,
     "group": 28,
     "word": "sugar",
     "note": "",
-    "phonetic": "/ˈʃʊɡə(r)/",
-    "zh": "n. 糖"
+    "phonetic": "/ˈʃugə(r)/",
+    "phoneticUs": "/ˈʃʊgɚ/",
+    "zh": "n. 糖",
+    "example": "Would you like some milk and sugar in your coffee?",
+    "exampleZh": "你的咖啡里要加点牛奶和糖吗？"
   },
   {
     "id": 1352,
@@ -12508,15 +16818,21 @@ window.ZK_WORDS = [
     "word": "front",
     "note": "",
     "phonetic": "/frʌnt/",
-    "zh": "adj. 前面的, 前部的; n. 前面, 前部, 前线"
+    "phoneticUs": "/frʌnt/",
+    "zh": "adj. 前面的, 前部的; n. 前面, 正面",
+    "example": "There is a big tree in front of our classroom.",
+    "exampleZh": "我们教室前面有一棵大树。"
   },
   {
     "id": 1353,
     "group": 28,
     "word": "company",
     "note": "",
-    "phonetic": "/ˈkʌmpənɪ/",
-    "zh": "n. 公司"
+    "phonetic": "/ˈkʌmpəni/",
+    "phoneticUs": "/ˈkʌmpəni/",
+    "zh": "n. 公司, 陪伴, 同伴",
+    "example": "My father works in a large computer company in Beijing.",
+    "exampleZh": "我爸爸在北京一家大型电脑公司工作。"
   },
   {
     "id": 1354,
@@ -12524,7 +16840,10 @@ window.ZK_WORDS = [
     "word": "attract",
     "note": "",
     "phonetic": "/əˈtrækt/",
-    "zh": "v. 吸引, 引起"
+    "phoneticUs": "/əˈtrækt/",
+    "zh": "v. 吸引, 引起",
+    "example": "Bright flowers always attract many bees and butterflies in spring.",
+    "exampleZh": "春天里鲜艳的花朵总是吸引许多蜜蜂和蝴蝶。"
   },
   {
     "id": 1355,
@@ -12532,19 +16851,26 @@ window.ZK_WORDS = [
     "word": "rapid",
     "note": "",
     "phonetic": "/ˈræpɪd/",
-    "zh": "adj. 迅速的, 急促的, 飞快的, 险峻的; n. 急流, 高速交通工具, 高速交通网"
+    "phoneticUs": "/ˈræpɪd/",
+    "zh": "adj. 迅速的, 飞快的",
+    "example": "China has seen rapid development in science and technology.",
+    "exampleZh": "中国在科学技术方面取得了快速发展。"
   },
   {
     "id": 1356,
     "group": 28,
     "word": "Europe",
     "note": "",
-    "phonetic": "/ˈjʊərəp/",
+    "phonetic": "/ˈjuərəp/",
+    "phoneticUs": "/ˈjʊrəp/",
     "zh": "n. 欧洲",
+    "example": "France and Germany are two famous countries in Europe.",
+    "exampleZh": "法国和德国是欧洲两个著名的国家。",
     "variants": [
       {
         "word": "European",
-        "phonetic": "/jʊərəˈpiːən/",
+        "phonetic": "/ˌjuərəˈpiːən/",
+        "phoneticUs": "/ˈjʊrəˈpiən/",
         "zh": "adj. 欧洲的, 欧洲人的; n. 欧洲人"
       }
     ]
@@ -12555,23 +16881,32 @@ window.ZK_WORDS = [
     "word": "Greece",
     "note": "",
     "phonetic": "/ɡriːs/",
-    "zh": "n. 希腊"
+    "phoneticUs": "/ɡriːs/",
+    "zh": "n. 希腊",
+    "example": "The Olympic Games started in ancient Greece long ago.",
+    "exampleZh": "奥运会很久以前起源于古希腊。"
   },
   {
     "id": 1358,
     "group": 28,
     "word": "article",
     "note": "",
-    "phonetic": "/ˈɑːtɪk(ə)l/",
-    "zh": "n. 文章, 物品, 冠词"
+    "phonetic": "/ˈɑːtɪkl/",
+    "phoneticUs": "/ˈɑrtɪkl/",
+    "zh": "n. 文章, 物品, 冠词",
+    "example": "I read an interesting article about space in the newspaper.",
+    "exampleZh": "我在报纸上读了一篇关于太空的有趣文章。"
   },
   {
     "id": 1359,
     "group": 28,
     "word": "museum",
     "note": "",
-    "phonetic": "/mjuːˈzɪəm/",
-    "zh": "n. 博物馆, 博物院"
+    "phonetic": "/mjuˈziːəm/",
+    "phoneticUs": "/mjuˈzɪəm/",
+    "zh": "n. 博物馆",
+    "example": "Our class will visit the history museum this Saturday morning.",
+    "exampleZh": "我们班这周六上午要去参观历史博物馆。"
   },
   {
     "id": 1360,
@@ -12579,7 +16914,10 @@ window.ZK_WORDS = [
     "word": "cup",
     "note": "",
     "phonetic": "/kʌp/",
-    "zh": "n. 茶杯"
+    "phoneticUs": "/kʌp/",
+    "zh": "n. 杯子, 茶杯, 奖杯",
+    "example": "Please pass me a cup of hot tea, Lisa.",
+    "exampleZh": "丽莎，请递给我一杯热茶。"
   },
   {
     "id": 1361,
@@ -12587,15 +16925,21 @@ window.ZK_WORDS = [
     "word": "right",
     "note": "",
     "phonetic": "/raɪt/",
-    "zh": "n. 权利; adj. 对, 正确的; adv. 正确地, 恰恰, 完全地; adj. 右, 右边的"
+    "phoneticUs": "/raɪt/",
+    "zh": "adj. 正确的, 右边的, 合适的; adv. 正确地, 恰恰, 向右; n. 右边, 权利",
+    "example": "Your answer to the third question is completely right.",
+    "exampleZh": "你对第三题的回答完全正确。"
   },
   {
     "id": 1362,
     "group": 29,
     "word": "Olympic Games",
     "note": "",
-    "phonetic": "/əʊˈlɪmpɪk ɡeɪms/",
-    "zh": "n. 奥运会"
+    "phonetic": "/əʊˈlɪmpɪk ɡeɪmz/",
+    "phoneticUs": "/əˈlɪmpɪk ɡeɪmz/",
+    "zh": "n. 奥运会, 奥林匹克运动会",
+    "example": "Athletes from many countries take part in the Olympic Games.",
+    "exampleZh": "来自许多国家的运动员参加奥运会。"
   },
   {
     "id": 1363,
@@ -12603,7 +16947,10 @@ window.ZK_WORDS = [
     "word": "aircraft",
     "note": "",
     "phonetic": "/ˈeəkrɑːft/",
-    "zh": "n. 飞机 (单复数同)"
+    "phoneticUs": "/ˈerkræft/",
+    "zh": "n. 飞机, 飞行器",
+    "example": "The modern aircraft can carry more than three hundred passengers.",
+    "exampleZh": "这架现代飞机可以搭载三百多名乘客。"
   },
   {
     "id": 1364,
@@ -12611,7 +16958,10 @@ window.ZK_WORDS = [
     "word": "press",
     "note": "",
     "phonetic": "/pres/",
-    "zh": "vt. 压, 按; n. 新闻界, 出版社"
+    "phoneticUs": "/prɛs/",
+    "zh": "v. 压, 按, 催促; n. 新闻界, 出版社",
+    "example": "Press this green button to turn on the washing machine.",
+    "exampleZh": "按这个绿色按钮就能打开洗衣机。"
   },
   {
     "id": 1365,
@@ -12619,7 +16969,10 @@ window.ZK_WORDS = [
     "word": "neck",
     "note": "",
     "phonetic": "/nek/",
-    "zh": "n. 颈, 脖子"
+    "phoneticUs": "/nɛk/",
+    "zh": "n. 脖子, 颈",
+    "example": "A giraffe has a very long neck to reach leaves.",
+    "exampleZh": "长颈鹿有很长的脖子来够树叶。"
   },
   {
     "id": 1366,
@@ -12627,7 +16980,10 @@ window.ZK_WORDS = [
     "word": "handwriting",
     "note": "",
     "phonetic": "/ˈhændraɪtɪŋ/",
-    "zh": "n. 书法"
+    "phoneticUs": "/ˈhændraɪtɪŋ/",
+    "zh": "n. 书写, 笔迹, 书法",
+    "example": "Your English handwriting is very neat and easy to read.",
+    "exampleZh": "你的英文书写非常工整，很容易看清。"
   },
   {
     "id": 1367,
@@ -12635,7 +16991,10 @@ window.ZK_WORDS = [
     "word": "race",
     "note": "",
     "phonetic": "/reɪs/",
-    "zh": "n. 种族, 民族; v. （速度）竞赛, 比赛; n. 赛跑, 竞赛"
+    "phoneticUs": "/res/",
+    "zh": "n. 赛跑, 比赛, 种族; v. 赛跑, 竞赛",
+    "example": "Tom ran fast and won first place in the race.",
+    "exampleZh": "汤姆跑得很快，在赛跑中得了第一名。"
   },
   {
     "id": 1368,
@@ -12643,31 +17002,43 @@ window.ZK_WORDS = [
     "word": "attend",
     "note": "",
     "phonetic": "/əˈtend/",
-    "zh": "v. 看护, 照料, 服侍, 出席, 参加"
+    "phoneticUs": "/əˈtend/",
+    "zh": "v. 出席, 参加, 照料",
+    "example": "All students must attend the school meeting on Friday afternoon.",
+    "exampleZh": "所有学生都必须参加周五下午的校会。"
   },
   {
     "id": 1369,
     "group": 29,
     "word": "chocolate",
     "note": "",
-    "phonetic": "/ˈtʃɔklit/",
-    "zh": "n. 巧克力"
+    "phonetic": "/ˈtʃɒklət/",
+    "phoneticUs": "/ˈtʃɑkələt/",
+    "zh": "n. 巧克力",
+    "example": "Eating too much chocolate is bad for your teeth.",
+    "exampleZh": "吃太多巧克力对你的牙齿不好。"
   },
   {
     "id": 1370,
     "group": 29,
     "word": "twenty-one",
     "note": "",
-    "phonetic": "/ˈtwentɪ- wʌn/",
-    "zh": "num. 二十一"
+    "phonetic": "/ˌtwenti ˈwʌn/",
+    "phoneticUs": "/ˌtwenti ˈwʌn/",
+    "zh": "num. 二十一",
+    "example": "My elder brother will turn twenty-one years old next month.",
+    "exampleZh": "我哥哥下个月就满二十一岁了。"
   },
   {
     "id": 1371,
     "group": 29,
     "word": "order",
     "note": "",
-    "phonetic": "/ˈɔːdə(r)/",
-    "zh": "vt. 定购, 定货, 点菜n. 顺序"
+    "phonetic": "/ˈɔːdə/",
+    "phoneticUs": "/ˈɔrdɚ/",
+    "zh": "v. 点菜, 订购, 命令; n. 顺序, 命令, 订单",
+    "example": "Waiter, we are ready to order our dinner now.",
+    "exampleZh": "服务员，我们现在可以点晚餐了。"
   },
   {
     "id": 1372,
@@ -12675,7 +17046,10 @@ window.ZK_WORDS = [
     "word": "indeed",
     "note": "",
     "phonetic": "/ɪnˈdiːd/",
-    "zh": "adj. 确实, 实在"
+    "phoneticUs": "/ɪnˈdiːd/",
+    "zh": "adv. 确实, 实在, 真正地",
+    "example": "Thank you very much; you have been helpful indeed.",
+    "exampleZh": "非常感谢你，你确实帮了大忙。"
   },
   {
     "id": 1373,
@@ -12683,7 +17057,10 @@ window.ZK_WORDS = [
     "word": "textbook",
     "note": "",
     "phonetic": "/ˈtekstbʊk/",
-    "zh": "n. 课本, 教科书"
+    "phoneticUs": "/ˈtekstbʊk/",
+    "zh": "n. 课本, 教科书",
+    "example": "Please open your English textbook to page twenty-four.",
+    "exampleZh": "请把你们的英语课本翻到第24页。"
   },
   {
     "id": 1374,
@@ -12691,7 +17068,10 @@ window.ZK_WORDS = [
     "word": "cake",
     "note": "",
     "phonetic": "/keɪk/",
-    "zh": "n. 蛋糕, 糕点, 饼"
+    "phoneticUs": "/kek/",
+    "zh": "n. 蛋糕, 糕点",
+    "example": "My mother made a big birthday cake for me.",
+    "exampleZh": "我妈妈为我做了一个大生日蛋糕。"
   },
   {
     "id": 1375,
@@ -12699,7 +17079,10 @@ window.ZK_WORDS = [
     "word": "iron",
     "note": "",
     "phonetic": "/ˈaɪən/",
-    "zh": "n. 熨斗, 烙铁, 坚强; v. 熨, 用铁铸成; adj. 铁的, 残酷的, 刚强的"
+    "phoneticUs": "/ˈaɪɚn/",
+    "zh": "n. 铁, 熨斗; v. 熨, 烫平; adj. 铁的, 坚强的",
+    "example": "This heavy gate is made of strong black iron.",
+    "exampleZh": "这扇沉重的大门是用坚固的黑铁制成的。"
   },
   {
     "id": 1376,
@@ -12707,7 +17090,10 @@ window.ZK_WORDS = [
     "word": "tomb",
     "note": "",
     "phonetic": "/tuːm/",
-    "zh": "n. 坟墓"
+    "phoneticUs": "/tuːm/",
+    "zh": "n. 坟墓, 陵墓",
+    "example": "We visited the ancient emperor's tomb during our trip.",
+    "exampleZh": "我们在旅行期间参观了那位古代皇帝的陵墓。"
   },
   {
     "id": 1377,
@@ -12715,15 +17101,21 @@ window.ZK_WORDS = [
     "word": "husband",
     "note": "",
     "phonetic": "/ˈhʌzbənd/",
-    "zh": "n. 丈夫"
+    "phoneticUs": "/ˈhʌzbənd/",
+    "zh": "n. 丈夫",
+    "example": "Her husband is a doctor at the city hospital.",
+    "exampleZh": "她的丈夫是市立医院的一名医生。"
   },
   {
     "id": 1378,
     "group": 29,
     "word": "headmistress",
     "note": "",
-    "phonetic": "/ˈhedˈmistrɪs/",
-    "zh": "n. 女校长"
+    "phonetic": "/ˌhedˈmɪstrəs/",
+    "phoneticUs": "/ˌhedˈmɪstrəs/",
+    "zh": "n. 女校长",
+    "example": "Our headmistress gave an inspiring speech at the opening ceremony.",
+    "exampleZh": "我们的女校长在开学典礼上发表了鼓舞人心的讲话。"
   },
   {
     "id": 1379,
@@ -12731,7 +17123,10 @@ window.ZK_WORDS = [
     "word": "lake",
     "note": "",
     "phonetic": "/leɪk/",
-    "zh": "n. 湖"
+    "phoneticUs": "/lek/",
+    "zh": "n. 湖, 湖泊",
+    "example": "Many people enjoy boating on the West Lake in spring.",
+    "exampleZh": "春天很多人喜欢在西湖上划船。"
   },
   {
     "id": 1380,
@@ -12739,23 +17134,32 @@ window.ZK_WORDS = [
     "word": "come",
     "note": "came, come",
     "phonetic": "/kʌm/",
-    "zh": "vi. 来, 来到"
+    "phoneticUs": "/kʌm/",
+    "zh": "v. 来, 来到, 达到",
+    "example": "Will you come to my birthday party this Sunday?",
+    "exampleZh": "这周日你会来参加我的生日派对吗？"
   },
   {
     "id": 1381,
     "group": 29,
     "word": "July",
     "note": "",
-    "phonetic": "/dʒʊˈlaɪ/",
-    "zh": "n. 7月"
+    "phonetic": "/dʒuˈlaɪ/",
+    "phoneticUs": "/dʒʊˈlaɪ/",
+    "zh": "n. 七月",
+    "example": "Our summer holiday usually begins in early July every year.",
+    "exampleZh": "我们每年的暑假通常在七月初开始。"
   },
   {
     "id": 1382,
     "group": 29,
     "word": "people",
     "note": "",
-    "phonetic": "/ˈpiːp(ə)l/",
-    "zh": "n. 人, 人们, 人民"
+    "phonetic": "/ˈpiːpl/",
+    "phoneticUs": "/ˈpipl/",
+    "zh": "n. 人, 人们, 人民, 民族",
+    "example": "There are many friendly people living in this quiet town.",
+    "exampleZh": "这个安静的小镇上住着许多友好的人。"
   },
   {
     "id": 1383,
@@ -12763,23 +17167,32 @@ window.ZK_WORDS = [
     "word": "flood",
     "note": "",
     "phonetic": "/flʌd/",
-    "zh": "n. 洪水; vt. 淹没, 使泛滥"
+    "phoneticUs": "/flʌd/",
+    "zh": "n. 洪水, 水灾; v. 淹没, 泛滥",
+    "example": "Heavy rain caused a serious flood in the small village.",
+    "exampleZh": "大雨在那个小村庄引发了严重的洪水。"
   },
   {
     "id": 1384,
     "group": 29,
     "word": "pencil-box",
     "note": "",
-    "phonetic": "/ˈpens(ə)l -bɔks/",
-    "zh": "n. 铅笔盒"
+    "phonetic": "/ˈpensl bɒks/",
+    "phoneticUs": "/ˈpensl bɑːks/",
+    "zh": "n. 铅笔盒, 文具盒",
+    "example": "Put your pens and erasers into your pencil-box after class.",
+    "exampleZh": "下课后把你的钢笔和橡皮放进铅笔盒里。"
   },
   {
     "id": 1385,
     "group": 29,
     "word": "kilo",
     "note": "",
-    "phonetic": "/ˈkiːləʊ/",
-    "zh": "n. 千克, 千米"
+    "phonetic": "/ˈkiːləu/",
+    "phoneticUs": "/ˈkilo/",
+    "zh": "n. 千克, 公斤",
+    "example": "I bought a kilo of fresh apples at the market.",
+    "exampleZh": "我在市场上买了一公斤新鲜苹果。"
   },
   {
     "id": 1386,
@@ -12787,17 +17200,22 @@ window.ZK_WORDS = [
     "word": "it",
     "note": "",
     "phonetic": "/ɪt/",
+    "phoneticUs": "/ɪt/",
     "zh": "pron. 它",
+    "example": "Look at that cute cat; it is sleeping peacefully.",
+    "exampleZh": "看那只可爱的猫，它正安详地睡着呢。",
     "variants": [
       {
         "word": "its",
         "phonetic": "/ɪts/",
+        "phoneticUs": "/ɪts/",
         "zh": "pron. 它的"
       },
       {
         "word": "itself",
         "phonetic": "/ɪtˈself/",
-        "zh": "pron. 它自己"
+        "phoneticUs": "/ɪtˈsɛlf/",
+        "zh": "pron. 它自己, 它本身"
       }
     ]
   },
@@ -12807,23 +17225,32 @@ window.ZK_WORDS = [
     "word": "private",
     "note": "",
     "phonetic": "/ˈpraɪvət/",
-    "zh": "adj. 私人的, 私有的, 私下的; n. 列兵, 二等兵"
+    "phoneticUs": "/ˈpraɪvɪt/",
+    "zh": "adj. 私人的, 私立的, 私下的",
+    "example": "Please respect others and do not read their private letters.",
+    "exampleZh": "请尊重他人，不要偷看别人的私人信件。"
   },
   {
     "id": 1388,
     "group": 29,
     "word": "sister",
     "note": "",
-    "phonetic": "/ˈsistə(r)/",
-    "zh": "n. 姐, 妹"
+    "phonetic": "/ˈsɪstə(r)/",
+    "phoneticUs": "/ˈsɪstɚ/",
+    "zh": "n. 姐, 妹",
+    "example": "My younger sister likes drawing pictures in her free time.",
+    "exampleZh": "我妹妹喜欢在空闲时间画画。"
   },
   {
     "id": 1389,
     "group": 29,
     "word": "problem",
     "note": "",
-    "phonetic": "/ˈprɔbləm/",
-    "zh": "n. 问题, 难题"
+    "phonetic": "/ˈprɒbləm/",
+    "phoneticUs": "/ˈprɑbləm/",
+    "zh": "n. 问题, 难题",
+    "example": "Can you help me solve this difficult math problem?",
+    "exampleZh": "你能帮我解决这道数学难题吗？"
   },
   {
     "id": 1390,
@@ -12831,7 +17258,10 @@ window.ZK_WORDS = [
     "word": "countryside",
     "note": "",
     "phonetic": "/ˈkʌntrɪsaɪd/",
-    "zh": "n. 乡下, 农村"
+    "phoneticUs": "/ˈkʌntrɪsaɪd/",
+    "zh": "n. 乡下, 农村",
+    "example": "My grandparents live a peaceful life in the countryside.",
+    "exampleZh": "我的祖父母在乡下过着宁静的生活。"
   },
   {
     "id": 1391,
@@ -12839,7 +17269,10 @@ window.ZK_WORDS = [
     "word": "happen",
     "note": "",
     "phonetic": "/ˈhæpən/",
-    "zh": "vi. （偶然）发生, 碰巧"
+    "phoneticUs": "/ˈhæpən/",
+    "zh": "v. 发生, 碰巧",
+    "example": "An unexpected accident happened on the main road this morning.",
+    "exampleZh": "今天早上主干道上发生了一起意外事故。"
   },
   {
     "id": 1392,
@@ -12847,7 +17280,10 @@ window.ZK_WORDS = [
     "word": "programme",
     "note": "美式 program",
     "phonetic": "/ˈprəʊɡræm/",
-    "zh": "n. 节目, 项目"
+    "phoneticUs": "/ˈproʊɡræm/",
+    "zh": "n. 节目, 计划, 项目",
+    "example": "What is your favorite TV programme on Friday nights?",
+    "exampleZh": "你周五晚上最喜欢的电视节目是什么？"
   },
   {
     "id": 1393,
@@ -12855,15 +17291,21 @@ window.ZK_WORDS = [
     "word": "kill",
     "note": "",
     "phonetic": "/kɪl/",
-    "zh": "v. 杀死, 弄死"
+    "phoneticUs": "/kɪl/",
+    "zh": "v. 杀死, 杀害, 消磨",
+    "example": "Plastic waste in the sea can kill many sea animals.",
+    "exampleZh": "海洋里的塑料垃圾会杀死许多海洋动物。"
   },
   {
     "id": 1394,
     "group": 29,
     "word": "translate",
     "note": "",
-    "phonetic": "/trænsˈleɪt/",
-    "zh": "vt. 翻译"
+    "phonetic": "/ˈtrænsleɪt/",
+    "phoneticUs": "/trænsˈlet/",
+    "zh": "v. 翻译",
+    "example": "Can you translate this Chinese poem into simple English?",
+    "exampleZh": "你能把这首中国诗翻译成简单的英文吗？"
   },
   {
     "id": 1395,
@@ -12871,7 +17313,10 @@ window.ZK_WORDS = [
     "word": "toothpaste",
     "note": "",
     "phonetic": "/ˈtuːθpeɪst/",
-    "zh": "n. 牙膏"
+    "phoneticUs": "/ˈtuθpest/",
+    "zh": "n. 牙膏",
+    "example": "We ran out of toothpaste, so we need to buy some.",
+    "exampleZh": "我们的牙膏用完了，所以需要买一些。"
   },
   {
     "id": 1396,
@@ -12879,15 +17324,21 @@ window.ZK_WORDS = [
     "word": "no",
     "note": "",
     "phonetic": "/nəʊ/",
-    "zh": "adv. 不, 不是; adj. 没有, 无, 不"
+    "phoneticUs": "/no/",
+    "zh": "adv. 不, 不是; adj. 没有, 无",
+    "example": "There is no milk left in the fridge right now.",
+    "exampleZh": "现在冰箱里没有牛奶了。"
   },
   {
     "id": 1397,
     "group": 29,
     "word": "sixty",
     "note": "",
-    "phonetic": "/ˈsɪkstɪ/",
-    "zh": "num. 六十"
+    "phonetic": "/ˈsɪksti/",
+    "phoneticUs": "/ˈsɪksti/",
+    "zh": "num. 六十",
+    "example": "There are sixty minutes in one hour and sixty seconds in one minute.",
+    "exampleZh": "一小时有六十分钟，一分钟有六十秒。"
   },
   {
     "id": 1398,
@@ -12895,7 +17346,10 @@ window.ZK_WORDS = [
     "word": "hill",
     "note": "",
     "phonetic": "/hɪl/",
-    "zh": "n. 小山, 丘陵, 土堆, 斜坡"
+    "phoneticUs": "/hɪl/",
+    "zh": "n. 小山, 丘陵, 斜坡",
+    "example": "We climbed up the green hill behind our school yesterday.",
+    "exampleZh": "我们昨天爬上了学校后面的那座青山。"
   },
   {
     "id": 1399,
@@ -12903,7 +17357,10 @@ window.ZK_WORDS = [
     "word": "later",
     "note": "",
     "phonetic": "/ˈleɪtə(r)/",
-    "zh": "adj. 晚些的, 迟些的"
+    "phoneticUs": "/ˈletɚ/",
+    "zh": "adv. 后来, 过一会儿; adj. 后来的, 晚些的",
+    "example": "I am busy now, so I will call you later.",
+    "exampleZh": "我现在很忙，所以过一会儿再给你打电话。"
   },
   {
     "id": 1400,
@@ -12911,7 +17368,10 @@ window.ZK_WORDS = [
     "word": "sheet",
     "note": "",
     "phonetic": "/ʃiːt/",
-    "zh": "n. 成幅的薄片, 薄板"
+    "phoneticUs": "/ʃiːt/",
+    "zh": "n. 床单, 一张, 薄片",
+    "example": "Please write your name clearly on this sheet of paper.",
+    "exampleZh": "请在这张纸上清楚地写下你的名字。"
   },
   {
     "id": 1401,
@@ -12919,7 +17379,10 @@ window.ZK_WORDS = [
     "word": "loudspeaker",
     "note": "",
     "phonetic": "/laʊdˈspiːkə(r)/",
-    "zh": "n. 扬声器, 喇叭"
+    "phoneticUs": "/ˌlaʊdˈspiːkər/",
+    "zh": "n. 扬声器, 喇叭",
+    "example": "The announcement came clearly through the loudspeaker at the station.",
+    "exampleZh": "通知通过车站的扬声器清晰地传了出来。"
   },
   {
     "id": 1402,
@@ -12927,15 +17390,21 @@ window.ZK_WORDS = [
     "word": "knee",
     "note": "",
     "phonetic": "/niː/",
-    "zh": "n. 膝盖"
+    "phoneticUs": "/ni/",
+    "zh": "n. 膝盖, 膝",
+    "example": "Jack fell off his bike and hurt his left knee.",
+    "exampleZh": "杰克从自行车上摔下来，伤到了左膝盖。"
   },
   {
     "id": 1403,
     "group": 29,
     "word": "nineteen",
     "note": "",
-    "phonetic": "/naɪnˈtiːn/",
-    "zh": "num. 十九"
+    "phonetic": "/ˌnaɪnˈtiːn/",
+    "phoneticUs": "/,naɪnˈtin/",
+    "zh": "num. 十九",
+    "example": "My cousin is nineteen years old and studies at university.",
+    "exampleZh": "我表哥十九岁了，正在上大学。"
   },
   {
     "id": 1404,
@@ -12943,11 +17412,15 @@ window.ZK_WORDS = [
     "word": "turn",
     "note": "",
     "phonetic": "/tɜːn/",
-    "zh": "v. 旋转, 翻转, 转变, 转弯; n. 轮流, 顺序",
+    "phoneticUs": "/tɝn/",
+    "zh": "v. 转弯, 转动, 变成; n. 轮流, 顺序",
+    "example": "Turn left at the second traffic light and go straight.",
+    "exampleZh": "在第二个红绿灯处左转然后直走。",
     "variants": [
       {
         "word": "turning",
         "phonetic": "/ˈtɜːnɪŋ/",
+        "phoneticUs": "/ˈtɜːrnɪŋ/",
         "zh": "n. 拐弯处, 拐角处"
       }
     ]
@@ -12958,7 +17431,10 @@ window.ZK_WORDS = [
     "word": "back",
     "note": "",
     "phonetic": "/bæk/",
-    "zh": "adv. 回（原处）, 向后; adj. 后面的; n. 背后, 后部, 背"
+    "phoneticUs": "/bæk/",
+    "zh": "adv. 回原处, 向后; n. 背部, 后面; adj. 后面的",
+    "example": "I will come back home before seven o'clock this evening.",
+    "exampleZh": "我今晚七点前会回到家。"
   },
   {
     "id": 1406,
@@ -12966,15 +17442,21 @@ window.ZK_WORDS = [
     "word": "whose",
     "note": "",
     "phonetic": "/huːz/",
-    "zh": "pron. 谁的"
+    "phoneticUs": "/huz/",
+    "zh": "pron. 谁的",
+    "example": "Whose schoolbag is lying on the desk over there?",
+    "exampleZh": "那边桌子上放着的是谁的书包？"
   },
   {
     "id": 1407,
     "group": 29,
     "word": "grandma",
     "note": "= grandmother",
-    "phonetic": "/ˈɡrænmɑː, ˈɡrændmʌðə(r)/",
-    "zh": "n. 奶奶, 外婆"
+    "phonetic": "/ˈɡrænmɑː/",
+    "phoneticUs": "/ˈɡrænmɑː/",
+    "zh": "n. 奶奶, 外婆",
+    "example": "My grandma tells me interesting stories every weekend.",
+    "exampleZh": "我奶奶每个周末都给我讲有趣的故事。"
   },
   {
     "id": 1408,
@@ -12982,7 +17464,10 @@ window.ZK_WORDS = [
     "word": "page",
     "note": "",
     "phonetic": "/peɪdʒ/",
-    "zh": "n. 页, 页码"
+    "phoneticUs": "/peɪdʒ/",
+    "zh": "n. 页, 页码",
+    "example": "Look at the picture at the top of page ten.",
+    "exampleZh": "看第十页顶部的那张图片。"
   },
   {
     "id": 1409,
@@ -12990,7 +17475,10 @@ window.ZK_WORDS = [
     "word": "increase",
     "note": "",
     "phonetic": "/ɪnˈkriːs/",
-    "zh": "v. / n. 增加, 繁殖"
+    "phoneticUs": "/ˈɪnkris/",
+    "zh": "v. 增加, 增长; n. 增加, 增长",
+    "example": "The population of this city continues to increase every year.",
+    "exampleZh": "这座城市的人口每年都在持续增长。"
   },
   {
     "id": 1410,
@@ -12998,15 +17486,21 @@ window.ZK_WORDS = [
     "word": "inspect",
     "note": "",
     "phonetic": "/ɪnˈspekt/",
-    "zh": "vt. 检查, 检验, 审视"
+    "phoneticUs": "/ɪnˈspekt/",
+    "zh": "v. 检查, 视察, 检验",
+    "example": "The teachers will inspect all the classrooms before the holiday.",
+    "exampleZh": "老师们将在假期前检查所有教室。"
   },
   {
     "id": 1411,
     "group": 30,
     "word": "pour",
     "note": "",
-    "phonetic": "/paʊ(r)/",
-    "zh": "vi. 倾泻, 不断流出"
+    "phonetic": "/pɔː(r)/",
+    "phoneticUs": "/pɔr/",
+    "zh": "v. 倒, 倾泻, 涌出",
+    "example": "Could you pour a glass of warm water for me?",
+    "exampleZh": "你能帮我倒一杯温水吗？"
   },
   {
     "id": 1412,
@@ -13014,7 +17508,10 @@ window.ZK_WORDS = [
     "word": "earthquake",
     "note": "",
     "phonetic": "/ˈɜːθkweɪk/",
-    "zh": "n. 地震"
+    "phoneticUs": "/ˈɝθˈkwek/",
+    "zh": "n. 地震",
+    "example": "Many houses were damaged during the strong earthquake last night.",
+    "exampleZh": "昨晚的强烈地震中许多房屋受损。"
   },
   {
     "id": 1413,
@@ -13022,7 +17519,10 @@ window.ZK_WORDS = [
     "word": "dismiss",
     "note": "",
     "phonetic": "/dɪsˈmɪs/",
-    "zh": "v. 解散, 解雇, 开除, 让离开"
+    "phoneticUs": "/dɪsˈmɪs/",
+    "zh": "v. 解散, 解雇, 开除",
+    "example": "The teacher decided to dismiss the class five minutes early.",
+    "exampleZh": "老师决定提前五分钟下课。"
   },
   {
     "id": 1414,
@@ -13030,7 +17530,10 @@ window.ZK_WORDS = [
     "word": "lunch",
     "note": "",
     "phonetic": "/lʌntʃ/",
-    "zh": "n. 午餐, 午饭"
+    "phoneticUs": "/lʌntʃ/",
+    "zh": "n. 午餐, 午饭",
+    "example": "Students usually have lunch in the school dining hall.",
+    "exampleZh": "学生们通常在学校食堂吃午饭。"
   },
   {
     "id": 1415,
@@ -13038,7 +17541,10 @@ window.ZK_WORDS = [
     "word": "lion",
     "note": "",
     "phonetic": "/ˈlaɪən/",
-    "zh": "n. 狮子"
+    "phoneticUs": "/ˈlaɪən/",
+    "zh": "n. 狮子",
+    "example": "People often call the lion the king of the forest.",
+    "exampleZh": "人们常把狮子称为森林之王。"
   },
   {
     "id": 1416,
@@ -13046,15 +17552,21 @@ window.ZK_WORDS = [
     "word": "boom",
     "note": "",
     "phonetic": "/buːm/",
-    "zh": "n. / v. 繁荣, 轰鸣, 激增"
+    "phoneticUs": "/buːm/",
+    "zh": "n. 繁荣, 激增, 轰鸣; v. 繁荣, 激增, 轰鸣",
+    "example": "The town experienced an economic boom after the railway opened.",
+    "exampleZh": "铁路开通后，这个小镇经历了经济繁荣。"
   },
   {
     "id": 1417,
     "group": 30,
     "word": "shower",
     "note": "",
-    "phonetic": "/ˈʃaʊə(r)/",
-    "zh": "n. 阵雨, 淋浴"
+    "phonetic": "/ˈʃauə(r)/",
+    "phoneticUs": "/ˈʃaʊɚ/",
+    "zh": "n. 淋浴, 阵雨; v. 淋浴",
+    "example": "I always take a warm shower before going to bed.",
+    "exampleZh": "我睡觉前总是洗个热水澡。"
   },
   {
     "id": 1418,
@@ -13062,15 +17574,21 @@ window.ZK_WORDS = [
     "word": "complete",
     "note": "",
     "phonetic": "/kəmˈpliːt/",
-    "zh": "adj. 完整的, 完全的, 彻底的; v. 完成"
+    "phoneticUs": "/kəmˈplit/",
+    "zh": "adj. 完整的, 完全的, 彻底的; v. 完成",
+    "example": "It took him two hours to complete his math homework.",
+    "exampleZh": "他花了两个小时完成数学作业。"
   },
   {
     "id": 1419,
     "group": 30,
     "word": "saleswoman",
     "note": "",
-    "phonetic": "/seɪlzwʊmən/",
-    "zh": "n. 女售货员"
+    "phonetic": "/ˈseɪlzwʊmən/",
+    "phoneticUs": "/ˈseɪlzwʊmən/",
+    "zh": "n. 女售货员, 女店员",
+    "example": "The friendly saleswoman helped me choose a warm winter coat.",
+    "exampleZh": "那位友好的女售货员帮我挑了一件暖和的冬衣。"
   },
   {
     "id": 1420,
@@ -13078,7 +17596,10 @@ window.ZK_WORDS = [
     "word": "victim",
     "note": "",
     "phonetic": "/ˈvɪktɪm/",
-    "zh": "n. 受害者, 牺牲品"
+    "phoneticUs": "/ˈvɪktɪm/",
+    "zh": "n. 受害者, 牺牲品",
+    "example": "The doctor carefully treated the injured earthquake victim.",
+    "exampleZh": "医生仔细地治疗了那位受伤的地震受害者。"
   },
   {
     "id": 1421,
@@ -13086,7 +17607,10 @@ window.ZK_WORDS = [
     "word": "awake",
     "note": "awoke, awoken",
     "phonetic": "/əˈweɪk/",
-    "zh": "v. 唤醒; adj. 醒着的"
+    "phoneticUs": "/əˈwek/",
+    "zh": "adj. 醒着的; v. 醒来, 唤醒",
+    "example": "Drinking coffee at night often keeps me awake for hours.",
+    "exampleZh": "晚上喝咖啡经常让我好几个小时睡不着。"
   },
   {
     "id": 1422,
@@ -13094,39 +17618,54 @@ window.ZK_WORDS = [
     "word": "street",
     "note": "",
     "phonetic": "/striːt/",
-    "zh": "n. 街, 街道"
+    "phoneticUs": "/strit/",
+    "zh": "n. 街道, 马路",
+    "example": "Look both ways before you cross the busy street.",
+    "exampleZh": "穿过繁忙的街道前要向两边看。"
   },
   {
     "id": 1423,
     "group": 30,
     "word": "nowhere",
     "note": "",
-    "phonetic": "/ˈnəʊweə(r); (US) ˈnəʊhweər/",
-    "zh": "adv. 任何地方都不, 无处"
+    "phonetic": "/ˈnəʊweə(r)/",
+    "phoneticUs": "/ˈnoʊwer/",
+    "zh": "adv. 任何地方都不, 无处",
+    "example": "The little dog ran away and was nowhere to be found.",
+    "exampleZh": "这只小狗跑丢了，哪里都找不到。"
   },
   {
     "id": 1424,
     "group": 30,
     "word": "lesson",
     "note": "",
-    "phonetic": "/ˈles(ə)n/",
-    "zh": "n. 课, 功课, 教训"
+    "phonetic": "/ˈlesn/",
+    "phoneticUs": "/ˈlɛsn/",
+    "zh": "n. 课, 功课, 教训",
+    "example": "We have an English lesson every Monday morning at school.",
+    "exampleZh": "我们每周一上午在学校有一节英语课。"
   },
   {
     "id": 1425,
     "group": 30,
     "word": "object",
     "note": "",
-    "phonetic": "/ˈɔbdʒɪkt/",
-    "zh": "n. 物, 物体, 宾语"
+    "phonetic": "/ˈɒbdʒɪkt/",
+    "phoneticUs": "/ˈɑbdʒɛkt/",
+    "zh": "n. 物体, 目标, 宾语; v. 反对, 不赞成",
+    "example": "There is a strange object in the sky over there.",
+    "exampleZh": "那边的天空中有一个奇怪的物体。"
   },
   {
     "id": 1426,
     "group": 30,
     "word": "lot",
     "note": "",
-    "phonetic": "/lɔt/",
-    "zh": "n. 许多, 好些"
+    "phonetic": "/lɒt/",
+    "phoneticUs": "/lɑt/",
+    "zh": "n. 许多, 大量",
+    "example": "She spends a lot of time reading books every day.",
+    "exampleZh": "她每天花很多时间读书。"
   },
   {
     "id": 1427,
@@ -13134,7 +17673,10 @@ window.ZK_WORDS = [
     "word": "leave",
     "note": "left, left",
     "phonetic": "/liːv/",
-    "zh": "v. 离开, 把…留下, 剩下"
+    "phoneticUs": "/liv/",
+    "zh": "v. 离开, 留下, 遗忘, 剩下",
+    "example": "Please remember to turn off the lights before you leave.",
+    "exampleZh": "离开前请记得关灯。"
   },
   {
     "id": 1428,
@@ -13142,7 +17684,10 @@ window.ZK_WORDS = [
     "word": "god",
     "note": "",
     "phonetic": "/ɡɒd/",
-    "zh": "n. 神, （大写首字母时）上帝; vt. 膜拜, 崇拜"
+    "phoneticUs": "/ɡɑd/",
+    "zh": "n. 神, 上帝",
+    "example": "In the old story, a kind god helped the poor farmer.",
+    "exampleZh": "在这个古老的故事里，一位善良的神帮助了贫穷的农夫。"
   },
   {
     "id": 1429,
@@ -13150,23 +17695,32 @@ window.ZK_WORDS = [
     "word": "pick",
     "note": "",
     "phonetic": "/pɪk/",
-    "zh": "v. 拾起, 采集, 挑选"
+    "phoneticUs": "/pɪk/",
+    "zh": "v. 挑选, 采摘, 拾起",
+    "example": "My grandparents often pick fresh apples on their farm in autumn.",
+    "exampleZh": "我的祖父母秋天经常在他们的农场上摘新鲜苹果。"
   },
   {
     "id": 1430,
     "group": 30,
     "word": "concert",
     "note": "",
-    "phonetic": "/ˈkɔnsət/",
-    "zh": "n. 音乐会, 演奏会"
+    "phonetic": "/ˈkɒnsɜːt/",
+    "phoneticUs": "/ˈkɑnsɚt/",
+    "zh": "n. 音乐会, 演奏会",
+    "example": "We are going to a classical music concert tonight.",
+    "exampleZh": "我们今晚要去听一场古典音乐会。"
   },
   {
     "id": 1431,
     "group": 30,
     "word": "crazy",
     "note": "",
-    "phonetic": "/ˈkreɪzɪ/",
-    "zh": "adj. 疯狂的, 狂热的, 着迷的"
+    "phonetic": "/ˈkreɪzi/",
+    "phoneticUs": "/ˈkrezi/",
+    "zh": "adj. 疯狂的, 着迷的, 狂热的",
+    "example": "My little brother is crazy about playing football after school.",
+    "exampleZh": "我弟弟放学后对踢足球非常着迷。"
   },
   {
     "id": 1432,
@@ -13174,7 +17728,10 @@ window.ZK_WORDS = [
     "word": "corner",
     "note": "",
     "phonetic": "/ˈkɔːnə(r)/",
-    "zh": "n. 角, 角落, 拐角"
+    "phoneticUs": "/ˈkɔrnɚ/",
+    "zh": "n. 角, 角落, 拐角",
+    "example": "There is a small bookstore at the corner of the street.",
+    "exampleZh": "街道拐角处有一家小书店。"
   },
   {
     "id": 1433,
@@ -13182,7 +17739,10 @@ window.ZK_WORDS = [
     "word": "team",
     "note": "",
     "phonetic": "/tiːm/",
-    "zh": "n. 队, 组"
+    "phoneticUs": "/tim/",
+    "zh": "n. 队, 组; v. 合作, 结成一队",
+    "example": "Our school basketball team won the big match yesterday.",
+    "exampleZh": "我们学校的篮球队昨天赢得了那场重要比赛。"
   },
   {
     "id": 1434,
@@ -13190,7 +17750,10 @@ window.ZK_WORDS = [
     "word": "chant",
     "note": "",
     "phonetic": "/tʃɑːnt/",
-    "zh": "n. 圣歌, 赞美诗; v. 唱, 诵扬"
+    "phoneticUs": "/tʃænt/",
+    "zh": "n. 歌谣, 圣歌; v. 吟唱, 反复唱",
+    "example": "The students sang a fun English chant together in class.",
+    "exampleZh": "学生们在课堂上一起唱了一首有趣的英文歌谣。"
   },
   {
     "id": 1435,
@@ -13198,7 +17761,10 @@ window.ZK_WORDS = [
     "word": "date",
     "note": "",
     "phonetic": "/deɪt/",
-    "zh": "n. 日期, 约会; n. 枣"
+    "phoneticUs": "/det/",
+    "zh": "n. 日期, 日子, 约会, 枣",
+    "example": "What is the date of our school sports meeting?",
+    "exampleZh": "我们学校运动会是哪天？"
   },
   {
     "id": 1436,
@@ -13206,7 +17772,10 @@ window.ZK_WORDS = [
     "word": "Tuesday",
     "note": "",
     "phonetic": "/ˈtjuːzdeɪ/",
-    "zh": "n. 星期二"
+    "phoneticUs": "/ˈtuzdɪ/",
+    "zh": "n. 星期二",
+    "example": "We have an art class every Tuesday afternoon.",
+    "exampleZh": "我们每周二下午有一节美术课。"
   },
   {
     "id": 1437,
@@ -13214,7 +17783,10 @@ window.ZK_WORDS = [
     "word": "between",
     "note": "",
     "phonetic": "/bɪˈtwiːn/",
-    "zh": "prep. 在（两者）之间, 在…中间"
+    "phoneticUs": "/bəˈtwin/",
+    "zh": "prep. 在…之间, 在…中间",
+    "example": "The library is between the teaching building and the gym.",
+    "exampleZh": "图书馆在教学楼和体育馆之间。"
   },
   {
     "id": 1438,
@@ -13222,7 +17794,10 @@ window.ZK_WORDS = [
     "word": "surface",
     "note": "",
     "phonetic": "/ˈsɜːfɪs/",
-    "zh": "n. 表面, 表层, 外观; adj. 表面的, 肤浅的; v. 浮出水面"
+    "phoneticUs": "/ˈsɝfɪs/",
+    "zh": "n. 表面, 表层, 外观; adj. 表面的; v. 浮出水面",
+    "example": "About seventy percent of the earth's surface is covered with water.",
+    "exampleZh": "地球表面大约百分之七十被水覆盖。"
   },
   {
     "id": 1439,
@@ -13230,15 +17805,21 @@ window.ZK_WORDS = [
     "word": "delicious",
     "note": "",
     "phonetic": "/dɪˈlɪʃəs/",
-    "zh": "adj. 美味的, 可口的"
+    "phoneticUs": "/dɪˈlɪʃəs/",
+    "zh": "adj. 美味的, 可口的",
+    "example": "My mother cooked a very delicious dinner for us tonight.",
+    "exampleZh": "妈妈今晚为我们做了一顿非常美味的晚餐。"
   },
   {
     "id": 1440,
     "group": 30,
     "word": "sofa",
     "note": "",
-    "phonetic": "/səʊfə/",
-    "zh": "n. （长）沙发"
+    "phonetic": "/ˈsəufə/",
+    "phoneticUs": "/ˈsofə/",
+    "zh": "n. 沙发",
+    "example": "Grandpa likes to sit on the soft sofa and read newspapers.",
+    "exampleZh": "爷爷喜欢坐在软沙发上看报纸。"
   },
   {
     "id": 1441,
@@ -13246,7 +17827,10 @@ window.ZK_WORDS = [
     "word": "dish",
     "note": "",
     "phonetic": "/dɪʃ/",
-    "zh": "n. 盘, 碟, 盘装菜, 盘形物"
+    "phoneticUs": "/dɪʃ/",
+    "zh": "n. 盘, 碟, 菜肴",
+    "example": "Beijing Roast Duck is a famous traditional dish in China.",
+    "exampleZh": "北京烤鸭是中国一道著名的传统菜肴。"
   },
   {
     "id": 1442,
@@ -13254,63 +17838,87 @@ window.ZK_WORDS = [
     "word": "rose",
     "note": "",
     "phonetic": "/rəuz/",
-    "zh": "n. 玫瑰花"
+    "phoneticUs": "/roz/",
+    "zh": "n. 玫瑰花, 蔷薇",
+    "example": "He bought a red rose for his mother on Mother's Day.",
+    "exampleZh": "他在母亲节那天给妈妈买了一支红玫瑰。"
   },
   {
     "id": 1443,
     "group": 30,
     "word": "ice-cream",
     "note": "",
-    "phonetic": "/aɪs-kriːm/",
-    "zh": "n. 冰淇淋"
+    "phonetic": "/ˈaɪs kriːm/",
+    "phoneticUs": "/ˈaɪs kriːm/",
+    "zh": "n. 冰淇淋",
+    "example": "Children love eating cold ice-cream on hot summer days.",
+    "exampleZh": "孩子们喜欢在炎热的夏天吃冰凉的冰淇淋。"
   },
   {
     "id": 1444,
     "group": 30,
     "word": "ugly",
     "note": "",
-    "phonetic": "/ˈʌglɪ/",
-    "zh": "adj. 丑陋的, 邪恶的, 令人厌恶的"
+    "phonetic": "/ˈʌgli/",
+    "phoneticUs": "/ˈʌɡli/",
+    "zh": "adj. 丑陋的, 难看的",
+    "example": "The ugly duckling finally turned into a beautiful white swan.",
+    "exampleZh": "那只丑小鸭最终变成了一只美丽的白天鹅。"
   },
   {
     "id": 1445,
     "group": 30,
     "word": "easy",
     "note": "",
-    "phonetic": "/ˈiːzɪ/",
-    "zh": "adj. 容易的, 不费力的"
+    "phonetic": "/ˈiːzi/",
+    "phoneticUs": "/ˈizi/",
+    "zh": "adj. 容易的, 不费力的, 舒适的",
+    "example": "This math problem is very easy for him to solve.",
+    "exampleZh": "这道数学题对他来说很容易解出来。"
   },
   {
     "id": 1446,
     "group": 30,
     "word": "mouse",
     "note": "复数 mice",
-    "phonetic": "/maʊs/",
-    "zh": "n. 鼠, 耗子, （计算机）鼠标"
+    "phonetic": "/maus/",
+    "phoneticUs": "/maʊs/",
+    "zh": "n. 老鼠, 耗子, 鼠标",
+    "example": "There is a small gray mouse hiding behind the door.",
+    "exampleZh": "有一只小灰鼠躲在门后面。"
   },
   {
     "id": 1447,
     "group": 30,
     "word": "gradually",
     "note": "",
-    "phonetic": "/ˈɡrædjʊəlɪ/",
-    "zh": "adv. 逐渐地"
+    "phonetic": "/ˈɡrædʒuəli/",
+    "phoneticUs": "/ˈɡrædʒuəli/",
+    "zh": "adv. 逐渐地, 慢慢地",
+    "example": "The weather is gradually getting warmer as spring comes.",
+    "exampleZh": "随着春天的到来，天气渐渐变暖了。"
   },
   {
     "id": 1448,
     "group": 30,
     "word": "today",
     "note": "",
-    "phonetic": "/tədei/",
-    "zh": "adv. / n. 今天, 现在, 当前"
+    "phonetic": "/təˈdeɪ/",
+    "phoneticUs": "/təˈde/",
+    "zh": "adv. 今天, 现在; n. 今天, 当今",
+    "example": "We don't have much homework to do today.",
+    "exampleZh": "我们今天没有太多家庭作业要做。"
   },
   {
     "id": 1449,
     "group": 30,
     "word": "table",
     "note": "",
-    "phonetic": "/ˈteɪb(ə)l/",
-    "zh": "n. 桌子, 表格"
+    "phonetic": "/ˈteɪbl/",
+    "phoneticUs": "/ˈtebl/",
+    "zh": "n. 桌子, 表格",
+    "example": "Please put the bowls and chopsticks on the kitchen table.",
+    "exampleZh": "请把碗和筷子放在厨房的桌子上。"
   },
   {
     "id": 1450,
@@ -13318,15 +17926,21 @@ window.ZK_WORDS = [
     "word": "captain",
     "note": "",
     "phonetic": "/ˈkæptɪn/",
-    "zh": "n. （海军）上校, 船长, 舰长, 队长"
+    "phoneticUs": "/ˈkæptən/",
+    "zh": "n. 船长, 机长, 队长",
+    "example": "The captain led his team to win the final game.",
+    "exampleZh": "队长带领他的球队赢得了决赛。"
   },
   {
     "id": 1451,
     "group": 30,
     "word": "geometry",
     "note": "",
-    "phonetic": "/dʒɪˈɑmɪtrɪ/",
-    "zh": "n. 几何学"
+    "phonetic": "/dʒiˈɒmətri/",
+    "phoneticUs": "/dʒiˈɑːmətri/",
+    "zh": "n. 几何学",
+    "example": "We started learning geometry in math class this term.",
+    "exampleZh": "这学期我们在数学课上开始学几何了。"
   },
   {
     "id": 1452,
@@ -13334,7 +17948,10 @@ window.ZK_WORDS = [
     "word": "strike",
     "note": "struck, struck 或 stricken",
     "phonetic": "/straɪk/",
-    "zh": "v. （钟）鸣, 敲（响）, 罢工, 擦（打）火, 侵袭"
+    "phoneticUs": "/straɪk/",
+    "zh": "v. 敲响, 击打, 罢工, 侵袭; n. 罢工, 击打",
+    "example": "The big clock in the square strikes twelve at noon.",
+    "exampleZh": "广场上的大钟在正午时敲响十二下。"
   },
   {
     "id": 1453,
@@ -13342,15 +17959,21 @@ window.ZK_WORDS = [
     "word": "key",
     "note": "",
     "phonetic": "/kiː/",
-    "zh": "n. 钥匙, 答案, 键, 关键"
+    "phoneticUs": "/kiː/",
+    "zh": "n. 钥匙, 关键, 答案, 键; adj. 关键的, 主要的",
+    "example": "I can't open the front door because I lost my key.",
+    "exampleZh": "我打不开前门，因为我把钥匙弄丢了。"
   },
   {
     "id": 1454,
     "group": 30,
     "word": "similar",
     "note": "",
-    "phonetic": "/ˈsɪmɪlə/",
-    "zh": "adj. 相似的; n. 类似物"
+    "phonetic": "/ˈsɪmələ(r)/",
+    "phoneticUs": "/ˈsɪməlɚ/",
+    "zh": "adj. 相似的, 类似的",
+    "example": "Lucy and her twin sister have very similar hobbies.",
+    "exampleZh": "露西和她的双胞胎妹妹有非常相似的爱好。"
   },
   {
     "id": 1455,
@@ -13358,15 +17981,21 @@ window.ZK_WORDS = [
     "word": "fact",
     "note": "",
     "phonetic": "/fækt/",
-    "zh": "n. 事实, 现实"
+    "phoneticUs": "/fækt/",
+    "zh": "n. 事实, 真相",
+    "example": "In fact, he practiced speaking English every single morning.",
+    "exampleZh": "事实上，他每天早晨都练习说英语。"
   },
   {
     "id": 1456,
     "group": 30,
     "word": "mention",
     "note": "",
-    "phonetic": "/ˈmenʃ(ə)n/",
-    "zh": "n. 提及, 记载; vt. 提到, 说起"
+    "phonetic": "/ˈmenʃn/",
+    "phoneticUs": "/ˈmɛnʃən/",
+    "zh": "v. 提到, 说起; n. 提及",
+    "example": "Did she mention when the meeting will start tomorrow?",
+    "exampleZh": "她有没有提到明天会议什么时候开始？"
   },
   {
     "id": 1457,
@@ -13374,15 +18003,21 @@ window.ZK_WORDS = [
     "word": "address",
     "note": "",
     "phonetic": "/əˈdres/",
-    "zh": "v. 演说, 从事, 忙于, 写姓名地址; n. 地址, 演讲, 致辞, 说话的技巧"
+    "phoneticUs": "/əˈdrɛs/",
+    "zh": "n. 地址, 演讲; v. 写地址, 解决",
+    "example": "Please write down your home address on this form.",
+    "exampleZh": "请在这张表格上写下你的家庭住址。"
   },
   {
     "id": 1458,
     "group": 30,
     "word": "kilometer",
     "note": "",
-    "phonetic": "/ˈkɪlə,mitɚ/",
-    "zh": "n. 公里, 千米（等于kilometre）"
+    "phonetic": "/kɪˈlɒmɪtə(r)/",
+    "phoneticUs": "/ˈkɪləˌmitɚ/",
+    "zh": "n. 千米, 公里",
+    "example": "My home is about two kilometers away from our school.",
+    "exampleZh": "我家离我们学校大约两公里远。"
   },
   {
     "id": 1459,
@@ -13390,7 +18025,10 @@ window.ZK_WORDS = [
     "word": "search",
     "note": "",
     "phonetic": "/sɜːtʃ/",
-    "zh": "n. / v. 搜寻, 搜查"
+    "phoneticUs": "/sɝtʃ/",
+    "zh": "v. 搜寻, 搜查, 搜索; n. 搜寻, 搜索",
+    "example": "You can search for useful information on the internet.",
+    "exampleZh": "你可以在网上搜索有用的信息。"
   },
   {
     "id": 1460,
@@ -13398,7 +18036,10 @@ window.ZK_WORDS = [
     "word": "bring",
     "note": "brought, brought",
     "phonetic": "/brɪŋ/",
-    "zh": "vt. 拿来, 带来, 取来"
+    "phoneticUs": "/brɪŋ/",
+    "zh": "v. 带来, 拿来, 引起",
+    "example": "Remember to bring an umbrella because it might rain later.",
+    "exampleZh": "记得带把伞，因为晚些时候可能会下雨。"
   },
   {
     "id": 1461,
@@ -13406,67 +18047,92 @@ window.ZK_WORDS = [
     "word": "skill",
     "note": "",
     "phonetic": "/skɪl/",
-    "zh": "n. 技能, 技巧, 本领, 技术"
+    "phoneticUs": "/skɪl/",
+    "zh": "n. 技能, 技巧, 本领",
+    "example": "Reading every day is a good way to improve writing skills.",
+    "exampleZh": "每天阅读是提高写作技巧的好方法。"
   },
   {
     "id": 1462,
     "group": 31,
     "word": "student",
     "note": "",
-    "phonetic": "/ˈstjuːdənt/",
-    "zh": "n. 学生"
+    "phonetic": "/ˈstjuːdnt/",
+    "phoneticUs": "/ˈstudnt/",
+    "zh": "n. 学生",
+    "example": "Every student in our class wants to pass the exam.",
+    "exampleZh": "我们班上的每个学生都想通过这次考试。"
   },
   {
     "id": 1463,
     "group": 31,
     "word": "onto",
     "note": "",
-    "phonetic": "/ˈɔntʊ/",
-    "zh": "prep. 到…的上面"
+    "phonetic": "/ˈɒntu/",
+    "phoneticUs": "/ˈɑːntu/",
+    "zh": "prep. 到…之上, 朝向",
+    "example": "The cute cat jumped onto the warm sofa quickly.",
+    "exampleZh": "那只可爱的猫迅速跳到了温暖的沙发上。"
   },
   {
     "id": 1464,
     "group": 31,
     "word": "attention",
     "note": "",
-    "phonetic": "/əˈtenʃ(ə)n/",
-    "zh": "n. 注意, 关心"
+    "phonetic": "/əˈtenʃn/",
+    "phoneticUs": "/əˈtɛnʃən/",
+    "zh": "n. 注意力, 关注, 关心",
+    "example": "Please pay attention to the teacher during the class.",
+    "exampleZh": "上课时请注意听老师讲课。"
   },
   {
     "id": 1465,
     "group": 31,
     "word": "lazy",
     "note": "",
-    "phonetic": "/ˈleɪzɪ/",
-    "zh": "adj. 懒惰的"
+    "phonetic": "/ˈleɪzi/",
+    "phoneticUs": "/ˈlezɪ/",
+    "zh": "adj. 懒惰的, 懒散的",
+    "example": "Don't be lazy, or you will fall behind others.",
+    "exampleZh": "别偷懒，否则你会落后于别人的。"
   },
   {
     "id": 1466,
     "group": 31,
     "word": "doubt",
     "note": "",
-    "phonetic": "/daʊt/",
-    "zh": "n. 怀疑, 疑问, 疑惑; v. 怀疑, 不信, 恐怕, 拿不准"
+    "phonetic": "/daut/",
+    "phoneticUs": "/daʊt/",
+    "zh": "n. 怀疑, 疑问; v. 怀疑, 不相信",
+    "example": "There is no doubt that hard work leads to success.",
+    "exampleZh": "毫无疑问，努力工作会通向成功。"
   },
   {
     "id": 1467,
     "group": 31,
     "word": "flower",
     "note": "",
-    "phonetic": "/ˈflaʊə(r)/",
-    "zh": "n. 花"
+    "phonetic": "/ˈflauə(r)/",
+    "phoneticUs": "/ˈflaʊɚ/",
+    "zh": "n. 花, 花卉",
+    "example": "Many colorful flowers come out in the park in spring.",
+    "exampleZh": "春天公园里开出了许多五颜六色的花。"
   },
   {
     "id": 1468,
     "group": 31,
     "word": "cross",
     "note": "",
-    "phonetic": "/krɔs/",
-    "zh": "adj. 脾气不好的, 易怒的; n. 十字形的东西; vt. 越过, 穿过",
+    "phonetic": "/krɒs/",
+    "phoneticUs": "/krɔs/",
+    "zh": "v. 穿过, 越过, 交叉; n. 十字形, 十字架; adj. 生气的, 易怒的",
+    "example": "Look both ways before you cross the busy street.",
+    "exampleZh": "过这条繁忙的马路前要向两边看。",
     "variants": [
       {
         "word": "crossing",
-        "phonetic": "/ˈkrɔsɪŋ/",
+        "phonetic": "/ˈkrɒsɪŋ/",
+        "phoneticUs": "/ˈkrɔːsɪŋ/",
         "zh": "n. 十字路口, 人行横道"
       }
     ]
@@ -13477,7 +18143,10 @@ window.ZK_WORDS = [
     "word": "small",
     "note": "",
     "phonetic": "/smɔːl/",
-    "zh": "adj. 小的, 少的"
+    "phoneticUs": "/smɔl/",
+    "zh": "adj. 小的, 少的",
+    "example": "They live in a small house near a quiet river.",
+    "exampleZh": "他们住在一条安静河流附近的小房子里。"
   },
   {
     "id": 1470,
@@ -13485,15 +18154,21 @@ window.ZK_WORDS = [
     "word": "corn",
     "note": "",
     "phonetic": "/kɔːn/",
-    "zh": "n. 玉米, 谷物"
+    "phoneticUs": "/kɔːrn/",
+    "zh": "n. 玉米, 谷物",
+    "example": "Farmers grow a lot of corn in this village.",
+    "exampleZh": "这个村子里的农民种了很多玉米。"
   },
   {
     "id": 1471,
     "group": 31,
     "word": "station",
     "note": "",
-    "phonetic": "/ˈsteɪʃ(ə)n/",
-    "zh": "n. 站, 所, 车站, 电台"
+    "phonetic": "/ˈsteɪʃn/",
+    "phoneticUs": "/ˈsteɪʃən/",
+    "zh": "n. 车站, 站, 局, 电台",
+    "example": "My father met me at the train station yesterday afternoon.",
+    "exampleZh": "昨天下午我爸爸在火车站接的我。"
   },
   {
     "id": 1472,
@@ -13501,7 +18176,10 @@ window.ZK_WORDS = [
     "word": "land",
     "note": "",
     "phonetic": "/lænd/",
-    "zh": "n. 陆地, 土地; v. 登岸(陆)降落"
+    "phoneticUs": "/lænd/",
+    "zh": "n. 陆地, 土地, 国家; v. 降落, 登陆",
+    "example": "The plane will land at the airport in twenty minutes.",
+    "exampleZh": "飞机将在二十分钟后降落在机场。"
   },
   {
     "id": 1473,
@@ -13509,7 +18187,10 @@ window.ZK_WORDS = [
     "word": "yes",
     "note": "",
     "phonetic": "/jes/",
-    "zh": "adv. 是, 好, 同意"
+    "phoneticUs": "/jɛs/",
+    "zh": "adv. 是, 好的, 同意",
+    "example": "Yes, I would love to go to the movie with you.",
+    "exampleZh": "是的，我很愿意和你一起去看电影。"
   },
   {
     "id": 1474,
@@ -13517,15 +18198,21 @@ window.ZK_WORDS = [
     "word": "bee",
     "note": "",
     "phonetic": "/biː/",
-    "zh": "n. 蜜蜂"
+    "phoneticUs": "/bi/",
+    "zh": "n. 蜜蜂",
+    "example": "A busy bee is flying around the sweet flowers.",
+    "exampleZh": "一只忙碌的蜜蜂正在香甜的花朵周围飞舞。"
   },
   {
     "id": 1475,
     "group": 31,
     "word": "fox",
     "note": "",
-    "phonetic": "/fɔks/",
-    "zh": "n. 狐狸"
+    "phonetic": "/fɒks/",
+    "phoneticUs": "/fɑks/",
+    "zh": "n. 狐狸",
+    "example": "The clever fox ran quickly into the deep forest.",
+    "exampleZh": "那只聪明的狐狸迅速跑进了深林里。"
   },
   {
     "id": 1476,
@@ -13533,11 +18220,15 @@ window.ZK_WORDS = [
     "word": "Canada",
     "note": "",
     "phonetic": "/ˈkænədə/",
+    "phoneticUs": "/ˈkænədə/",
     "zh": "n. 加拿大",
+    "example": "My cousin plans to study in Canada next year.",
+    "exampleZh": "我表哥计划明年去加拿大留学。",
     "variants": [
       {
         "word": "Canadian",
-        "phonetic": "/kəˈneɪdɪən/",
+        "phonetic": "/kəˈneɪdiən/",
+        "phoneticUs": "/kəˈneɪdiən/",
         "zh": "adj. 加拿大的, 加拿大人的; n. 加拿大人"
       }
     ]
@@ -13547,24 +18238,33 @@ window.ZK_WORDS = [
     "group": 31,
     "word": "and",
     "note": "",
-    "phonetic": "/ənd, ænd/",
-    "zh": "conj. 和, 又"
+    "phonetic": "/ənd/",
+    "phoneticUs": "/ænd/",
+    "zh": "conj. 和, 又, 而且",
+    "example": "Tom and I often play ping-pong after school.",
+    "exampleZh": "汤姆和我放学后经常打乒乓球。"
   },
   {
     "id": 1478,
     "group": 31,
     "word": "English-speaking",
     "note": "",
-    "phonetic": "/ˈɪŋɡlɪʃ-spiːkɪŋ/",
-    "zh": "adj. 说英语的"
+    "phonetic": "/ˈɪŋɡlɪʃ spiːkɪŋ/",
+    "phoneticUs": "/ˈɪŋɡlɪʃ spiːkɪŋ/",
+    "zh": "adj. 说英语的",
+    "example": "Australia is a large English-speaking country in the south.",
+    "exampleZh": "澳大利亚是南半球一个很大的说英语的国家。"
   },
   {
     "id": 1479,
     "group": 31,
     "word": "drought",
     "note": "",
-    "phonetic": "/draut/",
-    "zh": "n. 干旱"
+    "phonetic": "/draʊt/",
+    "phoneticUs": "/draʊt/",
+    "zh": "n. 干旱, 旱灾",
+    "example": "The long drought caused many rivers to dry up.",
+    "exampleZh": "长期的干旱导致许多河流干涸了。"
   },
   {
     "id": 1480,
@@ -13572,15 +18272,21 @@ window.ZK_WORDS = [
     "word": "spaceship",
     "note": "",
     "phonetic": "/ˈspeɪsʃɪp/",
-    "zh": "n. 宇宙飞船"
+    "phoneticUs": "/ˈspeɪsʃɪp/",
+    "zh": "n. 宇宙飞船",
+    "example": "The astronauts traveled to the space station by spaceship.",
+    "exampleZh": "宇航员们乘宇宙飞船前往空间站。"
   },
   {
     "id": 1481,
     "group": 31,
     "word": "grade",
     "note": "",
-    "phonetic": "/ɡreɪd/",
-    "zh": "n. 等级（中小学的）, 学年, 成绩, 分数"
+    "phonetic": "/greɪd/",
+    "phoneticUs": "/ɡred/",
+    "zh": "n. 年级, 成绩, 等级; v. 评分, 分级",
+    "example": "My sister is in Grade Eight at a middle school.",
+    "exampleZh": "我姐姐在一所中学读八年级。"
   },
   {
     "id": 1482,
@@ -13588,7 +18294,10 @@ window.ZK_WORDS = [
     "word": "expect",
     "note": "",
     "phonetic": "/ɪkˈspekt/",
-    "zh": "vt. 预料, 盼望, 认为"
+    "phoneticUs": "/ɪkˈspɛkt/",
+    "zh": "v. 预料, 期待, 盼望",
+    "example": "I expect to hear from my pen pal soon.",
+    "exampleZh": "我期待不久能收到笔友的来信。"
   },
   {
     "id": 1483,
@@ -13596,7 +18305,10 @@ window.ZK_WORDS = [
     "word": "skate",
     "note": "",
     "phonetic": "/skeɪt/",
-    "zh": "vi. 溜冰, 滑冰"
+    "phoneticUs": "/sket/",
+    "zh": "v. 滑冰, 溜冰; n. 冰鞋",
+    "example": "We often go to skate on the frozen lake in winter.",
+    "exampleZh": "冬天我们经常去结冰的湖面上滑冰。"
   },
   {
     "id": 1484,
@@ -13604,7 +18316,10 @@ window.ZK_WORDS = [
     "word": "moon",
     "note": "",
     "phonetic": "/muːn/",
-    "zh": "n. 月球, 月光, 月状物"
+    "phoneticUs": "/mun/",
+    "zh": "n. 月亮, 月球, 月光",
+    "example": "The bright moon looks like a round plate tonight.",
+    "exampleZh": "今晚明亮的月亮看起来像一个圆盘。"
   },
   {
     "id": 1485,
@@ -13612,7 +18327,10 @@ window.ZK_WORDS = [
     "word": "kick",
     "note": "",
     "phonetic": "/kɪk/",
-    "zh": "v. / n. 踢"
+    "phoneticUs": "/kɪk/",
+    "zh": "v. 踢; n. 踢, 踢的动作",
+    "example": "The boy kicked the ball hard into the goal.",
+    "exampleZh": "那个男孩用力把球踢进了球门。"
   },
   {
     "id": 1486,
@@ -13620,7 +18338,10 @@ window.ZK_WORDS = [
     "word": "join",
     "note": "",
     "phonetic": "/dʒɔɪn/",
-    "zh": "v. 参加, 加入, 连接, 会合"
+    "phoneticUs": "/dʒɔɪn/",
+    "zh": "v. 加入, 参加, 连接",
+    "example": "Would you like to join our school music club?",
+    "exampleZh": "你愿意加入我们学校的音乐俱乐部吗？"
   },
   {
     "id": 1487,
@@ -13628,27 +18349,37 @@ window.ZK_WORDS = [
     "word": "fly",
     "note": "flew, flown",
     "phonetic": "/flaɪ/",
-    "zh": "vi. 飞, 飞行, 飘动; vt. 放（风筝、飞机模型等）; n. 苍蝇"
+    "phoneticUs": "/flaɪ/",
+    "zh": "v. 飞, 飞行, 放飞; n. 苍蝇",
+    "example": "Children like to fly kites in the park in spring.",
+    "exampleZh": "孩子们喜欢春天在公园里放风筝。"
   },
   {
     "id": 1488,
     "group": 31,
     "word": "year",
     "note": "",
-    "phonetic": "/jɪə(r), jəː(r)/",
-    "zh": "n. 年"
+    "phonetic": "/jɪə(r)/",
+    "phoneticUs": "/yir/",
+    "zh": "n. 年, 年份, 岁",
+    "example": "There are twelve months in a whole year.",
+    "exampleZh": "一年中有十二个月。"
   },
   {
     "id": 1489,
     "group": 31,
     "word": "bicycle",
     "note": "",
-    "phonetic": "/ˈbaɪsɪk(ə)l/",
+    "phonetic": "/ˈbaɪsɪkl/",
+    "phoneticUs": "/ˈbaɪsɪkl/",
     "zh": "n. 自行车",
+    "example": "I ride my bicycle to school every sunny morning.",
+    "exampleZh": "每个晴朗的早晨我都骑自行车去上学。",
     "variants": [
       {
         "word": "bike",
         "phonetic": "/baɪk/",
+        "phoneticUs": "/baɪk/",
         "zh": "n. 自行车"
       }
     ]
@@ -13659,7 +18390,10 @@ window.ZK_WORDS = [
     "word": "by",
     "note": "",
     "phonetic": "/baɪ/",
-    "zh": "prep. 在…旁, 不迟于, 被, 用, 乘（车）"
+    "phoneticUs": "/baɪ/",
+    "zh": "prep. 乘, 被, 通过, 在…旁, 不迟于",
+    "example": "She goes to work by subway every weekday.",
+    "exampleZh": "她每个工作日都乘地铁去上班。"
   },
   {
     "id": 1491,
@@ -13667,15 +18401,21 @@ window.ZK_WORDS = [
     "word": "alike",
     "note": "",
     "phonetic": "/əˈlaɪk/",
-    "zh": "adv. 很相似地, 同样地"
+    "phoneticUs": "/əˈlaɪk/",
+    "zh": "adj. 相像的, 相似的; adv. 相似地, 同样地",
+    "example": "The twin brothers look very much alike in their uniforms.",
+    "exampleZh": "这对双胞胎兄弟穿着校服看起来非常相像。"
   },
   {
     "id": 1492,
     "group": 31,
     "word": "valley",
     "note": "",
-    "phonetic": "/ˈvælɪ/",
-    "zh": "n. 山谷, 溪谷"
+    "phonetic": "/ˈvæli/",
+    "phoneticUs": "/ˈvæli/",
+    "zh": "n. 山谷, 溪谷",
+    "example": "A clear river runs through the green mountain valley.",
+    "exampleZh": "一条清澈的河流穿过翠绿的山谷。"
   },
   {
     "id": 1493,
@@ -13683,7 +18423,10 @@ window.ZK_WORDS = [
     "word": "none",
     "note": "",
     "phonetic": "/nʌn/",
-    "zh": "pron. 无任何东西, 无一人"
+    "phoneticUs": "/nʌn/",
+    "zh": "pron. 没有一人, 没有一点儿",
+    "example": "None of the students knew the answer to that question.",
+    "exampleZh": "没有一个学生知道那个问题的答案。"
   },
   {
     "id": 1494,
@@ -13691,7 +18434,10 @@ window.ZK_WORDS = [
     "word": "cry",
     "note": "",
     "phonetic": "/kraɪ/",
-    "zh": "n. 叫喊, 哭声; v. 喊叫, 哭"
+    "phoneticUs": "/kraɪ/",
+    "zh": "v. 哭, 哭泣, 喊叫; n. 哭声, 叫喊",
+    "example": "The baby began to cry when he felt hungry.",
+    "exampleZh": "这个婴儿觉得饿的时候开始哭了起来。"
   },
   {
     "id": 1495,
@@ -13699,12 +18445,16 @@ window.ZK_WORDS = [
     "word": "will",
     "note": "would",
     "phonetic": "/wɪl/",
-    "zh": "n. 意志, 遗嘱; v. 将, 会(表示将来), 愿意, 要",
+    "phoneticUs": "/wɪl/",
+    "zh": "v. 将, 会, 愿意; n. 意志, 决心, 遗嘱",
+    "example": "We will have a picnic together if it is sunny tomorrow.",
+    "exampleZh": "如果明天晴天，我们就一起去野餐。",
     "variants": [
       {
         "word": "would",
-        "phonetic": "/wəd, wud/",
-        "zh": "v. （will的过去时）将会, 打算, 想要, 过去常常"
+        "phonetic": "/wʊd/",
+        "phoneticUs": "/wʊd/",
+        "zh": "v. 将, 会, 愿意, 过去常常"
       }
     ]
   },
@@ -13714,11 +18464,15 @@ window.ZK_WORDS = [
     "word": "eight",
     "note": "",
     "phonetic": "/eɪt/",
+    "phoneticUs": "/et/",
     "zh": "num. 八",
+    "example": "Our first class usually begins at eight in the morning.",
+    "exampleZh": "我们的第一节课通常在早上八点开始。",
     "variants": [
       {
         "word": "eighth",
-        "phonetic": "/eɪθ/",
+        "phonetic": "/ˈeɪtθ/",
+        "phoneticUs": "/etθ/",
         "zh": "num. 第八"
       }
     ]
@@ -13728,8 +18482,11 @@ window.ZK_WORDS = [
     "group": 31,
     "word": "grammar",
     "note": "",
-    "phonetic": "/ˈɡræmə(r)/",
-    "zh": "n. 语法"
+    "phonetic": "/ˈgræmə/",
+    "phoneticUs": "/ˈgræmɚ/",
+    "zh": "n. 语法, 语法书",
+    "example": "Practicing sentences helps us understand English grammar better.",
+    "exampleZh": "练习造句能帮助我们更好地理解英语语法。"
   },
   {
     "id": 1498,
@@ -13737,23 +18494,32 @@ window.ZK_WORDS = [
     "word": "sunset",
     "note": "",
     "phonetic": "/ˈsʌnset/",
-    "zh": "n. 日落(时分)"
+    "phoneticUs": "/ˈsʌnset/",
+    "zh": "n. 日落, 傍晚",
+    "example": "We took many beautiful photos by the sea at sunset.",
+    "exampleZh": "日落时我们在海边拍了许多漂亮的照片。"
   },
   {
     "id": 1499,
     "group": 31,
     "word": "somebody",
     "note": "",
-    "phonetic": "/ˈsʌmbɔdɪ/",
-    "zh": "pron. 某人, 有人, 有名气的人"
+    "phonetic": "/ˈsʌmbədi/",
+    "phoneticUs": "/ˈsʌmbədi/",
+    "zh": "pron. 某人, 有人",
+    "example": "Somebody is knocking at the front door right now.",
+    "exampleZh": "现在有人正在敲前门。"
   },
   {
     "id": 1500,
     "group": 31,
     "word": "Saturday",
     "note": "",
-    "phonetic": "/ˈsætədɪ/",
-    "zh": "n. 星期六"
+    "phonetic": "/ˈsætədeɪ/",
+    "phoneticUs": "/ˈsætərdeɪ/",
+    "zh": "n. 星期六",
+    "example": "I usually visit my grandparents with my parents on Saturday.",
+    "exampleZh": "我通常星期六和父母一起去看望祖父母。"
   },
   {
     "id": 1501,
@@ -13761,15 +18527,21 @@ window.ZK_WORDS = [
     "word": "raise",
     "note": "",
     "phonetic": "/reɪz/",
-    "zh": "vt. 使升高, 饲养"
+    "phoneticUs": "/rez/",
+    "zh": "v. 举起, 提高, 筹集, 饲养",
+    "example": "Please raise your hand if you have any questions.",
+    "exampleZh": "如果你有任何问题，请举起你的手。"
   },
   {
     "id": 1502,
     "group": 31,
     "word": "so",
     "note": "",
-    "phonetic": "/səʊ/",
-    "zh": "adv. 如此, 这么, 非常, 同样; conj. 因此, 所以"
+    "phonetic": "/səu/",
+    "phoneticUs": "/so/",
+    "zh": "adv. 如此, 这么, 非常; conj. 所以, 因此",
+    "example": "The movie was so funny that everyone laughed loudly.",
+    "exampleZh": "这部电影非常搞笑，大家都大笑起来。"
   },
   {
     "id": 1503,
@@ -13777,7 +18549,10 @@ window.ZK_WORDS = [
     "word": "dumpling",
     "note": "",
     "phonetic": "/ˈdʌmplɪŋ/",
-    "zh": "n. 饺子"
+    "phoneticUs": "/ˈdʌmplɪŋ/",
+    "zh": "n. 饺子",
+    "example": "My mother makes delicious dumplings for the Spring Festival.",
+    "exampleZh": "我妈妈春节时会包美味的饺子。"
   },
   {
     "id": 1504,
@@ -13785,42 +18560,55 @@ window.ZK_WORDS = [
     "word": "camel",
     "note": "",
     "phonetic": "/ˈkæm(ə)l/",
-    "zh": "n. 骆驼"
+    "phoneticUs": "/ˈkæml/",
+    "zh": "n. 骆驼",
+    "example": "A camel can walk across the desert without water for days.",
+    "exampleZh": "骆驼可以几天不喝水穿越沙漠。"
   },
   {
     "id": 1505,
     "group": 31,
     "word": "pupil",
     "note": "",
-    "phonetic": "/ˈpjuːpɪl/",
-    "zh": "n. （小）学生"
+    "phonetic": "/ˈpjuːpl/",
+    "phoneticUs": "/pjupl/",
+    "zh": "n. 小学生, 学生",
+    "example": "Every pupil in our class likes the new English teacher.",
+    "exampleZh": "我们班的每个学生都喜欢新来的英语老师。"
   },
   {
     "id": 1506,
     "group": 31,
     "word": "we",
     "note": "",
-    "phonetic": "/wiː, wɪ/",
+    "phonetic": "/wi/",
+    "phoneticUs": "/wi/",
     "zh": "pron. 我们",
+    "example": "We usually play basketball together after school on Friday.",
+    "exampleZh": "我们通常周五放学后一起打篮球。",
     "variants": [
       {
         "word": "us",
-        "phonetic": "/juːɛs/",
+        "phonetic": "/ʌs/",
+        "phoneticUs": "/əs/",
         "zh": "pron. 我们"
       },
       {
         "word": "our",
-        "phonetic": "/ˈaʊə(r)/",
+        "phonetic": "/ˈauə(r)/",
+        "phoneticUs": "/aʊr/",
         "zh": "pron. 我们的"
       },
       {
         "word": "ours",
-        "phonetic": "/ˈaʊəz/",
+        "phonetic": "/ˈauəz/",
+        "phoneticUs": "/ɑrz/",
         "zh": "pron. 我们的"
       },
       {
         "word": "ourselves",
-        "phonetic": "/aʊəˈselvz/",
+        "phonetic": "/ˌauəˈselvz/",
+        "phoneticUs": "/ɑrˈsɛlvz/",
         "zh": "pron. 我们自己"
       }
     ]
@@ -13831,21 +18619,27 @@ window.ZK_WORDS = [
     "word": "good",
     "note": "better, best",
     "phonetic": "/ɡʊd/",
-    "zh": "adj. 好, 良好",
+    "phoneticUs": "/ɡʊd/",
+    "zh": "adj. 好的, 优秀的, 擅长的",
+    "example": "Reading good books every day helps improve your writing.",
+    "exampleZh": "每天读好书有助于提高你的写作水平。",
     "variants": [
       {
         "word": "better",
         "phonetic": "/ˈbetə(r)/",
-        "zh": "adj. / adv. 更好的, 更好地, 更, 更多; n. 较好的事物"
+        "phoneticUs": "/ˈbɛtɚ/",
+        "zh": "adj. 更好的, 较好的; adv. 更好地, 更"
       },
       {
         "word": "best",
         "phonetic": "/best/",
-        "zh": "adj. / adv. 最好的, 最好地, 最; n. 最好的（人或物）"
+        "phoneticUs": "/bɛst/",
+        "zh": "adj. 最好的; adv. 最好地, 最; n. 最好的人（或事物）"
       },
       {
         "word": "goodness",
         "phonetic": "/ˈɡʊdnɪs/",
+        "phoneticUs": "/ˈɡʊdnəs/",
         "zh": "n. 善良, 美德"
       }
     ]
@@ -13855,16 +18649,22 @@ window.ZK_WORDS = [
     "group": 31,
     "word": "doll",
     "note": "",
-    "phonetic": "/dɔl; (US) dɔːl/",
-    "zh": "n. 玩偶, 玩具娃娃"
+    "phonetic": "/dɒl/",
+    "phoneticUs": "/dɑl/",
+    "zh": "n. 玩偶, 玩具娃娃",
+    "example": "Her little sister got a cute doll for her birthday.",
+    "exampleZh": "她的小妹妹生日时得到了一个可爱的玩具娃娃。"
   },
   {
     "id": 1509,
     "group": 31,
     "word": "journalist",
     "note": "",
-    "phonetic": "/ˈdʒɜːnəlɪzt/",
-    "zh": "n. 记者, 新闻工作者"
+    "phonetic": "/ˈdʒɜːnəlɪst/",
+    "phoneticUs": "/ˈdʒɜːrnəlɪst/",
+    "zh": "n. 记者, 新闻工作者",
+    "example": "The journalist asked the famous scientist several interesting questions.",
+    "exampleZh": "那位记者向这位著名科学家提了几个有趣的问题。"
   },
   {
     "id": 1510,
@@ -13872,12 +18672,16 @@ window.ZK_WORDS = [
     "word": "celebrate",
     "note": "",
     "phonetic": "/ˈselɪbreɪt/",
-    "zh": "v. 庆祝",
+    "phoneticUs": "/ˈselɪbreɪt/",
+    "zh": "v. 庆祝, 庆贺",
+    "example": "People celebrate the New Year with family dinners and fireworks.",
+    "exampleZh": "人们用家庭聚餐和烟花来庆祝新年。",
     "variants": [
       {
         "word": "celebration",
         "phonetic": "/selɪˈbreɪʃ(ə)n/",
-        "zh": "n. 庆祝, 庆祝会"
+        "phoneticUs": "/ˌselɪˈbreɪʃn/",
+        "zh": "n. 庆祝, 庆祝活动"
       }
     ]
   },
@@ -13887,7 +18691,10 @@ window.ZK_WORDS = [
     "word": "behind",
     "note": "",
     "phonetic": "/bɪˈhaɪnd/",
-    "zh": "prep. (表示位置)在…后面; adv. 在后面, 向后"
+    "phoneticUs": "/bɪˈhaɪnd/",
+    "zh": "prep. 在…后面, 落后于; adv. 在后面, 向后",
+    "example": "There is a quiet garden behind our school library.",
+    "exampleZh": "我们学校图书馆后面有一个安静的花园。"
   },
   {
     "id": 1512,
@@ -13895,12 +18702,16 @@ window.ZK_WORDS = [
     "word": "hear",
     "note": "heard, heard",
     "phonetic": "/hɪə(r)/",
-    "zh": "v. 听见, 听说",
+    "phoneticUs": "/hɪr/",
+    "zh": "v. 听见, 听到, 听说",
+    "example": "Can you hear someone singing in the next room?",
+    "exampleZh": "你能听见隔壁房间有人在唱歌吗？",
     "variants": [
       {
         "word": "hearing",
         "phonetic": "/ˈhɪərɪŋ/",
-        "zh": "n. 听力"
+        "phoneticUs": "/ˈhɪrɪŋ/",
+        "zh": "n. 听力, 听觉"
       }
     ]
   },
@@ -13909,8 +18720,11 @@ window.ZK_WORDS = [
     "group": 32,
     "word": "count",
     "note": "",
-    "phonetic": "/kaʊnt/",
-    "zh": "vt. 数, 点数"
+    "phonetic": "/kaunt/",
+    "phoneticUs": "/kaʊnt/",
+    "zh": "v. 数, 计算, 算入; n. 计数, 总数",
+    "example": "Please count the books on the desk before we leave.",
+    "exampleZh": "我们离开前请数一下桌子上的书。"
   },
   {
     "id": 1514,
@@ -13918,20 +18732,27 @@ window.ZK_WORDS = [
     "word": "law",
     "note": "",
     "phonetic": "/lɔː/",
-    "zh": "n. 法律, 法令, 定律"
+    "phoneticUs": "/lɔ/",
+    "zh": "n. 法律, 法令, 规律",
+    "example": "Everyone must obey the traffic laws to stay safe.",
+    "exampleZh": "为了保持安全，每个人都必须遵守交通法规。"
   },
   {
     "id": 1515,
     "group": 32,
     "word": "England",
     "note": "",
-    "phonetic": "/ˈɪŋɡlənd/",
-    "zh": "n. 英格兰",
+    "phonetic": "/ˈɪŋglənd/",
+    "phoneticUs": "/ˈiŋɡlənd/",
+    "zh": "n. 英格兰, 英国",
+    "example": "Tom plans to visit London in England next summer.",
+    "exampleZh": "汤姆计划明年夏天去游览英国伦敦。",
     "variants": [
       {
         "word": "English",
-        "phonetic": "/ˈɪŋɡlɪʃ/",
-        "zh": "adj. 英国的, 英国人的, 英语的; n. 英语"
+        "phonetic": "/ˈɪŋglɪʃ/",
+        "phoneticUs": "/ˈɪŋɡlɪʃ/",
+        "zh": "n. 英语, 英国人; adj. 英语的, 英国的"
       }
     ]
   },
@@ -13941,20 +18762,27 @@ window.ZK_WORDS = [
     "word": "hen",
     "note": "",
     "phonetic": "/hen/",
-    "zh": "n. 母鸡"
+    "phoneticUs": "/hɛn/",
+    "zh": "n. 母鸡",
+    "example": "My grandmother keeps five hens on her small farm.",
+    "exampleZh": "我奶奶在她的小农场里养了五只母鸡。"
   },
   {
     "id": 1517,
     "group": 32,
     "word": "cook",
     "note": "",
-    "phonetic": "/kʊk/",
-    "zh": "n. 炊事员, 厨师; v. 烹调, 做饭",
+    "phonetic": "/kuk/",
+    "phoneticUs": "/kʊk/",
+    "zh": "v. 烹饪, 做饭, 烧菜; n. 厨师, 炊事员",
+    "example": "Dad likes to cook delicious noodles for us on weekends.",
+    "exampleZh": "爸爸喜欢在周末为我们做美味的面条。",
     "variants": [
       {
         "word": "cooker",
         "phonetic": "/ˈkʊkə/",
-        "zh": "n. 炊具, 烹饪用水果, 窜改者"
+        "phoneticUs": "/ˈkʊkɚ/",
+        "zh": "n. 炊具, 厨灶"
       }
     ]
   },
@@ -13964,7 +18792,10 @@ window.ZK_WORDS = [
     "word": "ton",
     "note": "",
     "phonetic": "/tʌn/",
-    "zh": "n. （重量单位）吨"
+    "phoneticUs": "/tʌn/",
+    "zh": "n. 吨, 大量",
+    "example": "This large truck can carry more than ten tons of fruit.",
+    "exampleZh": "这辆大卡车能载超过十吨的水果。"
   },
   {
     "id": 1519,
@@ -13972,7 +18803,10 @@ window.ZK_WORDS = [
     "word": "pork",
     "note": "",
     "phonetic": "/pɔːk/",
-    "zh": "n. 猪肉"
+    "phoneticUs": "/pɔrk/",
+    "zh": "n. 猪肉",
+    "example": "We bought some fresh pork and vegetables at the market.",
+    "exampleZh": "我们在市场上买了一些新鲜猪肉和蔬菜。"
   },
   {
     "id": 1520,
@@ -13980,15 +18814,21 @@ window.ZK_WORDS = [
     "word": "inside",
     "note": "",
     "phonetic": "/ɪnˈsaɪd/",
-    "zh": "prep. 在…里面; adv. 在里面"
+    "phoneticUs": "/ˈɪnˈsaɪd/",
+    "zh": "prep. 在…里面; adv. 在里面; adj. 里面的",
+    "example": "It is raining hard, so let us stay inside the house.",
+    "exampleZh": "雨下得很大，我们待在屋里吧。"
   },
   {
     "id": 1521,
     "group": 32,
     "word": "cold",
     "note": "",
-    "phonetic": "/kəʊld/",
-    "zh": "adj. 冷的, 寒的; n. 寒冷, 感冒, 伤风"
+    "phonetic": "/kəuld/",
+    "phoneticUs": "/kold/",
+    "zh": "adj. 冷的, 寒冷的; n. 寒冷, 感冒",
+    "example": "Wear a warm coat because it is very cold outside.",
+    "exampleZh": "外面很冷，穿上一件暖和的外套吧。"
   },
   {
     "id": 1522,
@@ -13996,7 +18836,10 @@ window.ZK_WORDS = [
     "word": "website",
     "note": "",
     "phonetic": "/ˈwebsaɪt/",
-    "zh": "n. 网站（全球资讯网的主机站）"
+    "phoneticUs": "/ˈwebsaɪt/",
+    "zh": "n. 网站",
+    "example": "You can find useful study tips on this educational website.",
+    "exampleZh": "你可以在这个教育网站上找到有用的学习技巧。"
   },
   {
     "id": 1523,
@@ -14004,15 +18847,21 @@ window.ZK_WORDS = [
     "word": "sort",
     "note": "",
     "phonetic": "/sɔːt/",
-    "zh": "n. 种类, 方式, 品质; v. 分类, 协调, 交往"
+    "phoneticUs": "/sɔrt/",
+    "zh": "n. 种类, 类别; v. 分类, 整理",
+    "example": "We should sort the rubbish before throwing it away.",
+    "exampleZh": "我们在扔垃圾之前应该先分类。"
   },
   {
     "id": 1524,
     "group": 32,
     "word": "elevator",
     "note": "",
-    "phonetic": "/ˈelɪveitə/",
-    "zh": "n. 电梯, 升降梯"
+    "phonetic": "/ˈelɪveɪtə(r)/",
+    "phoneticUs": "/ˈɛlɪvetɚ/",
+    "zh": "n. 电梯, 升降梯",
+    "example": "Take the elevator to the fifth floor and turn left.",
+    "exampleZh": "乘电梯到五楼，然后向左转。"
   },
   {
     "id": 1525,
@@ -14020,15 +18869,21 @@ window.ZK_WORDS = [
     "word": "midnight",
     "note": "",
     "phonetic": "/ˈmɪdnaɪt/",
-    "zh": "n. 午夜"
+    "phoneticUs": "/ˈmɪdnaɪt/",
+    "zh": "n. 午夜, 半夜",
+    "example": "He finally finished his science project around midnight.",
+    "exampleZh": "他终于在午夜左右完成了科学项目。"
   },
   {
     "id": 1526,
     "group": 32,
     "word": "underground",
     "note": "",
-    "phonetic": "/ʌndəˈɡraʊnd/",
-    "zh": "adj. 地下的; n. 地铁"
+    "phonetic": "/ˈʌndəgraund/",
+    "phoneticUs": "/ʌndɚˈɡraʊnd/",
+    "zh": "adj. 地下的, 秘密的; n. 地铁",
+    "example": "Going to work by underground is fast and convenient.",
+    "exampleZh": "乘地铁去上班既快捷又方便。"
   },
   {
     "id": 1527,
@@ -14036,7 +18891,10 @@ window.ZK_WORDS = [
     "word": "straight",
     "note": "",
     "phonetic": "/streɪt/",
-    "zh": "adj. 一直的, 直的; adv. 一直地, 直地"
+    "phoneticUs": "/stret/",
+    "zh": "adj. 直的, 笔直的; adv. 笔直地, 直接地",
+    "example": "Walk straight down this street for two blocks.",
+    "exampleZh": "沿着这条街一直往前走两个街区。"
   },
   {
     "id": 1528,
@@ -14044,15 +18902,21 @@ window.ZK_WORDS = [
     "word": "seem",
     "note": "",
     "phonetic": "/siːm/",
-    "zh": "v. 似乎, 好像"
+    "phoneticUs": "/sim/",
+    "zh": "v. 似乎, 好像",
+    "example": "She seems very happy about winning the singing competition.",
+    "exampleZh": "她似乎对赢得歌唱比赛非常开心。"
   },
   {
     "id": 1529,
     "group": 32,
     "word": "want",
     "note": "",
-    "phonetic": "/wɔnt/",
-    "zh": "vt. 想, 想要, 需要, 必要"
+    "phonetic": "/wɒnt/",
+    "phoneticUs": "/wɔːnt/",
+    "zh": "v. 想, 想要, 需要",
+    "example": "I want to become a doctor to help sick people.",
+    "exampleZh": "我想成为一名医生去帮助病人。"
   },
   {
     "id": 1530,
@@ -14060,7 +18924,10 @@ window.ZK_WORDS = [
     "word": "plain",
     "note": "",
     "phonetic": "/pleɪn/",
-    "zh": "adj. 平的, 简单的, 朴素的, 清晰的; n. 平原, 无格式, 朴实无华的东西; adv. 清楚地, 平易地"
+    "phoneticUs": "/plen/",
+    "zh": "adj. 朴素的, 简单的, 清晰的; n. 平原",
+    "example": "She wore a plain white shirt to the school meeting.",
+    "exampleZh": "她穿了一件朴素的白衬衫去参加学校会议。"
   },
   {
     "id": 1531,
@@ -14068,7 +18935,10 @@ window.ZK_WORDS = [
     "word": "Wednesday",
     "note": "",
     "phonetic": "/ˈwenzdeɪ/",
-    "zh": "n. 星期三"
+    "phoneticUs": "/ˈwɛnzdɪ/",
+    "zh": "n. 星期三",
+    "example": "We have two physics classes every Wednesday morning.",
+    "exampleZh": "我们每周三上午有两节物理课。"
   },
   {
     "id": 1532,
@@ -14076,7 +18946,10 @@ window.ZK_WORDS = [
     "word": "shelf",
     "note": "复数 shelves",
     "phonetic": "/ʃelf/",
-    "zh": "n. 架子, 搁板, 格层, 礁, 陆架"
+    "phoneticUs": "/ʃɛlf/",
+    "zh": "n. 架子, 搁板",
+    "example": "Please put the dictionary back on the top shelf.",
+    "exampleZh": "请把词典放回最上面的架子上。"
   },
   {
     "id": 1533,
@@ -14084,31 +18957,43 @@ window.ZK_WORDS = [
     "word": "shy",
     "note": "",
     "phonetic": "/ʃaɪ/",
-    "zh": "adj. 害羞的"
+    "phoneticUs": "/ʃaɪ/",
+    "zh": "adj. 害羞的, 腼腆的",
+    "example": "The shy boy felt nervous when speaking in front of everyone.",
+    "exampleZh": "这个害羞的男孩在大家面前说话时感到很紧张。"
   },
   {
     "id": 1534,
     "group": 32,
     "word": "computer game",
     "note": "",
-    "phonetic": "/kəmˈpjuːtə(r) ɡeim/",
-    "zh": "n. 电子游戏"
+    "phonetic": "/kəmˈpjuːtə ɡeɪm/",
+    "phoneticUs": "/kəmˈpjuːtər ɡeɪm/",
+    "zh": "n. 电脑游戏, 电子游戏",
+    "example": "Do not spend too much time playing computer games.",
+    "exampleZh": "不要花太多时间玩电脑游戏。"
   },
   {
     "id": 1535,
     "group": 32,
     "word": "dining-room",
     "note": "",
-    "phonetic": "/ˈdainiŋ-rʊm/",
-    "zh": "n. 食堂, 饭厅"
+    "phonetic": "/ˈdaɪnɪŋ ruːm/",
+    "phoneticUs": "/ˈdaɪnɪŋ ruːm/",
+    "zh": "n. 餐厅, 饭厅, 食堂",
+    "example": "Our family usually eats dinner together in the dining-room.",
+    "exampleZh": "我们一家人通常在餐厅一起吃晚饭。"
   },
   {
     "id": 1536,
     "group": 32,
     "word": "now",
     "note": "",
-    "phonetic": "/naʊ/",
-    "zh": "adv. 现在"
+    "phonetic": "/nau/",
+    "phoneticUs": "/naʊ/",
+    "zh": "adv. 现在, 此刻, 如今",
+    "example": "The students are having a math test right now.",
+    "exampleZh": "学生们现在正在进行数学考试。"
   },
   {
     "id": 1537,
@@ -14116,15 +19001,21 @@ window.ZK_WORDS = [
     "word": "river",
     "note": "",
     "phonetic": "/ˈrɪvə(r)/",
-    "zh": "n. 江, 河, 水道, 巨流"
+    "phoneticUs": "/ˈrɪvɚ/",
+    "zh": "n. 河, 江",
+    "example": "Many people enjoy walking along the river after dinner.",
+    "exampleZh": "许多人喜欢晚饭后沿着河边散步。"
   },
   {
     "id": 1538,
     "group": 32,
     "word": "engineer",
     "note": "",
-    "phonetic": "/endʒɪˈnɪə(r)/",
-    "zh": "n. 工程师, 技师"
+    "phonetic": "/ˌendʒɪˈnɪə(r)/",
+    "phoneticUs": "/,ɛndʒɪˈnɪr/",
+    "zh": "n. 工程师, 技师",
+    "example": "His uncle works as a software engineer in Beijing.",
+    "exampleZh": "他叔叔在北京做软件工程师。"
   },
   {
     "id": 1539,
@@ -14132,15 +19023,21 @@ window.ZK_WORDS = [
     "word": "favour",
     "note": "美式 favor",
     "phonetic": "/ˈfeivə/",
-    "zh": "n. 恩惠, 好意, 帮助"
+    "phoneticUs": "/ˈfeɪvər/",
+    "zh": "n. 恩惠, 好意, 帮忙",
+    "example": "Could you do me a favour and carry this box?",
+    "exampleZh": "你能帮我个忙搬一下这个箱子吗？"
   },
   {
     "id": 1540,
     "group": 32,
     "word": "third",
     "note": "",
-    "phonetic": "/θəːd/",
-    "zh": "num. 第三"
+    "phonetic": "/θɜːd/",
+    "phoneticUs": "/θɝd/",
+    "zh": "num. 第三; n. 三分之一",
+    "example": "Our classroom is on the third floor of that building.",
+    "exampleZh": "我们的教室在那栋楼的三楼。"
   },
   {
     "id": 1541,
@@ -14148,7 +19045,10 @@ window.ZK_WORDS = [
     "word": "east",
     "note": "",
     "phonetic": "/iːst/",
-    "zh": "adj. 东方, 东部的; adv. 在东方, 向东方; n. 东, 东方"
+    "phoneticUs": "/ist/",
+    "zh": "n. 东, 东方; adj. 东方的, 东部的; adv. 向东方",
+    "example": "The sun always rises in the east every morning.",
+    "exampleZh": "太阳每天早上总是从东方升起。"
   },
   {
     "id": 1542,
@@ -14156,15 +19056,21 @@ window.ZK_WORDS = [
     "word": "flat",
     "note": "",
     "phonetic": "/flæt/",
-    "zh": "adj. 平的, 单调的, 不景气的, 干脆的; adv. （尤指贴着另一表面）平直地, 断然地, 水平地, 直接地; n. 平地, 公寓, 平面; vt. 使变平, 使（音调）下降, 尤指降半音; vi. 逐渐变平, 以降调唱（或奏）"
+    "phoneticUs": "/flæt/",
+    "zh": "adj. 平的, 平坦的, 单调的; n. 公寓, 单元房",
+    "example": "They moved into a bright new flat near the park.",
+    "exampleZh": "他们搬进了公园附近一套明亮的新公寓。"
   },
   {
     "id": 1543,
     "group": 32,
     "word": "forest",
     "note": "",
-    "phonetic": "/ˈfɔrɪst/",
-    "zh": "n. 森林"
+    "phonetic": "/ˈfɒrɪst/",
+    "phoneticUs": "/ˈfɔrɪst/",
+    "zh": "n. 森林, 林区",
+    "example": "Wild animals live peacefully in this thick green forest.",
+    "exampleZh": "野生动物在这片茂密的绿色森林里平静地生活。"
   },
   {
     "id": 1544,
@@ -14172,7 +19078,10 @@ window.ZK_WORDS = [
     "word": "available",
     "note": "",
     "phonetic": "/əˈveɪləb(ə)l/",
-    "zh": "adj. 可获得的, 可购得的, 可找到的, 有空的"
+    "phoneticUs": "/əˈveləbl/",
+    "zh": "adj. 可获得的, 可使用的, 有空的",
+    "example": "Are there any train tickets available for this Friday?",
+    "exampleZh": "这周五还有火车票吗？"
   },
   {
     "id": 1545,
@@ -14180,7 +19089,10 @@ window.ZK_WORDS = [
     "word": "ask",
     "note": "",
     "phonetic": "/ɑːsk/",
-    "zh": "v. 问, 请求, 要求, 邀请"
+    "phoneticUs": "/æsk/",
+    "zh": "v. 问, 询问, 请求, 邀请",
+    "example": "Don't be afraid to ask questions during the class.",
+    "exampleZh": "上课时不要害怕提问。"
   },
   {
     "id": 1546,
@@ -14188,23 +19100,32 @@ window.ZK_WORDS = [
     "word": "pan",
     "note": "",
     "phonetic": "/pæn/",
-    "zh": "n. 平底锅"
+    "phoneticUs": "/pæn/",
+    "zh": "n. 平底锅, 盘",
+    "example": "Heat a little oil in the pan before frying eggs.",
+    "exampleZh": "煎鸡蛋前先在平底锅里热一点油。"
   },
   {
     "id": 1547,
     "group": 32,
     "word": "full",
     "note": "",
-    "phonetic": "/fʊl/",
-    "zh": "adj. 满的, 充满的, 完全的"
+    "phonetic": "/ful/",
+    "phoneticUs": "/fʊl/",
+    "zh": "adj. 满的, 充满的, 饱的",
+    "example": "The bus was full of passengers during the rush hour.",
+    "exampleZh": "高峰时段公交车上挤满了乘客。"
   },
   {
     "id": 1548,
     "group": 32,
     "word": "give",
     "note": "gave, given",
-    "phonetic": "/ɡɪv/",
-    "zh": "vt. 给, 递给, 付出, 给予"
+    "phonetic": "/gɪv/",
+    "phoneticUs": "/ɡɪv/",
+    "zh": "v. 给, 赠送, 提供",
+    "example": "Please give this letter to our teacher right away.",
+    "exampleZh": "请立刻把这封信交给我们的老师。"
   },
   {
     "id": 1549,
@@ -14212,15 +19133,21 @@ window.ZK_WORDS = [
     "word": "mind",
     "note": "",
     "phonetic": "/maɪnd/",
-    "zh": "n. 思想, 想法; v. 介意, 关心"
+    "phoneticUs": "/maɪnd/",
+    "zh": "n. 头脑, 想法, 心思; v. 介意, 在乎, 当心",
+    "example": "Would you mind opening the window for some fresh air?",
+    "exampleZh": "你介意打开窗户透点新鲜空气吗？"
   },
   {
     "id": 1550,
     "group": 32,
     "word": "early",
     "note": "",
-    "phonetic": "/ɜːlɪ/",
-    "zh": "adj. 早的; adv. 早地"
+    "phonetic": "/ˈɜːli/",
+    "phoneticUs": "/ˈɝli/",
+    "zh": "adj. 早的, 早期的; adv. 早地, 提前",
+    "example": "I always get up early to catch the first bus.",
+    "exampleZh": "我总是早起去赶第一班公交车。"
   },
   {
     "id": 1551,
@@ -14228,7 +19155,10 @@ window.ZK_WORDS = [
     "word": "broadcast",
     "note": "",
     "phonetic": "/ˈbrɔːdkɑːst/",
-    "zh": "n. / v. 广播"
+    "phoneticUs": "/ˈbrɔːdkæst/",
+    "zh": "v. 广播, 播送; n. 广播, 广播节目",
+    "example": "The sports channel will broadcast the football match live tonight.",
+    "exampleZh": "体育频道今晚将现场直播这场足球赛。"
   },
   {
     "id": 1552,
@@ -14236,15 +19166,21 @@ window.ZK_WORDS = [
     "word": "idea",
     "note": "",
     "phonetic": "/aɪˈdɪə/",
-    "zh": "n. 主意, 意见, 打算, 想法"
+    "phoneticUs": "/aɪˈdiə/",
+    "zh": "n. 主意, 想法, 意见",
+    "example": "That sounds like a wonderful idea for our weekend trip.",
+    "exampleZh": "那听起来是个很棒的周末旅行主意。"
   },
   {
     "id": 1553,
     "group": 32,
     "word": "café",
     "note": "",
-    "phonetic": "/ˈkæfeɪ; (US) kæˈfeɪ/",
-    "zh": "n. 咖啡馆, 餐馆"
+    "phonetic": "/ˈkæfeɪ/",
+    "phoneticUs": "/kæˈfeɪ/",
+    "zh": "n. 咖啡馆, 小餐馆",
+    "example": "We met at a cozy café near the train station.",
+    "exampleZh": "我们在火车站附近一家舒适的咖啡馆碰了面。"
   },
   {
     "id": 1554,
@@ -14252,7 +19188,10 @@ window.ZK_WORDS = [
     "word": "have",
     "note": "has, had, had",
     "phonetic": "/hæv/",
-    "zh": "vt. 有, 吃, 喝, 进行, 经受"
+    "phoneticUs": "/həv/",
+    "zh": "v. 有, 吃, 喝, 进行",
+    "example": "We have an art lesson every Tuesday afternoon.",
+    "exampleZh": "我们每周二下午有一节美术课。"
   },
   {
     "id": 1555,
@@ -14260,20 +19199,27 @@ window.ZK_WORDS = [
     "word": "prize",
     "note": "",
     "phonetic": "/praɪz/",
-    "zh": "n. 奖赏, 奖品"
+    "phoneticUs": "/praɪz/",
+    "zh": "n. 奖品, 奖金, 奖赏",
+    "example": "She won the first prize in the English speech contest.",
+    "exampleZh": "她在英语演讲比赛中获得了一等奖。"
   },
   {
     "id": 1556,
     "group": 32,
     "word": "fog",
     "note": "",
-    "phonetic": "/fɔɡ/",
+    "phonetic": "/fɒɡ/",
+    "phoneticUs": "/fɑːɡ/",
     "zh": "n. 雾",
+    "example": "The thick morning fog made it hard to see clearly.",
+    "exampleZh": "早上浓重的大雾让人很难看清路。",
     "variants": [
       {
         "word": "foggy",
-        "phonetic": "/ˈfɔɡɪ/",
-        "zh": "adj. 多雾的"
+        "phonetic": "/ˈfɒɡi/",
+        "phoneticUs": "/ˈfɑːɡi/",
+        "zh": "adj. 多雾的, 有雾的"
       }
     ]
   },
@@ -14282,8 +19228,11 @@ window.ZK_WORDS = [
     "group": 32,
     "word": "bookshop",
     "note": "",
-    "phonetic": "/ˈbʊkʃɔp/",
-    "zh": "n. 书店"
+    "phonetic": "/ˈbʊkʃɒp/",
+    "phoneticUs": "/ˈbʊkʃɑːp/",
+    "zh": "n. 书店",
+    "example": "I bought two storybooks at the bookshop across the street.",
+    "exampleZh": "我在街对面的书店买了两本故事书。"
   },
   {
     "id": 1558,
@@ -14291,15 +19240,21 @@ window.ZK_WORDS = [
     "word": "twin",
     "note": "",
     "phonetic": "/twɪn/",
-    "zh": "n. 双胞胎之一"
+    "phoneticUs": "/twɪn/",
+    "zh": "n. 双胞胎之一; adj. 孪生的, 成对的",
+    "example": "Lucy and Lily are twin sisters who look very alike.",
+    "exampleZh": "露西和莉莉是长得很像的双胞胎姐妹。"
   },
   {
     "id": 1559,
     "group": 32,
     "word": "error",
     "note": "",
-    "phonetic": "/ˈerə(r)/",
-    "zh": "n. 错误, 差错"
+    "phonetic": "/ˈerə/",
+    "phoneticUs": "/ˈerər/",
+    "zh": "n. 错误, 差错",
+    "example": "Please check your test paper carefully for any spelling errors.",
+    "exampleZh": "请仔细检查你的试卷，看看有没有拼写错误。"
   },
   {
     "id": 1560,
@@ -14307,7 +19262,10 @@ window.ZK_WORDS = [
     "word": "bookmark",
     "note": "",
     "phonetic": "/ˈbʊkmɑːk/",
-    "zh": "n. 书签"
+    "phoneticUs": "/ˈbʊkmɑːrk/",
+    "zh": "n. 书签",
+    "example": "I placed a leaf bookmark inside my favorite novel.",
+    "exampleZh": "我在我最喜欢的小说里夹了一张树叶书签。"
   },
   {
     "id": 1561,
@@ -14315,7 +19273,10 @@ window.ZK_WORDS = [
     "word": "highway",
     "note": "",
     "phonetic": "/ˈhaɪweɪ/",
-    "zh": "n. 公路, 主要交通道路"
+    "phoneticUs": "/ˈhaɪweɪ/",
+    "zh": "n. 公路, 高速公路",
+    "example": "Driving along the new highway saves us half an hour.",
+    "exampleZh": "沿着新公路开车能为我们节省半小时。"
   },
   {
     "id": 1562,
@@ -14323,23 +19284,32 @@ window.ZK_WORDS = [
     "word": "add",
     "note": "",
     "phonetic": "/æd/",
-    "zh": "v. 加, 增加, 加起来, 做加法; n. 加法, 加法运算"
+    "phoneticUs": "/æd/",
+    "zh": "v. 加, 增加, 补充",
+    "example": "Add a little sugar to the tea if you like.",
+    "exampleZh": "如果你喜欢的话，往茶里加一点糖。"
   },
   {
     "id": 1563,
     "group": 33,
     "word": "however",
     "note": "",
-    "phonetic": "/haʊˈevə(r)/",
-    "zh": "adv. 可是; conj. 然而, 可是, 尽管如此"
+    "phonetic": "/hauˈevə(r)/",
+    "phoneticUs": "/haʊˈɛvɚ/",
+    "zh": "adv. 然而, 可是; conj. 然而, 不管怎样",
+    "example": "It was raining hard; however, they still went out.",
+    "exampleZh": "雨下得很大，然而他们还是出门了。"
   },
   {
     "id": 1564,
     "group": 33,
     "word": "April",
     "note": "",
-    "phonetic": "/ˈeɪpr(ə)l/",
-    "zh": "n. 4月"
+    "phonetic": "/ˈeɪprəl/",
+    "phoneticUs": "/ˈeprəl/",
+    "zh": "n. 四月",
+    "example": "The weather in April is usually warm and pleasant.",
+    "exampleZh": "四月的天气通常温暖宜人。"
   },
   {
     "id": 1565,
@@ -14347,7 +19317,10 @@ window.ZK_WORDS = [
     "word": "sit",
     "note": "sat, sat",
     "phonetic": "/sɪt/",
-    "zh": "vi. 坐"
+    "phoneticUs": "/sɪt/",
+    "zh": "v. 坐, 就座",
+    "example": "Please sit down and make yourself comfortable here.",
+    "exampleZh": "请坐下，别拘束。"
   },
   {
     "id": 1566,
@@ -14355,23 +19328,32 @@ window.ZK_WORDS = [
     "word": "panda",
     "note": "",
     "phonetic": "/ˈpændə/",
-    "zh": "n. 熊猫"
+    "phoneticUs": "/ˈpændə/",
+    "zh": "n. 熊猫",
+    "example": "The giant panda loves eating fresh bamboo every day.",
+    "exampleZh": "大熊猫喜欢每天吃新鲜的竹子。"
   },
   {
     "id": 1567,
     "group": 33,
     "word": "from",
     "note": "",
-    "phonetic": "/frəm, frɔm/",
-    "zh": "prep. 从, 从…起, 来自"
+    "phonetic": "/frəm/",
+    "phoneticUs": "/frʌm/",
+    "zh": "prep. 从, 来自, 距",
+    "example": "Our new classmate comes from a small town in Canada.",
+    "exampleZh": "我们的新同学来自加拿大的一个小镇。"
   },
   {
     "id": 1568,
     "group": 33,
     "word": "clothes",
     "note": "",
-    "phonetic": "/klɔðz; (US) kləʊz/",
-    "zh": "n. 衣服, 各种衣物"
+    "phonetic": "/kləuðz/",
+    "phoneticUs": "/kloz/",
+    "zh": "n. 衣服, 服装",
+    "example": "Remember to wash your dirty clothes before Sunday evening.",
+    "exampleZh": "记得在周日晚上前把脏衣服洗了。"
   },
   {
     "id": 1569,
@@ -14379,7 +19361,10 @@ window.ZK_WORDS = [
     "word": "else",
     "note": "",
     "phonetic": "/els/",
-    "zh": "adv. 别的, 其他的"
+    "phoneticUs": "/ɛls/",
+    "zh": "adv. 别的, 其他的, 另外",
+    "example": "Is there anything else you would like to order?",
+    "exampleZh": "你还有其他想点的吗？"
   },
   {
     "id": 1570,
@@ -14387,7 +19372,10 @@ window.ZK_WORDS = [
     "word": "when",
     "note": "",
     "phonetic": "/wen/",
-    "zh": "conj. 当…的时候; adv. 什么时候, 何时"
+    "phoneticUs": "/hwen/",
+    "zh": "adv. 什么时候, 何时; conj. 当…的时候",
+    "example": "When the bell rings, all the students enter the classroom.",
+    "exampleZh": "铃声响起时，所有学生都走进了教室。"
   },
   {
     "id": 1571,
@@ -14395,12 +19383,16 @@ window.ZK_WORDS = [
     "word": "lead",
     "note": "led, led",
     "phonetic": "/liːd/",
-    "zh": "v. 领导, 带领; n. 铅",
+    "phoneticUs": "/lid/",
+    "zh": "v. 领导, 带领, 通向; n. 铅, 领先",
+    "example": "Hard work and good habits often lead to great success.",
+    "exampleZh": "努力工作和好习惯往往通向巨大的成功。",
     "variants": [
       {
         "word": "leader",
-        "phonetic": "/ˈliːdə(r)/",
-        "zh": "n. 领袖, 领导人"
+        "phonetic": "/ˈliːdə/",
+        "phoneticUs": "/ˈlidɚ/",
+        "zh": "n. 领导者, 领袖"
       }
     ]
   },
@@ -14409,8 +19401,11 @@ window.ZK_WORDS = [
     "group": 33,
     "word": "dictionary",
     "note": "",
-    "phonetic": "/ˈdɪkʃənərɪ; (US) ˈdɪkʃənerɪ/",
-    "zh": "n. 词典, 字典"
+    "phonetic": "/ˈdɪkʃənri/",
+    "phoneticUs": "/ˈdɪkʃəˈnɛri/",
+    "zh": "n. 词典, 字典",
+    "example": "Look up the new word in an English dictionary first.",
+    "exampleZh": "先在英语词典里查一下这个新词。"
   },
   {
     "id": 1573,
@@ -14418,7 +19413,10 @@ window.ZK_WORDS = [
     "word": "lay",
     "note": "laid, laid",
     "phonetic": "/leɪ/",
-    "zh": "vt. 放, 搁"
+    "phoneticUs": "/le/",
+    "zh": "v. 放, 搁, 下蛋, 铺设",
+    "example": "Please lay your wet umbrella near the front door.",
+    "exampleZh": "请把你的湿雨伞放在前门附近。"
   },
   {
     "id": 1574,
@@ -14426,7 +19424,10 @@ window.ZK_WORDS = [
     "word": "frog",
     "note": "",
     "phonetic": "/frɒg/",
-    "zh": "n. 青蛙, 辙叉, 饰扣; v. 捕蛙"
+    "phoneticUs": "/frɔɡ/",
+    "zh": "n. 青蛙",
+    "example": "A green frog jumped from the rock into the pond.",
+    "exampleZh": "一只绿青蛙从石头上跳进了池塘。"
   },
   {
     "id": 1575,
@@ -14434,15 +19435,21 @@ window.ZK_WORDS = [
     "word": "jam",
     "note": "",
     "phonetic": "/dʒæm/",
-    "zh": "n. 果酱, 阻塞"
+    "phoneticUs": "/dʒæm/",
+    "zh": "n. 果酱, 拥挤, 堵塞",
+    "example": "I like spreading strawberry jam on warm bread for breakfast.",
+    "exampleZh": "我喜欢早餐时在热面包上涂草莓酱。"
   },
   {
     "id": 1576,
     "group": 33,
     "word": "of",
     "note": "",
-    "phonetic": "/ɔv, əv; (US) ˈɔf/",
-    "zh": "prep. ….的"
+    "phonetic": "/ɔːv/",
+    "phoneticUs": "/ʌv/",
+    "zh": "prep. …的, 属于…的, 由…组成",
+    "example": "A map of the world hangs on our classroom wall.",
+    "exampleZh": "我们教室的墙上挂着一张世界地图。"
   },
   {
     "id": 1577,
@@ -14450,7 +19457,10 @@ window.ZK_WORDS = [
     "word": "rat",
     "note": "",
     "phonetic": "/ræt/",
-    "zh": "n. 老鼠"
+    "phoneticUs": "/ræt/",
+    "zh": "n. 老鼠, 耗子",
+    "example": "The clever cat caught a big rat in the kitchen.",
+    "exampleZh": "那只聪明的猫在厨房里抓到了一只大老鼠。"
   },
   {
     "id": 1578,
@@ -14458,7 +19468,10 @@ window.ZK_WORDS = [
     "word": "gun",
     "note": "",
     "phonetic": "/gʌn/",
-    "zh": "n. 炮, 枪"
+    "phoneticUs": "/ɡʌn/",
+    "zh": "n. 枪, 炮",
+    "example": "The police officer ordered the thief to drop the gun.",
+    "exampleZh": "警察命令小偷放下枪。"
   },
   {
     "id": 1579,
@@ -14466,7 +19479,10 @@ window.ZK_WORDS = [
     "word": "red",
     "note": "",
     "phonetic": "/red/",
-    "zh": "n. 红色; adj. 红色的"
+    "phoneticUs": "/rɛd/",
+    "zh": "adj. 红色的; n. 红色",
+    "example": "She picked a bright red apple from the tree.",
+    "exampleZh": "她从树上摘了一个鲜红的苹果。"
   },
   {
     "id": 1580,
@@ -14474,11 +19490,15 @@ window.ZK_WORDS = [
     "word": "rain",
     "note": "",
     "phonetic": "/reɪn/",
-    "zh": "n. 雨, 雨水; vi. 下雨",
+    "phoneticUs": "/ren/",
+    "zh": "n. 雨, 雨水; v. 下雨",
+    "example": "Take an umbrella because it might rain this afternoon.",
+    "exampleZh": "带把伞吧，今天下午可能会下雨。",
     "variants": [
       {
         "word": "rainy",
         "phonetic": "/ˈreɪnɪ/",
+        "phoneticUs": "/ˈreni/",
         "zh": "adj. 下雨的, 多雨的"
       }
     ]
@@ -14488,13 +19508,17 @@ window.ZK_WORDS = [
     "group": 33,
     "word": "boat",
     "note": "",
-    "phonetic": "/bəʊt/",
+    "phonetic": "/bəut/",
+    "phoneticUs": "/bot/",
     "zh": "n. 小船, 小舟",
+    "example": "We took a small boat across the quiet lake.",
+    "exampleZh": "我们乘一艘小船穿过了平静的湖面。",
     "variants": [
       {
         "word": "boating",
         "phonetic": "/ˈbəʊtɪŋ/",
-        "zh": "n. 划船（游玩）, 泛舟"
+        "phoneticUs": "/ˈboʊtɪŋ/",
+        "zh": "n. 划船, 泛舟"
       }
     ]
   },
@@ -14504,15 +19528,21 @@ window.ZK_WORDS = [
     "word": "passenger",
     "note": "",
     "phonetic": "/ˈpæsɪndʒə(r)/",
-    "zh": "n. 乘客, 旅客"
+    "phoneticUs": "/pæsndʒɚ/",
+    "zh": "n. 乘客, 旅客",
+    "example": "Every passenger must wear a seat belt in the car.",
+    "exampleZh": "车里的每位乘客都必须系好安全带。"
   },
   {
     "id": 1583,
     "group": 33,
     "word": "kind-hearted",
     "note": "",
-    "phonetic": "/kaɪnd- ˈhɑːtid/",
-    "zh": "adj. 好心的"
+    "phonetic": "/ˌkaɪndˈhɑːtɪd/",
+    "phoneticUs": "/ˌkaɪndˈhɑːrtɪd/",
+    "zh": "adj. 好心的, 善良的",
+    "example": "Our kind-hearted neighbor often helps old people carry heavy bags.",
+    "exampleZh": "我们好心的邻居经常帮老人提重袋子。"
   },
   {
     "id": 1584,
@@ -14520,7 +19550,10 @@ window.ZK_WORDS = [
     "word": "pause",
     "note": "",
     "phonetic": "/pɔːz/",
-    "zh": "n. / vi. 中止, 暂停, 停止"
+    "phoneticUs": "/pɔːz/",
+    "zh": "v. 暂停, 中止; n. 暂停, 停顿",
+    "example": "Let us pause for a moment to enjoy the view.",
+    "exampleZh": "让我们暂停片刻，欣赏一下风景吧。"
   },
   {
     "id": 1585,
@@ -14528,7 +19561,10 @@ window.ZK_WORDS = [
     "word": "obey",
     "note": "",
     "phonetic": "/əˈbeɪ/",
-    "zh": "v. 服从, 顺从, 听从"
+    "phoneticUs": "/əˈbe/",
+    "zh": "v. 服从, 听从, 遵守",
+    "example": "All students should obey the school rules every day.",
+    "exampleZh": "所有学生每天都应该遵守校规。"
   },
   {
     "id": 1586,
@@ -14536,7 +19572,10 @@ window.ZK_WORDS = [
     "word": "well",
     "note": "better, best",
     "phonetic": "/wel/",
-    "zh": "adv. 好; adj. 好的, 健康的; int. 好吧, 那么, 哎呀; n. 井"
+    "phoneticUs": "/wɛl/",
+    "zh": "adv. 好, 令人满意地; adj. 健康的, 身体好的; n. 井",
+    "example": "She plays the piano very well for her age.",
+    "exampleZh": "就她的年纪而言，她钢琴弹得非常好。"
   },
   {
     "id": 1587,
@@ -14544,7 +19583,10 @@ window.ZK_WORDS = [
     "word": "feather",
     "note": "",
     "phonetic": "/ˈfeðə(r)/",
-    "zh": "n. 羽毛"
+    "phoneticUs": "/ˈfeðər/",
+    "zh": "n. 羽毛",
+    "example": "I found a soft white feather on the grass.",
+    "exampleZh": "我在草地上发现了一根柔软的白色羽毛。"
   },
   {
     "id": 1588,
@@ -14552,7 +19594,10 @@ window.ZK_WORDS = [
     "word": "spit",
     "note": "",
     "phonetic": "/spɪt/",
-    "zh": "v. 吐唾沫, 吐痰"
+    "phoneticUs": "/spɪt/",
+    "zh": "v. 吐唾沫, 吐痰",
+    "example": "It is bad manners to spit in public places.",
+    "exampleZh": "在公共场所随地吐痰是不礼貌的。"
   },
   {
     "id": 1589,
@@ -14560,28 +19605,38 @@ window.ZK_WORDS = [
     "word": "elder",
     "note": "",
     "phonetic": "/ˈeldə(r)/",
-    "zh": "n. 长者, 前辈"
+    "phoneticUs": "/ˈɛldɚ/",
+    "zh": "adj. 年长的, 年龄较大的; n. 长者, 长辈",
+    "example": "My elder sister teaches English at a middle school.",
+    "exampleZh": "我的姐姐在一所中学教英语。"
   },
   {
     "id": 1590,
     "group": 33,
     "word": "also",
     "note": "",
-    "phonetic": "/ˈɔːlsəʊ/",
-    "zh": "adv. 也"
+    "phonetic": "/ˈɔːlsəu/",
+    "phoneticUs": "/ˈɔlso/",
+    "zh": "adv. 也, 而且, 此外",
+    "example": "Tom likes swimming, and he also enjoys playing basketball.",
+    "exampleZh": "汤姆喜欢游泳，而且他也喜欢打篮球。"
   },
   {
     "id": 1591,
     "group": 33,
     "word": "operate",
     "note": "",
-    "phonetic": "/ˈɔpəreɪt/",
-    "zh": "v. 做手术, 运转, 实施, 负责, 经营, 管理",
+    "phonetic": "/ˈɒpəreɪt/",
+    "phoneticUs": "/ˈɑpəˈret/",
+    "zh": "v. 动手术, 运转, 操作, 经营",
+    "example": "The doctor will operate on his leg tomorrow morning.",
+    "exampleZh": "医生明天上午将给他的腿做手术。",
     "variants": [
       {
         "word": "operation",
-        "phonetic": "/ɒpəˈreɪʃ(ə)n/",
-        "zh": "n. 操作, 经营, 手术, 运算"
+        "phonetic": "/ˌɒpəˈreɪʃn/",
+        "phoneticUs": "/,ɑpəˈreʃən/",
+        "zh": "n. 手术, 操作, 运转, 经营"
       }
     ]
   },
@@ -14591,7 +19646,10 @@ window.ZK_WORDS = [
     "word": "still",
     "note": "",
     "phonetic": "/stɪl/",
-    "zh": "adj. 不动的, 平静的; adv. 仍然, 还"
+    "phoneticUs": "/stɪl/",
+    "zh": "adv. 仍然, 还; adj. 静止的, 平静的",
+    "example": "It is midnight, but he is still doing homework.",
+    "exampleZh": "已经半夜了，但他仍然在做作业。"
   },
   {
     "id": 1593,
@@ -14599,7 +19657,10 @@ window.ZK_WORDS = [
     "word": "conductor",
     "note": "",
     "phonetic": "/kənˈdʌktə(r)/",
-    "zh": "n. 指导者, （车上的）售票员, 列车员, 乐队指挥"
+    "phoneticUs": "/kənˈdʌktər/",
+    "zh": "n. 售票员, 列车员, 乐队指挥",
+    "example": "The bus conductor asked the passengers to show their tickets.",
+    "exampleZh": "公交车售票员请乘客们出示车票。"
   },
   {
     "id": 1594,
@@ -14607,7 +19668,10 @@ window.ZK_WORDS = [
     "word": "shine",
     "note": "shone, shone 或 -d, -d",
     "phonetic": "/ʃaɪn/",
-    "zh": "n. 光泽, 光彩, 阳光, 晴天, 光(亮); v. 发光, 照耀, 杰出, 擦亮"
+    "phoneticUs": "/ʃaɪn/",
+    "zh": "v. 发光, 照耀, 擦亮; n. 光泽, 光亮",
+    "example": "The warm sun began to shine through the window.",
+    "exampleZh": "温暖的阳光开始透过窗户照进来。"
   },
   {
     "id": 1595,
@@ -14615,7 +19679,10 @@ window.ZK_WORDS = [
     "word": "railway",
     "note": "",
     "phonetic": "/ˈreɪlweɪ/",
-    "zh": "n. 铁路, 铁道"
+    "phoneticUs": "/ˈrelwe/",
+    "zh": "n. 铁路, 铁道",
+    "example": "A new railway connects our hometown to the capital.",
+    "exampleZh": "一条新铁路把我们的家乡和首都连接起来。"
   },
   {
     "id": 1596,
@@ -14623,15 +19690,21 @@ window.ZK_WORDS = [
     "word": "sheep",
     "note": "复数 sheep",
     "phonetic": "/ʃiːp/",
-    "zh": "n. （绵）羊, 羊皮, 驯服者"
+    "phoneticUs": "/ʃip/",
+    "zh": "n. 绵羊, 羊",
+    "example": "There are many white sheep eating grass on the hill.",
+    "exampleZh": "小山上有许多白绵羊在吃草。"
   },
   {
     "id": 1597,
     "group": 33,
     "word": "p.m./pm, P.M. /PM",
     "note": "",
-    "phonetic": "/piːem/",
-    "zh": "n. 下午, 午后"
+    "phonetic": "/ˌpiːˈem/",
+    "phoneticUs": "/ˌpiːˈem/",
+    "zh": "n. 下午, 午后",
+    "example": "Our school sports meeting starts at two p.m. today.",
+    "exampleZh": "我们学校的运动会今天下午两点开始。"
   },
   {
     "id": 1598,
@@ -14639,7 +19712,10 @@ window.ZK_WORDS = [
     "word": "dustbin",
     "note": "",
     "phonetic": "/ˈdʌstbɪn/",
-    "zh": "n. 垃圾箱"
+    "phoneticUs": "/ˈdʌstbɪn/",
+    "zh": "n. 垃圾箱, 垃圾桶",
+    "example": "Please throw the empty bottle into the dustbin over there.",
+    "exampleZh": "请把空瓶子扔进那边的垃圾桶里。"
   },
   {
     "id": 1599,
@@ -14647,15 +19723,21 @@ window.ZK_WORDS = [
     "word": "a.m.",
     "note": "A.M.",
     "phonetic": "/ˌeɪ ˈem/",
-    "zh": "n. 午前, 上午"
+    "phoneticUs": "/ˌeɪˈem/",
+    "zh": "n. 上午, 午前",
+    "example": "The first train leaves the station at seven a.m.",
+    "exampleZh": "第一班火车上午七点离开车站。"
   },
   {
     "id": 1600,
     "group": 33,
     "word": "aunt",
     "note": "",
-    "phonetic": "/ɑːnt; (US) ænt/",
-    "zh": "n. 伯母, 舅母, 婶, 姑, 姨"
+    "phonetic": "/ɑːnt/",
+    "phoneticUs": "/ænt/",
+    "zh": "n. 姑姑, 姨妈, 伯母, 婶婶",
+    "example": "My aunt brought me a nice gift from Beijing.",
+    "exampleZh": "我姑姑从北京给我带了一份漂亮的礼物。"
   },
   {
     "id": 1601,
@@ -14663,23 +19745,32 @@ window.ZK_WORDS = [
     "word": "bit",
     "note": "",
     "phonetic": "/bɪt/",
-    "zh": "n. 一点, 一些, 少量的"
+    "phoneticUs": "/bɪt/",
+    "zh": "n. 一点儿, 少许, 小块",
+    "example": "I feel a bit tired after the long walk.",
+    "exampleZh": "走了这么远的路后，我觉得有点儿累。"
   },
   {
     "id": 1602,
     "group": 33,
     "word": "glass",
     "note": "",
-    "phonetic": "/ɡlɑːs; (US) ɡlæs/",
-    "zh": "n. 玻璃杯, 玻璃, (复)眼镜"
+    "phonetic": "/glɑːs/",
+    "phoneticUs": "/ɡlæs/",
+    "zh": "n. 玻璃, 玻璃杯, 眼镜",
+    "example": "Would you like a glass of cold orange juice?",
+    "exampleZh": "你想喝一杯冰橙汁吗？"
   },
   {
     "id": 1603,
     "group": 33,
     "word": "nearby",
     "note": "",
-    "phonetic": "/ˈnɪəbaɪ/",
-    "zh": "adj. 附近的"
+    "phonetic": "/ˌnɪəˈbaɪ/",
+    "phoneticUs": "/,nɪrˈbaɪ/",
+    "zh": "adj. 附近的, 邻近的; adv. 在附近",
+    "example": "We had dinner at a nearby restaurant last night.",
+    "exampleZh": "昨晚我们在附近的一家餐馆吃了晚饭。"
   },
   {
     "id": 1604,
@@ -14687,23 +19778,32 @@ window.ZK_WORDS = [
     "word": "net",
     "note": "",
     "phonetic": "/net/",
-    "zh": "n. 网"
+    "phoneticUs": "/nɛt/",
+    "zh": "n. 网, 网络",
+    "example": "The fisherman caught a big fish in his net.",
+    "exampleZh": "渔夫用网捕到了一条大鱼。"
   },
   {
     "id": 1605,
     "group": 33,
     "word": "eighty",
     "note": "",
-    "phonetic": "/ˈeɪtɪ/",
-    "zh": "num. 八十"
+    "phonetic": "/ˈeɪti/",
+    "phoneticUs": "/ˈeti/",
+    "zh": "num. 八十",
+    "example": "My grandfather is eighty years old, and he is healthy.",
+    "exampleZh": "我爷爷八十岁了，他身体很健康。"
   },
   {
     "id": 1606,
     "group": 33,
     "word": "alone",
     "note": "",
-    "phonetic": "/əˈləʊn/",
-    "zh": "adj. 单独的, 孤独的"
+    "phonetic": "/əˈləun/",
+    "phoneticUs": "/əˈlon/",
+    "zh": "adj. 单独的, 独自的; adv. 独自地, 单独地",
+    "example": "The little boy was afraid to stay at home alone.",
+    "exampleZh": "这个小男孩害怕独自待在家里。"
   },
   {
     "id": 1607,
@@ -14711,7 +19811,10 @@ window.ZK_WORDS = [
     "word": "boy",
     "note": "",
     "phonetic": "/bɔɪ/",
-    "zh": "n. 男孩"
+    "phoneticUs": "/bɔɪ/",
+    "zh": "n. 男孩",
+    "example": "The boy in a blue shirt is my cousin.",
+    "exampleZh": "那个穿蓝衬衫的男孩是我的表弟。"
   },
   {
     "id": 1608,
@@ -14719,15 +19822,21 @@ window.ZK_WORDS = [
     "word": "onion",
     "note": "",
     "phonetic": "/ˈʌnjən/",
-    "zh": "n. 洋葱, 洋葱头"
+    "phoneticUs": "/ˈʌnjən/",
+    "zh": "n. 洋葱, 洋葱头",
+    "example": "Cutting an onion often makes my eyes water.",
+    "exampleZh": "切洋葱经常让我流眼泪。"
   },
   {
     "id": 1609,
     "group": 33,
     "word": "handbag",
     "note": "",
-    "phonetic": "/ˈhændbæɡ/",
-    "zh": "n. 女用皮包, 手提包"
+    "phonetic": "/ˈhændbæg/",
+    "phoneticUs": "/ˈhændˈbæg/",
+    "zh": "n. 手提包, 女用皮包",
+    "example": "She put her keys and wallet into her handbag.",
+    "exampleZh": "她把钥匙和钱包放进了手提包里。"
   },
   {
     "id": 1610,
@@ -14735,7 +19844,10 @@ window.ZK_WORDS = [
     "word": "sometimes",
     "note": "",
     "phonetic": "/ˈsʌmtaɪmz/",
-    "zh": "adv. 有时"
+    "phoneticUs": "/ˈsʌmtaɪmz/",
+    "zh": "adv. 有时, 间或",
+    "example": "Sometimes I ride my bike to school on sunny days.",
+    "exampleZh": "晴天时，我有时骑自行车去上学。"
   },
   {
     "id": 1611,
@@ -14743,15 +19855,21 @@ window.ZK_WORDS = [
     "word": "quarter",
     "note": "",
     "phonetic": "/ˈkwɔːtə(r)/",
-    "zh": "n. 四分之一, 一刻钟"
+    "phoneticUs": "/ˈkwɔrtɚ/",
+    "zh": "n. 四分之一, 一刻钟, 季度",
+    "example": "It is a quarter past eight in the morning.",
+    "exampleZh": "现在是早上八点一刻。"
   },
   {
     "id": 1612,
     "group": 34,
     "word": "top",
     "note": "",
-    "phonetic": "/tɔp/",
-    "zh": "n. 顶部, （物体的）上面"
+    "phonetic": "/tɒp/",
+    "phoneticUs": "/tɑp/",
+    "zh": "n. 顶部, 顶端; adj. 最高的, 顶部的",
+    "example": "We climbed to the top of the mountain together.",
+    "exampleZh": "我们一起爬到了山顶。"
   },
   {
     "id": 1613,
@@ -14759,7 +19877,10 @@ window.ZK_WORDS = [
     "word": "shorts",
     "note": "",
     "phonetic": "/ʃɔːts/",
-    "zh": "n. 短裤"
+    "phoneticUs": "/ʃɔrts/",
+    "zh": "n. 短裤",
+    "example": "Boys like wearing T-shirts and shorts in hot summer.",
+    "exampleZh": "炎热的夏天，男孩们喜欢穿T恤和短裤。"
   },
   {
     "id": 1614,
@@ -14767,7 +19888,10 @@ window.ZK_WORDS = [
     "word": "patient",
     "note": "",
     "phonetic": "/ˈpeɪʃ(ə)nt/",
-    "zh": "n. 病人"
+    "phoneticUs": "/ˈpeʃnt/",
+    "zh": "n. 病人, 患者; adj. 有耐心的",
+    "example": "The nurse takes good care of every patient here.",
+    "exampleZh": "这里的护士悉心照顾每一位病人。"
   },
   {
     "id": 1615,
@@ -14775,15 +19899,21 @@ window.ZK_WORDS = [
     "word": "focus",
     "note": "",
     "phonetic": "/ˈfəʊkəs/",
-    "zh": "v. / n. 集中（注意力, 精力）于, 焦点, 中心点"
+    "phoneticUs": "/ˈfoʊkəs/",
+    "zh": "v. 集中, 聚焦; n. 焦点, 中心",
+    "example": "Please focus on your studies during the exam week.",
+    "exampleZh": "考试周期间请把注意力集中在学习上。"
   },
   {
     "id": 1616,
     "group": 34,
     "word": "coffee",
     "note": "",
-    "phonetic": "/ˈkɔfɪ; (US) ˈkɔːfɪ/",
-    "zh": "n. 咖啡"
+    "phonetic": "/ˈkɒfi/",
+    "phoneticUs": "/ˈkɔfi/",
+    "zh": "n. 咖啡",
+    "example": "My father usually drinks a cup of coffee after breakfast.",
+    "exampleZh": "我爸爸早饭后通常喝一杯咖啡。"
   },
   {
     "id": 1617,
@@ -14791,20 +19921,27 @@ window.ZK_WORDS = [
     "word": "kind",
     "note": "",
     "phonetic": "/kaɪnd/",
-    "zh": "n. 种, 类; adj. 善良, 友好的"
+    "phoneticUs": "/kaɪnd/",
+    "zh": "n. 种类; adj. 友好的, 善良的",
+    "example": "What kind of music do you like listening to?",
+    "exampleZh": "你喜欢听哪种音乐？"
   },
   {
     "id": 1618,
     "group": 34,
     "word": "phone",
     "note": "= telephone",
-    "phonetic": "/fəʊn/",
-    "zh": "v. 打电话; n. 电话, 电话机",
+    "phonetic": "/fəun/",
+    "phoneticUs": "/fon/",
+    "zh": "n. 电话, 电话机; v. 打电话",
+    "example": "Could you please answer the phone in the living room?",
+    "exampleZh": "你能接一下客厅里的电话吗？",
     "variants": [
       {
         "word": "telephone",
         "phonetic": "/ˈtelɪfəun/",
-        "zh": "v. 打电话; n. 电话"
+        "phoneticUs": "/ˈtɛləfon/",
+        "zh": "n. 电话; v. 打电话"
       }
     ]
   },
@@ -14813,8 +19950,11 @@ window.ZK_WORDS = [
     "group": 34,
     "word": "why",
     "note": "",
-    "phonetic": "/waɪ; (US) hwaɪ/",
-    "zh": "adv. / int. 为什么, 你难道不知道（表示反驳、不耐烦等）"
+    "phonetic": "/waɪ/",
+    "phoneticUs": "/hwaɪ/",
+    "zh": "adv. 为什么; int. 哎呀, 嗨",
+    "example": "Why did you arrive at the station so late?",
+    "exampleZh": "你为什么这么晚才到车站？"
   },
   {
     "id": 1620,
@@ -14822,7 +19962,10 @@ window.ZK_WORDS = [
     "word": "niece",
     "note": "",
     "phonetic": "/niːs/",
-    "zh": "n. 侄女, 甥女"
+    "phoneticUs": "/niːs/",
+    "zh": "n. 侄女, 外甥女",
+    "example": "My little niece likes drawing pictures of cute cats.",
+    "exampleZh": "我的小侄女喜欢画可爱的小猫。"
   },
   {
     "id": 1621,
@@ -14830,7 +19973,10 @@ window.ZK_WORDS = [
     "word": "chick",
     "note": "",
     "phonetic": "/tʃɪk/",
-    "zh": "n. 小鸡"
+    "phoneticUs": "/tʃɪk/",
+    "zh": "n. 小鸡",
+    "example": "A little yellow chick is running after its mother.",
+    "exampleZh": "一只黄色的小鸡正跟在妈妈后面跑。"
   },
   {
     "id": 1622,
@@ -14838,12 +19984,16 @@ window.ZK_WORDS = [
     "word": "greet",
     "note": "",
     "phonetic": "/ɡriːt/",
-    "zh": "vt. 问候, 向…致敬",
+    "phoneticUs": "/ɡriːt/",
+    "zh": "v. 问候, 迎接, 致敬",
+    "example": "We always smile and greet our teachers every morning.",
+    "exampleZh": "每天早上我们都会微笑着向老师问好。",
     "variants": [
       {
         "word": "greeting",
         "phonetic": "/ˈgriːtɪŋ/",
-        "zh": "n. 问候, 招呼, 祝贺; v. 致敬, 欢迎（greet的现在分词）"
+        "phoneticUs": "/ˈɡritɪŋ/",
+        "zh": "n. 问候, 招呼, 祝贺"
       }
     ]
   },
@@ -14853,7 +20003,10 @@ window.ZK_WORDS = [
     "word": "exercise",
     "note": "",
     "phonetic": "/ˈeksəsaɪz/",
-    "zh": "n. 锻炼, 做操, 练习, 习题; vi. 锻炼"
+    "phoneticUs": "/ˈɛksɚsaɪz/",
+    "zh": "n. 锻炼, 做操, 练习; v. 锻炼, 运动",
+    "example": "Doing morning exercise helps us keep fit and strong.",
+    "exampleZh": "做早操有助于我们保持健康和强壮。"
   },
   {
     "id": 1624,
@@ -14861,7 +20014,10 @@ window.ZK_WORDS = [
     "word": "motorbike",
     "note": "",
     "phonetic": "/ˈməʊtəbaɪk/",
-    "zh": "n. 摩托车"
+    "phoneticUs": "/ˈmoʊtərbaɪk/",
+    "zh": "n. 摩托车",
+    "example": "Remember to wear a helmet when riding a motorbike.",
+    "exampleZh": "骑摩托车时记得戴头盔。"
   },
   {
     "id": 1625,
@@ -14869,7 +20025,10 @@ window.ZK_WORDS = [
     "word": "southeast",
     "note": "",
     "phonetic": "/ˌsauˈθiːst/",
-    "zh": "n. 东南"
+    "phoneticUs": "/,saʊθˈist/",
+    "zh": "n. 东南, 东南方; adj. 东南的, 东南方的; adv. 向东南",
+    "example": "Hangzhou is a beautiful city in the southeast of China.",
+    "exampleZh": "杭州是中国东南部一座美丽的城市。"
   },
   {
     "id": 1626,
@@ -14877,15 +20036,21 @@ window.ZK_WORDS = [
     "word": "stupid",
     "note": "",
     "phonetic": "/ˈstjuːpɪd/",
-    "zh": "adj. 愚蠢的, 笨的"
+    "phoneticUs": "/ˈstupɪd/",
+    "zh": "adj. 愚蠢的, 笨的",
+    "example": "That was a stupid mistake, so check your answers.",
+    "exampleZh": "那是个愚蠢的错误，所以检查一下你的答案吧。"
   },
   {
     "id": 1627,
     "group": 34,
     "word": "throw",
     "note": "threw, thrown",
-    "phonetic": "/θrəʊ/",
-    "zh": "v. 投, 掷, 扔"
+    "phonetic": "/θrəu/",
+    "phoneticUs": "/θro/",
+    "zh": "v. 投, 掷, 扔, 抛",
+    "example": "Do not throw rubbish on the ground in the park.",
+    "exampleZh": "不要在公园的地上乱扔垃圾。"
   },
   {
     "id": 1628,
@@ -14893,7 +20058,10 @@ window.ZK_WORDS = [
     "word": "term",
     "note": "",
     "phonetic": "/tɜːm/",
-    "zh": "n. 学期, 术语, 条款, 项"
+    "phoneticUs": "/tɝm/",
+    "zh": "n. 学期, 术语, 期限",
+    "example": "We have a new English teacher this school term.",
+    "exampleZh": "这学期我们有了一位新的英语老师。"
   },
   {
     "id": 1629,
@@ -14901,7 +20069,10 @@ window.ZK_WORDS = [
     "word": "queue",
     "note": "",
     "phonetic": "/kjuː/",
-    "zh": "n. 行列, 长队"
+    "phoneticUs": "/kju/",
+    "zh": "n. 队列, 长队; v. 排队",
+    "example": "People stood in a long queue outside the museum.",
+    "exampleZh": "人们在博物馆外排起了长队。"
   },
   {
     "id": 1630,
@@ -14909,15 +20080,21 @@ window.ZK_WORDS = [
     "word": "victory",
     "note": "",
     "phonetic": "/ˈvɪkt(ə)rɪ/",
-    "zh": "n. 胜利, 成功, 克服"
+    "phoneticUs": "/ˈvɪktəri/",
+    "zh": "n. 胜利, 成功",
+    "example": "Our school football team celebrated their exciting victory together.",
+    "exampleZh": "我们学校的足球队一起庆祝了激动人心的胜利。"
   },
   {
     "id": 1631,
     "group": 34,
     "word": "thirteen",
     "note": "",
-    "phonetic": "/θəːtiːn/",
-    "zh": "num. 十三"
+    "phonetic": "/ˌθɜːˈtiːn/",
+    "phoneticUs": "/ˈθɝˈtin/",
+    "zh": "num. 十三",
+    "example": "My brother turned thirteen years old last Sunday.",
+    "exampleZh": "我弟弟上周日满十三岁了。"
   },
   {
     "id": 1632,
@@ -14925,12 +20102,16 @@ window.ZK_WORDS = [
     "word": "deep",
     "note": "",
     "phonetic": "/diːp/",
-    "zh": "adj. 深; adv. 深, 深厚",
+    "phoneticUs": "/dip/",
+    "zh": "adj. 深的, 深厚的; adv. 深深地, 在深处",
+    "example": "The river behind our village is very deep here.",
+    "exampleZh": "我们村后的那条河在这里很深。",
     "variants": [
       {
         "word": "deeply",
         "phonetic": "/ˈdiːplɪ/",
-        "zh": "adv. 深深地"
+        "phoneticUs": "/ˈdiːpli/",
+        "zh": "adv. 深深地, 非常"
       }
     ]
   },
@@ -14940,7 +20121,10 @@ window.ZK_WORDS = [
     "word": "angel",
     "note": "",
     "phonetic": "/ˈeindʒəl/",
-    "zh": "n. 天使, 守护神"
+    "phoneticUs": "/ˈeɪndʒəl/",
+    "zh": "n. 天使, 守护神",
+    "example": "The kind nurse looks like an angel in white.",
+    "exampleZh": "这位善良的护士就像一位白衣天使。"
   },
   {
     "id": 1634,
@@ -14948,7 +20132,10 @@ window.ZK_WORDS = [
     "word": "rise",
     "note": "rose, risen",
     "phonetic": "/raɪz/",
-    "zh": "vi. 上升, 上涨"
+    "phoneticUs": "/raɪz/",
+    "zh": "v. 升起, 上升, 上涨, 起床",
+    "example": "The sun rises in the east every single morning.",
+    "exampleZh": "太阳每天早上从东方升起。"
   },
   {
     "id": 1635,
@@ -14956,15 +20143,21 @@ window.ZK_WORDS = [
     "word": "cupboard",
     "note": "",
     "phonetic": "/ˈkʌbəd/",
-    "zh": "n. 碗柜, 橱柜"
+    "phoneticUs": "/ˈkʌbɚd/",
+    "zh": "n. 碗柜, 橱柜",
+    "example": "The clean plates and bowls are in the kitchen cupboard.",
+    "exampleZh": "干净的盘子和碗都在厨房的橱柜里。"
   },
   {
     "id": 1636,
     "group": 34,
     "word": "grandparent",
     "note": "",
-    "phonetic": "/ˈgræn(d)peər(ə)nt/",
-    "zh": "n. 祖父母, 祖父或祖母, 外祖父母, 外祖父或外祖母"
+    "phonetic": "/ˈɡrænpeərənt/",
+    "phoneticUs": "/ˈɡrænperənt/",
+    "zh": "n. 祖父母, 外祖父母",
+    "example": "I often visit my grandparents in the countryside on weekends.",
+    "exampleZh": "我周末经常去乡下看望我的祖父母。"
   },
   {
     "id": 1637,
@@ -14972,7 +20165,10 @@ window.ZK_WORDS = [
     "word": "grey",
     "note": "也作 gray",
     "phonetic": "/ɡreɪ/",
-    "zh": "adj. 灰色的, 灰白的"
+    "phoneticUs": "/ɡreɪ/",
+    "zh": "adj. 灰色的, 灰白的; n. 灰色",
+    "example": "Look at the grey clouds; it is going to rain.",
+    "exampleZh": "看那些灰色的云，快要下雨了。"
   },
   {
     "id": 1638,
@@ -14980,7 +20176,10 @@ window.ZK_WORDS = [
     "word": "mine",
     "note": "",
     "phonetic": "/maɪn/",
-    "zh": "n. 矿藏, 矿山; vt. 开采(矿物); pron. 我的"
+    "phoneticUs": "/maɪn/",
+    "zh": "pron. 我的; n. 矿山, 矿藏; v. 开采",
+    "example": "This red schoolbag is mine, not my sister's.",
+    "exampleZh": "这个红色书包是我的，不是我妹妹的。"
   },
   {
     "id": 1639,
@@ -14988,7 +20187,10 @@ window.ZK_WORDS = [
     "word": "quiet",
     "note": "",
     "phonetic": "/ˈkwaɪət/",
-    "zh": "adj. 安静的, 寂静的"
+    "phoneticUs": "/ˈkwaɪət/",
+    "zh": "adj. 安静的, 寂静的",
+    "example": "Please keep quiet when you are in the library.",
+    "exampleZh": "在图书馆里请保持安静。"
   },
   {
     "id": 1640,
@@ -14996,15 +20198,21 @@ window.ZK_WORDS = [
     "word": "hate",
     "note": "",
     "phonetic": "/heɪt/",
-    "zh": "vt. / n. 恨, 讨厌"
+    "phoneticUs": "/het/",
+    "zh": "v. 讨厌, 憎恨; n. 厌恶, 憎恨",
+    "example": "I hate getting up early on cold winter mornings.",
+    "exampleZh": "我讨厌在寒冷的冬天早上早起。"
   },
   {
     "id": 1641,
     "group": 34,
     "word": "a",
     "note": "an",
-    "phonetic": "/ə, eɪ(ən)/",
-    "zh": "art. 一（个、件……）"
+    "phonetic": "/ə/",
+    "phoneticUs": "/ə/",
+    "zh": "art. （不定冠词）一, 一个",
+    "example": "She bought a new notebook from the bookshop yesterday.",
+    "exampleZh": "她昨天从书店买了一本新笔记本。"
   },
   {
     "id": 1642,
@@ -15012,15 +20220,21 @@ window.ZK_WORDS = [
     "word": "phrase",
     "note": "",
     "phonetic": "/freɪz/",
-    "zh": "n. 短语, 习惯用语"
+    "phoneticUs": "/frez/",
+    "zh": "n. 短语, 词组, 习惯用语",
+    "example": "Please make a sentence with this useful English phrase.",
+    "exampleZh": "请用这个有用的英语短语造一个句子。"
   },
   {
     "id": 1643,
     "group": 34,
     "word": "mid-autumn",
     "note": "",
-    "phonetic": "/mɪd- ˈɔːtəm/",
-    "zh": "n. 中秋"
+    "phonetic": "/ˌmɪdˈɔːtəm/",
+    "phoneticUs": "/ˌmɪdˈɔːtəm/",
+    "zh": "n. 中秋; adj. 中秋的",
+    "example": "Families get together and eat mooncakes at Mid-Autumn Festival.",
+    "exampleZh": "中秋节时家家户户团聚在一起吃月饼。"
   },
   {
     "id": 1644,
@@ -15028,7 +20242,10 @@ window.ZK_WORDS = [
     "word": "film",
     "note": "",
     "phonetic": "/fɪlm/",
-    "zh": "n. 电影, 影片, 胶卷"
+    "phoneticUs": "/fɪlm/",
+    "zh": "n. 电影, 影片, 胶卷; v. 拍摄",
+    "example": "We watched an interesting science film at the cinema.",
+    "exampleZh": "我们在电影院看了一部有趣的科学电影。"
   },
   {
     "id": 1645,
@@ -15036,7 +20253,10 @@ window.ZK_WORDS = [
     "word": "mutton",
     "note": "",
     "phonetic": "/ˈmʌt(ə)n/",
-    "zh": "n. 羊肉"
+    "phoneticUs": "/ˈmʌtn/",
+    "zh": "n. 羊肉",
+    "example": "Hot mutton soup tastes really delicious in cold weather.",
+    "exampleZh": "寒冷的天气里热羊肉汤喝起来真美味。"
   },
   {
     "id": 1646,
@@ -15044,7 +20264,10 @@ window.ZK_WORDS = [
     "word": "umbrella",
     "note": "",
     "phonetic": "/ʌmˈbrelə/",
-    "zh": "n. 雨伞"
+    "phoneticUs": "/ʌmˈbrɛlə/",
+    "zh": "n. 雨伞, 伞",
+    "example": "Take an umbrella with you in case it rains.",
+    "exampleZh": "带上雨伞吧，以防下雨。"
   },
   {
     "id": 1647,
@@ -15052,15 +20275,21 @@ window.ZK_WORDS = [
     "word": "Oceania",
     "note": "",
     "phonetic": "/ˌəʊʃiˈɑːniə/",
-    "zh": "n. 大洋洲"
+    "phoneticUs": "/ˌoʊʃiˈæniə/",
+    "zh": "n. 大洋洲",
+    "example": "Australia is the largest country in Oceania.",
+    "exampleZh": "澳大利亚是大洋洲最大的国家。"
   },
   {
     "id": 1648,
     "group": 34,
     "word": "city",
     "note": "",
-    "phonetic": "/ˈsɪtɪ/",
-    "zh": "n. 市, 城市, 都市"
+    "phonetic": "/ˈsɪti/",
+    "phoneticUs": "/ˈsɪti/",
+    "zh": "n. 城市, 都市, 市",
+    "example": "Shanghai is a modern city with many tall buildings.",
+    "exampleZh": "上海是一座有许多高楼的现代化城市。"
   },
   {
     "id": 1649,
@@ -15068,15 +20297,21 @@ window.ZK_WORDS = [
     "word": "number",
     "note": "",
     "phonetic": "/ˈnʌmbə(r)/",
-    "zh": "n. 数, 数字, 号码, 数量"
+    "phoneticUs": "/ˈnʌmbɚ/",
+    "zh": "n. 数字, 号码, 数量; v. 编号",
+    "example": "Could you write down your telephone number on paper?",
+    "exampleZh": "你能把你的电话号码写在纸上吗？"
   },
   {
     "id": 1650,
     "group": 34,
     "word": "well-known",
     "note": "",
-    "phonetic": "/wel- nəʊn/",
-    "zh": "adj. 出名, 众所周知的"
+    "phonetic": "/ˌwelˈnəʊn/",
+    "phoneticUs": "/ˌwelˈnoʊn/",
+    "zh": "adj. 著名的, 众所周知的, 出名的",
+    "example": "West Lake is well-known for its beautiful scenery.",
+    "exampleZh": "西湖以它美丽的风景而闻名。"
   },
   {
     "id": 1651,
@@ -15084,7 +20319,10 @@ window.ZK_WORDS = [
     "word": "suppose",
     "note": "",
     "phonetic": "/səˈpəʊz/",
-    "zh": "vt. 猜想, 假定, 料想"
+    "phoneticUs": "/səˈpoz/",
+    "zh": "v. 猜想, 假定, 认为",
+    "example": "I suppose he will come back before six o'clock.",
+    "exampleZh": "我想他六点前会回来的。"
   },
   {
     "id": 1652,
@@ -15092,31 +20330,43 @@ window.ZK_WORDS = [
     "word": "retell",
     "note": "",
     "phonetic": "/riːˈtel/",
-    "zh": "v. 复述, 再讲, 重述"
+    "phoneticUs": "/,riˈtɛl/",
+    "zh": "v. 复述, 重述, 再讲",
+    "example": "The teacher asked us to retell the short story.",
+    "exampleZh": "老师让我们复述这个短篇故事。"
   },
   {
     "id": 1653,
     "group": 34,
     "word": "mountain",
     "note": "",
-    "phonetic": "/ˈmaʊntɪn(z)/",
-    "zh": "n. 山, 山脉"
+    "phonetic": "/ˈmauntən/",
+    "phoneticUs": "/ˈmaʊntn/",
+    "zh": "n. 山, 山脉",
+    "example": "We saw a beautiful sunrise from the mountain top.",
+    "exampleZh": "我们从山顶看到了美丽的日出。"
   },
   {
     "id": 1654,
     "group": 34,
     "word": "penny",
     "note": "英式复数 pence",
-    "phonetic": "/ˈpenɪ/",
-    "zh": "n. （英）便士, 美分"
+    "phonetic": "/ˈpeni/",
+    "phoneticUs": "/ˈpɛni/",
+    "zh": "n. 便士, 美分",
+    "example": "He found a shiny penny on the sidewalk yesterday.",
+    "exampleZh": "他昨天在人行道上捡到了一枚亮晶晶的便士。"
   },
   {
     "id": 1655,
     "group": 34,
     "word": "since",
     "note": "",
-    "phonetic": "/sins/",
-    "zh": "adv. 从那时以来; conj. 从…以来, …以后, 由于; prep. 从…以来"
+    "phonetic": "/sɪns/",
+    "phoneticUs": "/sɪns/",
+    "zh": "prep. 自…以来; conj. 自…以来, 因为, 既然; adv. 从那时以来",
+    "example": "We have been good friends since primary school.",
+    "exampleZh": "我们从小学起就一直是好朋友。"
   },
   {
     "id": 1656,
@@ -15124,31 +20374,43 @@ window.ZK_WORDS = [
     "word": "step",
     "note": "",
     "phonetic": "/step/",
-    "zh": "n. 脚步, 台阶, 梯级; vi. 走, 跨步"
+    "phoneticUs": "/stɛp/",
+    "zh": "n. 脚步, 步骤, 台阶; v. 走, 跨步",
+    "example": "Watch your step when you walk down the stairs.",
+    "exampleZh": "走下楼梯时小心脚下。"
   },
   {
     "id": 1657,
     "group": 34,
     "word": "accept",
     "note": "",
-    "phonetic": "/əkˈsept/",
-    "zh": "vt. 接受"
+    "phonetic": "/əkˈs3pt/",
+    "phoneticUs": "/əkˈsɛpt/",
+    "zh": "v. 接受, 承认",
+    "example": "She was happy to accept our invitation to dinner.",
+    "exampleZh": "她很高兴接受了我们的晚餐邀请。"
   },
   {
     "id": 1658,
     "group": 34,
     "word": "on",
     "note": "",
-    "phonetic": "/ɔn/",
-    "zh": "prep. 在…上（时）, 关于; adv. 接通, 进行下去, （电灯）开"
+    "phonetic": "/ɔːn/",
+    "phoneticUs": "/ɑn/",
+    "zh": "prep. 在…上, 在…时, 关于; adv. 继续, 接通, 开着",
+    "example": "There is a red apple on the wooden table.",
+    "exampleZh": "木桌上有一个红苹果。"
   },
   {
     "id": 1659,
     "group": 34,
     "word": "federal",
     "note": "",
-    "phonetic": "/ˈfedər(ə)l/",
-    "zh": "adj. 中央的, （政府）联邦的"
+    "phonetic": "/ˈfedərəl/",
+    "phoneticUs": "/ˈfedərəl/",
+    "zh": "adj. 联邦的, 中央的",
+    "example": "Washington, D.C. is the center of the federal government.",
+    "exampleZh": "华盛顿特区是联邦政府的中心。"
   },
   {
     "id": 1660,
@@ -15156,7 +20418,10 @@ window.ZK_WORDS = [
     "word": "soon",
     "note": "",
     "phonetic": "/suːn/",
-    "zh": "adv. 不久, 很快, 一会儿"
+    "phoneticUs": "/sun/",
+    "zh": "adv. 不久, 很快, 一会儿",
+    "example": "My uncle will come back home from Beijing soon.",
+    "exampleZh": "我叔叔很快就会从北京回家。"
   },
   {
     "id": 1661,
@@ -15164,7 +20429,10 @@ window.ZK_WORDS = [
     "word": "fever",
     "note": "",
     "phonetic": "/ˈfiːvə(r)/",
-    "zh": "n. 发烧, 发热"
+    "phoneticUs": "/ˈfivɚ/",
+    "zh": "n. 发烧, 发热",
+    "example": "She has a high fever and needs to rest.",
+    "exampleZh": "她发高烧了，需要休息。"
   },
   {
     "id": 1662,
@@ -15172,19 +20440,26 @@ window.ZK_WORDS = [
     "word": "paper",
     "note": "",
     "phonetic": "/ˈpeɪpə(r)/",
-    "zh": "n. 纸, 报纸"
+    "phoneticUs": "/ˈpepɚ/",
+    "zh": "n. 纸, 报纸, 试卷, 文件",
+    "example": "Please write your name on this piece of paper.",
+    "exampleZh": "请把你的名字写在这张纸上。"
   },
   {
     "id": 1663,
     "group": 35,
     "word": "Japan",
     "note": "",
-    "phonetic": "/dʒæˈpæn/",
+    "phonetic": "/dʒəˈpæn/",
+    "phoneticUs": "/dʒəˈpæn/",
     "zh": "n. 日本",
+    "example": "My friend plans to visit Japan next summer.",
+    "exampleZh": "我的朋友计划明年夏天去日本旅游。",
     "variants": [
       {
         "word": "Japanese",
-        "phonetic": "/dʒæpəˈniːz/",
+        "phonetic": "/ˌdʒæpəˈniːz/",
+        "phoneticUs": "/,dʒæpəˈniz/",
         "zh": "adj. 日本的, 日本人的, 日语的; n. 日本人, 日语"
       }
     ]
@@ -15195,15 +20470,21 @@ window.ZK_WORDS = [
     "word": "hundred",
     "note": "",
     "phonetic": "/ˈhʌndrəd/",
-    "zh": "num. 百"
+    "phoneticUs": "/ˈhʌndrəd/",
+    "zh": "num. 百",
+    "example": "There are over two hundred students in our school.",
+    "exampleZh": "我们学校有两百多名学生。"
   },
   {
     "id": 1665,
     "group": 35,
     "word": "pyramid",
     "note": "",
-    "phonetic": "/pɪrəmɪd/",
-    "zh": "n. (古埃及)金字塔"
+    "phonetic": "/ˈpɪrəmɪd/",
+    "phoneticUs": "/ˈpɪrəmɪd/",
+    "zh": "n. 金字塔",
+    "example": "Many tourists visit the Great Pyramid in Egypt.",
+    "exampleZh": "许多游客参观埃及的大金字塔。"
   },
   {
     "id": 1666,
@@ -15211,15 +20492,21 @@ window.ZK_WORDS = [
     "word": "clap",
     "note": "",
     "phonetic": "/klæp/",
-    "zh": "v. 鼓掌, 拍手, 啪地关上; n. 鼓掌, 拍手声"
+    "phoneticUs": "/klæp/",
+    "zh": "v. 鼓掌, 拍手; n. 鼓掌, 拍手声",
+    "example": "All the students clapped loudly after the great speech.",
+    "exampleZh": "精彩的演讲结束后，所有的学生都大声鼓掌。"
   },
   {
     "id": 1667,
     "group": 35,
     "word": "house",
     "note": "",
-    "phonetic": "/haʊs/",
-    "zh": "n. 房子, 住宅"
+    "phonetic": "/haus/",
+    "phoneticUs": "/haʊs/",
+    "zh": "n. 房子, 住宅",
+    "example": "They bought a small house with a lovely garden.",
+    "exampleZh": "他们买了一栋带漂亮花园的小房子。"
   },
   {
     "id": 1668,
@@ -15227,15 +20514,21 @@ window.ZK_WORDS = [
     "word": "rent",
     "note": "",
     "phonetic": "/rent/",
-    "zh": "n. / v. 租金"
+    "phoneticUs": "/rɛnt/",
+    "zh": "v. 租借, 出租; n. 租金",
+    "example": "My family decided to rent a house near school.",
+    "exampleZh": "我们家决定在学校附近租一套房子。"
   },
   {
     "id": 1669,
     "group": 35,
     "word": "secretary",
     "note": "",
-    "phonetic": "/ˈsekrətərɪ/",
-    "zh": "n. 秘书, 书记"
+    "phonetic": "/ˈsekrətri/",
+    "phoneticUs": "/ˈsɛkrətɛrɪ/",
+    "zh": "n. 秘书, 书记",
+    "example": "The secretary is busy typing a letter right now.",
+    "exampleZh": "秘书此刻正忙着打一封信。"
   },
   {
     "id": 1670,
@@ -15243,7 +20536,10 @@ window.ZK_WORDS = [
     "word": "cheap",
     "note": "",
     "phonetic": "/tʃiːp/",
-    "zh": "adj. 便宜的, 贱"
+    "phoneticUs": "/tʃip/",
+    "zh": "adj. 便宜的, 廉价的",
+    "example": "The apples at this market are fresh and cheap.",
+    "exampleZh": "这个市场里的苹果既新鲜又便宜。"
   },
   {
     "id": 1671,
@@ -15251,7 +20547,10 @@ window.ZK_WORDS = [
     "word": "mild",
     "note": "",
     "phonetic": "/maɪld/",
-    "zh": "adj. 温和, 暖和的, 凉爽的"
+    "phoneticUs": "/maɪld/",
+    "zh": "adj. 温和的, 暖和的, 轻微的",
+    "example": "The weather in spring is usually mild and pleasant.",
+    "exampleZh": "春天的天气通常温和宜人。"
   },
   {
     "id": 1672,
@@ -15259,7 +20558,10 @@ window.ZK_WORDS = [
     "word": "three",
     "note": "",
     "phonetic": "/θriː/",
-    "zh": "num. 三"
+    "phoneticUs": "/θri/",
+    "zh": "num. 三",
+    "example": "I have three good friends in my new class.",
+    "exampleZh": "我在新班级里有三个好朋友。"
   },
   {
     "id": 1673,
@@ -15267,7 +20569,10 @@ window.ZK_WORDS = [
     "word": "internet",
     "note": "",
     "phonetic": "/ˈɪntənet/",
-    "zh": "n. 互联网, 英特网"
+    "phoneticUs": "/ˈɪntɚnɛt/",
+    "zh": "n. 互联网, 因特网",
+    "example": "We can find much useful information on the internet.",
+    "exampleZh": "我们可以在互联网上找到很多有用的信息。"
   },
   {
     "id": 1674,
@@ -15275,7 +20580,10 @@ window.ZK_WORDS = [
     "word": "gym",
     "note": "",
     "phonetic": "/dʒɪm/",
-    "zh": "n. 体育馆, 健身房"
+    "phoneticUs": "/dʒɪm/",
+    "zh": "n. 体育馆, 健身房",
+    "example": "Students often play basketball in the school gym.",
+    "exampleZh": "学生们经常在学校体育馆里打篮球。"
   },
   {
     "id": 1675,
@@ -15283,7 +20591,10 @@ window.ZK_WORDS = [
     "word": "advertisement",
     "note": "",
     "phonetic": "/ədˈvɜːtɪsmənt/",
-    "zh": "n. 广告"
+    "phoneticUs": "/,ædvɚˈtaɪzmənt/",
+    "zh": "n. 广告, 宣传",
+    "example": "I saw an interesting advertisement for this book online.",
+    "exampleZh": "我在网上看到一则关于这本书的有趣广告。"
   },
   {
     "id": 1676,
@@ -15291,7 +20602,10 @@ window.ZK_WORDS = [
     "word": "steel",
     "note": "",
     "phonetic": "/stiːl/",
-    "zh": "n. 钢铁, 钢制品, 坚固; v. 钢化, 使冷酷; adj. 钢制的, 钢铁业的, 坚强的"
+    "phoneticUs": "/stil/",
+    "zh": "n. 钢, 钢铁; adj. 钢制的",
+    "example": "The bridge is strong because it is made of steel.",
+    "exampleZh": "这座桥很坚固，因为它是用钢材建造的。"
   },
   {
     "id": 1677,
@@ -15299,20 +20613,27 @@ window.ZK_WORDS = [
     "word": "in",
     "note": "",
     "phonetic": "/ɪn/",
-    "zh": "prep. 在…里(内), 在; adv. 在家, 在内, 向内"
+    "phoneticUs": "/ɪn/",
+    "zh": "prep. 在…里面, 在…期间; adv. 在家, 向内",
+    "example": "Please put your books in your schoolbag before leaving.",
+    "exampleZh": "离开前请把你的书放进书包里。"
   },
   {
     "id": 1678,
     "group": 35,
     "word": "work",
     "note": "",
-    "phonetic": "/wəːk/",
-    "zh": "n. 工作, 劳动, 事情; vi. 工作, (机器、器官等)运转, 活动",
+    "phonetic": "/wɜːk/",
+    "phoneticUs": "/wɝk/",
+    "zh": "v. 工作, 运转, 起作用; n. 工作, 劳动, 作品",
+    "example": "My father works in a hospital near our home.",
+    "exampleZh": "我爸爸在我们家附近的一家医院工作。",
     "variants": [
       {
         "word": "worker",
-        "phonetic": "/wəːkə(r)/",
-        "zh": "n. 工人, 工作者"
+        "phonetic": "/ˈwɜːkə/",
+        "phoneticUs": "/ˈwɝkɚ/",
+        "zh": "n. 工人, 劳动者"
       }
     ]
   },
@@ -15322,7 +20643,10 @@ window.ZK_WORDS = [
     "word": "bell",
     "note": "",
     "phonetic": "/bel/",
-    "zh": "n. 钟, 铃, 钟(铃)声, 钟形物"
+    "phoneticUs": "/bɛl/",
+    "zh": "n. 钟, 铃, 钟声, 铃声",
+    "example": "The school bell rings at eight o'clock every morning.",
+    "exampleZh": "学校的铃声每天早上八点响起。"
   },
   {
     "id": 1680,
@@ -15330,31 +20654,43 @@ window.ZK_WORDS = [
     "word": "fence",
     "note": "",
     "phonetic": "/fens/",
-    "zh": "n. 栅栏, 围栏, 篱笆"
+    "phoneticUs": "/fɛns/",
+    "zh": "n. 栅栏, 围栏, 篱笆",
+    "example": "There is a white wooden fence around the garden.",
+    "exampleZh": "花园周围有一圈白色的木栅栏。"
   },
   {
     "id": 1681,
     "group": 35,
     "word": "hello",
     "note": "",
-    "phonetic": "/həˈləʊ/",
-    "zh": "int. 喂, 你好（表示打招呼, 问候或唤起注意）"
+    "phonetic": "/həˈləu/",
+    "phoneticUs": "/həˈlo/",
+    "zh": "int. 喂, 你好",
+    "example": "Say hello to your teachers when you meet them.",
+    "exampleZh": "见到老师时要向他们问好。"
   },
   {
     "id": 1682,
     "group": 35,
     "word": "typical",
     "note": "",
-    "phonetic": "/taɪpɪkəl/",
-    "zh": "adj. 典型的, 有代表性的"
+    "phonetic": "/ˈtɪpɪkl/",
+    "phoneticUs": "/ˈtɪpɪkl/",
+    "zh": "adj. 典型的, 有代表性的",
+    "example": "Dumplings are a typical Chinese food during the festival.",
+    "exampleZh": "饺子是节日期间一种典型的中国食物。"
   },
   {
     "id": 1683,
     "group": 35,
     "word": "check-out",
     "note": "",
-    "phonetic": "/tʃekaut/",
-    "zh": "n. 结账台, 收银台"
+    "phonetic": "/ˈtʃekaʊt/",
+    "phoneticUs": "/ˈtʃekaʊt/",
+    "zh": "n. 结账台, 收银台",
+    "example": "Please pay for your snacks at the check-out.",
+    "exampleZh": "请在收银台为你的零食付款。"
   },
   {
     "id": 1684,
@@ -15362,7 +20698,10 @@ window.ZK_WORDS = [
     "word": "officer",
     "note": "",
     "phonetic": "/ˈɒfɪsə/",
-    "zh": "n. 军官, 警官, 公务员, 政府官员; v. 指挥"
+    "phoneticUs": "/ˈɔfɪsɚ/",
+    "zh": "n. 军官, 警官, 公务员, 官员",
+    "example": "A police officer helped the old man cross the street.",
+    "exampleZh": "一位警察帮那位老人过了马路。"
   },
   {
     "id": 1685,
@@ -15370,7 +20709,10 @@ window.ZK_WORDS = [
     "word": "picnic",
     "note": "",
     "phonetic": "/ˈpɪknɪk/",
-    "zh": "n. / v. 野餐"
+    "phoneticUs": "/ˈpɪknɪk/",
+    "zh": "n. 野餐; v. 去野餐",
+    "example": "We will have a picnic in the park tomorrow.",
+    "exampleZh": "我们明天将在公园里野餐。"
   },
   {
     "id": 1686,
@@ -15378,7 +20720,10 @@ window.ZK_WORDS = [
     "word": "same",
     "note": "",
     "phonetic": "/seɪm/",
-    "zh": "n. 同样的事; adj. 同样的, 同一"
+    "phoneticUs": "/sem/",
+    "zh": "adj. 同样的, 相同的; pron. 同样的事",
+    "example": "Lucy and Lily are in the same middle school.",
+    "exampleZh": "露西和莉莉在同一所中学上学。"
   },
   {
     "id": 1687,
@@ -15386,7 +20731,10 @@ window.ZK_WORDS = [
     "word": "habit",
     "note": "",
     "phonetic": "/ˈhæbɪt/",
-    "zh": "n. 习惯, 习性"
+    "phoneticUs": "/ˈhæbɪt/",
+    "zh": "n. 习惯, 习性",
+    "example": "Reading every evening is a very good learning habit.",
+    "exampleZh": "每天晚上阅读是一个非常好的学习习惯。"
   },
   {
     "id": 1688,
@@ -15394,7 +20742,10 @@ window.ZK_WORDS = [
     "word": "wealth",
     "note": "",
     "phonetic": "/welθ/",
-    "zh": "n. 财富, 大量, 富有"
+    "phoneticUs": "/wɛlθ/",
+    "zh": "n. 财富, 财产, 丰富",
+    "example": "Good health is more important than great wealth.",
+    "exampleZh": "健康的身体比巨大的财富更重要。"
   },
   {
     "id": 1689,
@@ -15402,23 +20753,32 @@ window.ZK_WORDS = [
     "word": "nest",
     "note": "",
     "phonetic": "/nest/",
-    "zh": "n. 巢, 窝"
+    "phoneticUs": "/nest/",
+    "zh": "n. 巢, 窝",
+    "example": "Two little birds built a warm nest in the tree.",
+    "exampleZh": "两只小鸟在树上筑了一个温暖的窝。"
   },
   {
     "id": 1690,
     "group": 35,
     "word": "vacation",
     "note": "",
-    "phonetic": "/vəˈkeɪʃn; veɪ-/",
-    "zh": "n. 假期, （房屋）搬出; v. 休假, 度假"
+    "phonetic": "/vəˈkeɪʃn/",
+    "phoneticUs": "/vəˈkeɪʃn/",
+    "zh": "n. 假期, 休假; v. 度假",
+    "example": "Where are you going for your summer vacation?",
+    "exampleZh": "你暑假打算去哪里？"
   },
   {
     "id": 1691,
     "group": 35,
     "word": "fruit juice",
     "note": "",
-    "phonetic": "/fruːt dʒuːs/",
-    "zh": "n. 果汁"
+    "phonetic": "/ˈfruːt dʒuːs/",
+    "phoneticUs": "/ˈfruːt dʒuːs/",
+    "zh": "n. 果汁",
+    "example": "Would you like a glass of fresh fruit juice?",
+    "exampleZh": "你想喝一杯新鲜果汁吗？"
   },
   {
     "id": 1692,
@@ -15426,7 +20786,10 @@ window.ZK_WORDS = [
     "word": "p.m.",
     "note": "也作 P.M.",
     "phonetic": "/ˌpiː ˈem/",
-    "zh": "n. 下午, 午后"
+    "phoneticUs": "/ˌpiː ˈem/",
+    "zh": "n. 下午, 午后",
+    "example": "Our afternoon classes usually finish at five p.m.",
+    "exampleZh": "我们下午的课通常在五点结束。"
   },
   {
     "id": 1693,
@@ -15434,7 +20797,10 @@ window.ZK_WORDS = [
     "word": "nice",
     "note": "",
     "phonetic": "/naɪs/",
-    "zh": "adj. 令人愉快, 好的, 漂亮的"
+    "phoneticUs": "/naɪs/",
+    "zh": "adj. 令人愉快的, 好的, 友好的, 漂亮的",
+    "example": "It is really nice to meet you here today.",
+    "exampleZh": "今天在这里见到你真是太好了。"
   },
   {
     "id": 1694,
@@ -15442,7 +20808,10 @@ window.ZK_WORDS = [
     "word": "hey",
     "note": "",
     "phonetic": "/heɪ/",
-    "zh": "int. 嘿！"
+    "phoneticUs": "/he/",
+    "zh": "int. 嘿, 喂",
+    "example": "Hey, look at that cute dog over there!",
+    "exampleZh": "嘿，看那只可爱的狗！"
   },
   {
     "id": 1695,
@@ -15450,7 +20819,10 @@ window.ZK_WORDS = [
     "word": "lap",
     "note": "",
     "phonetic": "/læp/",
-    "zh": "n. (人坐时)膝部, (跑道的)一圈"
+    "phoneticUs": "/læp/",
+    "zh": "n. 大腿部, 膝部, 一圈",
+    "example": "The cat loves sleeping quietly on my lap.",
+    "exampleZh": "这只猫喜欢安静地睡在我的膝上。"
   },
   {
     "id": 1696,
@@ -15458,7 +20830,10 @@ window.ZK_WORDS = [
     "word": "catch",
     "note": "caught, caught",
     "phonetic": "/kætʃ/",
-    "zh": "v. 接住, 捉住, 赶上, 染上（疾病）"
+    "phoneticUs": "/kætʃ/",
+    "zh": "v. 接住, 抓住, 赶上, 染上",
+    "example": "Run fast, or we will not catch the bus.",
+    "exampleZh": "快跑，否则我们就赶不上公交车了。"
   },
   {
     "id": 1697,
@@ -15466,15 +20841,21 @@ window.ZK_WORDS = [
     "word": "church",
     "note": "",
     "phonetic": "/tʃɜːtʃ/",
-    "zh": "n. 教堂, 教会"
+    "phoneticUs": "/tʃɝtʃ/",
+    "zh": "n. 教堂, 教会",
+    "example": "There is an old stone church in the town.",
+    "exampleZh": "镇上有一座古老的石砌教堂。"
   },
   {
     "id": 1698,
     "group": 35,
     "word": "good-bye",
     "note": "",
-    "phonetic": "/ɡʊd-baɪ/",
-    "zh": "int. 再见, 再会"
+    "phonetic": "/ˌɡʊdˈbaɪ/",
+    "phoneticUs": "/ˌɡʊdˈbaɪ/",
+    "zh": "int. 再见, 再会",
+    "example": "She waved her hand and said good-bye to us.",
+    "exampleZh": "她挥了挥手，向我们道别。"
   },
   {
     "id": 1699,
@@ -15482,17 +20863,22 @@ window.ZK_WORDS = [
     "word": "live",
     "note": "",
     "phonetic": "/lɪv/",
-    "zh": "vi. 生活, 居住, 活着; adj. 活的, 活着的, 现场（直播）的",
+    "phoneticUs": "/lɪv/",
+    "zh": "v. 居住, 生活, 活着; adj. 活的, 现场直播的",
+    "example": "My grandparents live in a quiet village near here.",
+    "exampleZh": "我的祖父母住在附近一个安静的村庄里。",
     "variants": [
       {
         "word": "lively",
         "phonetic": "/ˈlaɪvlɪ/",
-        "zh": "adj. 活泼的, 充满生气的"
+        "phoneticUs": "/ˈlaɪvli/",
+        "zh": "adj. 活泼的, 生动的, 充满生气的"
       },
       {
         "word": "living",
         "phonetic": "/ˈlɪvɪŋ/",
-        "zh": "adj. 活着的; n. 生计"
+        "phoneticUs": "/ˈlɪvɪŋ/",
+        "zh": "adj. 活着的, 现存的; n. 生计, 生活"
       }
     ]
   },
@@ -15502,23 +20888,32 @@ window.ZK_WORDS = [
     "word": "fur",
     "note": "",
     "phonetic": "/fɜː(r)/",
-    "zh": "n. 毛皮, 皮子"
+    "phoneticUs": "/fɜːr/",
+    "zh": "n. 毛皮, 软毛",
+    "example": "A polar bear has thick white fur to stay warm.",
+    "exampleZh": "北极熊有厚厚的白色毛皮来保暖。"
   },
   {
     "id": 1701,
     "group": 35,
     "word": "mistake",
     "note": "mistook, mistaken",
-    "phonetic": "/mɪsˈteɪk/",
-    "zh": "n. 错误; vt. 弄错"
+    "phonetic": "/mɪˈsteɪk/",
+    "phoneticUs": "/mɪˈstek/",
+    "zh": "n. 错误, 过失; v. 弄错, 误解",
+    "example": "Everyone makes mistakes, so do not give up easily.",
+    "exampleZh": "每个人都会犯错，所以不要轻易放弃。"
   },
   {
     "id": 1702,
     "group": 35,
     "word": "London",
     "note": "",
-    "phonetic": "/ˈlʌnd(ə)n/",
-    "zh": "n. 伦敦"
+    "phonetic": "/ˈlʌndən/",
+    "phoneticUs": "/ˈlʌndən/",
+    "zh": "n. 伦敦",
+    "example": "London is the capital city of the United Kingdom.",
+    "exampleZh": "伦敦是英国的首都。"
   },
   {
     "id": 1703,
@@ -15526,17 +20921,22 @@ window.ZK_WORDS = [
     "word": "sharp",
     "note": "",
     "phonetic": "/ʃɑːp/",
-    "zh": "adj. 锋利的, 尖的",
+    "phoneticUs": "/ʃɑːrp/",
+    "zh": "adj. 锋利的, 尖锐的, 敏锐的",
+    "example": "Be careful with that knife because it is sharp.",
+    "exampleZh": "小心那把刀，因为它很锋利。",
     "variants": [
       {
         "word": "sharpen",
         "phonetic": "/ˈʃɑːpən/",
-        "zh": "v. （使）变锐利, 削尖"
+        "phoneticUs": "/ˈʃɑːrpən/",
+        "zh": "v. 削尖, 使锋利"
       },
       {
         "word": "sharpener",
         "phonetic": "/ˈʃɑːpənə(r)/",
-        "zh": "n. 削尖用的器具"
+        "phoneticUs": "/ˈʃɑːrpənər/",
+        "zh": "n. 卷笔刀, 磨刀器"
       }
     ]
   },
@@ -15545,8 +20945,11 @@ window.ZK_WORDS = [
     "group": 35,
     "word": "poor",
     "note": "",
-    "phonetic": "/pʊə(r)/",
-    "zh": "adj. 贫穷, 可怜, 不好的, 差的"
+    "phonetic": "/puə/",
+    "phoneticUs": "/pʊər/",
+    "zh": "adj. 贫穷的, 可怜的, 差的",
+    "example": "We should try our best to help poor children.",
+    "exampleZh": "我们应该尽力帮助贫困儿童。"
   },
   {
     "id": 1705,
@@ -15554,7 +20957,10 @@ window.ZK_WORDS = [
     "word": "plane",
     "note": "",
     "phonetic": "/pleɪn/",
-    "zh": "n. 飞机"
+    "phoneticUs": "/plen/",
+    "zh": "n. 飞机",
+    "example": "Traveling by plane is much faster than by train.",
+    "exampleZh": "乘飞机旅行比乘火车快得多。"
   },
   {
     "id": 1706,
@@ -15562,7 +20968,10 @@ window.ZK_WORDS = [
     "word": "lose",
     "note": "lost, lost",
     "phonetic": "/luːz/",
-    "zh": "vt. 失去, 丢失"
+    "phoneticUs": "/luz/",
+    "zh": "v. 失去, 丢失, 迷失, 输掉",
+    "example": "Be careful not to lose your keys on the way.",
+    "exampleZh": "小心别在路上把钥匙弄丢了。"
   },
   {
     "id": 1707,
@@ -15570,23 +20979,32 @@ window.ZK_WORDS = [
     "word": "above",
     "note": "",
     "phonetic": "/əˈbʌv/",
-    "zh": "prep. 在…上面; adj. 上面的; adv. 在…之上"
+    "phoneticUs": "/əˈbʌv/",
+    "zh": "prep. 在…上方, 高于; adv. 在上面; adj. 上面的",
+    "example": "A bird is flying high above the green trees.",
+    "exampleZh": "一只鸟正在绿树上方高高飞翔。"
   },
   {
     "id": 1708,
     "group": 35,
     "word": "ocean",
     "note": "",
-    "phonetic": "/ˈəʊʃ(ə)n/",
-    "zh": "n. 海洋"
+    "phonetic": "/ˈəuʃn/",
+    "phoneticUs": "/ˈoʃən/",
+    "zh": "n. 海洋, 大洋",
+    "example": "Blue whales are the largest animals in the ocean.",
+    "exampleZh": "蓝鲸是海洋中最大的动物。"
   },
   {
     "id": 1709,
     "group": 35,
     "word": "dance",
     "note": "",
-    "phonetic": "/dɑːns; (US) dæns/",
-    "zh": "n. / vi. 跳舞"
+    "phonetic": "/dɑːns/",
+    "phoneticUs": "/dæns/",
+    "zh": "v. 跳舞; n. 舞蹈, 舞会",
+    "example": "The girls love to dance to cheerful music.",
+    "exampleZh": "女孩们喜欢随着欢快的音乐跳舞。"
   },
   {
     "id": 1710,
@@ -15594,7 +21012,10 @@ window.ZK_WORDS = [
     "word": "time",
     "note": "",
     "phonetic": "/taɪm/",
-    "zh": "n. 时间, 时期, 钟点, 次, 回; vt. 测定…的时间, 记录…的时间"
+    "phoneticUs": "/taɪm/",
+    "zh": "n. 时间, 时刻, 次, 回; v. 测定…的时间, 记录…的时间",
+    "example": "What time do you usually get up every morning?",
+    "exampleZh": "你每天早上通常几点起床？"
   },
   {
     "id": 1711,
@@ -15602,16 +21023,21 @@ window.ZK_WORDS = [
     "word": "succeed",
     "note": "",
     "phonetic": "/səkˈsiːd/",
-    "zh": "vi. 成功",
+    "phoneticUs": "/səkˈsid/",
+    "zh": "v. 成功, 达成",
+    "example": "If you work hard, you will succeed in the end.",
+    "exampleZh": "如果你努力学习，最终一定会成功。",
     "variants": [
       {
         "word": "success",
         "phonetic": "/səkˈses/",
-        "zh": "n. 成功"
+        "phoneticUs": "/səkˈsɛs/",
+        "zh": "n. 成功, 成就"
       },
       {
         "word": "successful",
         "phonetic": "/səkˈsesfʊl/",
+        "phoneticUs": "/səkˈsɛsfl/",
         "zh": "adj. 成功的, 有成就的"
       }
     ]
@@ -15622,7 +21048,10 @@ window.ZK_WORDS = [
     "word": "fine",
     "note": "",
     "phonetic": "/faɪn/",
-    "zh": "adj. 晴朗的, 美好的, （身体）健康的"
+    "phoneticUs": "/faɪn/",
+    "zh": "adj. 晴朗的, 美好的, 健康的",
+    "example": "It is a fine day for a walk outside.",
+    "exampleZh": "今天天气晴朗，适合出去散步。"
   },
   {
     "id": 1713,
@@ -15630,12 +21059,16 @@ window.ZK_WORDS = [
     "word": "health",
     "note": "",
     "phonetic": "/helθ/",
+    "phoneticUs": "/hɛlθ/",
     "zh": "n. 健康, 卫生",
+    "example": "Doing exercise every day is good for your health.",
+    "exampleZh": "每天锻炼身体对你的健康有益。",
     "variants": [
       {
         "word": "healthy",
         "phonetic": "/ˈhelθɪ/",
-        "zh": "adj. 健康的, 健壮的"
+        "phoneticUs": "/ˈhɛlθi/",
+        "zh": "adj. 健康的, 有益健康的"
       }
     ]
   },
@@ -15645,15 +21078,21 @@ window.ZK_WORDS = [
     "word": "stairs",
     "note": "",
     "phonetic": "/stɛəz/",
-    "zh": "n. 楼梯, 梯级（stair的复数）"
+    "phoneticUs": "/stɛrz/",
+    "zh": "n. 楼梯, 梯级",
+    "example": "Please walk up the stairs slowly and be careful.",
+    "exampleZh": "请慢慢走上楼梯并注意安全。"
   },
   {
     "id": 1715,
     "group": 36,
     "word": "double",
     "note": "",
-    "phonetic": "/ˈdʌb(ə)l/",
-    "zh": "adj. 两倍.双的; n. 两个.双"
+    "phonetic": "/ˈdʌbl/",
+    "phoneticUs": "/ˈdʌbl/",
+    "zh": "adj. 两倍的, 双的; n. 两倍, 双份; v. 使加倍",
+    "example": "We booked a double room at the quiet hotel.",
+    "exampleZh": "我们在这家安静的酒店预订了一间双人间。"
   },
   {
     "id": 1716,
@@ -15661,7 +21100,10 @@ window.ZK_WORDS = [
     "word": "this",
     "note": "",
     "phonetic": "/ðɪs/",
-    "zh": "adj. / pron. 这, 这个"
+    "phoneticUs": "/ðɪs/",
+    "zh": "pron. 这, 这个; adj. 这, 这个",
+    "example": "This is my favorite storybook in the whole library.",
+    "exampleZh": "这是整个图书馆里我最喜欢的故事书。"
   },
   {
     "id": 1717,
@@ -15669,7 +21111,10 @@ window.ZK_WORDS = [
     "word": "plastic",
     "note": "",
     "phonetic": "/ˈplæstɪk/",
-    "zh": "adj. 塑料的"
+    "phoneticUs": "/ˈplæstɪk/",
+    "zh": "adj. 塑料的; n. 塑料",
+    "example": "We should use fewer plastic bags when shopping.",
+    "exampleZh": "我们购物时应该少用塑料袋。"
   },
   {
     "id": 1718,
@@ -15677,7 +21122,10 @@ window.ZK_WORDS = [
     "word": "road",
     "note": "",
     "phonetic": "/rəud/",
-    "zh": "n. 路, 道路"
+    "phoneticUs": "/rod/",
+    "zh": "n. 路, 道路",
+    "example": "Look both ways before you cross the busy road.",
+    "exampleZh": "过这条繁忙的马路前要向两边看。"
   },
   {
     "id": 1719,
@@ -15685,7 +21133,10 @@ window.ZK_WORDS = [
     "word": "huge",
     "note": "",
     "phonetic": "/hjuːdʒ/",
-    "zh": "adj. 巨大的, 庞大的"
+    "phoneticUs": "/hjudʒ/",
+    "zh": "adj. 巨大的, 庞大的",
+    "example": "There is a huge old tree behind our classroom.",
+    "exampleZh": "我们教室后面有一棵巨大的老树。"
   },
   {
     "id": 1720,
@@ -15693,7 +21144,10 @@ window.ZK_WORDS = [
     "word": "tooth",
     "note": "复数 teeth",
     "phonetic": "/tuːθ/",
-    "zh": "n. 牙齿"
+    "phoneticUs": "/tuθ/",
+    "zh": "n. 牙齿",
+    "example": "Remember to brush every tooth carefully before sleeping.",
+    "exampleZh": "睡觉前记得仔细刷每颗牙齿。"
   },
   {
     "id": 1721,
@@ -15701,7 +21155,10 @@ window.ZK_WORDS = [
     "word": "desert",
     "note": "",
     "phonetic": "/dɪˈzɜːt/",
-    "zh": "n. 沙漠; vt. 舍弃, 遗弃"
+    "phoneticUs": "/ˈdezərt/",
+    "zh": "n. 沙漠; v. 舍弃, 遗弃",
+    "example": "Camels can walk for days across the dry desert.",
+    "exampleZh": "骆驼可以在干燥的沙漠中连续行走好几天。"
   },
   {
     "id": 1722,
@@ -15709,7 +21166,10 @@ window.ZK_WORDS = [
     "word": "dive",
     "note": "",
     "phonetic": "/daɪv/",
-    "zh": "vi. 跳水"
+    "phoneticUs": "/daɪv/",
+    "zh": "v. 跳水, 潜水; n. 跳水, 潜水",
+    "example": "Do not dive into the pool at the shallow end.",
+    "exampleZh": "不要在泳池的浅水区跳水。"
   },
   {
     "id": 1723,
@@ -15717,7 +21177,10 @@ window.ZK_WORDS = [
     "word": "tent",
     "note": "",
     "phonetic": "/tent/",
-    "zh": "n. 帐篷"
+    "phoneticUs": "/tɛnt/",
+    "zh": "n. 帐篷",
+    "example": "We put up a tent by the lake yesterday.",
+    "exampleZh": "昨天我们在湖边搭起了一顶帐篷。"
   },
   {
     "id": 1724,
@@ -15725,21 +21188,27 @@ window.ZK_WORDS = [
     "word": "she",
     "note": "",
     "phonetic": "/ʃiː/",
+    "phoneticUs": "/ʃi/",
     "zh": "pron. 她",
+    "example": "She is my English teacher and helps us often.",
+    "exampleZh": "她是我的英语老师，经常帮助我们。",
     "variants": [
       {
         "word": "her",
-        "phonetic": "/hɜː(r)/",
-        "zh": "pron. 她(宾格), 她的"
+        "phonetic": "/hə(r)/",
+        "phoneticUs": "/hɚ/",
+        "zh": "pron. 她; adj. 她的"
       },
       {
         "word": "hers",
         "phonetic": "/hɜːz/",
+        "phoneticUs": "/hɝz/",
         "zh": "pron. 她的"
       },
       {
         "word": "herself",
         "phonetic": "/hɜːˈself/",
+        "phoneticUs": "/hɝˈsɛlf/",
         "zh": "pron. 她自己"
       }
     ]
@@ -15750,7 +21219,10 @@ window.ZK_WORDS = [
     "word": "motorcycle",
     "note": "",
     "phonetic": "/ˈməʊtəsaɪk(ə)l/",
-    "zh": "n. 摩托车"
+    "phoneticUs": "/ˈmotɚˈsaɪkl/",
+    "zh": "n. 摩托车",
+    "example": "You must wear a helmet when riding a motorcycle.",
+    "exampleZh": "骑摩托车时必须戴头盔。"
   },
   {
     "id": 1726,
@@ -15758,7 +21230,10 @@ window.ZK_WORDS = [
     "word": "hide",
     "note": "hid, hidden",
     "phonetic": "/haɪd/",
-    "zh": "v. 把…藏起来, 隐藏"
+    "phoneticUs": "/haɪd/",
+    "zh": "v. 隐藏, 躲藏, 把…藏起来",
+    "example": "The shy cat likes to hide under the bed.",
+    "exampleZh": "那只害羞的猫喜欢藏在床底下。"
   },
   {
     "id": 1727,
@@ -15766,15 +21241,21 @@ window.ZK_WORDS = [
     "word": "afraid",
     "note": "",
     "phonetic": "/əˈfreɪd/",
-    "zh": "adj. 害怕的, 担心"
+    "phoneticUs": "/əˈfred/",
+    "zh": "adj. 害怕的, 担心的",
+    "example": "Little Tom is afraid of going out at night.",
+    "exampleZh": "小汤姆害怕晚上出门。"
   },
   {
     "id": 1728,
     "group": 36,
     "word": "apple",
     "note": "",
-    "phonetic": "/ˈæp(ə)l/",
-    "zh": "n. 苹果"
+    "phonetic": "/ˈæpl/",
+    "phoneticUs": "/ˈæpl/",
+    "zh": "n. 苹果",
+    "example": "Eating an apple every day helps keep you healthy.",
+    "exampleZh": "每天吃一个苹果有助于保持健康。"
   },
   {
     "id": 1729,
@@ -15782,7 +21263,10 @@ window.ZK_WORDS = [
     "word": "blank",
     "note": "",
     "phonetic": "/blæŋk/",
-    "zh": "n. / adj. 空格, 空白（处）, 空的, 茫然无表情的"
+    "phoneticUs": "/blæŋk/",
+    "zh": "adj. 空白的, 茫然的; n. 空白处, 空格",
+    "example": "Please fill in the blank with the right word.",
+    "exampleZh": "请用正确的单词填空。"
   },
   {
     "id": 1730,
@@ -15790,15 +21274,21 @@ window.ZK_WORDS = [
     "word": "seat",
     "note": "",
     "phonetic": "/siːt/",
-    "zh": "n. 座位, 座"
+    "phoneticUs": "/sit/",
+    "zh": "n. 座位, 席位; v. 使坐下",
+    "example": "Please take a seat and wait for a moment.",
+    "exampleZh": "请坐下稍等片刻。"
   },
   {
     "id": 1731,
     "group": 36,
     "word": "final",
     "note": "",
-    "phonetic": "/ˈfaɪn(ə)l/",
-    "zh": "adj. 最后的, 终极的"
+    "phonetic": "/ˈfaɪnl/",
+    "phoneticUs": "/ˈfaɪnl/",
+    "zh": "adj. 最后的, 最终的; n. 决赛, 期末考试",
+    "example": "We are busy preparing for the final exam now.",
+    "exampleZh": "我们现在正忙着准备期末考试。"
   },
   {
     "id": 1732,
@@ -15806,7 +21296,10 @@ window.ZK_WORDS = [
     "word": "these",
     "note": "",
     "phonetic": "/ðiːz/",
-    "zh": "adj. / pron. 这些"
+    "phoneticUs": "/ðiz/",
+    "zh": "pron. 这些; adj. 这些",
+    "example": "These colorful flowers look very fresh and pretty.",
+    "exampleZh": "这些五颜六色的花看起来非常新鲜漂亮。"
   },
   {
     "id": 1733,
@@ -15814,15 +21307,21 @@ window.ZK_WORDS = [
     "word": "headmaster",
     "note": "",
     "phonetic": "/hedˈmɑːstə(r)/",
-    "zh": "n. （英）中小学校长"
+    "phoneticUs": "/ˌhedˈmæstər/",
+    "zh": "n. 校长, 中小学校长",
+    "example": "Our headmaster gave a warm speech at the meeting.",
+    "exampleZh": "我们的校长在会上发表了热情洋溢的讲话。"
   },
   {
     "id": 1734,
     "group": 36,
     "word": "noodle",
     "note": "",
-    "phonetic": "/ˈnuːd(ə)l/",
-    "zh": "n. 面条"
+    "phonetic": "/ˈnuːdl/",
+    "phoneticUs": "/ˈnudl/",
+    "zh": "n. 面条",
+    "example": "My mom made a bowl of beef noodles for me.",
+    "exampleZh": "我妈妈给我做了一碗牛肉面。"
   },
   {
     "id": 1735,
@@ -15830,7 +21329,10 @@ window.ZK_WORDS = [
     "word": "member",
     "note": "",
     "phonetic": "/ˈmembə(r)/",
-    "zh": "n. 成员, 会员"
+    "phoneticUs": "/ˈmɛmbɚ/",
+    "zh": "n. 成员, 会员",
+    "example": "Every member of our team tried their best today.",
+    "exampleZh": "我们队的每位成员今天都尽了全力。"
   },
   {
     "id": 1736,
@@ -15838,7 +21340,10 @@ window.ZK_WORDS = [
     "word": "P.E.",
     "note": "缩写 = physical education",
     "phonetic": "/ˌpiː ˈiː/",
-    "zh": "n. 体育"
+    "phoneticUs": "/ˌpiː ˈiː/",
+    "zh": "n. 体育, 体育课",
+    "example": "We usually play football in our P.E. class.",
+    "exampleZh": "我们通常在体育课上踢足球。"
   },
   {
     "id": 1737,
@@ -15846,7 +21351,10 @@ window.ZK_WORDS = [
     "word": "that",
     "note": "",
     "phonetic": "/ðæt/",
-    "zh": "adj. / pron. 那, 那个; conj. 那, 那个; adv. 那么, 那样"
+    "phoneticUs": "/ðæt/",
+    "zh": "pron. 那, 那个; adj. 那, 那个; conj. 引导从句",
+    "example": "Look at that tall building across the street.",
+    "exampleZh": "看街对面那栋高楼。"
   },
   {
     "id": 1738,
@@ -15854,47 +21362,65 @@ window.ZK_WORDS = [
     "word": "wise",
     "note": "",
     "phonetic": "/waɪz/",
-    "zh": "adj. 明智的, 聪明的, 博学的; v. 使知道, 教导"
+    "phoneticUs": "/waɪz/",
+    "zh": "adj. 明智的, 聪明的, 博学的",
+    "example": "It was a wise decision to bring an umbrella.",
+    "exampleZh": "带一把伞真是个明智的决定。"
   },
   {
     "id": 1739,
     "group": 36,
     "word": "opera",
     "note": "",
-    "phonetic": "/ˈɔpərə/",
-    "zh": "n. 歌剧"
+    "phonetic": "/ˈɒprə/",
+    "phoneticUs": "/ˈɑprə/",
+    "zh": "n. 歌剧",
+    "example": "She went to see a famous opera last night.",
+    "exampleZh": "她昨晚去看了一场著名的歌剧。"
   },
   {
     "id": 1740,
     "group": 36,
     "word": "memory",
     "note": "",
-    "phonetic": "/ˈmemərɪ/",
-    "zh": "n. 回忆, 记忆"
+    "phonetic": "/ˈmeməri/",
+    "phoneticUs": "/ˈmɛməri/",
+    "zh": "n. 记忆, 回忆",
+    "example": "I have a happy memory of my primary school days.",
+    "exampleZh": "我对小学时光有一段快乐的回忆。"
   },
   {
     "id": 1741,
     "group": 36,
     "word": "accent",
     "note": "",
-    "phonetic": "/ˈæks(ə)nt; -sent/",
-    "zh": "n. 口音, 重音, 强调, 特点; v. 强调, 重读, 带…口音讲话"
+    "phonetic": "/ˈæks(ə)nt/",
+    "phoneticUs": "/ˈæksɛnt/",
+    "zh": "n. 口音, 重音; v. 强调, 重读",
+    "example": "He speaks English with a strong local accent.",
+    "exampleZh": "他说英语带着浓重的当地口音。"
   },
   {
     "id": 1742,
     "group": 36,
     "word": "knock",
     "note": "",
-    "phonetic": "/nɔk/",
-    "zh": "n. / v. 敲, 打, 击"
+    "phonetic": "/nɒk/",
+    "phoneticUs": "/nɑk/",
+    "zh": "v. 敲, 撞击; n. 敲击, 敲门声",
+    "example": "Please knock on the door before you enter the room.",
+    "exampleZh": "进房间前请先敲门。"
   },
   {
     "id": 1743,
     "group": 36,
     "word": "couple",
     "note": "",
-    "phonetic": "/ˈkʌp(ə)l/",
-    "zh": "n. 夫妇, 一对"
+    "phonetic": "/ˈkʌpl/",
+    "phoneticUs": "/ˈkʌpl/",
+    "zh": "n. 夫妇, 一对, 几个",
+    "example": "The young couple just moved into a new house.",
+    "exampleZh": "这对年轻夫妇刚刚搬进了一栋新房子。"
   },
   {
     "id": 1744,
@@ -15902,15 +21428,21 @@ window.ZK_WORDS = [
     "word": "shirt",
     "note": "",
     "phonetic": "/ʃɜːt/",
-    "zh": "n. 男衬衫"
+    "phoneticUs": "/ʃɝt/",
+    "zh": "n. 衬衫",
+    "example": "Tom is wearing a clean white shirt today.",
+    "exampleZh": "汤姆今天穿着一件干净的白衬衫。"
   },
   {
     "id": 1745,
     "group": 36,
     "word": "lifetime",
     "note": "",
-    "phonetic": "/ˈlaiftaim/",
-    "zh": "n. 一生, 终生"
+    "phonetic": "/ˈlaɪftaɪm/",
+    "phoneticUs": "/ˈlaɪftaɪm/",
+    "zh": "n. 一生, 终生",
+    "example": "He worked hard to help others during his lifetime.",
+    "exampleZh": "他一生都在努力帮助别人。"
   },
   {
     "id": 1746,
@@ -15918,7 +21450,10 @@ window.ZK_WORDS = [
     "word": "chairman",
     "note": "",
     "phonetic": "/ˈtʃeəmən/",
-    "zh": "n. 主席, 会长, 董事长"
+    "phoneticUs": "/ˈtʃɛrmən/",
+    "zh": "n. 主席, 会长, 董事长",
+    "example": "The chairman gave a short speech at the meeting.",
+    "exampleZh": "主席在会上发表了简短的演讲。"
   },
   {
     "id": 1747,
@@ -15926,20 +21461,27 @@ window.ZK_WORDS = [
     "word": "quit",
     "note": "",
     "phonetic": "/kwɪt/",
-    "zh": "v. 离任, 离校, 戒掉"
+    "phoneticUs": "/kwɪt/",
+    "zh": "v. 离开, 辞职, 停止, 戒掉",
+    "example": "My uncle decided to quit smoking for his health.",
+    "exampleZh": "我叔叔为了健康决定戒烟。"
   },
   {
     "id": 1748,
     "group": 36,
     "word": "worry",
     "note": "",
-    "phonetic": "/wʌrɪ/",
-    "zh": "n. / v. 烦恼, 担忧, 发怒, 困扰",
+    "phonetic": "/ˈwʌri/",
+    "phoneticUs": "/ˈwʌrɪ/",
+    "zh": "v. 担心, 发愁, 困扰; n. 担心, 烦恼, 忧虑",
+    "example": "Don't worry about the exam, you will do well.",
+    "exampleZh": "别担心考试，你会考好的。",
     "variants": [
       {
         "word": "worried",
         "phonetic": "/ˈwʌrɪd/",
-        "zh": "adj. 担心的, 烦恼的"
+        "phoneticUs": "/ˈwɜːrid/",
+        "zh": "adj. 担心的, 发愁的, 烦恼的"
       }
     ]
   },
@@ -15948,8 +21490,11 @@ window.ZK_WORDS = [
     "group": 36,
     "word": "country",
     "note": "",
-    "phonetic": "/ˈkʌntrɪ/",
-    "zh": "n. 国家, 农村, 乡下"
+    "phonetic": "/ˈkʌntri/",
+    "phoneticUs": "/ˈkʌntri/",
+    "zh": "n. 国家, 农村, 乡下",
+    "example": "China is a great country with a long history.",
+    "exampleZh": "中国是一个有着悠久历史的伟大国家。"
   },
   {
     "id": 1750,
@@ -15957,15 +21502,21 @@ window.ZK_WORDS = [
     "word": "customer",
     "note": "",
     "phonetic": "/ˈkʌstəmə(r)/",
-    "zh": "n. （商店）顾客, 主顾"
+    "phoneticUs": "/ˈkʌstəmər/",
+    "zh": "n. 顾客, 客户",
+    "example": "The shop assistant smiled politely at every customer.",
+    "exampleZh": "店员对每位顾客都礼貌地微笑。"
   },
   {
     "id": 1751,
     "group": 36,
     "word": "Friday",
     "note": "",
-    "phonetic": "/ˈfraɪdɪ/",
-    "zh": "n. 星期五"
+    "phonetic": "/ˈfraɪdeɪ/",
+    "phoneticUs": "/ˈfraɪdeɪ/",
+    "zh": "n. 星期五",
+    "example": "We have a basketball match this Friday afternoon.",
+    "exampleZh": "这周五下午我们有一场篮球比赛。"
   },
   {
     "id": 1752,
@@ -15973,7 +21524,10 @@ window.ZK_WORDS = [
     "word": "beer",
     "note": "",
     "phonetic": "/bɪə(r)/",
-    "zh": "n. 啤酒"
+    "phoneticUs": "/bɪr/",
+    "zh": "n. 啤酒",
+    "example": "My father ordered a glass of cold beer.",
+    "exampleZh": "我爸爸点了一杯冰啤酒。"
   },
   {
     "id": 1753,
@@ -15981,7 +21535,10 @@ window.ZK_WORDS = [
     "word": "twice",
     "note": "",
     "phonetic": "/twaɪs/",
-    "zh": "adv. 两次, 两倍"
+    "phoneticUs": "/twaɪs/",
+    "zh": "adv. 两次, 两倍",
+    "example": "You should brush your teeth at least twice a day.",
+    "exampleZh": "你应该每天至少刷两次牙。"
   },
   {
     "id": 1754,
@@ -15989,7 +21546,10 @@ window.ZK_WORDS = [
     "word": "cute",
     "note": "",
     "phonetic": "/kjuːt/",
-    "zh": "adj. 可爱的"
+    "phoneticUs": "/kjʊt/",
+    "zh": "adj. 可爱的, 乖巧的",
+    "example": "Look at that cute little cat under the tree.",
+    "exampleZh": "看树下那只可爱的小猫。"
   },
   {
     "id": 1755,
@@ -15997,15 +21557,21 @@ window.ZK_WORDS = [
     "word": "teapot",
     "note": "",
     "phonetic": "/ˈtiːpɔt/",
-    "zh": "n. 茶壶"
+    "phoneticUs": "/ˈtiːpɑːt/",
+    "zh": "n. 茶壶",
+    "example": "Grandma poured hot water into the teapot carefully.",
+    "exampleZh": "奶奶小心翼翼地把热水倒进茶壶里。"
   },
   {
     "id": 1756,
     "group": 36,
     "word": "duty",
     "note": "",
-    "phonetic": "/ˈdjuːtɪ/",
-    "zh": "n. 责任, 义务"
+    "phonetic": "/ˈdjuːti/",
+    "phoneticUs": "/ˈdʊti/",
+    "zh": "n. 责任, 义务, 职责",
+    "example": "It is our duty to keep the classroom clean.",
+    "exampleZh": "保持教室整洁是我们的责任。"
   },
   {
     "id": 1757,
@@ -16013,7 +21579,10 @@ window.ZK_WORDS = [
     "word": "two",
     "note": "",
     "phonetic": "/tuː/",
-    "zh": "num. 二"
+    "phoneticUs": "/tu/",
+    "zh": "num. 二, 两个",
+    "example": "There are two big apple trees in our yard.",
+    "exampleZh": "我们院子里有两棵大苹果树。"
   },
   {
     "id": 1758,
@@ -16021,7 +21590,10 @@ window.ZK_WORDS = [
     "word": "call",
     "note": "",
     "phonetic": "/kɔːl/",
-    "zh": "n. 喊, 叫, 电话, 通话; v. 称呼, 呼唤, 喊, 叫"
+    "phoneticUs": "/kɔl/",
+    "zh": "v. 打电话, 叫, 称呼; n. 电话, 呼喊",
+    "example": "Please call me as soon as you get home.",
+    "exampleZh": "你一到家就请给我打电话。"
   },
   {
     "id": 1759,
@@ -16029,7 +21601,10 @@ window.ZK_WORDS = [
     "word": "Atlantic",
     "note": "",
     "phonetic": "/ætˈlæntɪk/",
-    "zh": "n. 大西洋; adj. 大西洋的"
+    "phoneticUs": "/ətˈlæntɪk/",
+    "zh": "adj. 大西洋的; n. 大西洋",
+    "example": "The ship crossed the Atlantic Ocean in six days.",
+    "exampleZh": "那艘船花了六天时间横渡大西洋。"
   },
   {
     "id": 1760,
@@ -16037,7 +21612,10 @@ window.ZK_WORDS = [
     "word": "tall",
     "note": "",
     "phonetic": "/tɔːl/",
-    "zh": "adj. 高的"
+    "phoneticUs": "/tɔl/",
+    "zh": "adj. 高的",
+    "example": "There are many tall buildings in the city center.",
+    "exampleZh": "市中心有很多高楼大厦。"
   },
   {
     "id": 1761,
@@ -16045,7 +21623,10 @@ window.ZK_WORDS = [
     "word": "way",
     "note": "",
     "phonetic": "/weɪ/",
-    "zh": "n. 路, 路线, 方式, 手段"
+    "phoneticUs": "/we/",
+    "zh": "n. 路, 路线, 方法, 方式",
+    "example": "Could you tell me the way to the train station?",
+    "exampleZh": "你能告诉我去火车站的路怎么走吗？"
   },
   {
     "id": 1762,
@@ -16053,15 +21634,21 @@ window.ZK_WORDS = [
     "word": "ham",
     "note": "",
     "phonetic": "/hæm/",
-    "zh": "n. 火腿"
+    "phoneticUs": "/hæm/",
+    "zh": "n. 火腿",
+    "example": "I had bread with ham and eggs for breakfast.",
+    "exampleZh": "我早餐吃了火腿鸡蛋配面包。"
   },
   {
     "id": 1763,
     "group": 37,
     "word": "situation",
     "note": "",
-    "phonetic": "/sɪtjʊˈeɪʃ(ə)n/",
-    "zh": "n. 形势, 情况"
+    "phonetic": "/ˌsɪtʃuˈeɪʃn/",
+    "phoneticUs": "/ˌsɪtʃʊˈeʃən/",
+    "zh": "n. 情况, 形势, 处境",
+    "example": "We should stay calm in a dangerous situation.",
+    "exampleZh": "在危险的情况下我们应该保持冷静。"
   },
   {
     "id": 1764,
@@ -16069,36 +21656,49 @@ window.ZK_WORDS = [
     "word": "stream",
     "note": "",
     "phonetic": "/striːm/",
-    "zh": "n. 溪流, 流动, 潮流, 光线; v. 流, 涌进, 飘扬"
+    "phoneticUs": "/strim/",
+    "zh": "n. 小河, 溪流; v. 流, 涌",
+    "example": "A clear stream runs through the quiet village.",
+    "exampleZh": "一条清澈的小溪流经这个安静的村庄。"
   },
   {
     "id": 1765,
     "group": 37,
     "word": "story",
     "note": "",
-    "phonetic": "/ˈstɔːrɪ/",
-    "zh": "n. 故事, 小说"
+    "phonetic": "/ˈstɔːri/",
+    "phoneticUs": "/ˈstɔːri/",
+    "zh": "n. 故事, 小说",
+    "example": "The teacher told us an interesting story in class.",
+    "exampleZh": "老师在课上给我们讲了一个有趣的故事。"
   },
   {
     "id": 1766,
     "group": 37,
     "word": "master",
     "note": "",
-    "phonetic": "/ˈmɑːstə/",
-    "zh": "v. 控制, 精通, 征服; n. 硕士, 主人, 大师, 教师; adj. 主人的, 主要的, 熟练的"
+    "phonetic": "/ˈmɑːstə(r)/",
+    "phoneticUs": "/ˈmæstɚ/",
+    "zh": "v. 掌握, 精通; n. 主人, 大师, 硕士; adj. 主要的, 熟练的",
+    "example": "It takes time and practice to master a new language.",
+    "exampleZh": "掌握一门新语言需要时间和练习。"
   },
   {
     "id": 1767,
     "group": 37,
     "word": "Mom",
     "note": "= Mum",
-    "phonetic": "/mɔm/",
+    "phonetic": "/mɒm/",
+    "phoneticUs": "/mɑm/",
     "zh": "n. 妈妈",
+    "example": "Mom cooked my favorite noodles for lunch today.",
+    "exampleZh": "妈妈今天午饭做了我最喜欢的面条。",
     "variants": [
       {
         "word": "mommy",
         "phonetic": "/ˈmʌmɪ/",
-        "zh": "n. 妈妈（美）"
+        "phoneticUs": "/ˈmɑːmi/",
+        "zh": "n. 妈妈, 妈咪"
       }
     ]
   },
@@ -16107,8 +21707,11 @@ window.ZK_WORDS = [
     "group": 37,
     "word": "shoulder",
     "note": "",
-    "phonetic": "/ˈʃəʊldə/",
-    "zh": "n. 肩, 肩膀, 肩部; v. 肩负, 承担"
+    "phonetic": "/ˈʃəuldə(r)/",
+    "phoneticUs": "/ˈʃoldɚ/",
+    "zh": "n. 肩, 肩膀; v. 肩负, 承担",
+    "example": "He tapped me gently on the shoulder.",
+    "exampleZh": "他轻轻拍了拍我的肩膀。"
   },
   {
     "id": 1769,
@@ -16116,23 +21719,32 @@ window.ZK_WORDS = [
     "word": "beef",
     "note": "",
     "phonetic": "/biːf/",
-    "zh": "n. 牛肉"
+    "phoneticUs": "/bif/",
+    "zh": "n. 牛肉",
+    "example": "Would you like some beef noodles for dinner?",
+    "exampleZh": "你晚饭想吃点牛肉面吗？"
   },
   {
     "id": 1770,
     "group": 37,
     "word": "exam",
     "note": "= examination",
-    "phonetic": "/ɪɡˈzæm/",
-    "zh": "n. 考试, 测试, 检查, 审查"
+    "phonetic": "/ɪgˈzæm/",
+    "phoneticUs": "/ɪgˈzæm/",
+    "zh": "n. 考试, 测试, 检查",
+    "example": "Good luck with your English exam tomorrow morning.",
+    "exampleZh": "祝你明天早上的英语考试顺利。"
   },
   {
     "id": 1771,
     "group": 37,
     "word": "dialogue",
     "note": "",
-    "phonetic": "/ˈdaɪəlɔɡ; (US) ˈdaɪəlɔːɡ/",
-    "zh": "n. 对话"
+    "phonetic": "/ˈdaɪəlɒg/",
+    "phoneticUs": "/ˈdaɪəˌlɔɡ/",
+    "zh": "n. 对话, 对白",
+    "example": "Please practice this short dialogue with your partner.",
+    "exampleZh": "请和你的搭档练习这段简短的对话。"
   },
   {
     "id": 1772,
@@ -16140,7 +21752,10 @@ window.ZK_WORDS = [
     "word": "skirt",
     "note": "",
     "phonetic": "/skɜːt/",
-    "zh": "n. 女裙"
+    "phoneticUs": "/skɝt/",
+    "zh": "n. 裙子, 短裙",
+    "example": "Lucy bought a nice blue skirt at the mall.",
+    "exampleZh": "露西在商场买了一条漂亮的蓝裙子。"
   },
   {
     "id": 1773,
@@ -16148,7 +21763,10 @@ window.ZK_WORDS = [
     "word": "essay",
     "note": "",
     "phonetic": "/ˈeseɪ/",
-    "zh": "n. 散文, 文章, 随笔"
+    "phoneticUs": "/ˈɛse/",
+    "zh": "n. 短文, 文章, 散文",
+    "example": "We need to write a short essay about summer.",
+    "exampleZh": "我们需要写一篇关于夏天的短文。"
   },
   {
     "id": 1774,
@@ -16156,23 +21774,32 @@ window.ZK_WORDS = [
     "word": "abroad",
     "note": "",
     "phonetic": "/əˈbrɔːd/",
-    "zh": "adv. 到（在）国外"
+    "phoneticUs": "/əˈbrɔd/",
+    "zh": "adv. 在国外, 到国外",
+    "example": "My cousin plans to study abroad next year.",
+    "exampleZh": "我表哥计划明年出国留学。"
   },
   {
     "id": 1775,
     "group": 37,
     "word": "airline",
     "note": "",
-    "phonetic": "/ˈeəlain/",
-    "zh": "n. 航空公司, 航空系统, 航线"
+    "phonetic": "/ˈeəlaɪn/",
+    "phoneticUs": "/ˈɛrlaɪn/",
+    "zh": "n. 航空公司, 航线",
+    "example": "This airline offers direct flights to Beijing every day.",
+    "exampleZh": "这家航空公司每天都有直飞北京的航班。"
   },
   {
     "id": 1776,
     "group": 37,
     "word": "workplace",
     "note": "",
-    "phonetic": "/wəːkpleɪs/",
-    "zh": "n. 工作场所, 车间"
+    "phonetic": "/ˈwɜːkpleɪs/",
+    "phoneticUs": "/ˈwɜːrkpleɪs/",
+    "zh": "n. 工作场所, 办公地点",
+    "example": "Everyone should follow safety rules in the workplace.",
+    "exampleZh": "每个人在工作场所都应该遵守安全规定。"
   },
   {
     "id": 1777,
@@ -16180,7 +21807,10 @@ window.ZK_WORDS = [
     "word": "spirit",
     "note": "",
     "phonetic": "/ˈspɪrɪt/",
-    "zh": "n. 精神"
+    "phoneticUs": "/ˈspɪrɪt/",
+    "zh": "n. 精神, 勇气, 心灵",
+    "example": "Team spirit is very important in a football game.",
+    "exampleZh": "团队精神在足球比赛中非常重要。"
   },
   {
     "id": 1778,
@@ -16188,15 +21818,21 @@ window.ZK_WORDS = [
     "word": "tell",
     "note": "told, told",
     "phonetic": "/tel/",
-    "zh": "vt. 告诉, 讲述, 吩咐"
+    "phoneticUs": "/tel/",
+    "zh": "v. 告诉, 讲述, 辨别",
+    "example": "Can you tell me how to get to the museum?",
+    "exampleZh": "你能告诉我怎么去博物馆吗？"
   },
   {
     "id": 1779,
     "group": 37,
     "word": "only",
     "note": "",
-    "phonetic": "/ˈəʊnlɪ/",
-    "zh": "adj. 惟一的, 仅有的; adv. 仅仅, 只, 才"
+    "phonetic": "/ˈəunli/",
+    "phoneticUs": "/ˈoʊnli/",
+    "zh": "adv. 只, 仅仅, 才; adj. 唯一的, 仅有的",
+    "example": "I only have five yuan left in my pocket.",
+    "exampleZh": "我口袋里只剩下五块钱了。"
   },
   {
     "id": 1780,
@@ -16204,15 +21840,21 @@ window.ZK_WORDS = [
     "word": "dip",
     "note": "",
     "phonetic": "/dɪp/",
-    "zh": "vt. 浸, 蘸, 把…放入又取出"
+    "phoneticUs": "/dɪp/",
+    "zh": "v. 浸, 蘸",
+    "example": "You can dip the bread into the soup.",
+    "exampleZh": "你可以把面包蘸进汤里。"
   },
   {
     "id": 1781,
     "group": 37,
     "word": "nobody",
     "note": "",
-    "phonetic": "/ˈnəʊbədɪ/",
-    "zh": "n. 渺小人物; pron. 没有人, 谁也不"
+    "phonetic": "/ˈnəubədi/",
+    "phoneticUs": "/ˈnəubədi, -bɔdi/",
+    "zh": "pron. 没有人, 无人; n. 无足轻重的人",
+    "example": "Nobody knows the answer to this difficult question.",
+    "exampleZh": "没有人知道这个难题的答案。"
   },
   {
     "id": 1782,
@@ -16220,7 +21862,10 @@ window.ZK_WORDS = [
     "word": "horse",
     "note": "",
     "phonetic": "/hɔːs/",
-    "zh": "n. 马"
+    "phoneticUs": "/hɔrs/",
+    "zh": "n. 马",
+    "example": "The boy learned to ride a horse last summer.",
+    "exampleZh": "这个男孩去年夏天学会了骑马。"
   },
   {
     "id": 1783,
@@ -16228,12 +21873,16 @@ window.ZK_WORDS = [
     "word": "brother",
     "note": "",
     "phonetic": "/ˈbrʌðə(r)/",
-    "zh": "n. 兄, 弟",
+    "phoneticUs": "/ˈbrʌðɚ/",
+    "zh": "n. 兄, 弟, 兄弟",
+    "example": "My younger brother is in Grade Seven now.",
+    "exampleZh": "我弟弟现在上七年级。",
     "variants": [
       {
         "word": "brotherhood",
         "phonetic": "/ˈbrʌðəhʊd/",
-        "zh": "n. 兄弟般的关系"
+        "phoneticUs": "/ˈbrʌðərhʊd/",
+        "zh": "n. 兄弟关系, 兄弟情谊"
       }
     ]
   },
@@ -16242,8 +21891,11 @@ window.ZK_WORDS = [
     "group": 37,
     "word": "sweater",
     "note": "",
-    "phonetic": "/ˈswetə(r)/",
-    "zh": "n. 厚运动衫, 毛衣"
+    "phonetic": "/ˈswetə/",
+    "phoneticUs": "/ˈswɛtɚ/",
+    "zh": "n. 毛衣, 运动衫",
+    "example": "Put on your warm sweater, it is cold outside.",
+    "exampleZh": "穿上你的暖和毛衣，外面很冷。"
   },
   {
     "id": 1785,
@@ -16251,15 +21903,21 @@ window.ZK_WORDS = [
     "word": "through",
     "note": "",
     "phonetic": "/θruː/",
-    "zh": "prep. 穿（通）过, 从始至终; adv. 穿(通)过, 自始至终, 全部"
+    "phoneticUs": "/θru/",
+    "zh": "prep. 穿过, 通过, 凭借; adv. 穿过, 自始至终",
+    "example": "Sunlight came in through the open window.",
+    "exampleZh": "阳光透过开着的窗户照了进来。"
   },
   {
     "id": 1786,
     "group": 37,
     "word": "bye",
     "note": "",
-    "phonetic": "/ˈbaɪbaɪ/",
-    "zh": "int. 再见"
+    "phonetic": "/baɪ/",
+    "phoneticUs": "/baɪ/",
+    "zh": "int. 再见",
+    "example": "Say bye to your friends before we leave.",
+    "exampleZh": "我们离开前跟你的朋友们说再见吧。"
   },
   {
     "id": 1787,
@@ -16267,27 +21925,37 @@ window.ZK_WORDS = [
     "word": "relay",
     "note": "",
     "phonetic": "/ˈriːleɪ/",
-    "zh": "n. 接力, 接替人, 中转; v. 接替, 补充, 转运"
+    "phoneticUs": "/ˈriːleɪ/",
+    "zh": "n. 接力赛, 接替人员; v. 接替, 转播, 传递",
+    "example": "Our class won first place in the relay race.",
+    "exampleZh": "我们班在接力赛中获得了第一名。"
   },
   {
     "id": 1788,
     "group": 37,
     "word": "OK",
     "note": "",
-    "phonetic": "/əʊˈkeɪ/",
-    "zh": "adv. （口语）好, 对, 不错"
+    "phonetic": "/əuˈkeɪ/",
+    "phoneticUs": "/ˌoʊˈkeɪ/",
+    "zh": "int. 好, 行; adj. 好的, 不错的",
+    "example": "Everything will be OK if you try your best.",
+    "exampleZh": "只要你尽最大努力，一切都会好起来的。"
   },
   {
     "id": 1789,
     "group": 37,
     "word": "fair",
     "note": "",
-    "phonetic": "/feə/",
-    "zh": "adj. 公平的, 美丽的, 白皙的, 晴朗的; adv. 公平地, 直接地, 清楚地; v. 转晴; n. 展览会, 市集, 美人",
+    "phonetic": "/feə(r)/",
+    "phoneticUs": "/fɛr/",
+    "zh": "adj. 公平的, 合理的, 白皙的, 晴朗的; n. 展览会, 集市; adv. 公平地",
+    "example": "It is not fair to blame him for everything.",
+    "exampleZh": "把所有事情都怪罪到他头上是不公平的。",
     "variants": [
       {
         "word": "unfair",
         "phonetic": "/ʌnˈfeə(r)/",
+        "phoneticUs": "/ˌʌnˈfɛr/",
         "zh": "adj. 不公平的, 不公正的"
       }
     ]
@@ -16297,32 +21965,44 @@ window.ZK_WORDS = [
     "group": 37,
     "word": "thirty",
     "note": "",
-    "phonetic": "/ˈθəːtɪ/",
-    "zh": "num. 三十"
+    "phonetic": "/ˈθɜːti/",
+    "phoneticUs": "/ˈθɝti/",
+    "zh": "num. 三十",
+    "example": "There are thirty students in our English club.",
+    "exampleZh": "我们英语俱乐部有三十名学生。"
   },
   {
     "id": 1791,
     "group": 37,
     "word": "tomorrow",
     "note": "",
-    "phonetic": "/təˈmɔrəʊ/",
-    "zh": "adv. / n. 明天"
+    "phonetic": "/təˈmɒrəu/",
+    "phoneticUs": "/təˈmɔro/",
+    "zh": "adv. 在明天; n. 明天, 未来",
+    "example": "We are going to visit the zoo tomorrow.",
+    "exampleZh": "我们明天打算去参观动物园。"
   },
   {
     "id": 1792,
     "group": 37,
     "word": "comrade",
     "note": "",
-    "phonetic": "/ˈkɔmrid; (US) ˈkɑmræd/",
-    "zh": "n. 同志"
+    "phonetic": "/ˈkɒmrɪd/",
+    "phoneticUs": "/ˈkɑːmræd/",
+    "zh": "n. 同志, 战友, 伙伴",
+    "example": "He helped his injured comrade walk out of danger.",
+    "exampleZh": "他帮助受伤的战友走出了险境。"
   },
   {
     "id": 1793,
     "group": 37,
     "word": "terrible",
     "note": "",
-    "phonetic": "/ˈterɪb(ə)l/",
-    "zh": "adj. 可怕的, 糟糕的"
+    "phonetic": "/ˈterəbl/",
+    "phoneticUs": "/ˈtɛrəbl/",
+    "zh": "adj. 可怕的, 糟糕的, 极坏的",
+    "example": "What a terrible storm we had last night!",
+    "exampleZh": "昨晚的风暴真是太可怕了！"
   },
   {
     "id": 1794,
@@ -16330,7 +22010,10 @@ window.ZK_WORDS = [
     "word": "expert",
     "note": "",
     "phonetic": "/ˈekspɜːt/",
-    "zh": "n. 专家, 能手"
+    "phoneticUs": "/ˈekspɜːrt/",
+    "zh": "n. 专家, 能手; adj. 熟练的, 内行的",
+    "example": "Dr. Li is a famous expert on wild animals.",
+    "exampleZh": "李博士是一位著名的野生动物专家。"
   },
   {
     "id": 1795,
@@ -16338,7 +22021,10 @@ window.ZK_WORDS = [
     "word": "pepper",
     "note": "",
     "phonetic": "/ˈpepə(r)/",
-    "zh": "n. 胡椒粉"
+    "phoneticUs": "/ˈpepər/",
+    "zh": "n. 胡椒粉, 辣椒",
+    "example": "Add a little salt and pepper to the soup.",
+    "exampleZh": "往汤里加一点盐和胡椒粉。"
   },
   {
     "id": 1796,
@@ -16346,7 +22032,10 @@ window.ZK_WORDS = [
     "word": "besides",
     "note": "",
     "phonetic": "/bɪˈsaɪdz/",
-    "zh": "prep. 除…以外（还有）; adv. 还有, 此外"
+    "phoneticUs": "/bɪˈsaɪdz/",
+    "zh": "prep. 除…之外（还）; adv. 此外, 而且",
+    "example": "Besides English, she can also speak French well.",
+    "exampleZh": "除了英语，她法语也说得很好。"
   },
   {
     "id": 1797,
@@ -16354,7 +22043,10 @@ window.ZK_WORDS = [
     "word": "westwards",
     "note": "",
     "phonetic": "/ˈwestwədz/",
-    "zh": "adv. 向西"
+    "phoneticUs": "/ˈwestwərdz/",
+    "zh": "adv. 向西, 朝西",
+    "example": "The small river flows westwards into the sea.",
+    "exampleZh": "这条小河向西流进大海。"
   },
   {
     "id": 1798,
@@ -16362,15 +22054,21 @@ window.ZK_WORDS = [
     "word": "deer",
     "note": "",
     "phonetic": "/dɪə(r)/",
-    "zh": "n. 鹿"
+    "phoneticUs": "/dɪr/",
+    "zh": "n. 鹿",
+    "example": "We saw three wild deer in the forest.",
+    "exampleZh": "我们在森林里看到了三只野鹿。"
   },
   {
     "id": 1799,
     "group": 37,
     "word": "gentleman",
     "note": "",
-    "phonetic": "/ˈdʒent(ə)lmən/",
-    "zh": "n. 先生, 绅士, 有身份的人"
+    "phonetic": "/ˈdʒentlmən/",
+    "phoneticUs": "/ˈdʒɛntlmən/",
+    "zh": "n. 绅士, 先生",
+    "example": "The old gentleman helped the child cross the street.",
+    "exampleZh": "那位老绅士帮孩子过了马路。"
   },
   {
     "id": 1800,
@@ -16378,15 +22076,21 @@ window.ZK_WORDS = [
     "word": "set",
     "note": "set, set",
     "phonetic": "/set/",
-    "zh": "vt. 释放, 安置; n. 装备, 设备"
+    "phoneticUs": "/sɛt/",
+    "zh": "v. 放置, 设置, 制定; n. 一套, 一副; adj. 固定的, 指定的",
+    "example": "She set the cup down on the wooden table.",
+    "exampleZh": "她把杯子放到了木桌上。"
   },
   {
     "id": 1801,
     "group": 37,
     "word": "display",
     "note": "",
-    "phonetic": "/dɪsˈplei/",
-    "zh": "vt. 陈列, 展览, 显露, 表现; n. 陈列, 展览, 展览品, 展览品"
+    "phonetic": "/dɪˈspleɪ/",
+    "phoneticUs": "/dɪˈsple/",
+    "zh": "v. 陈列, 展览, 显示; n. 展览, 陈列, 展示",
+    "example": "Many old paintings are on display in the hall.",
+    "exampleZh": "大厅里展出了许多古画。"
   },
   {
     "id": 1802,
@@ -16394,7 +22098,10 @@ window.ZK_WORDS = [
     "word": "trousers",
     "note": "",
     "phonetic": "/ˈtraʊzəz/",
-    "zh": "n. 裤子, 长裤"
+    "phoneticUs": "/ˈtraʊzɚz/",
+    "zh": "n. 裤子, 长裤",
+    "example": "These black trousers are a bit too long for me.",
+    "exampleZh": "这条黑裤子对我来说有点太长了。"
   },
   {
     "id": 1803,
@@ -16402,7 +22109,10 @@ window.ZK_WORDS = [
     "word": "overcoat",
     "note": "",
     "phonetic": "/ˈəʊvəkəʊt/",
-    "zh": "n. 大衣"
+    "phoneticUs": "/ˈovɚkot/",
+    "zh": "n. 大衣, 外套",
+    "example": "He wore a thick overcoat in the snowy winter.",
+    "exampleZh": "他在下雪的冬天穿了一件厚大衣。"
   },
   {
     "id": 1804,
@@ -16410,7 +22120,10 @@ window.ZK_WORDS = [
     "word": "cut",
     "note": "cut, cut",
     "phonetic": "/kʌt/",
-    "zh": "v. 切, 剪, 削, 割"
+    "phoneticUs": "/kʌt/",
+    "zh": "v. 切, 剪, 割, 削减; n. 伤口, 切口",
+    "example": "Be careful not to cut your finger with that knife.",
+    "exampleZh": "小心别用那把刀割伤你的手指。"
   },
   {
     "id": 1805,
@@ -16418,7 +22131,10 @@ window.ZK_WORDS = [
     "word": "grandchild",
     "note": "",
     "phonetic": "/ˈgræn(d)tʃaɪld/",
-    "zh": "n. (外)孙或孙女, 孙辈"
+    "phoneticUs": "/ˈɡræntʃaɪld/",
+    "zh": "n. 孙子, 孙女, 外孙, 外孙女",
+    "example": "The old couple loves spending time with their grandchild.",
+    "exampleZh": "这对老夫妇喜欢和他们的孙辈待在一起。"
   },
   {
     "id": 1806,
@@ -16426,23 +22142,32 @@ window.ZK_WORDS = [
     "word": "fish",
     "note": "",
     "phonetic": "/fɪʃ/",
-    "zh": "n. 鱼, 鱼肉; vi. 钓鱼, 捕鱼"
+    "phoneticUs": "/fɪʃ/",
+    "zh": "n. 鱼, 鱼肉; v. 钓鱼, 捕鱼",
+    "example": "There are many colorful fish swimming in the lake.",
+    "exampleZh": "湖里有许多五颜六色的鱼在游动。"
   },
   {
     "id": 1807,
     "group": 37,
     "word": "half",
     "note": "",
-    "phonetic": "/hɑːf; (US) hæf/",
-    "zh": "adj. / n. 半, 一半, 半个"
+    "phonetic": "/hɑːf/",
+    "phoneticUs": "/hæf/",
+    "zh": "n. 一半, 半个; adj. 一半的, 半个的; adv. 一半地",
+    "example": "It took us half an hour to walk there.",
+    "exampleZh": "我们走到那里花了半个小时。"
   },
   {
     "id": 1808,
     "group": 37,
     "word": "conversation",
     "note": "",
-    "phonetic": "/kɔnvəˈseɪʃ(ə)n/",
-    "zh": "n. 谈话, 交谈"
+    "phonetic": "/ˌkɒnvəˈseɪʃn/",
+    "phoneticUs": "/,kɑnvɚˈseʃən/",
+    "zh": "n. 交谈, 谈话, 对话",
+    "example": "I had a pleasant conversation with my English teacher.",
+    "exampleZh": "我和我的英语老师进行了一次愉快的交谈。"
   },
   {
     "id": 1809,
@@ -16450,23 +22175,32 @@ window.ZK_WORDS = [
     "word": "see",
     "note": "saw, seen",
     "phonetic": "/siː/",
-    "zh": "vt. 看见, 看到, 领会, 拜会"
+    "phoneticUs": "/si/",
+    "zh": "v. 看见, 观看, 理解, 拜访",
+    "example": "Can you see the tall mountain from your window?",
+    "exampleZh": "你能从窗户看到那座高山吗？"
   },
   {
     "id": 1810,
     "group": 37,
     "word": "immediately",
     "note": "",
-    "phonetic": "/ɪˈmiːdɪətlɪ/",
-    "zh": "adv. 立即"
+    "phonetic": "/ɪˈmiːdiətli/",
+    "phoneticUs": "/ɪˈmidɪətli/",
+    "zh": "adv. 立即, 马上",
+    "example": "When the bell rang, the students stopped talking immediately.",
+    "exampleZh": "铃声一响，学生们立刻停止了说话。"
   },
   {
     "id": 1811,
     "group": 38,
     "word": "license",
     "note": "",
-    "phonetic": "/ˈlaisəns/",
-    "zh": "n. 执照, 许可证"
+    "phonetic": "/ˈlaɪsns/",
+    "phoneticUs": "/ˈlaɪsns/",
+    "zh": "n. 执照, 许可证; v. 许可, 批准",
+    "example": "You must get a driving license before driving a car.",
+    "exampleZh": "开车之前你必须先拿到驾照。"
   },
   {
     "id": 1812,
@@ -16474,7 +22208,10 @@ window.ZK_WORDS = [
     "word": "drawer",
     "note": "",
     "phonetic": "/drɔː(r)/",
-    "zh": "n. 抽屉"
+    "phoneticUs": "/drɔr/",
+    "zh": "n. 抽屉",
+    "example": "I keep my keys and pens in the top drawer.",
+    "exampleZh": "我把钥匙和笔放在最上面的抽屉里。"
   },
   {
     "id": 1813,
@@ -16482,28 +22219,38 @@ window.ZK_WORDS = [
     "word": "anyhow",
     "note": "",
     "phonetic": "/ˈenɪhaʊ/",
-    "zh": "adv. 不管怎样"
+    "phoneticUs": "/ˈenihaʊ/",
+    "zh": "adv. 无论如何, 不管怎样",
+    "example": "It was raining hard, but we went out anyhow.",
+    "exampleZh": "雨下得很大，但我们不管怎样还是出去了。"
   },
   {
     "id": 1814,
     "group": 38,
     "word": "job",
     "note": "",
-    "phonetic": "/dʒɔb/",
-    "zh": "n. （一份）工作"
+    "phonetic": "/dʒɒb/",
+    "phoneticUs": "/dʒɑːb/",
+    "zh": "n. 工作, 职业, 职责",
+    "example": "My sister found a good job at a hospital.",
+    "exampleZh": "我姐姐在一家医院找到了一份好工作。"
   },
   {
     "id": 1815,
     "group": 38,
     "word": "prison",
     "note": "",
-    "phonetic": "/ˈprɪz(ə)n/",
-    "zh": "n. 监狱, 监禁, 拘留所; vt. 监禁, 关押",
+    "phonetic": "/prɪzn/",
+    "phoneticUs": "/ˈprɪzn/",
+    "zh": "n. 监狱, 监禁",
+    "example": "The thief was sent to prison for two years.",
+    "exampleZh": "那个小偷被送进了监狱关了两年。",
     "variants": [
       {
         "word": "prisoner",
         "phonetic": "/ˈprɪz(ə)nə/",
-        "zh": "n. 囚犯, 犯人, 俘虏, 刑事被告"
+        "phoneticUs": "/ˈprɪznɚ/",
+        "zh": "n. 囚犯, 犯人, 俘虏"
       }
     ]
   },
@@ -16512,8 +22259,11 @@ window.ZK_WORDS = [
     "group": 38,
     "word": "or",
     "note": "",
-    "phonetic": "/ə(r), ɔː(r)/",
-    "zh": "conj. 或, 就是, 否则"
+    "phonetic": "/ɔː(r)/",
+    "phoneticUs": "/ɔr/",
+    "zh": "conj. 或者, 还是, 否则",
+    "example": "Hurry up, or we will miss the early bus.",
+    "exampleZh": "快点，否则我们就要错过早班车了。"
   },
   {
     "id": 1817,
@@ -16521,23 +22271,32 @@ window.ZK_WORDS = [
     "word": "necktie",
     "note": "",
     "phonetic": "/ˈnektaɪ/",
-    "zh": "n. 领带, 领花"
+    "phoneticUs": "/ˈnektaɪ/",
+    "zh": "n. 领带",
+    "example": "Dad wears a dark blue necktie to work every day.",
+    "exampleZh": "爸爸每天戴着深蓝色领带去上班。"
   },
   {
     "id": 1818,
     "group": 38,
     "word": "total",
     "note": "",
-    "phonetic": "/ˈtəʊt(ə)l/",
-    "zh": "adj. 总数的, 完全的; n. / v. 合计, 总计"
+    "phonetic": "/ˈtəutl/",
+    "phoneticUs": "/ˈtotl/",
+    "zh": "adj. 总的, 全部的, 完全的; n. 总数, 总计; v. 合计, 总计",
+    "example": "The total cost of these two books is twenty yuan.",
+    "exampleZh": "这两本书的总费用是二十元。"
   },
   {
     "id": 1819,
     "group": 38,
     "word": "proper",
     "note": "",
-    "phonetic": "/ˈprɔpə(r)/",
-    "zh": "adj. 恰当的, 合适的"
+    "phonetic": "/ˈprɒpə(r)/",
+    "phoneticUs": "/ˈprɑpɚ/",
+    "zh": "adj. 恰当的, 合适的, 正确的",
+    "example": "Please wear proper shoes when you go running in the park.",
+    "exampleZh": "去公园跑步时，请穿上合适的鞋子。"
   },
   {
     "id": 1820,
@@ -16545,7 +22304,10 @@ window.ZK_WORDS = [
     "word": "protect",
     "note": "",
     "phonetic": "/prəˈtekt/",
-    "zh": "vt. 保护"
+    "phoneticUs": "/prəˈtɛkt/",
+    "zh": "v. 保护, 保卫",
+    "example": "We should plant more trees to protect the environment.",
+    "exampleZh": "我们应该多植树来保护环境。"
   },
   {
     "id": 1821,
@@ -16553,23 +22315,32 @@ window.ZK_WORDS = [
     "word": "dress",
     "note": "",
     "phonetic": "/dres/",
-    "zh": "n. 女服, 连衣裙, (统指)服装, 童装; v. 穿衣"
+    "phoneticUs": "/drɛs/",
+    "zh": "n. 连衣裙, 服装; v. 穿衣, 打扮",
+    "example": "She wore a beautiful red dress to the birthday party.",
+    "exampleZh": "她穿着一条漂亮的红裙子去参加生日聚会。"
   },
   {
     "id": 1822,
     "group": 38,
     "word": "progress",
     "note": "",
-    "phonetic": "/ˈprəʊɡres; (US) ˈprɔɡres/",
-    "zh": "n. 进步, 上进; vi. 进展, 进行"
+    "phonetic": "/ˈprəʊgres/",
+    "phoneticUs": "/ˈprɑɡrɛs/",
+    "zh": "n. 进步, 进展; v. 进步, 进展",
+    "example": "He has made great progress in English this term.",
+    "exampleZh": "他这学期在英语方面取得了很大的进步。"
   },
   {
     "id": 1823,
     "group": 38,
     "word": "every",
     "note": "",
-    "phonetic": "/ˈevrɪ/",
-    "zh": "adj. 每一, 每个的"
+    "phonetic": "/ˈevri/",
+    "phoneticUs": "/ˈɛvri/",
+    "zh": "adj. 每一, 每个的",
+    "example": "I brush my teeth every morning before eating breakfast.",
+    "exampleZh": "我每天早上吃早饭前都会刷牙。"
   },
   {
     "id": 1824,
@@ -16577,11 +22348,15 @@ window.ZK_WORDS = [
     "word": "equal",
     "note": "",
     "phonetic": "/ˈiːkw(ə)l/",
-    "zh": "adj. 平等的; vt. 等于, 使等于",
+    "phoneticUs": "/ˈiːkwəl/",
+    "zh": "adj. 平等的, 相等的; v. 等于, 比得上",
+    "example": "Men and women should have equal rights in society.",
+    "exampleZh": "在社会上，男女应该享有平等的权利。",
     "variants": [
       {
         "word": "equality",
         "phonetic": "/iːˈkwɔlətɪ/",
+        "phoneticUs": "/iːˈkwɑːləti/",
         "zh": "n. 平等"
       }
     ]
@@ -16592,7 +22367,10 @@ window.ZK_WORDS = [
     "word": "ceiling",
     "note": "",
     "phonetic": "/ˈsiːlɪŋ/",
-    "zh": "n. 天花板, 顶棚"
+    "phoneticUs": "/ˈsilɪŋ/",
+    "zh": "n. 天花板, 顶棚",
+    "example": "There is a bright lamp hanging from the ceiling.",
+    "exampleZh": "天花板上挂着一盏明亮的灯。"
   },
   {
     "id": 1826,
@@ -16600,7 +22378,10 @@ window.ZK_WORDS = [
     "word": "peace",
     "note": "",
     "phonetic": "/piːs/",
-    "zh": "n. 和平"
+    "phoneticUs": "/pis/",
+    "zh": "n. 和平, 平静, 安宁",
+    "example": "People all over the world hope to live in peace.",
+    "exampleZh": "全世界人民都希望生活在和平之中。"
   },
   {
     "id": 1827,
@@ -16608,7 +22389,10 @@ window.ZK_WORDS = [
     "word": "air",
     "note": "",
     "phonetic": "/eə(r)/",
-    "zh": "n. 空气, 大气"
+    "phoneticUs": "/ɛr/",
+    "zh": "n. 空气, 大气, 天空",
+    "example": "Let's open the window to let some fresh air in.",
+    "exampleZh": "我们打开窗户让一些新鲜空气进来吧。"
   },
   {
     "id": 1828,
@@ -16616,7 +22400,10 @@ window.ZK_WORDS = [
     "word": "course",
     "note": "",
     "phonetic": "/kɔːs/",
-    "zh": "n. 过程, 经过, 课程"
+    "phoneticUs": "/kɔrs/",
+    "zh": "n. 课程, 过程, 路线",
+    "example": "I am taking an English writing course this summer.",
+    "exampleZh": "今年夏天我正在上一门英语写作课程。"
   },
   {
     "id": 1829,
@@ -16624,27 +22411,37 @@ window.ZK_WORDS = [
     "word": "hardworking",
     "note": "",
     "phonetic": "/ˈhaːdˈwəːkiŋ/",
-    "zh": "adj. 努力工作的"
+    "phoneticUs": "/ˌhɑːrdˈwɜːrkɪŋ/",
+    "zh": "adj. 勤奋的, 努力工作的",
+    "example": "Lisa is a hardworking student and always gets good grades.",
+    "exampleZh": "莉萨是个勤奋的学生，总是取得好成绩。"
   },
   {
     "id": 1830,
     "group": 38,
     "word": "wide",
     "note": "",
-    "phonetic": "/waid/",
-    "zh": "adj. 宽阔的"
+    "phonetic": "/waɪd/",
+    "phoneticUs": "/waɪd/",
+    "zh": "adj. 宽阔的, 广泛的; adv. 充分地, 广阔地",
+    "example": "The river is very wide, so we must cross by boat.",
+    "exampleZh": "这条河很宽，所以我们必须乘船过河。"
   },
   {
     "id": 1831,
     "group": 38,
     "word": "cloud",
     "note": "",
-    "phonetic": "/ˈklaʊd/",
-    "zh": "n. 云, 云状物, 阴影",
+    "phonetic": "/klaud/",
+    "phoneticUs": "/klaʊd/",
+    "zh": "n. 云, 云朵, 阴影",
+    "example": "Look at those dark clouds; it is going to rain.",
+    "exampleZh": "看那些乌云，马上要下雨了。",
     "variants": [
       {
         "word": "cloudy",
         "phonetic": "/ˈklaʊdɪ/",
+        "phoneticUs": "/ˈklaʊdi/",
         "zh": "adj. 多云的, 阴天的"
       }
     ]
@@ -16655,11 +22452,15 @@ window.ZK_WORDS = [
     "word": "physics",
     "note": "",
     "phonetic": "/ˈfɪzɪks/",
-    "zh": "n. 物理（学）",
+    "phoneticUs": "/ˈfɪzɪks/",
+    "zh": "n. 物理, 物理学",
+    "example": "Physics is my favorite subject because the experiments are fun.",
+    "exampleZh": "物理是我最喜欢的科目，因为实验很有趣。",
     "variants": [
       {
         "word": "physicist",
         "phonetic": "/ˈfɪzɪsɪst/",
+        "phoneticUs": "/ˈfɪzɪsɪst/",
         "zh": "n. 物理学家"
       }
     ]
@@ -16670,15 +22471,21 @@ window.ZK_WORDS = [
     "word": "choose",
     "note": "chose, chosen",
     "phonetic": "/tʃuːz/",
-    "zh": "vt. 选择"
+    "phoneticUs": "/tʃuz/",
+    "zh": "v. 选择, 挑选",
+    "example": "You can choose any book you like from the shelf.",
+    "exampleZh": "你可以从书架上挑选任何你喜欢的书。"
   },
   {
     "id": 1834,
     "group": 38,
     "word": "X-ray",
     "note": "",
-    "phonetic": "/eks-reɪ/",
-    "zh": "n. X射线, X光"
+    "phonetic": "/ˈeks reɪ/",
+    "phoneticUs": "/ˈeksreɪ/",
+    "zh": "n. X射线, X光",
+    "example": "The doctor took an X-ray of my hurt leg.",
+    "exampleZh": "医生给我受伤的腿拍了张X光片。"
   },
   {
     "id": 1835,
@@ -16686,15 +22493,21 @@ window.ZK_WORDS = [
     "word": "terrify",
     "note": "",
     "phonetic": "/ˈterɪfaɪ/",
-    "zh": "vt. 使人感到恐怖"
+    "phoneticUs": "/ˈterɪfaɪ/",
+    "zh": "v. 使害怕, 使惊恐",
+    "example": "The loud thunder terrified the little dog last night.",
+    "exampleZh": "昨晚响亮的雷声把那只小狗吓坏了。"
   },
   {
     "id": 1836,
     "group": 38,
     "word": "anything",
     "note": "",
-    "phonetic": "/ˈenɪθɪŋ/",
-    "zh": "pron. 什么事（物）, 任何事（物）"
+    "phonetic": "/ˈeniθɪŋ/",
+    "phoneticUs": "/ˈɛnɪˈθɪŋ/",
+    "zh": "pron. 任何事, 任何东西",
+    "example": "Is there anything interesting in today's newspaper?",
+    "exampleZh": "今天的报纸上有什么有趣的内容吗？"
   },
   {
     "id": 1837,
@@ -16702,15 +22515,21 @@ window.ZK_WORDS = [
     "word": "reply",
     "note": "",
     "phonetic": "/rɪˈplaɪ/",
-    "zh": "n. 回答, 答复"
+    "phoneticUs": "/rɪˈplai/",
+    "zh": "v. 回答, 答复; n. 回答, 答复",
+    "example": "I sent her a message, but she hasn't replied yet.",
+    "exampleZh": "我给她发了一条消息，但她还没有回复。"
   },
   {
     "id": 1838,
     "group": 38,
     "word": "salt",
     "note": "",
-    "phonetic": "/sɔːlt, sɔlt/",
-    "zh": "n. 盐"
+    "phonetic": "/sɔːlt/",
+    "phoneticUs": "/sɔlt/",
+    "zh": "n. 盐, 食盐",
+    "example": "Please add a little salt to the vegetable soup.",
+    "exampleZh": "请在蔬菜汤里加一点盐。"
   },
   {
     "id": 1839,
@@ -16718,23 +22537,32 @@ window.ZK_WORDS = [
     "word": "left",
     "note": "",
     "phonetic": "/left/",
-    "zh": "adj. 左边的; adv. 向左; n. 左, 左边"
+    "phoneticUs": "/lɛft/",
+    "zh": "adj. 左边的; adv. 向左; n. 左边",
+    "example": "Turn left at the traffic lights and you'll see it.",
+    "exampleZh": "在红绿灯处向左转，你就会看到它。"
   },
   {
     "id": 1840,
     "group": 38,
     "word": "open",
     "note": "",
-    "phonetic": "/ˈəʊpən/",
-    "zh": "adj. 开着的, 开的; vt. 开, 打开"
+    "phonetic": "/ˈəupən/",
+    "phoneticUs": "/ˈopən/",
+    "zh": "adj. 开着的, 开放的; v. 打开, 开设",
+    "example": "Please open the door and welcome our new classmates.",
+    "exampleZh": "请打开门，欢迎我们的新同学。"
   },
   {
     "id": 1841,
     "group": 38,
     "word": "granny",
     "note": "",
-    "phonetic": "/ˈɡrænɪ/",
-    "zh": "n. 老奶奶, 祖母, 外婆"
+    "phonetic": "/ˈgrænɪ/",
+    "phoneticUs": "/ˈɡræni/",
+    "zh": "n. 奶奶, 外婆, 老奶奶",
+    "example": "My granny makes delicious dumplings for us every Sunday.",
+    "exampleZh": "我奶奶每周日都会给我们包美味的饺子。"
   },
   {
     "id": 1842,
@@ -16742,7 +22570,10 @@ window.ZK_WORDS = [
     "word": "away",
     "note": "",
     "phonetic": "/əˈweɪ/",
-    "zh": "adv. 离开, 远离"
+    "phoneticUs": "/əˈwe/",
+    "zh": "adv. 离开, 远离; adj. 不在的",
+    "example": "My school is not far away from my home.",
+    "exampleZh": "我的学校离我家不远。"
   },
   {
     "id": 1843,
@@ -16750,15 +22581,21 @@ window.ZK_WORDS = [
     "word": "bus",
     "note": "",
     "phonetic": "/bʌs/",
-    "zh": "n. 公共汽车"
+    "phoneticUs": "/bʌs/",
+    "zh": "n. 公共汽车, 巴士",
+    "example": "I usually take the bus to school every morning.",
+    "exampleZh": "我每天早上通常乘公共汽车去上学。"
   },
   {
     "id": 1844,
     "group": 38,
     "word": "hardly",
     "note": "",
-    "phonetic": "/ˈhɑːdlɪ/",
-    "zh": "adv. 几乎不"
+    "phonetic": "/ˈhɑːdli/",
+    "phoneticUs": "/ˈhɑrdli/",
+    "zh": "adv. 几乎不, 简直不",
+    "example": "It was so dark that I could hardly see anything.",
+    "exampleZh": "天太黑了，我几乎什么也看不见。"
   },
   {
     "id": 1845,
@@ -16766,7 +22603,10 @@ window.ZK_WORDS = [
     "word": "achieve",
     "note": "",
     "phonetic": "/əˈtʃiːv/",
-    "zh": "v. 取得, 获得, 实现, 成功"
+    "phoneticUs": "/əˈtʃiv/",
+    "zh": "v. 实现, 达到, 取得",
+    "example": "If you work hard, you will achieve your dream.",
+    "exampleZh": "如果你努力学习，你就会实现你的梦想。"
   },
   {
     "id": 1846,
@@ -16774,7 +22614,10 @@ window.ZK_WORDS = [
     "word": "giraffe",
     "note": "",
     "phonetic": "/dʒəˈrɑːf/",
-    "zh": "n. 长颈鹿"
+    "phoneticUs": "/dʒəˈræf/",
+    "zh": "n. 长颈鹿",
+    "example": "The giraffe has a very long neck to eat leaves.",
+    "exampleZh": "长颈鹿有很长的脖子来吃树叶。"
   },
   {
     "id": 1847,
@@ -16782,7 +22625,10 @@ window.ZK_WORDS = [
     "word": "remember",
     "note": "",
     "phonetic": "/rɪˈmembə(r)/",
-    "zh": "v. 记得, 想起"
+    "phoneticUs": "/rɪˈmɛmbɚ/",
+    "zh": "v. 记得, 记住, 想起",
+    "example": "Please remember to turn off the lights before leaving.",
+    "exampleZh": "离开前请记得关灯。"
   },
   {
     "id": 1848,
@@ -16790,7 +22636,10 @@ window.ZK_WORDS = [
     "word": "chalk",
     "note": "",
     "phonetic": "/tʃɔːk/",
-    "zh": "n. 粉笔"
+    "phoneticUs": "/tʃɔk/",
+    "zh": "n. 粉笔",
+    "example": "The teacher wrote a math problem with white chalk.",
+    "exampleZh": "老师用白粉笔写了一道数学题。"
   },
   {
     "id": 1849,
@@ -16798,7 +22647,10 @@ window.ZK_WORDS = [
     "word": "cheque",
     "note": "美式 check",
     "phonetic": "/tʃek/",
-    "zh": "n. 支票"
+    "phoneticUs": "/tʃek/",
+    "zh": "n. 支票",
+    "example": "Can I pay for this coat by cheque?",
+    "exampleZh": "我可以用支票付这件外套的钱吗？"
   },
   {
     "id": 1850,
@@ -16806,11 +22658,15 @@ window.ZK_WORDS = [
     "word": "describe",
     "note": "",
     "phonetic": "/dɪˈskraɪb/",
-    "zh": "vt. 描写, 叙述",
+    "phoneticUs": "/dɪˈskraɪb/",
+    "zh": "v. 描述, 描写, 叙述",
+    "example": "Can you describe what the lost bag looks like?",
+    "exampleZh": "你能描述一下那个丢失的包长什么样吗？",
     "variants": [
       {
         "word": "description",
         "phonetic": "/dɪˈskrɪpʃ(ə)n/",
+        "phoneticUs": "/dɪˈskrɪpʃən/",
         "zh": "n. 描述, 描写"
       }
     ]
@@ -16821,7 +22677,10 @@ window.ZK_WORDS = [
     "word": "pianist",
     "note": "",
     "phonetic": "/ˈpɪənist/",
-    "zh": "n. 钢琴家"
+    "phoneticUs": "/ˈpiːənɪst/",
+    "zh": "n. 钢琴家, 钢琴演奏者",
+    "example": "My sister wants to become a famous pianist one day.",
+    "exampleZh": "我妹妹希望有一天能成为一名著名的钢琴家。"
   },
   {
     "id": 1852,
@@ -16829,12 +22688,16 @@ window.ZK_WORDS = [
     "word": "young",
     "note": "",
     "phonetic": "/jʌŋ/",
-    "zh": "adj. 年轻的",
+    "phoneticUs": "/jʌŋ/",
+    "zh": "adj. 年轻的, 幼小的; n. 青年人",
+    "example": "The young boy helped the old man cross the street.",
+    "exampleZh": "那个年轻的男孩扶着老人过了马路。",
     "variants": [
       {
         "word": "youth",
         "phonetic": "/juːθ/",
-        "zh": "n. 青春, 青年"
+        "phoneticUs": "/juːθ/",
+        "zh": "n. 青春, 青年, 年轻人"
       }
     ]
   },
@@ -16843,8 +22706,11 @@ window.ZK_WORDS = [
     "group": 38,
     "word": "than",
     "note": "",
-    "phonetic": "/ðen, ðæn/",
-    "zh": "conj. 比"
+    "phonetic": "/ðæn/",
+    "phoneticUs": "/ðæn/",
+    "zh": "conj. 比; prep. 比",
+    "example": "Tom is two years older than his younger brother.",
+    "exampleZh": "汤姆比他弟弟大两岁。"
   },
   {
     "id": 1854,
@@ -16852,7 +22718,10 @@ window.ZK_WORDS = [
     "word": "till",
     "note": "",
     "phonetic": "/tɪl/",
-    "zh": "conj. / prep. 直到, 直到…为止"
+    "phoneticUs": "/tɪl/",
+    "zh": "conj. 直到, 直到…为止; prep. 直到, 直到…为止",
+    "example": "Wait here till the rain stops before going out.",
+    "exampleZh": "在这里等到雨停了再出去。"
   },
   {
     "id": 1855,
@@ -16860,12 +22729,16 @@ window.ZK_WORDS = [
     "word": "Britain",
     "note": "",
     "phonetic": "/ˈbrɪtən/",
+    "phoneticUs": "/ˈbrɪtən/",
     "zh": "n. 英国, 不列颠",
+    "example": "London is the capital city of Britain.",
+    "exampleZh": "伦敦是英国的首都。",
     "variants": [
       {
         "word": "British",
         "phonetic": "/ˈbrɪtɪʃ/",
-        "zh": "adj. 英国的, 大不列颠的, 英国人的"
+        "phoneticUs": "/ˈbrɪtɪʃ/",
+        "zh": "adj. 英国的, 英国人的; n. 英国人"
       }
     ]
   },
@@ -16874,13 +22747,17 @@ window.ZK_WORDS = [
     "group": 38,
     "word": "sixteen",
     "note": "",
-    "phonetic": "/ˈsɪkstiːn/",
+    "phonetic": "/ˌsɪksˈtiːn/",
+    "phoneticUs": "/,sɪksˈtin/",
     "zh": "num. 十六",
+    "example": "There are sixteen boys and fifteen girls in our class.",
+    "exampleZh": "我们班有十六名男生和十五名女生。",
     "variants": [
       {
         "word": "sixteenth",
-        "phonetic": "/sɪksˈtiːnθ/",
-        "zh": "num. 第十六"
+        "phonetic": "/ˈsɪksˈtiːnθ/",
+        "phoneticUs": "/ˈsɪksˈtinθ/",
+        "zh": "num. 第十六; n. 十六分之一"
       }
     ]
   },
@@ -16890,7 +22767,10 @@ window.ZK_WORDS = [
     "word": "ink",
     "note": "",
     "phonetic": "/ɪŋk/",
-    "zh": "n. 墨水, 油墨"
+    "phoneticUs": "/ɪŋk/",
+    "zh": "n. 墨水, 油墨",
+    "example": "My pen has run out of blue ink.",
+    "exampleZh": "我的钢笔没有蓝墨水了。"
   },
   {
     "id": 1858,
@@ -16898,7 +22778,10 @@ window.ZK_WORDS = [
     "word": "fresh",
     "note": "",
     "phonetic": "/freʃ/",
-    "zh": "adj. 新鲜的"
+    "phoneticUs": "/frɛʃ/",
+    "zh": "adj. 新鲜的, 新的, 清新的",
+    "example": "I like eating fresh fruit every day after lunch.",
+    "exampleZh": "我喜欢每天午饭后吃新鲜水果。"
   },
   {
     "id": 1859,
@@ -16906,15 +22789,21 @@ window.ZK_WORDS = [
     "word": "never",
     "note": "",
     "phonetic": "/ˈnevə(r)/",
-    "zh": "adv. 决不, 从来没有"
+    "phoneticUs": "/ˈnɛvɚ/",
+    "zh": "adv. 从不, 决不",
+    "example": "He is a good student and is never late for class.",
+    "exampleZh": "他是个好学生，上课从不迟到。"
   },
   {
     "id": 1860,
     "group": 38,
     "word": "until",
     "note": "",
-    "phonetic": "/ʌnˈtɪl/",
-    "zh": "prep. / conj. 直到…为止"
+    "phonetic": "/ənˈtɪl/",
+    "phoneticUs": "/ənˈtɪl/",
+    "zh": "prep. 直到…为止; conj. 直到…为止",
+    "example": "She studied hard until eleven o'clock last night.",
+    "exampleZh": "她昨晚一直努力学习到十一点。"
   },
   {
     "id": 1861,
@@ -16922,7 +22811,10 @@ window.ZK_WORDS = [
     "word": "housewife",
     "note": "",
     "phonetic": "/ˈhaʊswaɪf/",
-    "zh": "n. 家庭主妇"
+    "phoneticUs": "/ˈhaʊswaɪf/",
+    "zh": "n. 家庭主妇",
+    "example": "She is a busy housewife who takes care of the family.",
+    "exampleZh": "她是一位忙碌的家庭主妇，照顾着全家。"
   },
   {
     "id": 1862,
@@ -16930,15 +22822,21 @@ window.ZK_WORDS = [
     "word": "hi",
     "note": "",
     "phonetic": "/haɪ/",
-    "zh": "int. 你好（表示打招呼、问候或唤起注意）"
+    "phoneticUs": "/haɪ/",
+    "zh": "int. 嗨, 你好",
+    "example": "Hi, nice to meet you at the school gate!",
+    "exampleZh": "嗨，很高兴在学校门口见到你！"
   },
   {
     "id": 1863,
     "group": 39,
     "word": "September",
     "note": "",
-    "phonetic": "/səpˈtembə(r)/",
-    "zh": "n. 9月"
+    "phonetic": "/sepˈtembə(r)/",
+    "phoneticUs": "/sɛpˈtɛmbɚ/",
+    "zh": "n. 九月",
+    "example": "The new school term usually starts in September.",
+    "exampleZh": "新学期通常在九月开始。"
   },
   {
     "id": 1864,
@@ -16946,15 +22844,21 @@ window.ZK_WORDS = [
     "word": "too",
     "note": "",
     "phonetic": "/tuː/",
-    "zh": "adv. 也, 还, 又, 太, 非常"
+    "phoneticUs": "/tu/",
+    "zh": "adv. 也, 太, 非常",
+    "example": "This math problem is too difficult for me to solve.",
+    "exampleZh": "这道数学题太难了，我解不出来。"
   },
   {
     "id": 1865,
     "group": 39,
     "word": "metal",
     "note": "",
-    "phonetic": "/ˈmet(ə)l/",
-    "zh": "n. 金属; adj. 金属制成的"
+    "phonetic": "/ˈmetl/",
+    "phoneticUs": "/ˈmɛtl/",
+    "zh": "n. 金属; adj. 金属制的",
+    "example": "The box is made of strong metal and is heavy.",
+    "exampleZh": "这个盒子是用坚固的金属制成的，很重。"
   },
   {
     "id": 1866,
@@ -16962,20 +22866,27 @@ window.ZK_WORDS = [
     "word": "form",
     "note": "",
     "phonetic": "/fɔːm/",
-    "zh": "n. 表格, 形式, 结构"
+    "phoneticUs": "/fɔrm/",
+    "zh": "n. 表格, 形式, 类型; v. 形成, 构成",
+    "example": "Please fill in this form with your name and address.",
+    "exampleZh": "请在这张表格上填写你的姓名和地址。"
   },
   {
     "id": 1867,
     "group": 39,
     "word": "post",
     "note": "",
-    "phonetic": "/pəʊst/",
-    "zh": "n. 邮政, 邮寄, 邮件; v. 投寄, 邮寄",
+    "phonetic": "/pəust/",
+    "phoneticUs": "/post/",
+    "zh": "n. 邮政, 邮件, 职位; v. 邮寄, 张贴",
+    "example": "Don't forget to post this letter on your way home.",
+    "exampleZh": "回家的路上别忘了把这封信寄出去。",
     "variants": [
       {
         "word": "postage",
         "phonetic": "/ˈpəʊstɪdʒ/",
-        "zh": "n. 邮费"
+        "phoneticUs": "/ˈpoʊstɪdʒ/",
+        "zh": "n. 邮费, 邮资"
       }
     ]
   },
@@ -16985,7 +22896,10 @@ window.ZK_WORDS = [
     "word": "score",
     "note": "",
     "phonetic": "/skɔː(r)/",
-    "zh": "n. / v. 得分, 分数, 二十"
+    "phoneticUs": "/skɔ/",
+    "zh": "n. 得分, 分数, 二十; v. 得分, 记分",
+    "example": "He got a high score in the final English exam.",
+    "exampleZh": "他在英语期末考试中得了高分。"
   },
   {
     "id": 1869,
@@ -16993,7 +22907,10 @@ window.ZK_WORDS = [
     "word": "percent",
     "note": "",
     "phonetic": "/pəˈsent/",
-    "zh": "n. 百分比, 百分率, 部分, 百分数; adj. 百分之…的; adv. 以百分之…地"
+    "phoneticUs": "/pɚˈsɛnt/",
+    "zh": "n. 百分比, 百分率; adj. 百分之…的; adv. 百分之…地",
+    "example": "Seventy percent of the students in our class like sports.",
+    "exampleZh": "我们班百分之七十的学生喜欢运动。"
   },
   {
     "id": 1870,
@@ -17001,12 +22918,16 @@ window.ZK_WORDS = [
     "word": "twelve",
     "note": "",
     "phonetic": "/twelv/",
+    "phoneticUs": "/twɛlv/",
     "zh": "num. 十二",
+    "example": "There are twelve months in a year.",
+    "exampleZh": "一年有十二个月。",
     "variants": [
       {
         "word": "twelfth",
         "phonetic": "/twelfθ/",
-        "zh": "num. 第十二"
+        "phoneticUs": "/twɛlfθ/",
+        "zh": "num. 第十二; n. 十二分之一"
       }
     ]
   },
@@ -17016,7 +22937,10 @@ window.ZK_WORDS = [
     "word": "parrot",
     "note": "",
     "phonetic": "/ˈpærət/",
-    "zh": "n. 鹦鹉"
+    "phoneticUs": "/ˈpærət/",
+    "zh": "n. 鹦鹉",
+    "example": "The colorful parrot can learn to speak a few words.",
+    "exampleZh": "这只色彩斑斓的鹦鹉能学会说几个词。"
   },
   {
     "id": 1872,
@@ -17024,11 +22948,15 @@ window.ZK_WORDS = [
     "word": "north",
     "note": "",
     "phonetic": "/nɔːθ/",
-    "zh": "adj. 北的, 朝北的; adv. 向（在, 从）北方; n. 北, 北方, 北部",
+    "phoneticUs": "/nɔrθ/",
+    "zh": "n. 北, 北方; adj. 北方的, 朝北的; adv. 向北方",
+    "example": "Beijing is in the north of China.",
+    "exampleZh": "北京在中国的北方。",
     "variants": [
       {
         "word": "northern",
-        "phonetic": "/ˈnɔːð(ə)n/",
+        "phonetic": "/ˈnɔːðən/",
+        "phoneticUs": "/ˈnɔrðɚn/",
         "zh": "adj. 北方的, 北部的"
       }
     ]
@@ -17039,7 +22967,10 @@ window.ZK_WORDS = [
     "word": "there",
     "note": "",
     "phonetic": "/ðeə(r)/",
-    "zh": "int. 那!你瞧!; n. 那里, 那儿; adv. 在那里, 往那里"
+    "phoneticUs": "/ðɛr/",
+    "zh": "adv. 在那里, 往那里; pron. (用于be前)存在, 有; n. 那里",
+    "example": "My grandparents live in a quiet village over there.",
+    "exampleZh": "我的祖父母住在那边一个安静的村庄里。"
   },
   {
     "id": 1874,
@@ -17047,7 +22978,10 @@ window.ZK_WORDS = [
     "word": "secondhand",
     "note": "",
     "phonetic": "/ˈsekəndˈhænd/",
-    "zh": "n. 二手货, 旧货"
+    "phoneticUs": "/ˌsekəndˈhænd/",
+    "zh": "adj. 二手的, 旧的; n. 二手货",
+    "example": "I bought a secondhand bike from my neighbor yesterday.",
+    "exampleZh": "我昨天从邻居那里买了一辆二手自行车。"
   },
   {
     "id": 1875,
@@ -17055,7 +22989,10 @@ window.ZK_WORDS = [
     "word": "headache",
     "note": "",
     "phonetic": "/ˈhedeɪk/",
-    "zh": "n. 头疼"
+    "phoneticUs": "/ˈhɛdˌek/",
+    "zh": "n. 头痛, 令人头痛的事",
+    "example": "I have a bad headache and need some rest.",
+    "exampleZh": "我头疼得厉害，需要休息一下。"
   },
   {
     "id": 1876,
@@ -17063,7 +23000,10 @@ window.ZK_WORDS = [
     "word": "touch",
     "note": "",
     "phonetic": "/tʌtʃ/",
-    "zh": "vt. 触摸, 接触"
+    "phoneticUs": "/tʌtʃ/",
+    "zh": "v. 触摸, 接触, 感动; n. 触摸, 接触, 联系",
+    "example": "Don't touch the wet paint on the wall.",
+    "exampleZh": "不要触摸墙上还没干的油漆。"
   },
   {
     "id": 1877,
@@ -17071,7 +23011,10 @@ window.ZK_WORDS = [
     "word": "scenery",
     "note": "",
     "phonetic": "/ˈsiːnərɪ/",
-    "zh": "n. 风景, 景色, 风光"
+    "phoneticUs": "/ˈsiːnəri/",
+    "zh": "n. 风景, 景色, 风光",
+    "example": "We stopped to enjoy the beautiful mountain scenery.",
+    "exampleZh": "我们停下来欣赏美丽的山景。"
   },
   {
     "id": 1878,
@@ -17079,15 +23022,21 @@ window.ZK_WORDS = [
     "word": "lip",
     "note": "",
     "phonetic": "/lɪp/",
-    "zh": "n. 嘴唇"
+    "phoneticUs": "/lɪp/",
+    "zh": "n. 嘴唇",
+    "example": "She put a finger to her lips to ask for silence.",
+    "exampleZh": "她把手指放在嘴唇上，示意大家安静。"
   },
   {
     "id": 1879,
     "group": 39,
     "word": "violin",
     "note": "",
-    "phonetic": "/vaɪəˈlɪn/",
-    "zh": "n. 小提琴"
+    "phonetic": "/ˌvaɪəˈlɪn/",
+    "phoneticUs": "/,vaɪəˈlɪn/",
+    "zh": "n. 小提琴",
+    "example": "She started learning to play the violin at six.",
+    "exampleZh": "她六岁时开始学习拉小提琴。"
   },
   {
     "id": 1880,
@@ -17095,23 +23044,32 @@ window.ZK_WORDS = [
     "word": "wherever",
     "note": "",
     "phonetic": "/weərˈevə(r)/",
-    "zh": "conj. 无论在哪里"
+    "phoneticUs": "/werˈevər/",
+    "zh": "conj. 无论在哪里, 无论到哪里; adv. 无论哪里",
+    "example": "Wherever you go, I will always miss you.",
+    "exampleZh": "无论你去哪里，我都会一直想念你。"
   },
   {
     "id": 1881,
     "group": 39,
     "word": "model",
     "note": "",
-    "phonetic": "/ˈmɔd(ə)l/",
-    "zh": "n. 模型, 原形, 范例, 模范"
+    "phonetic": "/ˈmɒdl/",
+    "phoneticUs": "/ˈmɑdl/",
+    "zh": "n. 模型, 模特, 模范",
+    "example": "He spent all weekend building a model plane.",
+    "exampleZh": "他整个周末都在拼装一架飞机模型。"
   },
   {
     "id": 1882,
     "group": 39,
     "word": "anywhere",
     "note": "",
-    "phonetic": "/ˈenɪweə(r)/",
-    "zh": "adv. 任何地方"
+    "phonetic": "/ˈeniweə(r)/",
+    "phoneticUs": "/ˈɛnɪwɛr/",
+    "zh": "adv. 任何地方, 无论何处",
+    "example": "I can't find my keys anywhere in the room.",
+    "exampleZh": "我在房间里到处都找不到我的钥匙。"
   },
   {
     "id": 1883,
@@ -17119,15 +23077,21 @@ window.ZK_WORDS = [
     "word": "salad",
     "note": "",
     "phonetic": "/ˈsæləd/",
-    "zh": "n. 色拉"
+    "phoneticUs": "/ˈsæləd/",
+    "zh": "n. 沙拉, 凉拌菜",
+    "example": "My mother made a fresh fruit salad for dinner.",
+    "exampleZh": "我妈妈晚饭做了一份新鲜的水果沙拉。"
   },
   {
     "id": 1884,
     "group": 39,
     "word": "yellow",
     "note": "",
-    "phonetic": "/ˈjeləʊ/",
-    "zh": "adj. 黄色的"
+    "phonetic": "/ˈjeləu/",
+    "phoneticUs": "/ˈjɛlo/",
+    "zh": "adj. 黄色的; n. 黄色",
+    "example": "The leaves turn yellow and fall in autumn.",
+    "exampleZh": "秋天树叶变黄并飘落。"
   },
   {
     "id": 1885,
@@ -17135,15 +23099,21 @@ window.ZK_WORDS = [
     "word": "riddle",
     "note": "",
     "phonetic": "/ˈrɪd(ə)l/",
-    "zh": "n. 谜(语)"
+    "phoneticUs": "/ˈrɪdl/",
+    "zh": "n. 谜语, 谜",
+    "example": "Can you guess the answer to this funny riddle?",
+    "exampleZh": "你能猜出这个有趣谜语的答案吗？"
   },
   {
     "id": 1886,
     "group": 39,
     "word": "baby",
     "note": "",
-    "phonetic": "/ˈbeɪbɪ/",
-    "zh": "n. 婴儿"
+    "phonetic": "/ˈbeɪbi/",
+    "phoneticUs": "/ˈbeɪbi/",
+    "zh": "n. 婴儿, 幼崽",
+    "example": "Be quiet, because the baby is sleeping now.",
+    "exampleZh": "安静点，因为宝宝正在睡觉。"
   },
   {
     "id": 1887,
@@ -17151,7 +23121,10 @@ window.ZK_WORDS = [
     "word": "stocking",
     "note": "",
     "phonetic": "/ˈstɔkɪŋ/",
-    "zh": "n. 长统袜"
+    "phoneticUs": "/ˈstɑːkɪŋ/",
+    "zh": "n. 长筒袜",
+    "example": "Children hang up stockings by the bed on Christmas Eve.",
+    "exampleZh": "孩子们在平安夜把长筒袜挂在床边。"
   },
   {
     "id": 1888,
@@ -17159,12 +23132,16 @@ window.ZK_WORDS = [
     "word": "think",
     "note": "thought, thought",
     "phonetic": "/θɪŋk/",
-    "zh": "v. 想, 认为, 考虑",
+    "phoneticUs": "/θɪŋk/",
+    "zh": "v. 想, 认为, 思考",
+    "example": "I think it is a great idea to go hiking.",
+    "exampleZh": "我认为去徒步旅行是个好主意。",
     "variants": [
       {
         "word": "thought",
         "phonetic": "/θɔːt/",
-        "zh": "n. 思考, 思想, 念头"
+        "phoneticUs": "/θɔt/",
+        "zh": "n. 想法, 思考, 思想"
       }
     ]
   },
@@ -17174,7 +23151,10 @@ window.ZK_WORDS = [
     "word": "juice",
     "note": "",
     "phonetic": "/dʒuːs/",
-    "zh": "n. 汁、液"
+    "phoneticUs": "/dʒus/",
+    "zh": "n. 果汁, 汁液",
+    "example": "Would you like a glass of orange juice?",
+    "exampleZh": "你想喝一杯橙汁吗？"
   },
   {
     "id": 1890,
@@ -17182,7 +23162,10 @@ window.ZK_WORDS = [
     "word": "chess",
     "note": "",
     "phonetic": "/tʃes/",
-    "zh": "n. 国际象棋, 棋"
+    "phoneticUs": "/tʃɛs/",
+    "zh": "n. 国际象棋",
+    "example": "My grandfather often plays chess with me on weekends.",
+    "exampleZh": "我爷爷周末经常和我下国际象棋。"
   },
   {
     "id": 1891,
@@ -17190,15 +23173,21 @@ window.ZK_WORDS = [
     "word": "bang",
     "note": "",
     "phonetic": "/bæŋ/",
-    "zh": "int. 砰"
+    "phoneticUs": "/bæŋ/",
+    "zh": "n. 猛击, 巨响; v. 猛敲, 砰地关上; int. 砰",
+    "example": "The door shut with a loud bang in the wind.",
+    "exampleZh": "风把门砰的一声吹关上了。"
   },
   {
     "id": 1892,
     "group": 39,
     "word": "out",
     "note": "",
-    "phonetic": "/aʊt/",
-    "zh": "adv. 出外, 在外, 向外, 熄"
+    "phonetic": "/aut/",
+    "phoneticUs": "/aʊt/",
+    "zh": "adv. 向外, 在外, 熄灭; prep. 从…出来",
+    "example": "Let's go out for a walk after supper.",
+    "exampleZh": "晚饭后我们出去散散步吧。"
   },
   {
     "id": 1893,
@@ -17206,15 +23195,21 @@ window.ZK_WORDS = [
     "word": "bed",
     "note": "",
     "phonetic": "/bed/",
-    "zh": "n. 床"
+    "phoneticUs": "/bɛd/",
+    "zh": "n. 床, 床位",
+    "example": "I usually go to bed at ten o'clock every night.",
+    "exampleZh": "我通常每天晚上十点上床睡觉。"
   },
   {
     "id": 1894,
     "group": 39,
     "word": "season",
     "note": "",
-    "phonetic": "/ˈsiːz(ə)n/",
-    "zh": "n. 季, 季节"
+    "phonetic": "/ˈsiːzn/",
+    "phoneticUs": "/ˈsizn/",
+    "zh": "n. 季节, 时期",
+    "example": "Spring is my favorite season of the year.",
+    "exampleZh": "春天是一年中我最喜欢的季节。"
   },
   {
     "id": 1895,
@@ -17222,7 +23217,10 @@ window.ZK_WORDS = [
     "word": "forever",
     "note": "",
     "phonetic": "/fəˈrevə(r)/",
-    "zh": "adv. 永远, 永恒的"
+    "phoneticUs": "/fərˈevər/",
+    "zh": "adv. 永远, 一直",
+    "example": "True friends will stay in our hearts forever.",
+    "exampleZh": "真正的朋友会永远留在我们心中。"
   },
   {
     "id": 1896,
@@ -17230,15 +23228,21 @@ window.ZK_WORDS = [
     "word": "cap",
     "note": "",
     "phonetic": "/kæp/",
-    "zh": "n. 帽子, （瓶子的）盖"
+    "phoneticUs": "/kæp/",
+    "zh": "n. 帽子, 便帽, 瓶盖",
+    "example": "Put on your baseball cap to protect yourself from the sun.",
+    "exampleZh": "戴上你的棒球帽来防晒吧。"
   },
   {
     "id": 1897,
     "group": 39,
     "word": "pull",
     "note": "",
-    "phonetic": "/pʊl/",
-    "zh": "v. 拉, 拖; n. 拉力, 引力"
+    "phonetic": "/pul/",
+    "phoneticUs": "/pʊl/",
+    "zh": "v. 拉, 拖, 拔; n. 拉力, 引力",
+    "example": "Please pull the door open before you walk into the room.",
+    "exampleZh": "进屋前请把门拉开。"
   },
   {
     "id": 1898,
@@ -17246,7 +23250,10 @@ window.ZK_WORDS = [
     "word": "metre",
     "note": "美式 meter",
     "phonetic": "/ˈmiːtə/",
-    "zh": "n. 米, 公尺"
+    "phoneticUs": "/ˈmiːtər/",
+    "zh": "n. 米, 公尺",
+    "example": "Our new classroom is about ten metres long and eight metres wide.",
+    "exampleZh": "我们的新教室大约有十米长、八米宽。"
   },
   {
     "id": 1899,
@@ -17254,31 +23261,43 @@ window.ZK_WORDS = [
     "word": "spring",
     "note": "",
     "phonetic": "/sprɪŋ/",
-    "zh": "n. 春天, 春季; n. 泉水, 泉"
+    "phoneticUs": "/sprɪŋ/",
+    "zh": "n. 春天, 春季, 泉水, 弹簧",
+    "example": "Warm weather arrives in spring and many flowers begin to bloom.",
+    "exampleZh": "春天暖和的天气到来，许多花朵开始盛开。"
   },
   {
     "id": 1900,
     "group": 39,
     "word": "soap",
     "note": "",
-    "phonetic": "/səʊp/",
-    "zh": "n. 肥皂"
+    "phonetic": "/səup/",
+    "phoneticUs": "/sop/",
+    "zh": "n. 肥皂",
+    "example": "Remember to wash your hands with soap before eating dinner.",
+    "exampleZh": "吃晚饭前记得用肥皂洗手。"
   },
   {
     "id": 1901,
     "group": 39,
     "word": "super",
     "note": "",
-    "phonetic": "/ˈsuːpə(r), ˈsjuːpə(r)/",
-    "zh": "adj. 顶好的, 超级的"
+    "phonetic": "/ˈsuːpə(r)/",
+    "phoneticUs": "/ˈsʊpɚ/",
+    "zh": "adj. 极好的, 超级的",
+    "example": "We had a super time at the school sports meeting yesterday.",
+    "exampleZh": "昨天我们在学校运动会上玩得非常开心。"
   },
   {
     "id": 1902,
     "group": 39,
     "word": "treasure",
     "note": "",
-    "phonetic": "/ˈtreʒə/",
-    "zh": "n. 财富, 财产, 财宝, 珍品; v. 珍爱, 珍藏"
+    "phonetic": "/ˈtreʒə(r)/",
+    "phoneticUs": "/ˈtrɛʒɚ/",
+    "zh": "n. 财宝, 珍品, 财富; v. 珍爱, 珍藏",
+    "example": "The old box was full of gold coins and hidden treasure.",
+    "exampleZh": "那个旧箱子里装满了金币和隐藏的财宝。"
   },
   {
     "id": 1903,
@@ -17286,7 +23305,10 @@ window.ZK_WORDS = [
     "word": "schoolmate",
     "note": "",
     "phonetic": "/ˈskuːlmeɪt/",
-    "zh": "n. 同校同学"
+    "phoneticUs": "/ˈskuːlmeɪt/",
+    "zh": "n. 同校同学",
+    "example": "I met an old schoolmate on my way to the library today.",
+    "exampleZh": "今天我去图书馆的路上遇到了一位老同学。"
   },
   {
     "id": 1904,
@@ -17294,7 +23316,10 @@ window.ZK_WORDS = [
     "word": "believe",
     "note": "",
     "phonetic": "/bɪˈliːv/",
-    "zh": "v. 相信, 认为"
+    "phoneticUs": "/bɪˈliv/",
+    "zh": "v. 相信, 认为",
+    "example": "I believe that you will pass the English exam with hard work.",
+    "exampleZh": "我相信只要努力，你一定会通过英语考试。"
   },
   {
     "id": 1905,
@@ -17302,15 +23327,21 @@ window.ZK_WORDS = [
     "word": "pink",
     "note": "",
     "phonetic": "/pɪŋk/",
-    "zh": "adj. 粉红色的"
+    "phoneticUs": "/pɪŋk/",
+    "zh": "adj. 粉红色的; n. 粉红色",
+    "example": "My little sister likes wearing her pink dress to school.",
+    "exampleZh": "我的小妹妹喜欢穿她的粉红色连衣裙去上学。"
   },
   {
     "id": 1906,
     "group": 39,
     "word": "chance",
     "note": "",
-    "phonetic": "/tʃɑːns; (US) tʃæns/",
-    "zh": "n. 机会, 可能性"
+    "phonetic": "/tʃɑːns/",
+    "phoneticUs": "/tʃæns/",
+    "zh": "n. 机会, 可能性",
+    "example": "You will have a chance to visit the science museum next week.",
+    "exampleZh": "下周你将有机会参观科学博物馆。"
   },
   {
     "id": 1907,
@@ -17318,7 +23349,10 @@ window.ZK_WORDS = [
     "word": "sausage",
     "note": "",
     "phonetic": "/ˈsɒsɪdʒ/",
-    "zh": "n. 香肠, 腊肠, 装香肠的碎肉"
+    "phoneticUs": "/ˈsɔsɪdʒ/",
+    "zh": "n. 香肠, 腊肠",
+    "example": "Would you like some bread and sausage for breakfast this morning?",
+    "exampleZh": "今天早上你想吃点面包和香肠当早餐吗？"
   },
   {
     "id": 1908,
@@ -17326,7 +23360,10 @@ window.ZK_WORDS = [
     "word": "cancer",
     "note": "",
     "phonetic": "/ˈkænsə/",
-    "zh": "n. 癌, 癌症, 弊端, 社会恶习"
+    "phoneticUs": "/ˈkænsɚ/",
+    "zh": "n. 癌, 癌症",
+    "example": "Smoking is very harmful and can easily cause lung cancer.",
+    "exampleZh": "吸烟非常有害，很容易引发肺癌。"
   },
   {
     "id": 1909,
@@ -17334,7 +23371,10 @@ window.ZK_WORDS = [
     "word": "strict",
     "note": "",
     "phonetic": "/strɪkt/",
-    "zh": "adj. 严格的, 严密的"
+    "phoneticUs": "/strɪkt/",
+    "zh": "adj. 严格的, 严厉的",
+    "example": "Our math teacher is very strict with us in class.",
+    "exampleZh": "我们的数学老师在课堂上对我们非常严格。"
   },
   {
     "id": 1910,
@@ -17342,7 +23382,10 @@ window.ZK_WORDS = [
     "word": "depend",
     "note": "",
     "phonetic": "/dɪˈpend/",
-    "zh": "vi. 依靠, 依赖, 指望, 取决于"
+    "phoneticUs": "/dɪˈpɛnd/",
+    "zh": "v. 依靠, 依赖, 取决于",
+    "example": "Whether we go on a picnic tomorrow depends on the weather.",
+    "exampleZh": "我们明天是否去野餐取决于天气情况。"
   },
   {
     "id": 1911,
@@ -17350,7 +23393,10 @@ window.ZK_WORDS = [
     "word": "caption",
     "note": "",
     "phonetic": "/ˈkæpʃ(ə)n/",
-    "zh": "n. （图片, 漫画等的）说明文字"
+    "phoneticUs": "/ˈkæpʃən/",
+    "zh": "n. 图片说明文字, 字幕, 标题",
+    "example": "Read the caption under the picture to understand the funny story.",
+    "exampleZh": "读一读图片下方的说明文字来理解这个有趣的故事。"
   },
   {
     "id": 1912,
@@ -17358,7 +23404,10 @@ window.ZK_WORDS = [
     "word": "prevent",
     "note": "",
     "phonetic": "/prɪˈvent/",
-    "zh": "vt. 防止, 预防"
+    "phoneticUs": "/priˈvɛnt/",
+    "zh": "v. 防止, 阻止, 预防",
+    "example": "Planting more trees can help prevent sandstorms in northern China.",
+    "exampleZh": "多植树有助于防止中国北方的沙尘暴。"
   },
   {
     "id": 1913,
@@ -17366,7 +23415,10 @@ window.ZK_WORDS = [
     "word": "crayon",
     "note": "",
     "phonetic": "/ˈkreɪən/",
-    "zh": "n. 蜡笔, 有色粉笔; v. 以蜡笔作画, 用颜色粉笔画"
+    "phoneticUs": "/ˈkreɪən/",
+    "zh": "n. 蜡笔, 有色粉笔",
+    "example": "She drew a colorful rainbow on the paper with her crayons.",
+    "exampleZh": "她用蜡笔在纸上画了一道五颜六色的彩虹。"
   },
   {
     "id": 1914,
@@ -17374,7 +23426,10 @@ window.ZK_WORDS = [
     "word": "cheat",
     "note": "",
     "phonetic": "/tʃiːt/",
-    "zh": "v. 欺骗, 骗取; n. 欺骗, 作弊, 骗子"
+    "phoneticUs": "/tʃit/",
+    "zh": "v. 欺骗, 作弊; n. 欺骗行为, 骗子",
+    "example": "Students must never cheat in exams or copy others' homework.",
+    "exampleZh": "学生绝不能在考试中作弊或抄袭别人的作业。"
   },
   {
     "id": 1915,
@@ -17382,7 +23437,10 @@ window.ZK_WORDS = [
     "word": "taste",
     "note": "",
     "phonetic": "/teɪst/",
-    "zh": "n. 品尝, 尝味, 味道; vt. 品尝, 尝味"
+    "phoneticUs": "/test/",
+    "zh": "v. 品尝, 尝起来; n. 味道, 味觉",
+    "example": "The chicken soup made by my mother tastes really delicious.",
+    "exampleZh": "妈妈做的鸡汤尝起来真是太美味了。"
   },
   {
     "id": 1916,
@@ -17390,7 +23448,10 @@ window.ZK_WORDS = [
     "word": "shape",
     "note": "",
     "phonetic": "/ʃeɪp/",
-    "zh": "n. 形状, 外形; v. 使成型, 制造, 塑造"
+    "phoneticUs": "/ʃep/",
+    "zh": "n. 形状, 外形; v. 塑造, 使成型",
+    "example": "The cloud in the sky looks like the shape of a horse.",
+    "exampleZh": "天上的那朵云看起来像一匹马的形状。"
   },
   {
     "id": 1917,
@@ -17398,7 +23459,10 @@ window.ZK_WORDS = [
     "word": "sunlight",
     "note": "",
     "phonetic": "/ˈsʌnlaɪt/",
-    "zh": "n. 日光, 阳光"
+    "phoneticUs": "/ˈsʌnlaɪt/",
+    "zh": "n. 日光, 阳光",
+    "example": "Green plants need enough water and sunlight to grow well.",
+    "exampleZh": "绿色植物需要充足的水分和阳光才能长得好。"
   },
   {
     "id": 1918,
@@ -17406,7 +23470,10 @@ window.ZK_WORDS = [
     "word": "sale",
     "note": "",
     "phonetic": "/seɪl/",
-    "zh": "n. 卖, 出售"
+    "phoneticUs": "/sel/",
+    "zh": "n. 出售, 销售, 廉价出售",
+    "example": "All the winter coats in that store are on sale today.",
+    "exampleZh": "那家店里所有的冬季外套今天都在打折出售。"
   },
   {
     "id": 1919,
@@ -17414,11 +23481,15 @@ window.ZK_WORDS = [
     "word": "equip",
     "note": "",
     "phonetic": "/ɪˈkwɪp/",
-    "zh": "vt. 提供设备, 装备, 配备",
+    "phoneticUs": "/ɪˈkwɪp/",
+    "zh": "v. 装备, 配备",
+    "example": "The school plans to equip every classroom with a new computer.",
+    "exampleZh": "学校计划为每间教室配备一台新电脑。",
     "variants": [
       {
         "word": "equipment",
         "phonetic": "/ɪˈkwɪpmənt/",
+        "phoneticUs": "/ɪˈkwɪpmənt/",
         "zh": "n. 装备, 设备"
       }
     ]
@@ -17429,23 +23500,32 @@ window.ZK_WORDS = [
     "word": "towel",
     "note": "",
     "phonetic": "/ˈtaʊəl/",
-    "zh": "n. 毛巾"
+    "phoneticUs": "/ˈtaʊəl/",
+    "zh": "n. 毛巾, 手巾",
+    "example": "Dry your wet hands with this clean towel after washing.",
+    "exampleZh": "洗完手后用这条干净的毛巾把手擦干。"
   },
   {
     "id": 1921,
     "group": 40,
     "word": "to",
     "note": "",
-    "phonetic": "/tʊ, tuː/",
-    "zh": "prep. 给, 对, 向, 到"
+    "phonetic": "/tuː/",
+    "phoneticUs": "/tə/",
+    "zh": "prep. 到, 向, 对, 给",
+    "example": "I usually walk to school with my best friend every morning.",
+    "exampleZh": "我每天早上通常和最好的朋友一起步行去上学。"
   },
   {
     "id": 1922,
     "group": 40,
     "word": "goal",
     "note": "",
-    "phonetic": "/ɡəʊl/",
-    "zh": "n. （足球）球门, 目标"
+    "phonetic": "/gəʊl/",
+    "phoneticUs": "/ɡol/",
+    "zh": "n. 目标, 球门, 进球得分",
+    "example": "He kicked the ball hard and scored the winning goal.",
+    "exampleZh": "他用力踢球，打进了制胜的一球。"
   },
   {
     "id": 1923,
@@ -17453,12 +23533,16 @@ window.ZK_WORDS = [
     "word": "May",
     "note": "",
     "phonetic": "/meɪ/",
-    "zh": "n. 5月",
+    "phoneticUs": "/me/",
+    "zh": "n. 五月",
+    "example": "My birthday is in May, which is a warm month.",
+    "exampleZh": "我的生日在五月，那是一个温暖的月份。",
     "variants": [
       {
         "word": "might",
         "phonetic": "/maɪt/",
-        "zh": "v. / aux. (may的过去式, 助动词) 可能, 也许, 或许"
+        "phoneticUs": "/maɪt/",
+        "zh": "modal v. 可能, 也许, 可以"
       }
     ]
   },
@@ -17468,15 +23552,21 @@ window.ZK_WORDS = [
     "word": "football",
     "note": "",
     "phonetic": "/ˈfutbɔːl/",
-    "zh": "n. （英式）足球, （美式）橄榄球"
+    "phoneticUs": "/ˈfʊtbɔl/",
+    "zh": "n. 足球, 橄榄球",
+    "example": "The boys often play football on the playground after school.",
+    "exampleZh": "男孩们放学后经常在操场上踢足球。"
   },
   {
     "id": 1925,
     "group": 40,
     "word": "whole",
     "note": "",
-    "phonetic": "/həʊl/",
-    "zh": "adj. 整个的"
+    "phonetic": "/həul/",
+    "phoneticUs": "/hol/",
+    "zh": "adj. 整个的, 全部的; n. 全部, 整体",
+    "example": "It rained heavily and we stayed at home the whole day.",
+    "exampleZh": "雨下得很大，我们一整天都待在家里。"
   },
   {
     "id": 1926,
@@ -17484,7 +23574,10 @@ window.ZK_WORDS = [
     "word": "read",
     "note": "read, read",
     "phonetic": "/riːd/",
-    "zh": "v. 读, 朗读"
+    "phoneticUs": "/rid/",
+    "zh": "v. 读, 阅读, 朗读",
+    "example": "I like to read interesting storybooks before going to bed.",
+    "exampleZh": "我喜欢在睡觉前读有趣的故事书。"
   },
   {
     "id": 1927,
@@ -17492,7 +23585,10 @@ window.ZK_WORDS = [
     "word": "beg",
     "note": "",
     "phonetic": "/beɡ/",
-    "zh": "v. 请求, 乞求, 乞讨"
+    "phoneticUs": "/beɡ/",
+    "zh": "v. 请求, 乞求, 乞讨",
+    "example": "The hungry dog sat near the table to beg for food.",
+    "exampleZh": "那只饥饿的狗坐在桌子旁边乞求食物。"
   },
   {
     "id": 1928,
@@ -17500,7 +23596,10 @@ window.ZK_WORDS = [
     "word": "shore",
     "note": "",
     "phonetic": "/ʃɔː(r)/",
-    "zh": "n. 滨, 岸"
+    "phoneticUs": "/ʃɔːr/",
+    "zh": "n. 海滨, 岸边",
+    "example": "We walked along the sandy shore and collected some pretty shells.",
+    "exampleZh": "我们沿着沙滩海岸散步，捡了一些漂亮的贝壳。"
   },
   {
     "id": 1929,
@@ -17508,7 +23607,10 @@ window.ZK_WORDS = [
     "word": "dial",
     "note": "",
     "phonetic": "/ˈdaɪ(ə)l/",
-    "zh": "vt. 拨（电话号码）"
+    "phoneticUs": "/ˈdaɪəl/",
+    "zh": "v. 拨号, 拨电话",
+    "example": "Please dial this telephone number if you need any help.",
+    "exampleZh": "如果你需要任何帮助，请拨打这个电话号码。"
   },
   {
     "id": 1930,
@@ -17516,39 +23618,54 @@ window.ZK_WORDS = [
     "word": "off",
     "note": "",
     "phonetic": "/ɔːf/",
-    "zh": "prep. 离开, 脱离, （走）开"
+    "phoneticUs": "/ɔf/",
+    "zh": "adv. 离开, 关掉, 脱离; prep. 离开, 从…落下",
+    "example": "Please turn off the lights before you leave the classroom.",
+    "exampleZh": "离开教室前请把灯关掉。"
   },
   {
     "id": 1931,
     "group": 40,
     "word": "Korea",
     "note": "",
-    "phonetic": "/kərɪə/",
-    "zh": "n. 朝鲜, 韩国"
+    "phonetic": "/kəˈriːə/",
+    "phoneticUs": "/kəˈriːə/",
+    "zh": "n. 韩国, 朝鲜",
+    "example": "My cousin plans to travel to South Korea this summer.",
+    "exampleZh": "我表哥计划今年夏天去韩国旅游。"
   },
   {
     "id": 1932,
     "group": 40,
     "word": "below",
     "note": "",
-    "phonetic": "/bɪˈləʊ/",
-    "zh": "prep. 在…下面"
+    "phonetic": "/bɪˈləu/",
+    "phoneticUs": "/bɪˈlo/",
+    "zh": "prep. 在…下面, 低于; adv. 在下面",
+    "example": "The temperature dropped below zero degrees Celsius last night.",
+    "exampleZh": "昨晚气温降到了零摄氏度以下。"
   },
   {
     "id": 1933,
     "group": 40,
     "word": "strong",
     "note": "",
-    "phonetic": "/strɔŋ/",
-    "zh": "adj. 强(壮)的, 坚固的, 强烈的, 坚强的"
+    "phonetic": "/strɒŋ/",
+    "phoneticUs": "/strɔŋ/",
+    "zh": "adj. 强壮的, 强烈的, 坚强的, 坚固的",
+    "example": "Doing exercise every morning helps us keep healthy and strong.",
+    "exampleZh": "每天早上做运动有助于我们保持健康和强壮。"
   },
   {
     "id": 1934,
     "group": 40,
     "word": "for",
     "note": "",
-    "phonetic": "/fə(r), f ɔː (r)/",
-    "zh": "prep. 为了…, 因为…, 对于…, 对…来说; conj. 因为, 由于"
+    "phonetic": "/fɔː(r)/",
+    "phoneticUs": "/fɚ/",
+    "zh": "prep. 为了, 给, 对于, 因为; conj. 因为, 由于",
+    "example": "Thank you very much for helping me with my English.",
+    "exampleZh": "非常感谢你帮助我学习英语。"
   },
   {
     "id": 1935,
@@ -17556,7 +23673,10 @@ window.ZK_WORDS = [
     "word": "here",
     "note": "",
     "phonetic": "/hɪə(r)/",
-    "zh": "adv. 这里, 在这里, 向这里"
+    "phoneticUs": "/hɪr/",
+    "zh": "adv. 这里, 在这里, 到这里",
+    "example": "Come here and look at the lovely little cat.",
+    "exampleZh": "过来看看这只可爱的小猫。"
   },
   {
     "id": 1936,
@@ -17564,7 +23684,10 @@ window.ZK_WORDS = [
     "word": "mend",
     "note": "",
     "phonetic": "/mend/",
-    "zh": "v. 修理, 修补"
+    "phoneticUs": "/mɛnd/",
+    "zh": "v. 修理, 修补, 缝补",
+    "example": "My father knows how to mend a broken bicycle easily.",
+    "exampleZh": "我爸爸知道如何轻松地修理坏掉的自行车。"
   },
   {
     "id": 1937,
@@ -17572,7 +23695,10 @@ window.ZK_WORDS = [
     "word": "tie",
     "note": "",
     "phonetic": "/taɪ/",
-    "zh": "vt. （用绳, 线）系, 拴, 扎; n. 领带, 绳子, 结, 关系"
+    "phoneticUs": "/taɪ/",
+    "zh": "v. 系, 拴, 扎; n. 领带, 绳子, 结",
+    "example": "Learn to tie your shoelaces before you go out to run.",
+    "exampleZh": "出去跑步之前先学会系好鞋带。"
   },
   {
     "id": 1938,
@@ -17580,15 +23706,21 @@ window.ZK_WORDS = [
     "word": "guide",
     "note": "",
     "phonetic": "/ɡaɪd/",
-    "zh": "n. 向导, 导游者"
+    "phoneticUs": "/ɡaɪd/",
+    "zh": "n. 向导, 导游, 指南; v. 引导, 带领",
+    "example": "Our tour guide showed us around the ancient palace yesterday.",
+    "exampleZh": "昨天我们的导游带我们参观了那座古老的宫殿。"
   },
   {
     "id": 1939,
     "group": 40,
     "word": "composition",
     "note": "",
-    "phonetic": "/kɔmpəːziʃ(ə)n/",
-    "zh": "n. 作文, 作曲"
+    "phonetic": "/kɒmpəˈzɪʃ(ə)n/",
+    "phoneticUs": "/,kɑmpəˈzɪʃən/",
+    "zh": "n. 作文, 作曲, 作品",
+    "example": "We have to write a short English composition every Friday.",
+    "exampleZh": "我们每周五都要写一篇简短的英语作文。"
   },
   {
     "id": 1940,
@@ -17596,15 +23728,21 @@ window.ZK_WORDS = [
     "word": "button",
     "note": "",
     "phonetic": "/ˈbʌt(ə)n/",
-    "zh": "n. 纽扣, （电铃等的）按钮; v. 扣（纽扣）"
+    "phoneticUs": "/ˈbʌtən/",
+    "zh": "n. 纽扣, 按钮; v. 扣上",
+    "example": "Press the green button to start the washing machine.",
+    "exampleZh": "按下绿色按钮启动洗衣机。"
   },
   {
     "id": 1941,
     "group": 40,
     "word": "afternoon",
     "note": "",
-    "phonetic": "/ɑːftəˈnuːn/",
-    "zh": "n. 下午, 午后"
+    "phonetic": "/ˌɑːftəˈnuːn/",
+    "phoneticUs": "/,æftɚˈnun/",
+    "zh": "n. 下午, 午后",
+    "example": "We have two music lessons on Wednesday afternoon.",
+    "exampleZh": "我们周三下午有两节音乐课。"
   },
   {
     "id": 1942,
@@ -17612,7 +23750,10 @@ window.ZK_WORDS = [
     "word": "delight",
     "note": "",
     "phonetic": "/dɪˈlaɪt/",
-    "zh": "n. 快乐, 乐事"
+    "phoneticUs": "/dɪˈlaɪt/",
+    "zh": "n. 快乐, 高兴, 乐事; v. 使高兴",
+    "example": "The children shouted with delight when they saw the snow.",
+    "exampleZh": "孩子们看到下雪时高兴地欢呼起来。"
   },
   {
     "id": 1943,
@@ -17620,15 +23761,21 @@ window.ZK_WORDS = [
     "word": "mother",
     "note": "",
     "phonetic": "/ˈmʌðə(r)/",
-    "zh": "n. 母亲"
+    "phoneticUs": "/ˈmʌðɚ/",
+    "zh": "n. 母亲, 妈妈",
+    "example": "My mother always makes a warm breakfast for our family.",
+    "exampleZh": "我妈妈总是为我们家做温暖的早餐。"
   },
   {
     "id": 1944,
     "group": 40,
     "word": "hospital",
     "note": "",
-    "phonetic": "/ˈhɔspɪt(ə)l/",
-    "zh": "n. 医院"
+    "phonetic": "/ˈhɒspɪtl/",
+    "phoneticUs": "/ˈhɑspɪtl/",
+    "zh": "n. 医院",
+    "example": "She works as a kind nurse in a local hospital.",
+    "exampleZh": "她在当地一家医院当一名善良的护士。"
   },
   {
     "id": 1945,
@@ -17636,7 +23783,10 @@ window.ZK_WORDS = [
     "word": "cabbage",
     "note": "",
     "phonetic": "/ˈkæbɪdʒ/",
-    "zh": "n. 卷心菜, 洋白菜"
+    "phoneticUs": "/ˈkæbɪdʒ/",
+    "zh": "n. 卷心菜, 洋白菜",
+    "example": "My grandmother bought a fresh green cabbage at the market.",
+    "exampleZh": "我奶奶在市场上买了一棵新鲜的绿色卷心菜。"
   },
   {
     "id": 1946,
@@ -17644,23 +23794,32 @@ window.ZK_WORDS = [
     "word": "merry",
     "note": "",
     "phonetic": "/ˈmerɪ/",
-    "zh": "adj. 高兴的, 愉快的"
+    "phoneticUs": "/ˈmeri/",
+    "zh": "adj. 愉快的, 高兴的",
+    "example": "Everyone wished each other a merry Christmas at the party.",
+    "exampleZh": "大家在派对上互祝圣诞快乐。"
   },
   {
     "id": 1947,
     "group": 40,
     "word": "experience",
     "note": "",
-    "phonetic": "/ɪkˈspɪərɪəns/",
-    "zh": "n. 经验, 经历"
+    "phonetic": "/ɪkˈspɪəriəns/",
+    "phoneticUs": "/ɪkˈspɪrɪəns/",
+    "zh": "n. 经验, 经历; v. 经历, 体验",
+    "example": "Working as a volunteer was an unforgettable experience for me.",
+    "exampleZh": "当志愿者对我来说是一次难忘的经历。"
   },
   {
     "id": 1948,
     "group": 40,
     "word": "about",
     "note": "",
-    "phonetic": "/əˈbaʊt/",
-    "zh": "adv. 大约, 到处, 四处; prep. 关于, 在各处, 四处"
+    "phonetic": "/əˈbaut/",
+    "phoneticUs": "/əˈbaʊt/",
+    "zh": "prep. 关于, 在…周围; adv. 大约, 到处",
+    "example": "This interesting book is about a brave boy's space adventure.",
+    "exampleZh": "这本有趣的书讲述了一个勇敢男孩的太空历险。"
   },
   {
     "id": 1949,
@@ -17668,7 +23827,10 @@ window.ZK_WORDS = [
     "word": "pound",
     "note": "",
     "phonetic": "/paund/",
-    "zh": "n. 磅, 英镑"
+    "phoneticUs": "/paʊnd/",
+    "zh": "n. 磅, 英镑",
+    "example": "This bag of fresh apples weighs about three pounds.",
+    "exampleZh": "这袋新鲜苹果大约重三磅。"
   },
   {
     "id": 1950,
@@ -17676,7 +23838,10 @@ window.ZK_WORDS = [
     "word": "June",
     "note": "",
     "phonetic": "/dʒuːn/",
-    "zh": "n. 6月"
+    "phoneticUs": "/dʒun/",
+    "zh": "n. 六月",
+    "example": "The summer holiday usually begins in late June in China.",
+    "exampleZh": "在中国，暑假通常从六月下旬开始。"
   },
   {
     "id": 1951,
@@ -17684,7 +23849,10 @@ window.ZK_WORDS = [
     "word": "daytime",
     "note": "",
     "phonetic": "/ˈdeɪtaɪm/",
-    "zh": "n. 白天, 白昼"
+    "phoneticUs": "/ˈdeɪtaɪm/",
+    "zh": "n. 白天, 日间",
+    "example": "Bats usually sleep in dark caves during the daytime.",
+    "exampleZh": "蝙蝠通常在白天睡在黑暗的洞穴里。"
   },
   {
     "id": 1952,
@@ -17692,7 +23860,10 @@ window.ZK_WORDS = [
     "word": "tough",
     "note": "",
     "phonetic": "/tʌf/",
-    "zh": "adj. 坚硬的, 结实的, 棘手的, 难解的"
+    "phoneticUs": "/tʌf/",
+    "zh": "adj. 艰难的, 棘手的, 坚强的, 坚硬的",
+    "example": "Learning a new language can be tough at first, but keep trying.",
+    "exampleZh": "起初学一门新语言可能会很困难，但要继续坚持。"
   },
   {
     "id": 1953,
@@ -17700,15 +23871,21 @@ window.ZK_WORDS = [
     "word": "chair",
     "note": "",
     "phonetic": "/tʃeə(r)/",
-    "zh": "n. 椅子"
+    "phoneticUs": "/tʃɛr/",
+    "zh": "n. 椅子",
+    "example": "Please sit down on the chair and wait a moment.",
+    "exampleZh": "请坐在椅子上等一会儿。"
   },
   {
     "id": 1954,
     "group": 40,
     "word": "president",
     "note": "",
-    "phonetic": "/ˈprezɪd(ə)nt/",
-    "zh": "n. 总统, 董事长, 校长, 主席"
+    "phonetic": "/ˈprezɪdənt/",
+    "phoneticUs": "/ˈprɛzɪdənt/",
+    "zh": "n. 总统, 主席, 校长, 董事长",
+    "example": "He was chosen as the president of our school music club.",
+    "exampleZh": "他被选为我们学校音乐俱乐部的主席。"
   },
   {
     "id": 1955,
@@ -17716,11 +23893,15 @@ window.ZK_WORDS = [
     "word": "China",
     "note": "",
     "phonetic": "/ˈtʃaɪnə/",
+    "phoneticUs": "/ˈtʃaɪnə/",
     "zh": "n. 中国",
+    "example": "Beijing is the capital city of China with a long history.",
+    "exampleZh": "北京是中国的首都，有着悠久的历史。",
     "variants": [
       {
         "word": "Chinese",
-        "phonetic": "/tʃaɪˈniːz/",
+        "phonetic": "/ˈtʃaɪniːz/",
+        "phoneticUs": "/ˌtʃaɪˈniːz/",
         "zh": "adj. 中国的, 中国人的, 汉语的; n. 中国人, 汉语"
       }
     ]
@@ -17731,7 +23912,10 @@ window.ZK_WORDS = [
     "word": "wife",
     "note": "",
     "phonetic": "/waɪf/",
-    "zh": "n. 妻子"
+    "phoneticUs": "/waɪf/",
+    "zh": "n. 妻子",
+    "example": "Mr. Green and his wife often take a walk after supper.",
+    "exampleZh": "格林先生和他的妻子晚饭后经常去散步。"
   },
   {
     "id": 1957,
@@ -17739,15 +23923,21 @@ window.ZK_WORDS = [
     "word": "supply",
     "note": "",
     "phonetic": "/səˈplaɪ/",
-    "zh": "vt. / n. 供给, 供应"
+    "phoneticUs": "/səˈplaɪ/",
+    "zh": "v. 供给, 供应, 提供; n. 供应, 补给品",
+    "example": "Cows supply us with fresh milk and dairy products every day.",
+    "exampleZh": "奶牛每天为我们提供新鲜的牛奶和乳制品。"
   },
   {
     "id": 1958,
     "group": 40,
     "word": "horrible",
     "note": "",
-    "phonetic": "/ˈhɔrɪb(ə)l/",
-    "zh": "adj. 令人恐惧, 恐怖的"
+    "phonetic": "/ˈhɒrəbl/",
+    "phoneticUs": "/ˈhɔːrəbl/",
+    "zh": "adj. 可怕的, 恐怖的, 糟糕的",
+    "example": "I had a horrible dream last night and woke up early.",
+    "exampleZh": "我昨晚做了一个可怕的梦，很早就醒了。"
   },
   {
     "id": 1959,
@@ -17755,15 +23945,21 @@ window.ZK_WORDS = [
     "word": "advice",
     "note": "",
     "phonetic": "/ədˈvaɪs/",
-    "zh": "n. 忠告, 劝告, 建议"
+    "phoneticUs": "/ədˈvaɪs/",
+    "zh": "n. 建议, 忠告, 劝告",
+    "example": "My teacher gave me some useful advice on how to study.",
+    "exampleZh": "老师给了我一些关于如何学习的有用建议。"
   },
   {
     "id": 1960,
     "group": 40,
     "word": "rubber",
     "note": "",
-    "phonetic": "/ˈrʌbə(r)/",
-    "zh": "n. 橡胶, 合成橡胶"
+    "phonetic": "/ˈrʌbə/",
+    "phoneticUs": "/ˈrʌbɚ/",
+    "zh": "n. 橡皮, 橡胶",
+    "example": "Can I borrow your rubber to erase this wrong word?",
+    "exampleZh": "我能借你的橡皮擦掉这个写错的词吗？"
   },
   {
     "id": 1961,
@@ -17771,12 +23967,16 @@ window.ZK_WORDS = [
     "word": "park",
     "note": "",
     "phonetic": "/pɑːk/",
-    "zh": "n. 公园; vt. 停放（汽车）",
+    "phoneticUs": "/pɑrk/",
+    "zh": "n. 公园; v. 停放（车辆）",
+    "example": "Many families like to fly kites in the park on weekends.",
+    "exampleZh": "许多家庭喜欢周末去公园放风筝。",
     "variants": [
       {
         "word": "parking",
         "phonetic": "/ˈpɑːkɪŋ/",
-        "zh": "n. 停车"
+        "phoneticUs": "/ˈpɑːrkɪŋ/",
+        "zh": "n. 停车, 停放车辆"
       }
     ]
   },
@@ -17785,27 +23985,34 @@ window.ZK_WORDS = [
     "group": 41,
     "word": "you",
     "note": "",
-    "phonetic": "/juː, jʊ/",
+    "phonetic": "/ju/",
+    "phoneticUs": "/ju/",
     "zh": "pron. 你, 你们",
+    "example": "Can you tell me the way to the nearest subway station?",
+    "exampleZh": "你能告诉我到最近地铁站的路吗？",
     "variants": [
       {
         "word": "your",
-        "phonetic": "/jɔː/",
+        "phonetic": "/jɔː(r)/",
+        "phoneticUs": "/jʊər/",
         "zh": "pron. 你的, 你们的"
       },
       {
         "word": "yours",
-        "phonetic": "/jɔːz, jʊəz/",
+        "phonetic": "/jɔːz/",
+        "phoneticUs": "/jʊrz/",
         "zh": "pron. 你的, 你们的"
       },
       {
         "word": "yourself",
-        "phonetic": "/jɔːˈself; (US) jʊərˈself/",
+        "phonetic": "/jɔːˈself/",
+        "phoneticUs": "/jɔrˈsɛlf/",
         "zh": "pron. 你自己"
       },
       {
         "word": "yourselves",
-        "phonetic": "/jɔːˈselvz; (US) jʊərˈselvz/",
+        "phonetic": "/jɔːˈselvz/",
+        "phoneticUs": "/jʊəˈsɛlvz/",
         "zh": "pron. 你们自己"
       }
     ]
@@ -17816,12 +24023,16 @@ window.ZK_WORDS = [
     "word": "warn",
     "note": "",
     "phonetic": "/wɔːn/",
-    "zh": "v. 警告, 提醒, 通知",
+    "phoneticUs": "/wɔrn/",
+    "zh": "v. 警告, 告诫, 提醒",
+    "example": "The sign near the river warns children not to swim alone.",
+    "exampleZh": "河边的牌子警告孩子们不要独自游泳。",
     "variants": [
       {
         "word": "warning",
         "phonetic": "/ˈwɔːnɪŋ/",
-        "zh": "n. 警报"
+        "phoneticUs": "/ˈwɔːrnɪŋ/",
+        "zh": "n. 警告, 警报"
       }
     ]
   },
@@ -17831,7 +24042,10 @@ window.ZK_WORDS = [
     "word": "snake",
     "note": "",
     "phonetic": "/sneɪk/",
-    "zh": "n. 蛇; v. 蛇般爬行, 蜿蜒行进"
+    "phoneticUs": "/snek/",
+    "zh": "n. 蛇; v. 蜿蜒行进",
+    "example": "Be careful when walking in tall grass because there may be snakes.",
+    "exampleZh": "在长草丛中行走时要小心，因为里面可能有蛇。"
   },
   {
     "id": 1965,
@@ -17839,7 +24053,10 @@ window.ZK_WORDS = [
     "word": "morning",
     "note": "",
     "phonetic": "/ˈmɔːnɪŋ/",
-    "zh": "n. 早晨, 上午"
+    "phoneticUs": "/ˈmɔrnɪŋ/",
+    "zh": "n. 早晨, 上午",
+    "example": "I drink a glass of warm milk every morning.",
+    "exampleZh": "我每天早上喝一杯温牛奶。"
   },
   {
     "id": 1966,
@@ -17847,7 +24064,10 @@ window.ZK_WORDS = [
     "word": "son",
     "note": "",
     "phonetic": "/sʌn/",
-    "zh": "n. 儿子"
+    "phoneticUs": "/sʌn/",
+    "zh": "n. 儿子",
+    "example": "Mrs. Brown is very proud of her clever young son.",
+    "exampleZh": "布朗太太为她聪明的小儿子感到非常自豪。"
   },
   {
     "id": 1967,
@@ -17855,6 +24075,9 @@ window.ZK_WORDS = [
     "word": "mad",
     "note": "",
     "phonetic": "/mæd/",
-    "zh": "adj. 疯狂的, 发疯的, 愚蠢的, 着迷的; n. 狂怒"
+    "phoneticUs": "/mæd/",
+    "zh": "adj. 疯狂的, 生气的, 着迷的",
+    "example": "My brother is mad about playing basketball after school.",
+    "exampleZh": "我哥哥放学后对打篮球非常着迷。"
   }
 ];
