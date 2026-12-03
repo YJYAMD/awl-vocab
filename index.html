@@ -2102,7 +2102,7 @@
       position: absolute;
       inset: 0;
       background: var(--bg);
-      transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1) 180ms;
     }
 
     .intro-splash.is-opening .intro-backdrop {
@@ -6848,29 +6848,31 @@
         return;
       }
 
-      // Sample real words from user's wordbooks for the floating sea
-      const pool = [];
+      // Sample clean single words from user's wordbooks for the floating sea
+      const cleanPool = [];
       const srcList = [...AWL_RAW, ...ZK_RAW];
-      const step = Math.max(1, Math.floor(srcList.length / 44));
-      for (let i = 0; i < srcList.length && pool.length < 44; i += step) {
-        if (srcList[i] && srcList[i].word) pool.push(srcList[i].word);
+      const step = Math.max(1, Math.floor(srcList.length / 80));
+      for (let i = 0; i < srcList.length && cleanPool.length < 30; i += step) {
+        const wd = srcList[i] && srcList[i].word ? String(srcList[i].word).trim() : "";
+        if (/^[a-zA-Z]{3,10}$/.test(wd)) cleanPool.push(wd);
       }
 
       const vw = Math.max(320, window.innerWidth || 390);
       const vh = Math.max(560, window.innerHeight || 844);
-      const maxR = Math.min(vw, vh) * 0.48;
+      const rxMax = vw * 0.36;
+      const ryMax = vh * 0.38;
 
-      field.innerHTML = pool.map((word, idx) => {
-        const angle = idx * 2.3999632; // golden angle for balanced spiral spread
-        const ratio = 0.24 + 0.76 * Math.sqrt((idx + 0.5) / pool.length);
-        const tx = Math.round(Math.cos(angle) * maxR * ratio * (vw > vh ? 1.32 : 0.96));
-        const ty = Math.round(Math.sin(angle) * maxR * ratio * (vw > vh ? 0.92 : 1.24));
-        const sx = Math.round(tx * 1.48);
-        const sy = Math.round(ty * 1.48);
+      field.innerHTML = cleanPool.map((word, idx) => {
+        const angle = idx * 2.3999632; // golden angle for non-overlapping spiral
+        const ratio = 0.28 + 0.72 * Math.sqrt((idx + 0.5) / cleanPool.length);
+        const tx = Math.round(Math.cos(angle) * rxMax * ratio);
+        const ty = Math.round(Math.sin(angle) * ryMax * ratio);
+        const sx = Math.round(tx * 1.42);
+        const sy = Math.round(ty * 1.42);
         const tier = idx % 3;
-        const size = tier === 0 ? 12 : tier === 1 ? 15 : 19;
-        const op = tier === 0 ? 0.20 : tier === 1 ? 0.34 : 0.52;
-        const delay = (idx % 10) * 28;
+        const size = tier === 0 ? 12 : tier === 1 ? 15 : 18;
+        const op = tier === 0 ? 0.22 : tier === 1 ? 0.36 : 0.54;
+        const delay = (idx % 8) * 28;
         return `<span class="intro-word" style="font-size:${size}px;--sx:${sx}px;--sy:${sy}px;--tx:${tx}px;--ty:${ty}px;--op:${op};--d:${delay}ms;">${esc(word)}</span>`;
       }).join("");
 
