@@ -2084,13 +2084,246 @@
       gap: 8px;
     }
 
+    /* 3s Opening Intro Splash */
+    .intro-splash {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      perspective: 1400px;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .intro-backdrop {
+      position: absolute;
+      inset: 0;
+      background: var(--bg);
+      transition: opacity 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .intro-splash.is-opening .intro-backdrop {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .intro-word-field {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 850ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .intro-word {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      white-space: nowrap;
+      opacity: 0;
+      will-change: transform, opacity;
+      transform: translate(calc(-50% + var(--sx, 0px)), calc(-50% + var(--sy, 0px))) scale(var(--s0, 1.15));
+      transition:
+        transform 1150ms cubic-bezier(0.16, 1, 0.3, 1) var(--d, 0ms),
+        opacity 620ms ease var(--d, 0ms),
+        filter 520ms ease;
+    }
+
+    .intro-splash.phase-sea .intro-word {
+      opacity: var(--op, 0.35);
+      transform: translate(calc(-50% + var(--tx, 0px)), calc(-50% + var(--ty, 0px))) scale(1);
+    }
+
+    .intro-splash.phase-focus .intro-word {
+      opacity: 0;
+      filter: blur(3px);
+      transform: translate(calc(-50% + var(--tx, 0px) * 0.45), calc(-50% + var(--ty, 0px) * 0.45)) scale(0.84);
+      transition:
+        transform 680ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 520ms ease,
+        filter 520ms ease;
+    }
+
+    .intro-stage {
+      position: relative;
+      z-index: 2;
+      width: min(268px, 66vw);
+      height: min(352px, 50vh);
+      transform-style: preserve-3d;
+      opacity: 0;
+      transform: scale(0.82) translateY(12px);
+      transition:
+        transform 680ms cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 480ms ease;
+      will-change: transform, opacity;
+    }
+
+    .intro-splash.phase-focus .intro-stage {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+
+    .intro-splash.is-opening .intro-stage {
+      opacity: 0;
+      transform: scale(1.06) translateY(-4px);
+      transition:
+        transform 620ms cubic-bezier(0.22, 1, 0.36, 1) 260ms,
+        opacity 480ms ease 320ms;
+    }
+
+    .intro-page-base {
+      position: absolute;
+      inset: 0;
+      border-radius: 7px 18px 18px 7px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-float);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+      padding: 28px 24px;
+      overflow: hidden;
+    }
+
+    .intro-page-line {
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+    }
+
+    .intro-page-line.w-70 { width: 70%; }
+    .intro-page-line.w-90 { width: 90%; }
+    .intro-page-line.w-55 { width: 55%; }
+    .intro-page-line.w-80 { width: 80%; }
+
+    .intro-cover {
+      position: absolute;
+      inset: 0;
+      border-radius: 7px 18px 18px 7px;
+      transform-origin: left center;
+      transform-style: preserve-3d;
+      background: linear-gradient(150deg, #3b69eb 0%, #2449b8 100%);
+      color: #ffffff;
+      box-shadow:
+        0 18px 40px -10px rgba(24, 50, 130, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 22px;
+      text-align: center;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      will-change: transform;
+      transition: transform 760ms cubic-bezier(0.32, 0.04, 0.22, 1);
+    }
+
+    [data-theme="dark"] .intro-cover {
+      background: linear-gradient(150deg, #325cd4 0%, #183282 100%);
+      box-shadow:
+        0 20px 44px -8px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .intro-cover::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 14px;
+      border-radius: 7px 0 0 7px;
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.22), rgba(255, 255, 255, 0.14) 5px, transparent 14px);
+      pointer-events: none;
+    }
+
+    .intro-cover::after {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 4px 11px 11px 4px;
+      pointer-events: none;
+    }
+
+    .intro-splash.is-opening .intro-cover {
+      transform: rotateY(-128deg);
+    }
+
+    .intro-cover-title {
+      font-size: clamp(40px, 9.5vw, 54px);
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      line-height: 1.05;
+      text-indent: 0.1em;
+    }
+
+    .intro-cover-rule {
+      width: 38px;
+      height: 2px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.45);
+      margin: 14px 0 12px;
+    }
+
+    .intro-cover-sub {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .intro-skip {
+      position: fixed;
+      right: 18px;
+      bottom: calc(20px + env(safe-area-inset-bottom));
+      z-index: 205;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text-2);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      box-shadow: var(--shadow-sm);
+      opacity: 0.85;
+      transition: opacity 160ms ease, transform 110ms ease;
+    }
+
+    .intro-skip:hover { opacity: 1; }
+    .intro-skip:active { transform: scale(0.95); }
+
+    .intro-splash.is-fast-exit {
+      opacity: 0;
+      transition: opacity 220ms ease;
+      pointer-events: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .intro-word-field { display: none; }
+      .intro-stage { transform: none; transition: opacity 280ms ease; }
+      .intro-splash.is-opening .intro-cover { transform: none; }
+    }
+
     /* Dedicated Print Sheet (PDF via window.print) */
     #printSheet { display: none; }
 
     @media print {
       @page { margin: 14mm 12mm; }
       body { background: #ffffff !important; color: #111111 !important; overflow: visible !important; }
-      .topbar, .wrap, .player-bar, .toast-pill, .modal-backdrop { display: none !important; }
+      .topbar, .wrap, .player-bar, .toast-pill, .modal-backdrop, .intro-splash { display: none !important; }
       #printSheet {
         display: block !important;
         font-family: var(--font-sans);
@@ -2132,6 +2365,27 @@
   </style>
 </head>
 <body>
+  <!-- 3s Opening Intro Splash -->
+  <div class="intro-splash" id="introSplash" role="dialog" aria-label="开场动画">
+    <div class="intro-backdrop"></div>
+    <div class="intro-word-field" id="introWordField" aria-hidden="true"></div>
+    <div class="intro-stage" id="introStage">
+      <div class="intro-page-base" aria-hidden="true">
+        <div class="intro-page-line w-70"></div>
+        <div class="intro-page-line w-90"></div>
+        <div class="intro-page-line w-80"></div>
+        <div class="intro-page-line w-55"></div>
+        <div class="intro-page-line w-90"></div>
+      </div>
+      <div class="intro-cover">
+        <div class="intro-cover-title">IELTS</div>
+        <div class="intro-cover-rule"></div>
+        <div class="intro-cover-sub">词境 · 个人词汇空间</div>
+      </div>
+    </div>
+    <button type="button" class="intro-skip" id="btnIntroSkip">跳过</button>
+  </div>
+
   <!-- Sticky Frosted App Header -->
   <header class="topbar">
     <div class="topbar-inner" id="headerInner"></div>
@@ -2326,7 +2580,12 @@
         unsure() { playTone(440, 0, 0.075, 0.05, "triangle"); playTone(523.25, 0.06, 0.11, 0.05, "sine"); },
         hard() { playTone(329.63, 0, 0.08, 0.06, "triangle"); playTone(261.63, 0.065, 0.13, 0.06, "sine"); },
         undo() { playTone(587.33, 0, 0.06, 0.05, "sine"); playTone(440, 0.045, 0.09, 0.05, "sine"); },
-        complete() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, i * 0.075, 0.18, 0.075, "sine")); }
+        complete() { [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, i * 0.075, 0.18, 0.075, "sine")); },
+        pageFlip() {
+          if (navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
+          playTone(392.0, 0, 0.09, 0.045, "sine", 523.25);
+          playTone(659.25, 0.07, 0.16, 0.055, "sine");
+        }
       };
     })();
 
@@ -6551,8 +6810,92 @@
     document.getElementById("plNext").innerHTML = SVG.next;
     document.getElementById("plClose").innerHTML = SVG.close;
 
+    function playIntroSplash() {
+      const splash = document.getElementById("introSplash");
+      const field = document.getElementById("introWordField");
+      if (!splash || !field) return;
+
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let done = false;
+      const timers = [];
+
+      const finish = (immediate = false) => {
+        if (done) return;
+        done = true;
+        timers.forEach(t => clearTimeout(t));
+        if (immediate) {
+          splash.classList.add("is-fast-exit");
+          setTimeout(() => splash.remove(), 240);
+        } else {
+          splash.remove();
+        }
+      };
+
+      const skipBtn = document.getElementById("btnIntroSkip");
+      if (skipBtn) {
+        skipBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          SoundFX.tap();
+          finish(true);
+        });
+      }
+      splash.addEventListener("click", () => finish(true));
+
+      if (reduced) {
+        splash.classList.add("phase-focus");
+        timers.push(setTimeout(() => splash.classList.add("is-opening"), 700));
+        timers.push(setTimeout(() => finish(false), 1200));
+        return;
+      }
+
+      // Sample real words from user's wordbooks for the floating sea
+      const pool = [];
+      const srcList = [...AWL_RAW, ...ZK_RAW];
+      const step = Math.max(1, Math.floor(srcList.length / 44));
+      for (let i = 0; i < srcList.length && pool.length < 44; i += step) {
+        if (srcList[i] && srcList[i].word) pool.push(srcList[i].word);
+      }
+
+      const vw = Math.max(320, window.innerWidth || 390);
+      const vh = Math.max(560, window.innerHeight || 844);
+      const maxR = Math.min(vw, vh) * 0.48;
+
+      field.innerHTML = pool.map((word, idx) => {
+        const angle = idx * 2.3999632; // golden angle for balanced spiral spread
+        const ratio = 0.24 + 0.76 * Math.sqrt((idx + 0.5) / pool.length);
+        const tx = Math.round(Math.cos(angle) * maxR * ratio * (vw > vh ? 1.32 : 0.96));
+        const ty = Math.round(Math.sin(angle) * maxR * ratio * (vw > vh ? 0.92 : 1.24));
+        const sx = Math.round(tx * 1.48);
+        const sy = Math.round(ty * 1.48);
+        const tier = idx % 3;
+        const size = tier === 0 ? 12 : tier === 1 ? 15 : 19;
+        const op = tier === 0 ? 0.20 : tier === 1 ? 0.34 : 0.52;
+        const delay = (idx % 10) * 28;
+        return `<span class="intro-word" style="font-size:${size}px;--sx:${sx}px;--sy:${sy}px;--tx:${tx}px;--ty:${ty}px;--op:${op};--d:${delay}ms;">${esc(word)}</span>`;
+      }).join("");
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (!done) splash.classList.add("phase-sea");
+        });
+      });
+
+      timers.push(setTimeout(() => {
+        if (!done) splash.classList.add("phase-focus");
+      }, 920));
+
+      timers.push(setTimeout(() => {
+        if (done) return;
+        SoundFX.pageFlip();
+        splash.classList.add("is-opening");
+      }, 2120));
+
+      timers.push(setTimeout(() => finish(false), 3020));
+    }
+
     applyTheme();
     renderActiveScreen(true);
+    playIntroSplash();
 
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden") {
